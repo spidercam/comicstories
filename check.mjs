@@ -36,6 +36,10 @@ for (const event of events) {
   }
 }
 assert.equal(new Set(events.flatMap(e => e.credits)).size, people.length)
+for (const person of people) {
+  const creatorPage = readFileSync('dist/creators/' + person.id + '/index.html', 'utf8')
+  assert(creatorPage.includes('/portraits/' + person.id + '.webp'), person.id + ' portrait')
+}
 const map = JSON.parse(readFileSync('dist/connections.json', 'utf8'))
 assert.deepEqual(map, {publishers, people, events})
 assert.deepEqual(events.map(e => e.year), events.map(e => e.year).sort((a, b) => a - b))

@@ -280,6 +280,23 @@
       "connection": "Compare Robin with Bucky, another young partner who learns a hero’s secret."
     },
     {
+      "id": "joker",
+      "year": 1940,
+      "pub": "DC",
+      "name": "The Joker",
+      "issue": "Batman #1",
+      "credits": [
+        "finger",
+        "kane",
+        "robinson"
+      ],
+      "summary": "A grinning thief announces his crimes over the radio.",
+      "story": "Batman’s first solo title opens with a villain who tells the police exactly whom he will rob next. His pale face, green hair and theatrical boasts turn Gotham’s dark alleys into a stage. Jerry Robinson’s playing-card motif gives Batman an opposite built for spectacle.",
+      "source": "https://en.wikipedia.org/wiki/Batman_(comic_book)",
+      "next": "batman",
+      "connection": "Go back to Batman’s first case to see how quickly his rogues’ gallery shifted from ordinary gangsters to flamboyant rivals."
+    },
+    {
       "id": "clash",
       "year": 1940,
       "pub": "Timely",
@@ -421,8 +438,24 @@
       "summary": "A parrot brings a treasure map to Donald’s restaurant.",
       "story": "Yellow Beak leads Donald and his nephews on a hunt for pirate treasure. Bob Karp adapted unused animation material, and Carl Barks and Jack Hannah split the drawing duties. Compare the bustle of the restaurant with the broad stretches of sea that follow. The page has to make room for both a family comedy and a voyage.",
       "source": "https://www.comics.org/issue/1890/",
-      "next": "bear",
-      "connection": "Five years later Barks gave Donald a very different reason to leave home. This time a rich relative supplies the destination."
+      "next": "mummy",
+      "connection": "A year later Barks took over both script and art for his first solo long-form Donald Duck adventure."
+    },
+    {
+      "id": "commandos",
+      "year": 1942,
+      "pub": "DC",
+      "name": "Boy Commandos",
+      "issue": "Boy Commandos #1",
+      "credits": [
+        "simon",
+        "kirby"
+      ],
+      "summary": "Four wartime orphans form an international squad under Captain Rip Carter.",
+      "story": "After leaving Timely, Joe Simon and Jack Kirby moved to DC and turned their Detective Comics backup into one of the era’s biggest hits. Without superpowers, the boys rely on grit, banter and Kirby’s packed battle layouts to push across the page.",
+      "source": "https://en.wikipedia.org/wiki/Boy_Commandos",
+      "next": "cap",
+      "connection": "Compare Simon and Kirby’s DC wartime squad with the super-soldier they launched at Timely a year earlier."
     },
     {
       "id": "america",
@@ -439,6 +472,53 @@
       "source": "https://www.comics.org/issue/3252/",
       "next": "squad",
       "connection": "Find Madeline again as one of the heroes working together in Timely’s postwar team."
+    },
+    {
+      "id": "mummy",
+      "year": 1943,
+      "pub": "Dell",
+      "name": "Donald Duck and the Mummy’s Ring",
+      "issue": "Four Color #29",
+      "credits": [
+        "barks"
+      ],
+      "summary": "A cursed serpent ring sends Donald and his nephews to Egypt.",
+      "story": "When a frantic stranger hands Donald a ring marked with three serpents, Huey gets it stuck on his finger and Donald ends up shipped to Egypt inside a sarcophagus. As Carl Barks’s first solo long adventure, it set the globe-trotting pattern that defined his Duckburg epics.",
+      "source": "https://en.wikipedia.org/wiki/Donald_Duck_and_the_Mummy%27s_Ring",
+      "next": "bear",
+      "connection": "Follow Barks’s expanding cast from an overseas mystery to the debut of Uncle Scrooge."
+    },
+    {
+      "id": "giganta",
+      "year": 1944,
+      "pub": "DC",
+      "name": "Wonder Woman vs. Giganta",
+      "issue": "Wonder Woman #9",
+      "credits": [
+        "marston",
+        "peter"
+      ],
+      "summary": "A runaway evolution machine turns a gorilla into a fierce rival and pulls the world backward in time.",
+      "story": "Professor Zool’s experiment creates Giganta and triggers a wave of prehistoric chaos, complete with saber-toothed beasts and stone-age raiders. Marston and H. G. Peter treat science fiction as a moral playground, having Wonder Woman outwit the crisis and restore the machine with a kite and a bolt of lightning.",
+      "source": "https://en.wikipedia.org/wiki/Giganta",
+      "next": "wonder",
+      "connection": "Return to Diana’s first story to see how Marston and Peter carried her blend of myth and invention into her solo title."
+    },
+    {
+      "id": "superboy",
+      "year": 1945,
+      "pub": "DC",
+      "name": "Superboy",
+      "issue": "More Fun Comics #101",
+      "credits": [
+        "siegel",
+        "shuster"
+      ],
+      "summary": "A five-page origin reimagines Superman’s boyhood adventures.",
+      "story": "Tucked inside an anthology led on the cover by Green Arrow and Speedy, Superboy showed readers what Clark Kent’s powers looked like before Metropolis. Jerry Siegel had pitched the idea years earlier; once published, it opened up a whole new chapter of Smallville stories.",
+      "source": "https://en.wikipedia.org/wiki/Superboy_(Kal-El)",
+      "next": "superman",
+      "connection": "Compare the young Clark learning to hide his strength with the adult reporter in Action Comics #1."
     },
     {
       "id": "phantom",
@@ -503,6 +583,21 @@
       "connection": "The wealthy uncle who watches Donald from a distance takes center stage in his own adventure."
     },
     {
+      "id": "twogun",
+      "year": 1948,
+      "pub": "Timely",
+      "name": "Two-Gun Kid",
+      "issue": "Two-Gun Kid #1",
+      "credits": [
+        "shores"
+      ],
+      "summary": "Timely launches its first ongoing Western as postwar superhero sales fade.",
+      "story": "Ranch hand Clay Harder rides into trouble on his horse Cyclone in a debut drawn by Syd Shores. As readers drifted away from costumed wartime heroes in the late 1940s, Westerns, crime and romance kept newsstands crowded and gave Timely a new mainstay.",
+      "source": "https://en.wikipedia.org/wiki/Two-Gun_Kid",
+      "next": "phantom",
+      "connection": "Compare Syd Shores’s dust-kicking Western action with the masked noir thriller he drew for Timely two years earlier."
+    },
+    {
       "id": "andes",
       "year": 1949,
       "pub": "Dell",
@@ -514,8 +609,38 @@
       "summary": "A museum specimen cracks open and sends Donald looking for square eggs.",
       "story": "Donald discovers that a supposed stone cube is an egg. The search for its source takes the ducks to a valley where even the chickens are square. Barks turns the geometry into a running joke. Once you know the local rules, a round bubble of chewing gum can signal trouble.",
       "source": "https://www.comics.org/issue/7367/",
-      "next": "gold",
-      "connection": "Compare the egg with Yellow Beak’s map. Both are small objects that send Donald and the boys far from home."
+      "next": "persia",
+      "connection": "Follow Barks a year later to another hidden civilization built around a single uncanny idea."
+    },
+    {
+      "id": "persia",
+      "year": 1950,
+      "pub": "Dell",
+      "name": "Donald Duck in Ancient Persia",
+      "issue": "Four Color #275",
+      "credits": [
+        "barks"
+      ],
+      "summary": "A mad scientist forces the ducks to fly to a buried desert city.",
+      "story": "Kidnapped and flown across the desert, Donald and his nephews uncover the ruins of Itsa Faka, whose ancient inhabitants preserved themselves as dust to be revived by an electrical spark. Barks balances eerie ruins and royal pomp with Donald’s usual impatience.",
+      "source": "https://en.wikipedia.org/wiki/Donald_Duck_in_Ancient_Persia",
+      "next": "beagles",
+      "connection": "Return from the desert ruins to Duckburg, where Scrooge’s fortune attracts a gang of its own."
+    },
+    {
+      "id": "beagles",
+      "year": 1951,
+      "pub": "Dell",
+      "name": "The Beagle Boys",
+      "issue": "Walt Disney’s Comics and Stories #134",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Scrooge’s money bin and his most persistent rivals arrive in the same ten-page story.",
+      "story": "Uncle Scrooge hires Donald to guard the giant vault on Killmotor Hill against a matching gang of masked burglars. Even in a short lead story, Barks establishes the visual shorthand—numbered prison plates, domino masks and a looming bin of cash—that powered decades of Duckburg capers.",
+      "source": "https://en.wikipedia.org/wiki/Beagle_Boys",
+      "next": "scrooge",
+      "connection": "See the Beagle Boys return in force a year later when Scrooge tries to hide his fortune in a reservoir."
     },
     {
       "id": "scrooge",

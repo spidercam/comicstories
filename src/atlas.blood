@@ -350,7 +350,7 @@ pub fn render_creator_detail(atlas: Atlas, person: Person) -> (str, str) {
             }
         }
     }
-    let out = "<article><a href=\"/creators/\">← Creators</a><small>${person.role}</small><h1>${person.name}</h1><p>${person.bio}</p>\n<h2>Stories</h2>"
+    let out = "<article><a href=\"/creators/\">← Creators</a><div class=\"creator-head\"><img class=\"portrait\" src=\"/portraits/${person.id}.webp\" alt=\"${person.name}\" width=\"108\" height=\"108\" decoding=\"async\"><div><small>${person.role}</small><h1>${person.name}</h1></div></div><p>${person.bio}</p>\n<h2>Stories</h2>"
     for w in works {
         out.push(render_node(atlas, w, false, "h3"))
     }
@@ -391,7 +391,7 @@ pub fn render_story_detail(atlas: Atlas, e: Event) -> (str, str) {
     terms.push(e.issue.clone())
     terms.push("${e.year}")
     terms.push(pub_label)
-    if e.id == "bear" {
+    if e.id == "bear" || e.id == "beagles" {
         terms.push("Donald Duck Scrooge McDuck")
     } else if e.id == "scrooge" {
         terms.push("Scrooge McDuck")

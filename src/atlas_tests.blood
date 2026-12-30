@@ -96,6 +96,9 @@ test "build_site renders pages into MemFs" {
         let story_page = std.sys.Fs.read_text("dist/stories/superman/index.html")?
         assert story_page.contains("https://www.comicstories.org/issues/superman.webp")
 
+        let creator_page = std.sys.Fs.read_text("dist/creators/siegel/index.html")?
+        assert creator_page.contains("/portraits/siegel.webp")
+
         let search = std.sys.Fs.read_text("dist/search/index.html")?
         assert search.contains("/cover/")
         assert search.contains("/stories/superman/")
