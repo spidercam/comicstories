@@ -22,8 +22,6 @@ priv fn prepare_dist() needs { std.sys.Fs } fails { std.sys.IoError } {
     }
     copy_dir("assets", "dist")?
     let font_files = [
-        ("node_modules/@fontsource/anton/LICENSE", "dist/anton.txt")
-        ("node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2", "dist/anton.woff2")
         ("node_modules/@fontsource/cookie/LICENSE", "dist/cookie.txt")
         ("node_modules/@fontsource/cookie/files/cookie-latin-400-normal.woff2", "dist/cookie.woff2")
         ("node_modules/@fontsource-variable/inter/LICENSE", "dist/inter.txt")
