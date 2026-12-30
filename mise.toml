@@ -15,8 +15,10 @@ run = "pnpm build"
 run = "blood check && blood lint && blood test && pnpm build && node check.mjs"
 
 [tasks.dev]
+description = "Build and serve dist/ on http://127.0.0.1:${PORT:-4306}"
 depends = ["build"]
-run = "python3 -m http.server 8080 --directory dist --bind 127.0.0.1"
+run = 'python3 -m http.server "${PORT:-4306}" --directory dist --bind 127.0.0.1'
+raw = true
 
 [tasks.deploy]
 depends = ["check"]
