@@ -353,6 +353,40 @@
       "era": "golden"
     },
     {
+      "id": "ultrahumanite",
+      "year": 1939,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Ultra-Humanite",
+      "issue": "Action Comics #13",
+      "credits": [
+        "siegel",
+        "shuster"
+      ],
+      "summary": "A taxi racket leads Superman to a scientist with plans far beyond the cab business.",
+      "story": "Someone is making it dangerous to drive an independent cab. Superman can stop a speeding car, but following the money takes him to a man who has arranged for other people to take the risks. The Ultra-Humanite will be back.",
+      "source": "https://dcuguide.com/Action_Comics_13",
+      "next": "luthor",
+      "connection": "Compare the scientist behind the cab racket with the one Superman finds behind a war."
+    },
+    {
+      "id": "batmanorigin",
+      "year": 1939,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Why Batman Wears the Cowl",
+      "issue": "Detective Comics #33",
+      "credits": [
+        "fox",
+        "kane"
+      ],
+      "summary": "Two pages before a battle with an airship explain Bruce Wayne’s private war.",
+      "story": "Readers had watched Batman at work for six months before they saw the boy in the alley. The story moves from a street robbery to an oath and finally to a bat flying through a window. The main adventure has barely begun when the mystery of the costume is solved.",
+      "source": "https://dcuguide.com/Detective_Comics_33",
+      "next": "yearone",
+      "connection": "Frank Miller and David Mazzucchelli slow that moment at the window down to the last desperate seconds of a failed patrol."
+    },
+    {
       "id": "flash",
       "year": 1940,
       "pub": "DC",
@@ -491,6 +525,24 @@
       "connection": "Two of Batman’s most enduring rivals debuted in the same issue—one built for chaos, the other for wit and temptation."
     },
     {
+      "id": "clayface",
+      "year": 1940,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Clayface",
+      "issue": "Detective Comics #40",
+      "credits": [
+        "finger",
+        "kane",
+        "robinson"
+      ],
+      "summary": "A horror movie remake brings a killer back to the set.",
+      "story": "Basil Karlo made his reputation playing monsters. Now the studio wants to remake one of his pictures with a new cast. Batman and Robin have to pick out a real murderer in a place where a scream is usually a sign that filming is going well.",
+      "source": "https://dcuguide.com/Detective_Comics_40",
+      "next": "scarecrow",
+      "connection": "A performer and a psychology teacher find very different uses for the same emotion."
+    },
+    {
       "id": "cap",
       "year": 1941,
       "pub": "Timely",
@@ -593,6 +645,23 @@
       "connection": "Compare the way two Gotham criminals turn a signature prop into a warning."
     },
     {
+      "id": "scarecrow",
+      "year": 1941,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Scarecrow",
+      "issue": "World’s Finest Comics #3",
+      "credits": [
+        "finger",
+        "kane"
+      ],
+      "summary": "Professor Jonathan Crane puts a price on his knowledge of fear.",
+      "story": "Crane has books to buy and a teaching salary that will never cover them. He offers to frighten people for money. Look at how the long, loose limbs that made Crane a target for ridicule become his greatest asset in costume.",
+      "source": "https://dcuguide.com/World%27s_Finest_Comics_3",
+      "next": "arkham",
+      "connection": "Follow Batman into a building where the residents know exactly what frightens him."
+    },
+    {
       "id": "gold",
       "year": 1942,
       "pub": "Dell",
@@ -646,6 +715,23 @@
       "connection": "Contrast Two-Face’s tragic fall from ally to villain with the Joker’s theatrical debut two years earlier."
     },
     {
+      "id": "batsignal",
+      "year": 1942,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Bat-Signal",
+      "issue": "Detective Comics #60",
+      "credits": [
+        "kane",
+        "robinson"
+      ],
+      "summary": "Gotham’s police send a message that everyone in the city can see.",
+      "story": "A searchlight puts the silhouette of a bat above the rooftops. That simple device solves a problem for Commissioner Gordon. He can summon a detective whose address he does not know, and everyone he wants to catch gets the message too.",
+      "source": "https://dcuguide.com/Detective_Comics_60",
+      "next": "batman",
+      "connection": "Go back to the days when Gordon could discuss Batman with Bruce Wayne without knowing whom he was talking to."
+    },
+    {
       "id": "america",
       "year": 1943,
       "pub": "Timely",
@@ -694,6 +780,23 @@
       "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
       "next": "robin",
       "connection": "Go back to the day Bruce first made room for a partner at home."
+    },
+    {
+      "id": "cheetah",
+      "year": 1943,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Cheetah",
+      "issue": "Wonder Woman #6",
+      "credits": [
+        "marston",
+        "peter"
+      ],
+      "summary": "A charity performance leaves Priscilla Rich furious at the attention Diana receives.",
+      "story": "In a mirror, Priscilla sees a woman dressed in spots who encourages her jealousy. Harry G. Peter gives the reflection a personality of its own before Priscilla puts on the costume and sets out to ruin Wonder Woman.",
+      "source": "https://dcuguide.com/Wonder_Woman_6",
+      "next": "wonder",
+      "connection": "Compare Diana’s public triumph with the contest she entered in disguise on Paradise Island."
     },
     {
       "id": "giganta",
@@ -828,6 +931,22 @@
       "era": "golden"
     },
     {
+      "id": "oldcastle",
+      "year": 1948,
+      "era": "golden",
+      "pub": "Dell",
+      "name": "The Old Castle’s Secret",
+      "issue": "Four Color #189",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Scrooge takes Donald and the boys to Scotland to search for the family fortune.",
+      "story": "A missing treasure is reason enough to explore Castle McDuck. A ghost that can walk through the walls makes it harder to concentrate. Watch which details the nephews notice while their elders are busy being terrified.",
+      "source": "https://en.wikipedia.org/wiki/The_Old_Castle%27s_Secret",
+      "next": "bear",
+      "connection": "Compare Scrooge on a family expedition with the formidable uncle who sent Donald to Bear Mountain."
+    },
+    {
       "id": "andes",
       "year": 1949,
       "pub": "Dell",
@@ -892,6 +1011,38 @@
       "era": "golden"
     },
     {
+      "id": "hood",
+      "year": 1951,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Man Behind the Red Hood!",
+      "issue": "Detective Comics #168",
+      "credits": [
+        "finger"
+      ],
+      "summary": "Batman gives a criminology class a case he never solved.",
+      "story": "The students have a name, a shiny helmet and an escape through a chemical plant. They also have an advantage over their teacher. They can start the investigation without assuming that the man beneath the hood still looks the way he did that night.",
+      "source": "https://dcuguide.com/Detective_Comics_168",
+      "next": "joke",
+      "connection": "The Killing Joke returns to the chemical plant and lets the man under the helmet remember it several ways."
+    },
+    {
+      "id": "financialfable",
+      "year": 1951,
+      "era": "golden",
+      "pub": "Dell",
+      "name": "A Financial Fable",
+      "issue": "Walt Disney’s Comics and Stories #126",
+      "credits": [
+        "barks"
+      ],
+      "summary": "A cyclone scatters Scrooge’s money, and nearly everyone decides to retire.",
+      "story": "Donald and Gladstone suddenly have enough cash to buy anything. Finding somebody willing to raise chickens or grow vegetables is another matter. Scrooge keeps working on the farm and waits for his neighbors to get hungry.",
+      "source": "https://en.wikipedia.org/wiki/A_Financial_Fable",
+      "next": "scrooge",
+      "connection": "Compare Scrooge’s patience on the farm with the extraordinary trouble he takes to protect his money bin."
+    },
+    {
       "id": "scrooge",
       "year": 1952,
       "pub": "Dell",
@@ -906,6 +1057,22 @@
       "next": "andes",
       "connection": "Barks builds one adventure around a mountain of coins and another around the shape of a single egg.",
       "era": "golden"
+    },
+    {
+      "id": "goldenhelmet",
+      "year": 1952,
+      "era": "golden",
+      "pub": "Dell",
+      "name": "The Golden Helmet",
+      "issue": "Four Color #408",
+      "credits": [
+        "barks"
+      ],
+      "summary": "A map inside an old ship sends Donald racing for a claim to North America.",
+      "story": "A museum guard, a lawyer and a would-be ruler all have reasons to find a Viking helmet. Carl Barks lets the reader see what happens to each new owner’s ambitions the moment the helmet changes hands.",
+      "source": "https://en.wikipedia.org/wiki/The_Golden_Helmet",
+      "next": "andes",
+      "connection": "Head south with Donald for another expedition that begins with a museum exhibit."
     },
     {
       "id": "klondike",
@@ -1008,6 +1175,22 @@
       "connection": "Jump back to Jay Garrick’s 1940 debut—the very comic Barry Allen is reading when his story begins."
     },
     {
+      "id": "landbeneath",
+      "year": 1956,
+      "era": "silver",
+      "pub": "Dell",
+      "name": "Land Beneath the Ground!",
+      "issue": "Uncle Scrooge #13",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Scrooge digs under the money bin to see what an earthquake might do to it.",
+      "story": "Down below Duckburg, making earthquakes is a competitive sport. Scrooge has to learn the rules of two rival teams before he can protect the fortune sitting directly over their playing field.",
+      "source": "https://en.wikipedia.org/wiki/Land_Beneath_the_Ground!",
+      "next": "financialfable",
+      "connection": "Compare two natural disasters that put Scrooge’s savings into circulation."
+    },
+    {
       "id": "challengers",
       "year": 1957,
       "era": "silver",
@@ -1038,6 +1221,23 @@
       "source": "https://en.wikipedia.org/wiki/Legion_of_Super-Heroes",
       "next": "supergirl",
       "connection": "Another young visitor has to work out where she belongs in Superman’s world."
+    },
+    {
+      "id": "bizarro",
+      "year": 1958,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Bizarro",
+      "issue": "Superboy #68",
+      "credits": [
+        "otto",
+        "papp"
+      ],
+      "summary": "A duplicating ray leaves Smallville with a second Superboy.",
+      "story": "The copy can lift heavy objects just as easily as Superboy can. Making a friend proves much harder. George Papp draws the same familiar costume beneath a face that sends almost everyone running away.",
+      "source": "https://dcuguide.com/Superboy_68",
+      "next": "supergirl",
+      "connection": "Compare the welcome another young visitor receives when she arrives wearing the same emblem."
     },
     {
       "id": "hal",
@@ -1140,6 +1340,39 @@
       "connection": "Compare Magica’s obsession with a single lucky dime to the Beagle Boys’ schemes for the whole money bin."
     },
     {
+      "id": "hawkman",
+      "year": 1961,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Hawkman and Hawkgirl",
+      "issue": "The Brave and the Bold #34",
+      "credits": [
+        "fox"
+      ],
+      "summary": "Two police officers from Thanagar follow a shape-changing fugitive to Earth.",
+      "story": "Katar and Shayera Hol have wings, advanced equipment and a problem familiar to any detective. Their suspect can change his appearance. A natural history museum offers the visiting officers both a base and a collection of weapons.",
+      "source": "https://dcuguide.com/Brave_and_the_Bold_34",
+      "next": "zatanna",
+      "connection": "A woman in two places at once gives the winged detectives another puzzle."
+    },
+    {
+      "id": "atom",
+      "year": 1961,
+      "era": "silver",
+      "pub": "DC",
+      "name": "The Atom",
+      "issue": "Showcase #34",
+      "credits": [
+        "fox",
+        "gilkane"
+      ],
+      "summary": "Ray Palmer cuts a lens from a fragment of a white dwarf star.",
+      "story": "The lens shrinks things beautifully. Keeping them intact afterward is the problem. When a group of students is trapped in a cave, Ray finds a reason to make himself the next test subject.",
+      "source": "https://dcuguide.com/Showcase_34",
+      "next": "antman",
+      "connection": "See another scientist discover how far away the laboratory bench looks from the floor."
+    },
+    {
       "id": "hulk",
       "year": 1962,
       "era": "silver",
@@ -1208,6 +1441,22 @@
       "connection": "Meet a whole community whose unusual appearances are ordinary at home."
     },
     {
+      "id": "antman",
+      "year": 1962,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Man in the Ant Hill!",
+      "issue": "Tales to Astonish #27",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "Hank Pym shrinks himself and leaves the antidote out of reach.",
+      "story": "Before he ever puts on a helmet, Hank runs from a crowd of ordinary ants. Jack Kirby draws tunnels like the corridors of a prison and a single match like a heavy timber. One ant remembers a kindness that Hank barely noticed at the time.",
+      "source": "https://www.comics.org/issue/16733/",
+      "next": "avengers",
+      "connection": "Meet the same scientist after he learns to communicate with his former pursuers."
+    },
+    {
       "id": "avengers",
       "year": 1963,
       "era": "silver",
@@ -1259,6 +1508,39 @@
       "connection": "Compare Steve Ditko’s surreal dreamscapes in Doctor Strange with his grounded high-school alleys in Spider-Man."
     },
     {
+      "id": "ironman",
+      "year": 1963,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Iron Man",
+      "issue": "Tales of Suspense #39",
+      "credits": [
+        "lee"
+      ],
+      "summary": "Tony Stark builds his first suit of armor in captivity.",
+      "story": "In Don Heck’s drawings, a piece of shrapnel is moving toward Stark’s heart. With fellow prisoner Yinsen, he turns a workshop meant to produce weapons into a place to build a machine that will keep him alive. The first great obstacle is waiting for the batteries to charge.",
+      "source": "https://en.wikipedia.org/wiki/Tales_of_Suspense",
+      "next": "invasion",
+      "connection": "Visit a world in which Tony grows up watching his father wear the armor."
+    },
+    {
+      "id": "watcher",
+      "year": 1963,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Watcher",
+      "issue": "Fantastic Four #13",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Two rival space crews discover someone already lives on the Moon.",
+      "story": "Reed Richards and the Red Ghost have brought their rivalry into the ruins of a lunar city. Its observer has spent ages watching other civilizations. Now the visitors are fighting practically on his doorstep.",
+      "source": "https://en.wikipedia.org/wiki/Uatu",
+      "next": "galactus",
+      "connection": "Find out what finally persuades the Watcher to intervene on Earth."
+    },
+    {
       "id": "daredevil",
       "year": 1964,
       "era": "silver",
@@ -1291,6 +1573,39 @@
       "source": "https://en.wikipedia.org/wiki/Captain_America",
       "next": "cap",
       "connection": "Return to the wartime cover that introduced Steve Rogers."
+    },
+    {
+      "id": "zatanna",
+      "year": 1964,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Zatanna",
+      "issue": "Hawkman #4",
+      "credits": [
+        "fox"
+      ],
+      "summary": "Hawkman and Hawkgirl each find half of a magician’s mystery.",
+      "story": "The two detectives have been working in different parts of the world. When they put their discoveries together they meet Zatanna, a stage magician with a real command of magic and a missing father to find.",
+      "source": "https://dcuguide.com/Hawkman_4",
+      "next": "hawkman",
+      "connection": "See how two officers from Thanagar came to investigate strange events on Earth."
+    },
+    {
+      "id": "goblin",
+      "year": 1964,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Green Goblin",
+      "issue": "The Amazing Spider-Man #14",
+      "credits": [
+        "lee",
+        "ditko"
+      ],
+      "summary": "Peter Parker accepts a movie job with a dangerous cast.",
+      "story": "The Green Goblin has found a way to get Spider-Man out of New York. A film producer supplies the invitation and the Enforcers supply the muscle. Nobody on the production has made arrangements for the Hulk.",
+      "source": "https://en.wikipedia.org/wiki/Green_Goblin",
+      "next": "drug",
+      "connection": "See what happens when the Goblin’s schemes reach Peter’s circle of friends."
     },
     {
       "id": "fury",
@@ -1395,6 +1710,39 @@
       "connection": "Go back to the loss Peter remembers as he struggles to lift the weight."
     },
     {
+      "id": "ivy",
+      "year": 1966,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Poison Ivy",
+      "issue": "Batman #181",
+      "credits": [
+        "kanigher"
+      ],
+      "summary": "Gotham’s newest criminal wants top billing.",
+      "story": "A display honoring three notorious women leaves Poison Ivy out of the picture. She sets out to eliminate the competition, and Batman finds that knowing he is being manipulated does surprisingly little to help him resist.",
+      "source": "https://dcuguide.com/Batman_181",
+      "next": "catwoman",
+      "connection": "Compare two early encounters in which Batman lets his feelings complicate an arrest."
+    },
+    {
+      "id": "thisman",
+      "year": 1966,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "This Man… This Monster!",
+      "issue": "Fantastic Four #51",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "A stranger steals the Thing’s strength and walks into the Baxter Building.",
+      "story": "Ben Grimm wakes up human. The man wearing his rocky hide gets the welcome Ben expected for himself. Then Reed Richards asks his trusted friend to hold the one line that can bring him home from an experiment.",
+      "source": "https://en.wikipedia.org/wiki/This_Man..._This_Monster!",
+      "next": "ff",
+      "connection": "Return to the flight that first made Ben wish he could look human again."
+    },
+    {
       "id": "batgirl",
       "year": 1967,
       "era": "silver",
@@ -1495,6 +1843,104 @@
       "connection": "Compare two early attempts to draw superhero readers into contemporary social problems."
     },
     {
+      "id": "newgods",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Orion Fights for Earth!",
+      "issue": "New Gods #1",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "A message on a wall sends Orion from New Genesis to Apokolips.",
+      "story": "Jack Kirby opens with the death of an old world. Within a few pages two new ones have grown out of the wreckage. The names of four kidnapped people give Orion a trail that leads from this enormous landscape to Earth.",
+      "source": "https://dcuguide.com/New_Gods_1",
+      "next": "pact",
+      "connection": "Discover why the warrior from New Genesis feels so much at home on enemy soil."
+    },
+    {
+      "id": "miracle",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Mister Miracle",
+      "issue": "Mister Miracle #1",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "Scott Free walks up to an escape artist practicing a dangerous stunt.",
+      "story": "Thaddeus Brown has a stage name, a loyal assistant and an enemy who wants him dead. Scott inherits all three. Each new trap gives the reader a chance to work out how Scott got loose before he explains the trick.",
+      "source": "https://dcuguide.com/Mister_Miracle_1",
+      "next": "barda",
+      "connection": "Meet someone who knows what Scott had to escape before he reached Earth."
+    },
+    {
+      "id": "barda",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Big Barda",
+      "issue": "Mister Miracle #4",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "An armored visitor knows Scott Free from his days on Apokolips.",
+      "story": "Scott has been making a living out of getting into trouble on purpose. Barda has crossed worlds to find him. Watch how quickly the balance of power changes when she walks into the middle of his carefully arranged act.",
+      "source": "https://dcuguide.com/Mister_Miracle_4",
+      "next": "pact",
+      "connection": "Look back at the bargain that sent Scott to Apokolips as a child."
+    },
+    {
+      "id": "speedy",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Snowbirds Don’t Fly",
+      "issue": "Green Lantern #85",
+      "credits": [
+        "oneil",
+        "adams"
+      ],
+      "summary": "An arrow recovered after a robbery looks painfully familiar to Green Arrow.",
+      "story": "Oliver Queen recognizes his own handiwork. Following the weapon takes him into a drug investigation and eventually back to his partner Roy Harper. The cover gives readers time to absorb a discovery that Oliver makes only at the end.",
+      "source": "https://dcuguide.com/Green_Lantern_Vol._2_85",
+      "next": "drug",
+      "connection": "Compare the different ways DC and Marvel brought drug use into their heroes’ homes in 1971."
+    },
+    {
+      "id": "sixarms",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "The Six Arms Saga",
+      "issue": "The Amazing Spider-Man #100",
+      "credits": [
+        "lee",
+        "gilkane"
+      ],
+      "summary": "Peter drinks a formula meant to put an end to Spider-Man.",
+      "story": "Exhausted by a double life, Peter dreams his way through a parade of old enemies. The trip through a hundred issues of trouble ends with a sight gag that turns his plan for an ordinary life upside down.",
+      "source": "https://en.wikipedia.org/wiki/The_Six_Arms_Saga",
+      "next": "morbius",
+      "connection": "Follow Peter to the laboratory where he hopes to undo the damage."
+    },
+    {
+      "id": "morbius",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Morbius",
+      "issue": "The Amazing Spider-Man #101",
+      "credits": [
+        "gilkane"
+      ],
+      "summary": "A scientist looking for a cure becomes a danger to everyone aboard a ship.",
+      "story": "Peter has taken refuge in a seaside laboratory. Michael Morbius comes ashore nearby with an equally alarming medical problem. Gil Kane brings the two experiments together in a fight that gets even stranger when the lab’s owner arrives.",
+      "source": "https://en.wikipedia.org/wiki/Morbius,_the_Living_Vampire",
+      "next": "sixarms",
+      "connection": "Go back one issue to see why Peter suddenly needs extra sleeves."
+    },
+    {
       "id": "demon",
       "year": 1972,
       "era": "bronze",
@@ -1525,6 +1971,39 @@
       "source": "https://en.wikipedia.org/wiki/Kamandi",
       "next": "omac",
       "connection": "Compare two futures Kirby imagined for DC, one after catastrophe and one trying to prevent it."
+    },
+    {
+      "id": "pact",
+      "year": 1972,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "The Pact!",
+      "issue": "New Gods #7",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "Two enemies exchange sons to end a war.",
+      "story": "Highfather and Darkseid agree to raise each other’s children. The treaty looks very different from the nursery than it does from the negotiating table. Kirby lets readers recognize the boys by the men they will become.",
+      "source": "https://dcuguide.com/New_Gods_7",
+      "next": "miracle",
+      "connection": "See what the child raised on Apokolips makes of a new life on Earth."
+    },
+    {
+      "id": "demonlives",
+      "year": 1972,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "The Demon Lives Again!",
+      "issue": "Batman #244",
+      "credits": [
+        "oneil",
+        "adams"
+      ],
+      "summary": "Batman and Ra’s al Ghul settle a pursuit with swords in the desert.",
+      "story": "The chase has taken Batman halfway around the world. Now Neal Adams clears nearly everything out of the frame except two men, a pair of blades and a stretch of sand. The smallest creature on the battlefield changes the outcome.",
+      "source": "https://dcuguide.com/Batman_244",
+      "next": "ra",
+      "connection": "Return to the stranger who entered the Batcave and proposed a rescue mission."
     },
     {
       "id": "gwen",
@@ -1576,6 +2055,23 @@
       "connection": "Kirby brings another weapon that changes human behavior to Captain America."
     },
     {
+      "id": "sandman",
+      "year": 1974,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Guardian of the Dream Dimension",
+      "issue": "The Sandman #1",
+      "credits": [
+        "simon",
+        "kirby"
+      ],
+      "summary": "A boy named Jed has two nightmares and a guardian watching over his sleep.",
+      "story": "Joe Simon and Jack Kirby reunite for a story in which nightmares have names and jobs. Brute and Glob can terrify a sleeper, but the Sandman can also send them to help. A whistle is all Jed needs to call for reinforcements.",
+      "source": "https://dcuguide.com/Sandman_1",
+      "next": "cap",
+      "connection": "Compare this pair’s dream guardian with the soldier they sent into action in 1941."
+    },
+    {
       "id": "mutants",
       "year": 1975,
       "era": "bronze",
@@ -1624,6 +2120,22 @@
       "connection": "Follow the Phoenix story to the moment Cyclops holds Jean in his arms."
     },
     {
+      "id": "madbombfinale",
+      "year": 1976,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "The Madbomb Finale",
+      "issue": "Captain America #200",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "Steve Rogers and Sam Wilson race to stop a weapon built for the Bicentennial.",
+      "story": "The conspiracy has been gathering force for eight issues. Kirby brings it to a head as the country celebrates its two hundredth birthday. A machine designed to make crowds turn on one another is waiting for just such a gathering.",
+      "source": "https://en.wikipedia.org/wiki/Captain_America_(comic_book)",
+      "next": "mad",
+      "connection": "Return to the first small explosion that gave the Falcon and Captain America a clue."
+    },
+    {
       "id": "starjammers",
       "year": 1977,
       "era": "bronze",
@@ -1654,6 +2166,23 @@
       "source": "https://en.wikipedia.org/wiki/Sauron_(comics)",
       "next": "sauron",
       "connection": "Meet the doctor behind the wings in his first encounter with the X-Men."
+    },
+    {
+      "id": "ali",
+      "year": 1978,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Superman vs. Muhammad Ali",
+      "issue": "All-New Collectors’ Edition #C-56",
+      "credits": [
+        "oneil",
+        "adams"
+      ],
+      "summary": "Who gets to represent Earth in an interplanetary boxing match?",
+      "story": "The two contenders settle the question under a red sun that takes away Superman’s powers. Ali has already spent time teaching him how to box. Look at the crowd Neal Adams packs around the ring before the first punch lands.",
+      "source": "https://dcuguide.com/All-New_Collectors%27_Edition_C-56",
+      "next": "superman",
+      "connection": "Compare the man learning to fight without his powers with the one lifting a car in 1938."
     },
     {
       "id": "eye",
@@ -1688,6 +2217,22 @@
       "connection": "A few issues later, the team faces consequences that have yet to happen."
     },
     {
+      "id": "kitty",
+      "year": 1980,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Kitty Pryde",
+      "issue": "X-Men #129",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Two very different schools send recruiters to a teenager’s home in Illinois.",
+      "story": "Kitty has headaches and a habit of waking up on the wrong floor of her house. Emma Frost arrives with an offer of private schooling. The other visitors come with a particularly persuasive introduction to the possibilities of mutant life.",
+      "source": "https://uncannyxmen.net/comics/issue/x-men-1st-series-129",
+      "next": "demonchristmas",
+      "connection": "See how much Kitty has learned when she has to defend the school by herself."
+    },
+    {
       "id": "future",
       "year": 1981,
       "era": "bronze",
@@ -1720,6 +2265,22 @@
       "connection": "Elektra’s place in the Kingpin’s organization makes her a target."
     },
     {
+      "id": "demonchristmas",
+      "year": 1981,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Demon",
+      "issue": "The Uncanny X-Men #143",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Kitty Pryde has the mansion to herself for Christmas Eve. Almost.",
+      "story": "A creature loose in the school can follow Kitty almost anywhere. She knows the building better than it does. Chris Claremont and John Byrne turn rooms usually reserved for training and transportation into the pieces of a very large trap.",
+      "source": "https://uncannyxmen.net/node/23629",
+      "next": "future",
+      "connection": "Compare the teenager improvising a defense with the veteran who returns from the future."
+    },
+    {
       "id": "bullseye",
       "year": 1982,
       "era": "bronze",
@@ -1734,6 +2295,22 @@
       "source": "https://en.wikipedia.org/wiki/Bullseye_(character)",
       "next": "roulette",
       "connection": "Matt gets another chance to decide what Bullseye deserves."
+    },
+    {
+      "id": "brood",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Wolverine and the Brood",
+      "issue": "The Uncanny X-Men #162",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Wolverine’s senses tell him that a lavish celebration is a lie.",
+      "story": "The other X-Men remember a welcome from the Shi’ar. Logan smells something wrong. Alone in an alien jungle, he discovers that his healing ability is fighting an enemy already inside him.",
+      "source": "https://uncannyxmen.net/comics/issue/uncanny-x-men-1st-series-162",
+      "next": "starjammers",
+      "connection": "Revisit the team’s first adventure among the rival forces of the Shi’ar Empire."
     },
     {
       "id": "roulette",
@@ -1848,6 +2425,22 @@
       "connection": "Compare the two books’ retired crimefighters and the television news playing behind them."
     },
     {
+      "id": "bornagain",
+      "year": 1986,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Born Again",
+      "issue": "Daredevil #227",
+      "credits": [
+        "miller"
+      ],
+      "summary": "A secret travels from Mexico to the Kingpin’s desk.",
+      "story": "Karen Page sells the name behind Daredevil’s mask. David Mazzucchelli draws the damage in the paperwork of Matt Murdock’s daily life. A frozen account and a notice in the mail do more than a roomful of hired muscle could.",
+      "source": "https://en.wikipedia.org/wiki/Born_Again_(comics)",
+      "next": "yearone",
+      "connection": "Watch Miller and Mazzucchelli put another man through a city’s corrupt institutions a year later."
+    },
+    {
       "id": "yearone",
       "year": 1987,
       "era": "modern",
@@ -1944,6 +2537,70 @@
       "connection": "Compare how Pérez draws the disappearance of a person and the destruction of an entire world."
     },
     {
+      "id": "borntorun",
+      "year": 1992,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Born to Run",
+      "issue": "The Flash #62",
+      "credits": [
+        "waid"
+      ],
+      "summary": "Wally West remembers the summer he met his favorite superhero.",
+      "story": "For Wally, a visit to his aunt Iris means a chance to see the Flash. Mark Waid gives the grown man the job of narrating his own childhood. Listen for the difference between the things the boy wanted and the things the adult misses.",
+      "source": "https://dcuguide.com/Flash_Vol._2_62",
+      "next": "barry",
+      "connection": "See the accident that made Wally’s hero the fastest man alive."
+    },
+    {
+      "id": "barryreturn",
+      "year": 1993,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Return of Barry Allen",
+      "issue": "The Flash #74",
+      "credits": [
+        "waid"
+      ],
+      "summary": "The man Wally West spent years trying to live up to is back.",
+      "story": "Wally wants to believe that Barry Allen has come home. The more time they spend together, the harder it gets to fit the man in front of him to the uncle he remembers. Even a friendly race has something at stake.",
+      "source": "https://dcuguide.com/Flash_Vol._2_74",
+      "next": "borntorun",
+      "connection": "Revisit Wally’s memory of the first summer he spent with Barry."
+    },
+    {
+      "id": "impulse",
+      "year": 1994,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Impulse",
+      "issue": "The Flash #92",
+      "credits": [
+        "waid"
+      ],
+      "summary": "A visitor from the future needs Wally to catch a boy who cannot slow down.",
+      "story": "Bart Allen has grown up at tremendous speed in a simulated world. In the real one, a mistake can hurt somebody. Wally has to work out how to get through to a child for whom waiting a second feels like an eternity.",
+      "source": "https://dcuguide.com/Flash_Vol._2_92",
+      "next": "legion",
+      "connection": "Compare Bart’s trip into the past with the invitation three future teenagers bring to Superboy."
+    },
+    {
+      "id": "underworld",
+      "year": 1995,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Underworld Unleashed",
+      "issue": "Underworld Unleashed #1",
+      "credits": [
+        "waid"
+      ],
+      "summary": "Neron offers supervillains a better class of power at a terrible price.",
+      "story": "Five familiar enemies of the Flash set a much larger plan in motion. Neron knows how to sell a bargain. He starts with what each customer wants most and leaves the cost for them to discover afterward.",
+      "source": "https://dcuguide.com/Underworld_Unleashed_1",
+      "next": "allstarbatman",
+      "connection": "See what happens when Two-Face makes an offer to an entire state."
+    },
+    {
       "id": "kingdom",
       "year": 1996,
       "era": "modern",
@@ -1974,6 +2631,38 @@
       "source": "https://dcuguide.com/JLA_1",
       "next": "tower",
       "connection": "The League’s next problem with trust comes from one of its own members."
+    },
+    {
+      "id": "prometheus",
+      "year": 1998,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Prometheus",
+      "issue": "JLA #16",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "A contest winner gets a tour of the Justice League’s lunar headquarters.",
+      "story": "The League invites reporters into the Watchtower to meet its new lineup. One guest has prepared for the occasion by studying how to defeat the hosts. Grant Morrison turns a publicity event into a security breach.",
+      "source": "https://dcuguide.com/JLA_16",
+      "next": "tower",
+      "connection": "Compare an intruder’s preparations with the precautions Batman takes against his own team."
+    },
+    {
+      "id": "avalanche",
+      "year": 1999,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Ant and the Avalanche",
+      "issue": "JLA #34",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "A prison riot and an alarm on the Moon divide the Justice League.",
+      "story": "Green Lantern loses his ring at Belle Reve. On the Watchtower, Steel and Huntress brace for an intruder. The visitor turns out to be an escape artist carrying a warning about something far worse than a break-in.",
+      "source": "https://dcuguide.com/JLA_34",
+      "next": "miracle",
+      "connection": "Meet the man who can get through the League’s defenses as easily as he gets out of a trap."
     },
     {
       "id": "tower",
@@ -2040,6 +2729,54 @@
       "connection": "Go back to the public image behind the private life Jessica stumbles into."
     },
     {
+      "id": "psychicrescue",
+      "year": 2002,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Silence: Psychic Rescue",
+      "issue": "New X-Men #121",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "Jean Grey and Emma Frost enter a mind together without a word of dialogue.",
+      "story": "Somewhere in Cassandra Nova’s consciousness is the mind of Charles Xavier. Frank Quitely has to show two telepaths planning, disagreeing and solving a puzzle without letting us read a single thought balloon. Watch what they do with their hands.",
+      "source": "https://uncannyxmen.net/node/24147",
+      "next": "newx",
+      "connection": "Return to the first glimpse of the mind Jean and Emma have entered."
+    },
+    {
+      "id": "planet",
+      "year": 2003,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Planet X",
+      "issue": "New X-Men #146",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "Xavier discovers how thoroughly an enemy has infiltrated his school.",
+      "story": "The team is scattered and the professor needs help. Inside the mansion, the teacher who has been looking after a class of outsiders removes a mask. The revelation changes the meaning of lessons those students have already learned.",
+      "source": "https://uncannyxmen.net/comics/issue/new-x-men-1st-series-146",
+      "next": "xmen",
+      "connection": "Compare the threat inside the classroom with the man Xavier’s first students faced on their first mission."
+    },
+    {
+      "id": "disassembled",
+      "year": 2004,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Avengers Disassembled",
+      "issue": "Avengers #503",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "Doctor Strange arrives to explain a day of impossible attacks.",
+      "story": "The Avengers have lost friends and much of their headquarters. The explanation takes them to a house where Wanda Maximoff has made a different life for herself. A family tragedy has become a crisis for the entire team.",
+      "source": "https://en.wikipedia.org/wiki/Avengers_Disassembled",
+      "next": "house",
+      "connection": "Follow the argument over Wanda’s future into the meeting that opens House of M."
+    },
+    {
       "id": "house",
       "year": 2005,
       "era": "modern",
@@ -2088,6 +2825,22 @@
       "connection": "Return to the night Bruce first took a young acrobat under his wing."
     },
     {
+      "id": "bethlehem",
+      "year": 2007,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman in Bethlehem",
+      "issue": "Batman #666",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "A future Gotham has a new Batman, and his name is Damian Wayne.",
+      "story": "Damian knows he lacks his father’s gifts as a detective. He has compensated by turning the city itself into a weapon. Andy Kubert gives this possible future a skyline lit by fire and a Batman in a long, heavy coat.",
+      "source": "https://dcuguide.com/Batman_666",
+      "next": "reborn",
+      "connection": "See Damian learn the other half of the partnership under a very different Batman."
+    },
+    {
       "id": "final",
       "year": 2008,
       "era": "modern",
@@ -2102,6 +2855,38 @@
       "source": "https://www.dc.com/comics/final-crisis-2008/final-crisis-1",
       "next": "crisis",
       "connection": "Compare the slow spread of this disaster with the wall of white that opened DC’s earlier Crisis."
+    },
+    {
+      "id": "reborn",
+      "year": 2009,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman Reborn",
+      "issue": "Batman and Robin #1",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "Dick Grayson wears the cowl while Damian Wayne takes the passenger seat.",
+      "story": "The new Batman likes to smile. His Robin would rather give the orders. Frank Quitely introduces the partnership with a flying car chase, then gives the two enough time back at base to argue about how the job should be done.",
+      "source": "https://dcuguide.com/Batman_and_Robin_1",
+      "next": "robin",
+      "connection": "Go back to Dick Grayson’s first night on the other side of the partnership."
+    },
+    {
+      "id": "brucereturns",
+      "year": 2010,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Return of Bruce Wayne",
+      "issue": "Batman: The Return of Bruce Wayne #1",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "A man with almost no memory wakes up in the distant past.",
+      "story": "Bruce has lost his equipment, his city and even the language of the people around him. Chris Sprouse builds the familiar outline of Batman out of objects a prehistoric hunter might find. Recognition comes to the reader before it comes to Bruce.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_The_Return_of_Bruce_Wayne",
+      "next": "batmanorigin",
+      "connection": "Compare the two very different caves and the same choice of emblem."
     },
     {
       "id": "miles",
@@ -2120,6 +2905,39 @@
       "connection": "Meet the Peter Parker whose example Miles is trying to follow."
     },
     {
+      "id": "court",
+      "year": 2011,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Court of Owls",
+      "issue": "Batman #1",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "A murder scene challenges Bruce Wayne’s claim to know Gotham better than anyone.",
+      "story": "Bruce has a plan for the city’s future. A body in a room full of hidden clues suggests he has missed something about its past. Scott Snyder and Greg Capullo begin with a question that sounds simple enough. Who knows Gotham best?",
+      "source": "https://dcuguide.com/Batman_Vol._2_1",
+      "next": "absolute",
+      "connection": "Compare the billionaire’s view of Gotham with the city an engineer knows from the ground up."
+    },
+    {
+      "id": "avx",
+      "year": 2012,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Avengers vs. X-Men",
+      "issue": "Avengers vs. X-Men #1",
+      "credits": [
+        "bendis",
+        "hickman"
+      ],
+      "summary": "Captain America comes to Utopia to take Hope Summers into protective custody.",
+      "story": "A cosmic force is on its way to Earth. The Avengers remember what the Phoenix can destroy. Cyclops sees a chance for a dwindling population of mutants to have a future. Both sides have decided what Hope needs before asking her.",
+      "source": "https://uncannyxmen.net/comics/issue/avengers-vs-x-men-1",
+      "next": "phoenix",
+      "connection": "Return to the shuttle crash that first brought the Phoenix into the X-Men’s lives."
+    },
+    {
       "id": "infinity",
       "year": 2013,
       "era": "modern",
@@ -2134,6 +2952,22 @@
       "source": "https://en.wikipedia.org/wiki/Infinity_(comic_book)",
       "next": "gauntlet",
       "connection": "Revisit the gesture that once made Thanos a threat to every living world."
+    },
+    {
+      "id": "multiversity",
+      "year": 2014,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Multiversity",
+      "issue": "The Multiversity #1",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "A comic book in one universe carries news of a catastrophe in another.",
+      "story": "Heroes from different Earths gather in a building between worlds. The reader has an advantage over the people on the page. We can turn the pages of the very object they are beginning to suspect is dangerous.",
+      "source": "https://en.wikipedia.org/wiki/The_Multiversity",
+      "next": "two_worlds",
+      "connection": "Meet the Flash who discovered that his favorite childhood comics described a real place."
     },
     {
       "id": "wars",
@@ -2152,6 +2986,22 @@
       "connection": "Compare Reed’s evacuation plan with the first flight he persuaded his family to take."
     },
     {
+      "id": "allstarbatman",
+      "year": 2016,
+      "era": "modern",
+      "pub": "DC",
+      "name": "My Own Worst Enemy",
+      "issue": "All-Star Batman #1",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "Batman takes Two-Face out of Gotham on a road trip with a price on his head.",
+      "story": "Harvey Dent wants to reach a possible cure. Two-Face wants the trip stopped and has secrets to use against anyone who lets Batman through. Even the customers at a roadside diner have a reason to take a side.",
+      "source": "https://dcuguide.com/All-Star_Batman_1",
+      "next": "twoface",
+      "connection": "Compare the man in the passenger seat with the district attorney who first put his fate in a coin toss."
+    },
+    {
       "id": "metal",
       "year": 2017,
       "era": "modern",
@@ -2166,6 +3016,22 @@
       "source": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
       "next": "two_worlds",
       "connection": "Compare the first crossing between two Earths with the worlds hidden beneath them."
+    },
+    {
+      "id": "manofsteel",
+      "year": 2018,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Man of Steel",
+      "issue": "The Man of Steel #1",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "Superman finds a troubling pattern in a series of Metropolis fires.",
+      "story": "A fire gives Superman a chance to work alongside deputy fire chief Melody Moore. Far from the city, a figure named Rogol Zaar has his own account of what happened to Krypton. The two mysteries pull Clark toward two different homes.",
+      "source": "https://dcuguide.com/Man_of_Steel_Vol._2_1",
+      "next": "kryptonite",
+      "connection": "See what Clark learned the first time he traced the destruction of his birthplace."
     },
     {
       "id": "krakoa",
@@ -2198,6 +3064,54 @@
       "source": "https://en.wikipedia.org/wiki/Dark_Nights:_Death_Metal",
       "next": "metal",
       "connection": "Trace the invaders back to the mystery of the mountain in Gotham."
+    },
+    {
+      "id": "inferno",
+      "year": 2021,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Inferno",
+      "issue": "Inferno #1",
+      "credits": [
+        "hickman"
+      ],
+      "summary": "Mystique wants Krakoa’s leaders to keep a promise about her wife.",
+      "story": "On an island where the dead can return, Destiny is conspicuously absent. Mystique has carried out dangerous missions in the expectation of a reunion. Now she is ready to use the rules of the new nation against the people who wrote them.",
+      "source": "https://uncannyxmen.net/comics/issue/inferno-2nd-series-1",
+      "next": "krakoa",
+      "connection": "Revisit the invitation to Krakoa and look for the conditions hidden in the promise."
+    },
+    {
+      "id": "finest",
+      "year": 2022,
+      "era": "modern",
+      "pub": "DC",
+      "name": "World’s Finest",
+      "issue": "Batman/Superman: World’s Finest #1",
+      "credits": [
+        "waid"
+      ],
+      "summary": "Batman and Robin race to help a Superman whose powers are out of control.",
+      "story": "Metallo has put a dangerous dose of red kryptonite into Superman’s bloodstream. Mark Waid and Dan Mora bring in the Doom Patrol for a medical emergency that calls for some very unusual specialists.",
+      "source": "https://dcuguide.com/Batman/Superman%3A_World%27s_Finest_1",
+      "next": "kryptonite",
+      "connection": "Compare the strange effects of red kryptonite with the first green stone Superman encountered in comics."
+    },
+    {
+      "id": "invasion",
+      "year": 2023,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Ultimate Invasion",
+      "issue": "Ultimate Invasion #2",
+      "credits": [
+        "hickman"
+      ],
+      "summary": "Howard Stark wears the armor in a world the Maker has carefully rearranged.",
+      "story": "At a gathering of the world’s most powerful people, Howard gets a closer look at the order he has helped maintain. The most striking clues are the people missing from the room. Someone has been making sure that certain heroes never get started.",
+      "source": "https://en.wikipedia.org/wiki/Ultimate_Invasion",
+      "next": "adult",
+      "connection": "Meet the Peter Parker who missed his appointment with a radioactive spider."
     },
     {
       "id": "adult",
