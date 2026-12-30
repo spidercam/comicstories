@@ -41,7 +41,7 @@ priv struct Page {
 }
 
 priv fn active_nav_href(slug: str) -> str {
-    if slug.starts_with("timeline/") || slug.starts_with("golden-age/") || slug.starts_with("silver-age/") || slug.starts_with("bronze-age/") {
+    if slug.starts_with("timeline/") || slug.starts_with("golden-age/") || slug.starts_with("silver-age/") || slug.starts_with("bronze-age/") || slug.starts_with("modern-age/") {
         "/timeline/"
     } else if slug.starts_with("creators/") {
         "/creators/"
@@ -86,22 +86,23 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     let sitemap = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
     let search = ""
 
-    let home_desc = "An interactive Golden, Silver and Bronze Age atlas of DC, Timely (Marvel), and Dell’s Disney comics, 1938–1985."
+    let home_desc = "An interactive Golden, Silver, Bronze and Modern Age atlas of DC, Timely (Marvel), and Dell’s Disney comics, 1938 to the present."
     let golden_desc = "Explore the Golden Age of American comics (1938–1955) across DC, Timely (Marvel), and Dell’s Disney stories."
     let silver_desc = "Explore the Silver Age of American comics (1956–1970) from Showcase #4 and the Marvel Universe to Green Lantern / Green Arrow."
-    sitemap.push(write_page(layout, Page { slug: "", title: "Three Ages of Comics", desc: home_desc.clone(), body: render_home_page(atlas) })?)
+    sitemap.push(write_page(layout, Page { slug: "", title: "Four Ages of Comics", desc: home_desc.clone(), body: render_home_page(atlas) })?)
     sitemap.push(write_page(layout, Page { slug: "timeline/", title: "Comic book timeline", desc: home_desc, body: render_timeline_page(atlas, "") })?)
     sitemap.push(write_page(layout, Page { slug: "golden-age/", title: "The Golden Age", desc: golden_desc, body: render_timeline_page(atlas, "golden") })?)
     sitemap.push(write_page(layout, Page { slug: "silver-age/", title: "The Silver Age", desc: silver_desc, body: render_timeline_page(atlas, "silver") })?)
     sitemap.push(write_page(layout, Page { slug: "bronze-age/", title: "The Bronze Age", desc: "Explore the Bronze Age of American comics (1971–1985), from Batman and the X-Men to Crisis on Infinite Earths.", body: render_timeline_page(atlas, "bronze") })?)
-    sitemap.push(write_page(layout, Page { slug: "stories/", title: "Stories", desc: "Browse milestone Golden, Silver and Bronze Age comic stories across DC, Timely / Marvel, and Dell / Disney.", body: render_stories_page(atlas) })?)
-    sitemap.push(write_page(layout, Page { slug: "creators/", title: "Creators", desc: "Writers and artists who shaped the Golden, Silver and Bronze Ages of American comics.", body: render_creators_page(atlas) })?)
+    sitemap.push(write_page(layout, Page { slug: "modern-age/", title: "The Modern Age", desc: "Explore American comics from 1986 to the present, from Watchmen and The Dark Knight Returns to Miles Morales and Absolute Batman.", body: render_timeline_page(atlas, "modern") })?)
+    sitemap.push(write_page(layout, Page { slug: "stories/", title: "Stories", desc: "Browse milestone Golden, Silver, Bronze and Modern Age comic stories across DC, Timely / Marvel, and Dell / Disney.", body: render_stories_page(atlas) })?)
+    sitemap.push(write_page(layout, Page { slug: "creators/", title: "Creators", desc: "Writers and artists who shaped the Golden, Silver, Bronze and Modern Ages of American comics.", body: render_creators_page(atlas) })?)
 
     for person in atlas.people {
         let detail = render_creator_detail(atlas, person)
         let slug = "creators/${person.id}/"
         let img = creator_cover_image(atlas, person.id)
-        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden, Silver and Bronze Age comic stories and collaborators.", image: img, body: detail.0 })?)
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden, Silver, Bronze and Modern Age comic stories and collaborators.", image: img, body: detail.0 })?)
         search.push("<a href=\"/${slug}\">${person.name} <small>${detail.1}</small></a>")
     }
 

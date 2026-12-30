@@ -151,6 +151,9 @@ pub fn era_label(era: str) -> str {
     if era == "bronze" {
         return "Bronze Age"
     }
+    if era == "modern" {
+        return "Modern Age"
+    }
     era.clone()
 }
 
@@ -189,7 +192,7 @@ pub fn validate_atlas(atlas: Atlas) fails { ValidationError } {
         if !pub_ids.contains(e.pub) {
             fail ValidationError { message: "unknown publisher ${e.pub} in event ${e.id}" }
         }
-        if e.era != "golden" && e.era != "silver" && e.era != "bronze" {
+        if e.era != "golden" && e.era != "silver" && e.era != "bronze" && e.era != "modern" {
             fail ValidationError { message: "unknown era ${e.era} in event ${e.id}" }
         }
         for c in e.credits {
@@ -363,7 +366,7 @@ priv fn render_era_tabs(atlas: Atlas, active_era: str) -> str {
     let all_n = atlas.events.len()
     let all_cur = if active_era.is_empty() { " aria-current=\"page\"" } else { "" }
     let out = "<nav class=\"era-tabs\" aria-label=\"Era\"><a href=\"/timeline/\"${all_cur}>All eras <span class=\"count\">${all_n}</span></a>"
-    for era in ["golden", "silver", "bronze"] {
+    for era in ["golden", "silver", "bronze", "modern"] {
         let current = if active_era == era { " aria-current=\"page\"" } else { "" }
         let n = count_events_for_era(atlas, era)
         out.push("<a href=\"/${era}-age/\"${current}>${era_label(era)} <span class=\"count\">${n}</span></a>")
@@ -387,18 +390,19 @@ priv fn render_era_card(atlas: Atlas, era: str, title: str, blurb: str, covers: 
 pub fn render_home_page(atlas: Atlas) -> str {
     let years = unique_years(atlas)
     let first_year = if years.len() > 0 { years[0] } else { 1938 }
-    let last_year = if years.len() > 0 { years[years.len() - 1] } else { 1985 }
+    let last_year = if years.len() > 0 { years[years.len() - 1] } else { first_year }
     let left_fan = render_fan(["flash", "batman", "superman"])
-    let right_fan = render_fan(["spiderman", "future", "crisis"])
-    let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>Three Ages of Comics</h1>\n    <p>An interactive atlas of the creators, milestone issues, and connections that shaped American comics.</p>\n    <div class=\"home-actions\"><a class=\"btn-primary\" href=\"/timeline/\">Explore full timeline →</a><a class=\"btn-secondary\" href=\"/creators/\">Browse ${atlas.people.len()} creators</a></div>\n  </div>\n  ${right_fan}\n</div>"
+    let right_fan = render_fan(["spiderman", "future", "watch"])
+    let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>Four Ages of Comics</h1>\n    <p>An interactive atlas of the creators, milestone issues, and connections that shaped American comics.</p>\n    <div class=\"home-actions\"><a class=\"btn-primary\" href=\"/timeline/\">Explore full timeline →</a><a class=\"btn-secondary\" href=\"/creators/\">Browse ${atlas.people.len()} creators</a></div>\n  </div>\n  ${right_fan}\n</div>"
 
     out.push("\n<section class=\"home-section\" aria-labelledby=\"eras-heading\">\n  <div class=\"section-head\"><h2 id=\"eras-heading\">Explore by era</h2><a href=\"/timeline/\">View complete ${first_year}–${last_year} timeline →</a></div>\n  <div class=\"era-cards\">")
     out.push(render_era_card(atlas, "golden", "The Golden Age", "Superheroes are born, wartime icons take flight, and Carl Barks builds Duckburg.", ["superman", "batman", "cap"]))
     out.push(render_era_card(atlas, "silver", "The Silver Age", "DC’s science-fiction revivals, the Marvel Universe explosion, and the road to the Bronze Age.", ["barry", "ff", "spiderman"]))
     out.push(render_era_card(atlas, "bronze", "The Bronze Age", "Batman faces Ra’s al Ghul, the X-Men glimpse their future, and DC’s worlds collide.", ["ra", "future", "crisis"]))
+    out.push(render_era_card(atlas, "modern", "The Modern Age", "Watchmen puts heroes under scrutiny, Miles Morales takes up the mask, and Batman starts over.", ["returns", "watch", "absolute"]))
     out.push("</div>\n</section>")
 
-    let featured_ids = ["superman", "scrooge", "barry", "ff", "future", "crisis"]
+    let featured_ids = ["superman", "scrooge", "barry", "ff", "future", "crisis", "watch", "miles", "absolute"]
     out.push("\n<section class=\"home-section\" aria-labelledby=\"featured-heading\">\n  <div class=\"section-head\"><h2 id=\"featured-heading\">Key turning points</h2><a href=\"/stories/\">All ${atlas.events.len()} stories →</a></div>\n  <div class=\"grid\">")
     for fid in featured_ids {
         if find_event(atlas, fid) is .Some(ev) {
@@ -423,40 +427,48 @@ pub fn render_timeline_page(atlas: Atlas, era_filter: str) -> str {
     let scoped = filter_atlas_by_era(atlas, era_filter)
     let years = unique_years(scoped)
     let first_year = if years.len() > 0 { years[0] } else { 1938 }
-    let last_year = if years.len() > 0 { years[years.len() - 1] } else { 1985 }
-    let left_fan = if era_filter == "bronze" {
+    let last_year = if years.len() > 0 { years[years.len() - 1] } else { first_year }
+    let left_fan = if era_filter == "modern" {
+        render_fan(["kingdom", "returns", "watch"])
+    } else if era_filter == "bronze" {
         render_fan(["demon", "ra", "crisis"])
     } else if era_filter == "silver" {
         render_fan(["barry", "hal", "jla"])
     } else {
         render_fan(["flash", "batman", "superman"])
     }
-    let right_fan = if era_filter == "bronze" {
+    let right_fan = if era_filter == "modern" {
+        render_fan(["krakoa", "absolute", "ultimate"])
+    } else if era_filter == "bronze" {
         render_fan(["gwen", "elektra", "future"])
     } else if era_filter == "golden" {
         render_fan(["cap", "wonder", "scrooge"])
     } else if era_filter == "silver" {
         render_fan(["spiderman", "ff", "glga"])
     } else {
-        render_fan(["spiderman", "future", "crisis"])
+        render_fan(["spiderman", "future", "watch"])
     }
-    let heading = if era_filter == "bronze" {
+    let heading = if era_filter == "modern" {
+        "The Modern Age"
+    } else if era_filter == "bronze" {
         "The Bronze Age"
     } else if era_filter == "golden" {
         "The Golden Age"
     } else if era_filter == "silver" {
         "The Silver Age"
     } else {
-        "Three Ages of Comics"
+        "Four Ages of Comics"
     }
-    let subtitle = if era_filter == "bronze" {
+    let subtitle = if era_filter == "modern" {
+        "Meet a retired Batman, a new Spider-Man and the mutants building a nation on Krakoa."
+    } else if era_filter == "bronze" {
         "Follow Batman across the globe, Daredevil through Hell’s Kitchen, and the X-Men into a possible future."
     } else if era_filter == "golden" {
         "Explore the Golden Age milestones of DC, Timely (Marvel), and Carl Barks’s Disney adventures."
     } else if era_filter == "silver" {
         "Follow DC’s science-fiction revivals, the rise of the Marvel Universe, and the turning points toward the Bronze Age."
     } else {
-        "Trace DC, Marvel and Dell stories from Superman’s first rescue to Crisis on Infinite Earths."
+        "Trace DC, Marvel and Dell stories from Superman’s first rescue to the streets of Absolute Batman."
     }
     let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>${heading}</h1>\n    <p>${subtitle}</p>\n  </div>\n  ${right_fan}\n</div>"
     out.push(render_era_tabs(atlas, era_filter))

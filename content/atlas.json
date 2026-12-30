@@ -247,6 +247,42 @@
       "name": "George Pérez",
       "role": "Artist",
       "bio": "Pérez made a crowd readable. In Crisis on Infinite Earths he gave heroes from different decades their own silhouettes and gestures, even when dozens shared a page."
+    },
+    {
+      "id": "moore",
+      "name": "Alan Moore",
+      "role": "Writer",
+      "bio": "Moore and Dave Gibbons built Watchmen around a grid of nine panels. A bloodstain or a clock hand can carry the eye from one scene to another, then turn up again chapters later with a different meaning."
+    },
+    {
+      "id": "morrison",
+      "name": "Grant Morrison",
+      "role": "Writer",
+      "bio": "Morrison gave Animal Man a family to support and Superman a deadline. Even in adventures that cross several realities, a conversation at home can be the scene that changes everything."
+    },
+    {
+      "id": "waid",
+      "name": "Mark Waid",
+      "role": "Writer",
+      "bio": "Waid often gives the reader a seat beside someone watching a hero work. In Kingdom Come a minister struggles to follow a superhuman battle. In Tower of Babel the Justice League gets a disturbing look at Batman’s working methods."
+    },
+    {
+      "id": "bendis",
+      "name": "Brian Michael Bendis",
+      "role": "Writer",
+      "bio": "Bendis lets people interrupt each other, repeat themselves and fall silent. Those rhythms give a nervous Peter Parker, a wary Jessica Jones and a young Miles Morales distinct voices."
+    },
+    {
+      "id": "hickman",
+      "name": "Jonathan Hickman",
+      "role": "Writer",
+      "bio": "Hickman uses maps, diagrams and official documents to tell parts of a story that the characters might never see. In House of X a page of immigration rules can change how you read a walk through a garden."
+    },
+    {
+      "id": "snyder",
+      "name": "Scott Snyder",
+      "role": "Writer",
+      "bio": "Snyder builds mysteries out of the streets beneath Batman’s feet. In Absolute Batman, Bruce Wayne’s knowledge of how Gotham was built gives him an advantage that money once bought."
     }
   ],
   "events": [
@@ -1712,8 +1748,8 @@
       "summary": "Daredevil brings a revolver to Bullseye’s hospital room.",
       "story": "Matt tells his silent enemy about a boy who tried to imitate his hero. Each turn of the cylinder interrupts the story with the same question. What exactly has the boy learned from watching Daredevil solve problems with his fists?",
       "source": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
-      "next": "elektra",
-      "connection": "Go back to Miller’s first issue as writer to see where Matt’s grief began."
+      "next": "returns",
+      "connection": "Follow Frank Miller from Matt’s hospital visit to an older Bruce Wayne facing the example he sets for Gotham’s children."
     },
     {
       "id": "wedding",
@@ -1776,8 +1812,456 @@
       "summary": "Without her powers, Ororo crosses a drought-stricken landscape on foot.",
       "story": "Storm meets a pregnant woman on the way to her village. Once Ororo could have called down rain. Chris Claremont and Barry Windsor-Smith ask what she can still give, one exhausting step at a time.",
       "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
-      "next": "forge",
-      "connection": "Return to the shot that took Storm out of the sky."
+      "next": "gambit",
+      "connection": "When Ororo loses much of her memory, another survivor recognizes her talent for getting out of trouble."
+    },
+    {
+      "id": "returns",
+      "year": 1986,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Dark Knight Returns",
+      "issue": "Batman: The Dark Knight Returns #1",
+      "credits": [
+        "miller"
+      ],
+      "summary": "Ten years into retirement, Bruce Wayne hears the call of the city again.",
+      "story": "A heat wave settles over Gotham. Frank Miller cuts from Bruce’s restless nights to television reports and back again. By the time the storm breaks, people on the street are trying to describe something they thought they would never see again.",
+      "source": "https://en.wikipedia.org/wiki/The_Dark_Knight_Returns",
+      "next": "yearone",
+      "connection": "Turn from the veteran’s return to the mistakes he made on his first patrols."
+    },
+    {
+      "id": "watch",
+      "year": 1986,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Watchmen",
+      "issue": "Watchmen #1",
+      "credits": [
+        "moore"
+      ],
+      "summary": "A smiley badge lies in the gutter beneath a broken window.",
+      "story": "Dave Gibbons pulls back from the yellow badge until the detectives above it come into view. Rorschach follows the same trail in reverse. What looks like a murder investigation soon becomes a tour of the uneasy lives of retired heroes.",
+      "source": "https://en.wikipedia.org/wiki/Watchmen",
+      "next": "returns",
+      "connection": "Compare the two books’ retired crimefighters and the television news playing behind them."
+    },
+    {
+      "id": "yearone",
+      "year": 1987,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: Year One",
+      "issue": "Batman #404",
+      "credits": [
+        "miller"
+      ],
+      "summary": "James Gordon arrives by train on the day Bruce Wayne flies home.",
+      "story": "Frank Miller and David Mazzucchelli let two newcomers keep separate accounts of Gotham. Gordon meets the men who run its police department. Bruce goes out in disguise and discovers how little his years of training prepared him for one crowded street.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_Year_One",
+      "next": "batman",
+      "connection": "Compare Gordon’s private doubts here with his first appearance as Bruce Wayne’s dinner companion."
+    },
+    {
+      "id": "joke",
+      "year": 1988,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Killing Joke",
+      "issue": "Batman: The Killing Joke",
+      "credits": [
+        "moore"
+      ],
+      "summary": "Batman goes to Arkham hoping to talk. The man across the table is an impostor.",
+      "story": "The Joker sets out to prove that a single terrible day can break anyone. Brian Bolland links scenes in the present to fragments of a possible past through matching shapes and gestures. Commissioner Gordon gets to answer the Joker’s argument in his own words.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_The_Killing_Joke",
+      "next": "batgirl",
+      "connection": "Meet Barbara Gordon on the night she chose to enter Gotham’s fight against crime."
+    },
+    {
+      "id": "animal",
+      "year": 1988,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Animal Man",
+      "issue": "Animal Man #1",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "Buddy Baker wants to make being a superhero his day job.",
+      "story": "Buddy can borrow the abilities of nearby animals. At home, he still needs to explain to Ellen how a career in costume will support their family. Grant Morrison and Chas Truog give the conversation in the kitchen as much room as the adventure.",
+      "source": "https://en.wikipedia.org/wiki/Animal_Man_(comic_book)",
+      "next": "adult",
+      "connection": "Another parent tries to fit a new life in costume around family obligations."
+    },
+    {
+      "id": "arkham",
+      "year": 1989,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Arkham Asylum",
+      "issue": "Arkham Asylum: A Serious House on Serious Earth",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "The inmates offer to free their hostages if Batman comes inside.",
+      "story": "Batman walks the same corridors that haunted the asylum’s founder. Dave McKean mixes paint, photographs and collage until it becomes difficult to tell where the building ends and a memory begins. Even the Joker’s lettering seems to escape the page.",
+      "source": "https://en.wikipedia.org/wiki/Arkham_Asylum:_A_Serious_House_on_Serious_Earth",
+      "next": "joke",
+      "connection": "Revisit a quieter confrontation across a table inside Arkham."
+    },
+    {
+      "id": "gambit",
+      "year": 1990,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Gambit",
+      "issue": "The Uncanny X-Men #266",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Two thieves cross paths in a mansion while the Shadow King hunts Storm.",
+      "story": "Ororo has the body of a child and only pieces of her memory. What she still knows is how to steal. A stranger with a deck of explosive playing cards makes a useful ally when the job goes wrong.",
+      "source": "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)",
+      "next": "storm",
+      "connection": "See how Ororo survived an earlier loss of the powers she once took for granted."
+    },
+    {
+      "id": "gauntlet",
+      "year": 1991,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "The Infinity Gauntlet",
+      "issue": "The Infinity Gauntlet #1",
+      "credits": [
+        "perez"
+      ],
+      "summary": "Thanos closes his fingers and half the universe disappears.",
+      "story": "Jim Starlin and George Pérez move between a cosmic shrine and ordinary rooms on Earth. One moment someone is standing beside a friend. The next there is an empty space. The survivors have to work out what those small absences add up to.",
+      "source": "https://en.wikipedia.org/wiki/The_Infinity_Gauntlet",
+      "next": "crisis",
+      "connection": "Compare how Pérez draws the disappearance of a person and the destruction of an entire world."
+    },
+    {
+      "id": "kingdom",
+      "year": 1996,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Kingdom Come",
+      "issue": "Kingdom Come #1",
+      "credits": [
+        "waid"
+      ],
+      "summary": "A minister witnesses the damage left behind by a younger generation of heroes.",
+      "story": "Norman McCay sees the future in visions he inherited from a dying friend. Alex Ross paints the flying figures from the ground, where a bystander would be standing. From that angle, even a rescue can look terrifying.",
+      "source": "https://en.wikipedia.org/wiki/Kingdom_Come_(comics)",
+      "next": "returns",
+      "connection": "Compare the disasters that bring an older Superman and an older Batman out of retirement."
+    },
+    {
+      "id": "jla97",
+      "year": 1997,
+      "era": "modern",
+      "pub": "DC",
+      "name": "New World Order",
+      "issue": "JLA #1",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "The Hyperclan arrives promising to fix problems the Justice League has left unsolved.",
+      "story": "The newcomers turn a desert green and win over a crowd. Grant Morrison and Howard Porter give the League an awkward problem. How do you investigate the most popular heroes on the planet without looking jealous?",
+      "source": "https://dcuguide.com/JLA_1",
+      "next": "tower",
+      "connection": "The League’s next problem with trust comes from one of its own members."
+    },
+    {
+      "id": "tower",
+      "year": 2000,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Tower of Babel",
+      "issue": "JLA #43",
+      "credits": [
+        "waid"
+      ],
+      "summary": "Someone knows exactly how to stop each member of the Justice League.",
+      "story": "The attacks feel personal because the plans behind them are. Mark Waid turns Batman’s talent for preparation into a question his teammates will have to settle for themselves. How much should a friend know about your weaknesses?",
+      "source": "https://en.wikipedia.org/wiki/JLA:_Tower_of_Babel",
+      "next": "ra",
+      "connection": "Meet the man who first put Batman’s detective skills to an international test."
+    },
+    {
+      "id": "ultimate",
+      "year": 2000,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Ultimate Spider-Man",
+      "issue": "Ultimate Spider-Man #1",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "A genetically altered spider escapes an Osborn laboratory.",
+      "story": "Brian Michael Bendis and Mark Bagley give Peter Parker time to be a teenager before he has to be a hero. The talk at school, a visit to a lab and a frightening illness fill space that the original story covered in a few panels.",
+      "source": "https://en.wikipedia.org/wiki/Ultimate_Spider-Man",
+      "next": "spiderman",
+      "connection": "Count how quickly Peter gets from the spider bite to his first paying gig in 1962."
+    },
+    {
+      "id": "newx",
+      "year": 2001,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "E Is for Extinction",
+      "issue": "New X-Men #114",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "Cassandra Nova goes looking for an abandoned factory that builds Sentinels.",
+      "story": "Cyclops and Wolverine are on a rescue mission. Elsewhere, Cassandra has found a relative of the man who designed the mutant hunters. Frank Quitely lets the machines take on the shapes of the things they have scavenged.",
+      "source": "https://uncannyxmen.net/comics/issue/new-x-men-1st-series-114",
+      "next": "future",
+      "connection": "See the future the X-Men once fought to prevent the Sentinels from building."
+    },
+    {
+      "id": "alias",
+      "year": 2001,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Jessica Jones",
+      "issue": "Alias #1",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "A private investigator follows a woman home and photographs a national secret.",
+      "story": "Jessica Jones used to wear a costume. Now she earns a living watching other people. Brian Michael Bendis and Michael Gaydos make the reader wait through long pauses in an interview before a routine surveillance job takes a dangerous turn.",
+      "source": "https://en.wikipedia.org/wiki/Alias_(comics)",
+      "next": "cap",
+      "connection": "Go back to the public image behind the private life Jessica stumbles into."
+    },
+    {
+      "id": "house",
+      "year": 2005,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "House of M",
+      "issue": "House of M #1",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "The Avengers and X-Men gather to decide what to do about Wanda Maximoff.",
+      "story": "Wanda’s friends are debating her future in one room while her family tries to protect her elsewhere. Olivier Coipel draws a domestic scene so convincing that it takes a visitor at the bedside to show how fragile it is.",
+      "source": "https://en.wikipedia.org/wiki/House_of_M",
+      "next": "krakoa",
+      "connection": "Compare a world remade by one mutant with a nation built by many."
+    },
+    {
+      "id": "allstar",
+      "year": 2006,
+      "era": "modern",
+      "pub": "DC",
+      "name": "All-Star Superman",
+      "issue": "All-Star Superman #1",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "A rescue near the Sun gives Superman more power than his cells can bear.",
+      "story": "Grant Morrison and Frank Quitely fit the flight from Krypton into four small panels. They spend much longer on Clark Kent fumbling his way through a crowd. Look closely at the people his apparent clumsiness saves.",
+      "source": "https://www.dc.com/comics/all-star-superman-2005/all-star-superman-1",
+      "next": "superman",
+      "connection": "Watch Clark use the same gap between what others see and what he can do in 1938."
+    },
+    {
+      "id": "damian",
+      "year": 2006,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman and Son",
+      "issue": "Batman #655–658",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "Talia introduces Bruce Wayne to a son raised among assassins.",
+      "story": "Damian arrives in a household that already has a Robin. Grant Morrison and Andy Kubert give Bruce a difficult first lesson in fatherhood. The child has learned how to defeat a rival long before learning how to share a home.",
+      "source": "https://en.wikipedia.org/wiki/Batman_and_Son",
+      "next": "robin",
+      "connection": "Return to the night Bruce first took a young acrobat under his wing."
+    },
+    {
+      "id": "final",
+      "year": 2008,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Final Crisis",
+      "issue": "Final Crisis #1",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "A detective finds the body of a god in a city dumpster.",
+      "story": "Dan Turpin works the death of Orion like a street crime. The Green Lanterns approach it as a case for interstellar law enforcement. Each investigation catches only part of what has gone wrong with the world.",
+      "source": "https://www.dc.com/comics/final-crisis-2008/final-crisis-1",
+      "next": "crisis",
+      "connection": "Compare the slow spread of this disaster with the wall of white that opened DC’s earlier Crisis."
+    },
+    {
+      "id": "miles",
+      "year": 2011,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Miles Morales",
+      "issue": "Ultimate Fallout #1–4",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "As New York mourns Peter Parker, another teenager tries on the mask.",
+      "story": "The fourth issue follows a young Spider-Man into a fight with the Kangaroo. Onlookers have strong opinions about the costume. Brian Michael Bendis and Sara Pichelli wait until the mask comes off to introduce Miles to the reader.",
+      "source": "https://en.wikipedia.org/wiki/Ultimate_Fallout",
+      "next": "ultimate",
+      "connection": "Meet the Peter Parker whose example Miles is trying to follow."
+    },
+    {
+      "id": "infinity",
+      "year": 2013,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Infinity",
+      "issue": "Infinity #1",
+      "credits": [
+        "hickman"
+      ],
+      "summary": "The Avengers leave Earth to intercept a force destroying worlds.",
+      "story": "An enemy moving across space draws Earth’s strongest defenders away from home. Thanos notices the opening. Jonathan Hickman moves between the two threats so the reader can see the cost of a decision before the Avengers can.",
+      "source": "https://en.wikipedia.org/wiki/Infinity_(comic_book)",
+      "next": "gauntlet",
+      "connection": "Revisit the gesture that once made Thanos a threat to every living world."
+    },
+    {
+      "id": "wars",
+      "year": 2015,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Secret Wars",
+      "issue": "Secret Wars #1",
+      "credits": [
+        "hickman"
+      ],
+      "summary": "Two Earths occupy the same sky, and both are running out of time.",
+      "story": "The familiar Marvel Universe and its Ultimate counterpart meet over Manhattan. While the heroes fight, Reed Richards tries to get a handful of passengers aboard a life raft. Esad Ribić brings the end of two universes down to a family trying to stay together.",
+      "source": "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+      "next": "ff",
+      "connection": "Compare Reed’s evacuation plan with the first flight he persuaded his family to take."
+    },
+    {
+      "id": "metal",
+      "year": 2017,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Dark Nights: Metal",
+      "issue": "Dark Nights: Metal #1",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "A mountain appears in Gotham, carrying a mystery buried in the city’s past.",
+      "story": "The Justice League returns from a gladiatorial arena to find the landscape of Gotham changed. Scott Snyder and Greg Capullo use the metals threaded through DC history as clues to a dark counterpart of the multiverse.",
+      "source": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
+      "next": "two_worlds",
+      "connection": "Compare the first crossing between two Earths with the worlds hidden beneath them."
+    },
+    {
+      "id": "krakoa",
+      "year": 2019,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "House of X",
+      "issue": "House of X #1",
+      "credits": [
+        "hickman"
+      ],
+      "summary": "Mutants offer the world a trade in exchange for recognition of their new nation.",
+      "story": "Visitors to Krakoa learn that a flower can be a door and a living island can be a country. Pepe Larraz shows the journey through the gates. Between scenes, maps and dossiers invite readers to study who can pass through them.",
+      "source": "https://en.wikipedia.org/wiki/House_of_X_and_Powers_of_X",
+      "next": "xmen",
+      "connection": "Compare Xavier’s invitation to an entire people with the first class he assembled at his school."
+    },
+    {
+      "id": "deathmetal",
+      "year": 2020,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Death Metal",
+      "issue": "Dark Nights: Death Metal #1",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "Wonder Woman guards a prison on an Earth remade by the Batman Who Laughs.",
+      "story": "The villains have already divided the world among themselves. In the depths of Themyscira, Diana meets a prisoner whose account of the wider universe gives her a reason to challenge the new order.",
+      "source": "https://en.wikipedia.org/wiki/Dark_Nights:_Death_Metal",
+      "next": "metal",
+      "connection": "Trace the invaders back to the mystery of the mountain in Gotham."
+    },
+    {
+      "id": "adult",
+      "year": 2024,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "A Different Peter Parker",
+      "issue": "Ultimate Spider-Man #2",
+      "credits": [
+        "hickman"
+      ],
+      "summary": "A married Peter Parker learns the hazards of keeping a supersuit at home.",
+      "story": "Peter is still learning how to stop the Shocker when his daughter May gets a look at his new suit. Her reaction gives him a practical reason to rethink the way Spider-Man looks to the people he wants to help.",
+      "source": "https://en.wikipedia.org/wiki/Ultimate_Spider-Man_(2024)",
+      "next": "ultimate",
+      "connection": "Compare this father’s first weeks on the job with a teenage Peter’s start in the original Ultimate line."
+    },
+    {
+      "id": "absolute",
+      "year": 2024,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Absolute Batman",
+      "issue": "Absolute Batman #1",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "A young engineer takes on Gotham’s gangs without a family fortune.",
+      "story": "Alfred Pennyworth arrives in Gotham to observe a masked man. From the outside, Bruce Wayne’s equipment looks almost impossible to explain. Scott Snyder and Nick Dragotta show how much a city worker can do with the right tools and a knowledge of the streets.",
+      "source": "https://www.dc.com/comics/absolute-batman-2024/absolute-batman-1",
+      "next": "yearone",
+      "connection": "Compare two young men testing what it takes to become Batman in Gotham."
+    },
+    {
+      "id": "bane",
+      "year": 2025,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Bane Arrives",
+      "issue": "Absolute Batman #9",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "A new adversary comes to Gotham with ties to the Ark M facility.",
+      "story": "Bruce has been trying to understand what happened to his friend Waylon. The arrival of Bane gives that investigation a frightening physical scale. Watch how much of the panel Nick Dragotta leaves for anyone standing beside him.",
+      "source": "https://comicbookclublive.com/2025/06/05/dc-comics-preview-absolute-batman-9/",
+      "next": "waylon",
+      "connection": "Follow Bruce underground as he looks for a way to save his friend."
+    },
+    {
+      "id": "waylon",
+      "year": 2026,
+      "era": "modern",
+      "pub": "DC",
+      "name": "A Cure for Waylon",
+      "issue": "Absolute Batman #16",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "Batman turns to Wonder Woman for help saving a childhood friend.",
+      "story": "The creature stalking the sewers is still Waylon Jones to Bruce. Finding a cure takes the investigation beyond the limits of his tools and into Diana’s world of gods. The two heroes have very different ideas about what a bargain might cost.",
+      "source": "https://www.dc.com/comics/absolute-batman-2024/absolute-batman-2024-16",
+      "next": "wonder",
+      "connection": "Return to Diana’s first trip away from home to help a stranger in trouble."
     }
   ]
 }
