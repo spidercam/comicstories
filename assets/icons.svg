@@ -11,4 +11,5 @@
 <symbol id="pen" viewBox="0 0 24 24"><path d="m15 4 5 5-8 10-10 3 3-10zM2 22l7-7M14 5l3-3 5 5-3 3"/><circle cx="10" cy="14" r="1.5"/></symbol>
 <symbol id="pencil" viewBox="0 0 24 24"><path d="M3 21l1-6L17 2l5 5L9 20zM14 5l5 5M4 15l5 5"/></symbol>
 <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.5 12.5a5.7 5.7 0 0 1 8.5-7.6 5.7 5.7 0 0 1 8.5 7.6Z"/></symbol>
 </svg>

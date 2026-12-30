@@ -8,6 +8,7 @@
   "devDependencies": {
     "@fontsource-variable/inter": "^6.0.1",
     "@fontsource/anton": "^6.0.1",
+    "@fontsource/cookie": "^6.0.0",
     "cf": "^1.4.0"
   },
   "packageManager": "pnpm@12.31.0"

@@ -1,5 +1,6 @@
 @font-face{font-family:Inter;src:url(/inter.woff2);font-weight:100 900;font-display:swap}
 @font-face{font-family:Anton;src:url(/anton.woff2);font-display:swap}
+@font-face{font-family:Cookie;src:url(/cookie.woff2);font-weight:400;font-display:swap}
 :root{
   color-scheme:light;
   --bg:#fcfcfd;--surface:#fff;--soft:#f4f5f7;--hover:#eff1f5;
@@ -190,6 +191,38 @@ article>small,.tag,.creator-head small{background:var(--soft);color:var(--second
 .detail strong{font-size:15px;font-weight:550;color:var(--muted)}
 .detail p{margin-bottom:0;font-size:17px;line-height:1.55}
 hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+/* Support page */
+.support{text-align:center;width:min(640px,100%);margin:clamp(16px,4vw,44px) auto}
+.support-back{display:flex;justify-content:center;margin:0 0 24px}
+.support-back a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);color:var(--ink);font-size:14px;font-weight:550;line-height:1.2}
+.support-back a svg{width:15px;height:15px;color:var(--accent)}
+@media(hover:hover)and(pointer:fine){
+  .support-back a:hover{color:var(--accent);border-color:var(--edge);box-shadow:var(--lift)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .support-back a svg{transition:transform .18s ease}
+  @media(hover:hover)and(pointer:fine){
+    .support-back a:is(:hover,:focus-visible) svg{transform:translateX(-2px)}
+  }
+}
+.support h1{font-size:clamp(36px,4.5vw,52px);font-weight:640;color:var(--ink);margin-bottom:18px}
+.support em{color:var(--accent);font-style:italic;font-weight:500}
+.support .intro{padding-bottom:0;font-size:clamp(18px,2vw,21px);line-height:1.5;color:var(--secondary);max-width:52ch;margin:0 auto;text-wrap:balance}
+.giving{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:32px 0 18px}
+.giving>a{width:min(220px,100%);height:60px;padding:0 20px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);color:var(--ink);font-size:15px;font-weight:600}
+.giving>a:hover{background:var(--hover);border-color:var(--edge)}
+.giving svg{width:19px;height:19px;flex:none}
+.giving .coffee{width:auto;min-width:210px;max-width:100%;height:60px;padding:0 24px;border-radius:12px;border:0;box-shadow:var(--shadow);gap:8px;color:#000;background:#ffdd00;font-family:Cookie,cursive;font-size:28px;font-weight:400;line-height:27px;letter-spacing:0}
+.giving .coffee svg{width:auto;height:32px;stroke:none;transform:scale(.9);flex-shrink:0}
+.giving .coffee span{line-height:1;white-space:nowrap}
+@media(hover:hover)and(pointer:fine){
+  .giving .coffee:hover{color:#000;background:#ffcd00;border-color:transparent}
+}
+.support-note{margin:0 auto 32px;font-size:13px;color:var(--muted);max-width:48ch}
+.support section{text-align:left;border-block:1px solid var(--line);padding:28px 0}
+.support h2{font-size:24px;font-weight:640;color:var(--ink)}
+.support section p{margin-top:12px;font-size:16px;line-height:1.65;color:var(--secondary)}
+.support .thanks{font-style:italic;font-size:19px;line-height:1.45;color:var(--ink);margin:24px auto 0}
 /* Search */
 dialog{background:var(--surface);color:var(--ink);width:min(94%,580px);margin:10dvh auto auto;padding:0;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 90px #0003}
 dialog::backdrop{background:#0c10244d;backdrop-filter:blur(4px)}

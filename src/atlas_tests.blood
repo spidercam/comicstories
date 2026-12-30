@@ -80,7 +80,7 @@ test "build_site renders pages into MemFs" {
             }]
         }
         std.sys.Fs.write_atomic("content/atlas.json", std.json.encode(mini))?
-        for slug in ["superman", "atom", "four", "hagio", "cover", "about"] {
+        for slug in ["superman", "atom", "four", "hagio", "cover", "about", "support"] {
             std.sys.Fs.write_atomic("content/${slug}.html", "<p>${slug}</p>")?
         }
 
@@ -107,8 +107,12 @@ test "build_site renders pages into MemFs" {
         let not_found = std.sys.Fs.read_text("dist/404.html")?
         assert not_found.contains("Page missing")
 
+        let support_page = std.sys.Fs.read_text("dist/support/index.html")?
+        assert support_page.contains("<p>support</p>")
+
         let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
         assert sitemap.contains("https://www.comicstories.org/stories/superman/")
+        assert sitemap.contains("https://www.comicstories.org/support/")
         assert !sitemap.contains("404.html")
     }
 }
