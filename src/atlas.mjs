@@ -10,18 +10,19 @@ function add(slug,title,body,terms='') {
 const creator = id => `<a href="/creators/${id}/">${people[id][0]}</a>`
 const art = e => `<img src="/issues/${e.id==='namor'?'torch':e.id}.webp" alt="">`
 const link = e => `/stories/${e.id}/`
-const node = e => `<a class="node ${e.pub}" href="${link(e)}" data-pub="${e.pub}">${art(e)}<div><small>${e.pub==='DC'?'DC Comics':'Timely · Marvel'}</small><h3>${e.name}</h3><span>${e.issue}</span></div></a>`
+const node = (e, { summary = false } = {}) => `<a class="node ${e.pub}" href="${link(e)}" data-pub="${e.pub}">${art(e)}<div><small>${e.pub==='DC'?'DC Comics':'Timely · Marvel'}</small><h3>${e.name}</h3><span>${e.issue}</span>${summary ? `<p>${e.summary}</p>` : ""}</div></a>`
 const years = [...new Set(events.map(e=>e.year))]
 const filters = `<div class="filters" hidden><button aria-pressed="true" data-filter="">All</button><button aria-pressed="false" data-filter="DC">DC Comics</button><button aria-pressed="false" data-filter="Timely">Timely / Marvel</button></div>`
 const heading = text => `<div id="timeline" class="bar"><h2><img src="/bolt.svg" alt="">${text}</h2>${filters}</div>`
 const personNode = id => {
   const [name,role] = people[id]
-  const initials = name.split(' ').map(n=>n[0]).slice(-2).join('')
-  return `<a class="person" data-person="${id}" href="/creators/${id}/"><i aria-hidden="true">${initials}</i><div>${name}<span>${role}</span></div></a>`
+  const icon = role.startsWith('Writer')
+    ? '<path d="m15 4 5 5-8 10-10 3 3-10zM2 22l7-7M14 5l3-3 5 5-3 3"/><circle cx="10" cy="14" r="1.5"/>'
+    : '<path d="M3 21l1-6L17 2l5 5L9 20zM14 5l5 5M4 15l5 5"/>'
+  return `<a class="person" data-person="${id}" href="/creators/${id}/"><svg aria-hidden="true" viewBox="0 0 24 24">${icon}</svg><span>${role}</span><strong>${name}</strong></a>`
 }
 const branch = e => `<div class="branch ${e.pub}" data-story="${e.id}" data-pub="${e.pub}">
-  ${node(e)}
-  <svg aria-hidden="true" class="edges"></svg>
+  ${node(e,{ summary:true })}
   <div class="credits">${e.credits.map(personNode).join('')}</div>
 </div>`
 const timeline = heading('Timeline') + `

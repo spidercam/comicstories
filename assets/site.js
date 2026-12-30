@@ -1,3 +1,6 @@
+const mark = new URLSearchParams(location.search).get('logo')
+if (['panel','bolt','press'].includes(mark)) document.querySelector('header .logo').classList.add(mark)
+
 const modal = document.querySelector('dialog')
 const input = modal.querySelector('input')
 const results = modal.querySelector('#results')
@@ -45,23 +48,6 @@ if (filters) {
 const explorer = document.querySelector('.explorer')
 if (explorer) {
   const branches = [...explorer.querySelectorAll('.branch')]
-  function draw(branch) {
-    if (branch.hidden) return
-    const svg = branch.querySelector('svg')
-    const box = svg.getBoundingClientRect()
-    const mid = el => {
-      const rect = el.getBoundingClientRect()
-      return rect.top + rect.height / 2 - box.top
-    }
-    const y = mid(branch.querySelector('.node'))
-    const x = box.width
-    svg.innerHTML = [...branch.querySelectorAll('.person')].map(person => {
-      const end = mid(person)
-      return `<g data-edge="${person.dataset.person}"><path d="M0 ${y} C${x*.48} ${y} ${x*.52} ${end} ${x} ${end}"/><circle cx="${x}" cy="${end}" r="3"/></g>`
-    }).join('') + `<circle cy="${y}" r="4"/>`
-  }
-  const observer = new ResizeObserver(entries => entries.forEach(entry=>draw(entry.target)))
-  for (const branch of branches) observer.observe(branch)
   fetch('/connections.json').then(r=>r.json()).then(inspect).catch(()=> {
     // The static links still open full pages offline.
     explorer.querySelector('aside').hidden = true
@@ -87,7 +73,6 @@ if (explorer) {
           person.classList.toggle('selected',person.dataset.person===id)
           person.classList.toggle('linked',story===id)
         }
-        branch.dataset.focus = story===id ? 'all' : id
       }
       aside.hidden=false
       aside.className = (e || connected[0]).pub
@@ -106,7 +91,6 @@ if (explorer) {
     function close() {
       aside.hidden=true
       explorer.querySelectorAll('.selected,.linked').forEach(n=>n.classList.remove('selected','linked'))
-      branches.forEach(b=>delete b.dataset.focus)
       origin?.focus({preventScroll:true})
     }
     aside.querySelector('button').onclick=close
