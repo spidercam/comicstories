@@ -7,3 +7,4 @@ for (const name of ['bangers','anton','dm-sans']) {
   cpSync(dir+'/LICENSE','dist/'+name+'.txt')
   cpSync(dir+'/files/'+name+'-latin-'+(variable?'wght':'400')+'-normal.woff2','dist/'+name+'.woff2')
 }
+await import('./src/atlas.mjs')

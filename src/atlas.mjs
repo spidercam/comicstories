@@ -1,0 +1,42 @@
+import {people,events} from '../content/atlas.mjs'
+import {writeFileSync} from 'node:fs'
+
+const pages = []
+let search = ''
+function add(slug,title,body,terms='') {
+  pages.push({slug,title,body})
+  if(terms) search += `<a href="/${slug}">${title} <small>${terms}</small></a>`
+}
+const creator = id => `<a href="/creators/${id}/">${people[id][0]}</a>`
+const art = e => `<img src="/issues/${e.id==='namor'?'torch':e.id}.webp" alt="">`
+const link = e => `/stories/${e.id}/`
+const node = e => `<a class="node ${e.pub}" href="${link(e)}" data-pub="${e.pub}">${art(e)}<div><small>${e.pub==='DC'?'DC Comics':'Timely · Marvel'}</small><h3>${e.name}</h3><span>${e.issue}</span></div></a>`
+const years = [...new Set(events.map(e=>e.year))]
+const filters = `<div class="filters" hidden><button aria-pressed="true" data-filter="">All</button><button aria-pressed="false" data-filter="DC">DC Comics</button><button aria-pressed="false" data-filter="Timely">Timely / Marvel</button></div>`
+const heading = text => `<div id="timeline" class="bar"><h2><img src="/bolt.svg" alt="">${text}</h2>${filters}</div>`
+const timeline = heading('Timeline') + `<div class="axis">${years.map(y=>`<section><h3>${y}</h3>${events.filter(e=>e.year===y).sort((a,b)=>a.pub.localeCompare(b.pub)).map(node).join('')}</section>`).join('')}</div>
+<p class="note">Years follow issue cover dates. DC includes its predecessor publishers. Timely was the early home of Marvel Comics.</p>`
+const banner = `<div class="banner"><b>1938 — 1941</b><h1>The Golden Age</h1><p>Explore the heroes and creators of early DC and Marvel.</p></div>`
+add('','The Golden Age',banner+timeline)
+add('timeline/','Golden Age timeline',banner+timeline)
+add('stories/','Stories',heading('Stories')+`<div class="grid">${events.map(node).join('')}</div>`)
+const profile = ([id,[name,role]]) => `<a class="profile" href="/creators/${id}/"><small>${role}</small><h3>${name} →</h3>${events.filter(e=>e.credits.includes(id)).map(e=>e.name).join(' · ')}</a>`
+add('creators/','Creators','<h1>Creators</h1><div class="grid">'+Object.entries(people).sort((a,b)=>a[1][0].localeCompare(b[1][0])).map(profile).join('')+'</div>')
+for(const [id,[name,role,bio]] of Object.entries(people)){
+ const works=events.filter(e=>e.credits.includes(id))
+ const partners=[...new Set(works.flatMap(e=>e.credits))].filter(p=>p!==id)
+ add('creators/'+id+'/',name,`<article><a href="/creators/">← Creators</a><small>${role}</small><h1>${name}</h1><p>${bio}</p>
+ <h2>Stories</h2>${works.map(node).join('')}${id==='kirby'?'<a href="/four/">Later work · Fantastic Four (1961) →</a>':''}
+ <h2>Collaborators</h2>${partners.map(creator).join(' · ')}</article>`,role+' · '+works.map(e=>e.name).join(' · '))
+}
+for(const e of events){
+ const next=events.find(n=>n.id===e.next)
+ add('stories/'+e.id+'/',e.name,`<article><a href="/#timeline">← Timeline</a><div class="detail">${art(e)}<div><small>${e.pub==='DC'?'DC Comics':'Timely / Marvel'} · ${e.year}</small><h1>${e.name}</h1><strong>${e.issue}</strong><p>${e.summary}</p></div></div>
+ <h2>Creators</h2>${e.credits.map(creator).join(' · ')}
+ <h2>Inside the story</h2><p>${e.story}</p>
+ <a href="${e.source}">Further reading ↗</a> ${e.id==='superman'?' · <a href="/superman/">Look closer at the cover →</a>':''}
+ <h2>Follow the connection</h2><p>${e.connection}</p>${node(next)}</article>`,[e.issue,e.year,e.pub==='DC'?'DC':'Timely Marvel',...e.credits.map(i=>people[i][0])].join(' · '))
+}
+add('library/','Library','<h1>Library</h1><p>Further reading across American comics and Japanese manga.</p><div class="grid">'+[['cover','Two worlds, one page'],['superman','The birth of Superman'],['atom','Astro Boy takes flight'],['four','Drawing the Fantastic Four'],['hagio','Moto Hagio’s quiet revolution']].map(([id,title])=>`<a class="profile" href="/${id}/"><img src="/${id}.webp" alt=""><h3>${title}</h3></a>`).join('')+'</div>')
+writeFileSync('dist/atlas.json',JSON.stringify(pages))
+writeFileSync('dist/links.html',search)

@@ -10,3 +10,18 @@ for(const file of pages) {
   }
 }
 console.log('Verified local links and templates in',pages.length,'HTML files')
+
+import {events,people} from './content/atlas.mjs'
+const home = readFileSync('dist/index.html','utf8')
+assert.equal(new Set(events.map(e=>e.id)).size,events.length)
+for(const event of events){
+  const url = '/stories/'+event.id+'/'
+  assert(home.includes(url))
+  const page=readFileSync('dist'+url+'index.html','utf8')
+  assert(page.includes('/stories/'+event.next+'/'))
+  for(const id of event.credits){
+    assert(page.includes('/creators/'+id+'/'))
+    assert(readFileSync('dist/creators/'+id+'/index.html','utf8').includes(url))
+  }
+}
+assert.equal(new Set(events.flatMap(e=>e.credits)).size,Object.keys(people).length)

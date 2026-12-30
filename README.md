@@ -1,6 +1,6 @@
 # Comic Stories
 
-An illustrated history of comics at [comicstories.org](https://comicstories.org). The first issue pairs American superhero comics and Japanese manga, from Superman to Moto Hagio. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
+An interactive Golden Age timeline of DC and Timely (Marvel), 1938–1941, at [comicstories.org](https://comicstories.org). Explore connected stories and creators, or visit the library for later American comics and Japanese manga. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
 
 ## Local development
 
@@ -16,11 +16,11 @@ mise run dev
 
 Open http://127.0.0.1:8080/ (requires Python 3). Run `mise run build` in another terminal after editing and refresh. The build replaces dist/.
 
-## Publishing a story
+## Extending the timeline
 
-1. Add a trusted HTML fragment under content/ with citations and a matching WebP in assets/. Illustrations in this issue are AI-generated, not archival reproductions.
-2. Add a Story in chronological order in src/main.blood. Blood renders the article and the home, timeline, creator and search entries. The templates accept trusted repository content only.
-3. Run `mise run check` for Blood checks, lint, the release build and internal link checks. Review the article, sources and artwork before publishing.
+Edit content/atlas.mjs to add creators and milestones. Include a cover year, selected collaborators, a source, a related story ID and a note explaining the connection. Add the matching issue thumbnail in assets/issues and credit its source on the About page. These are trusted repository inputs.
+
+src/atlas.mjs builds the timeline, indexes, story and creator fragments. Blood renders each route into the shared layout, generates the library essays and combines search entries. Run `mise run check` to verify links and reciprocal credits.
 
 pnpm manages the Cloudflare CLI and self-hosted fonts. prepare.mjs copies the assets, fonts and licenses into dist/ before Blood renders the pages. The reader needs JavaScript only for filtering and search.
 
