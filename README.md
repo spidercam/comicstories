@@ -18,7 +18,7 @@ Open http://127.0.0.1:8080/ (requires Python 3). Run `mise run build` in another
 
 ## Extending the timeline
 
-Edit `content/atlas.json` to add creators and milestones. Include a cover year, selected collaborators, a source, a related story ID and a note explaining the connection. Add the matching issue thumbnail in `assets/issues` and credit its source on the About page. These are trusted repository inputs.
+Edit `content/atlas.json` to add creators and milestones. Include a cover year, selected collaborators, a source, a related story ID and a note explaining the connection. For each new creator, add a square portrait at `assets/portraits/<creator-id>.webp` with room for a circular crop. Add the matching issue thumbnail in `assets/issues` and credit its source on the About page. These are trusted repository inputs.
 
 Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story and creator pages, library essays, 404 page, search index, `connections.json`, and `sitemap.xml`). Run `mise run check` to run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
 

@@ -321,14 +321,6 @@ pub fn render_creators_page(atlas: Atlas) -> str {
                 works.push(e.clone())
             }
         }
-        let stack = ""
-        let count: u64 = 0
-        for w in works {
-            if count < 3 {
-                stack.push(render_art(w.id, false))
-                count = count + 1
-            }
-        }
         let noun = if works.len() == 1 { "story" } else { "stories" }
         let span = if works.len() > 0 {
             let y0 = works[0].year
@@ -337,7 +329,7 @@ pub fn render_creators_page(atlas: Atlas) -> str {
         } else {
             ""
         }
-        out.push("<a class=\"profile\" href=\"/creators/${p.id}/\"><div class=\"stack\">${stack}</div><div><small>${p.role}</small><h2>${p.name}</h2><span>${works.len()} ${noun} · ${span}</span></div></a>")
+        out.push("<a class=\"profile\" href=\"/creators/${p.id}/\"><img class=\"portrait\" src=\"/portraits/${p.id}.webp\" alt=\"\" width=\"76\" height=\"76\" loading=\"lazy\"><div><small>${p.role}</small><h2>${p.name}</h2><span>${works.len()} ${noun} · ${span}</span></div></a>")
     }
     out.push("</div>")
     out

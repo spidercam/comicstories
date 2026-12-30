@@ -108,7 +108,7 @@ option{background:var(--surface)}
 .branch:has(.selected){border-color:var(--edge);box-shadow:0 0 0 3px var(--tint)}
 .node,.profile,.person,.inspector a,.related{display:flex;align-items:center;gap:16px}
 .node,.profile{padding:17px;line-height:1.45}
-.node img,.detail img,.stack img,.related img{width:76px;border-radius:5px;box-shadow:0 1px 4px #1113,0 3px 9px #1111;flex:none}
+.node img,.detail img,.related img{width:76px;border-radius:5px;box-shadow:0 1px 4px #1113,0 3px 9px #1111;flex:none}
 .node :is(h2,h3){margin:5px 0 3px}
 .node small,.detail small,.inspector>small{color:var(--pub);display:inline-flex;gap:6px;align-items:center;font-weight:600}
 .node small:before,.detail small:before,.inspector>small:before{content:'';width:6px;height:6px;background:currentColor;border-radius:50%}
@@ -160,11 +160,8 @@ aside{position:sticky;top:20px;overflow:auto;max-height:calc(100dvh - 40px);padd
 .find{border-radius:10px;padding:10px 14px;width:245px;max-width:100%;font-size:14px}
 input::placeholder{color:var(--muted)}
 .profile{gap:18px}
+.portrait{flex:none;border:2px solid #211e1c;border-radius:50%}
 .profile h2{font-size:18px;margin:3px 0}
-.stack{position:relative;width:64px;height:74px;flex:none;display:grid;place-items:center}
-.stack img{width:50px;position:absolute;transform:rotate(-5deg);border-radius:4px}
-.stack img:nth-child(2){transform:translateX(6px) rotate(5deg)}
-.stack img:nth-child(3){transform:translateX(10px) rotate(12deg)}
 main>h1+p{margin-top:8px;color:var(--muted)}
 .shelf{margin-top:32px}
 .essay{overflow:hidden}
