@@ -12,7 +12,7 @@ run = "pnpm install --frozen-lockfile"
 run = "pnpm build"
 
 [tasks.check]
-run = "blood check && blood lint && pnpm build && node check.mjs"
+run = "blood check && blood lint && blood test && pnpm build && node check.mjs"
 
 [tasks.dev]
 depends = ["build"]

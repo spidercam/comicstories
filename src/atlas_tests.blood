@@ -1,0 +1,111 @@
+namespace comicstories
+
+test "credit_role handles overrides and default role" {
+    let barks = Person { id: "barks", name: "Carl Barks", role: "Writer & artist", bio: "" }
+    let otto = Person { id: "otto", name: "Otto Binder", role: "Writer", bio: "" }
+    assert credit_role("gold", barks) == "Artist"
+    assert credit_role("bear", barks) == "Writer & artist"
+    assert credit_role("america", otto) == "Writer (attributed)"
+}
+
+test "cover_slug maps shared covers" {
+    assert cover_slug("namor") == "torch"
+    assert cover_slug("arrow") == "aquaman"
+    assert cover_slug("superman") == "superman"
+}
+
+test "validate_atlas catches broken references" {
+    let valid = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+        events: [Event {
+            id: "superman"
+            year: 1938
+            pub: "DC"
+            name: "Superman"
+            issue: "Action Comics #1"
+            credits: ["siegel"]
+            summary: "Sum"
+            story: "Story"
+            source: "https://example.com"
+            next: "superman"
+            connection: "Conn"
+        }]
+    }
+    let ok = try { validate_atlas(valid)?; true } catch { ValidationError { .. } => false }
+    assert ok
+
+    let broken = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+        events: [Event {
+            id: "superman"
+            year: 1938
+            pub: "DC"
+            name: "Superman"
+            issue: "Action Comics #1"
+            credits: ["siegel"]
+            summary: "Sum"
+            story: "Story"
+            source: "https://example.com"
+            next: "missing"
+            connection: "Conn"
+        }]
+    }
+    let failed = try { validate_atlas(broken)?; false } catch { ValidationError { .. } => true }
+    assert failed
+}
+
+test "build_site renders pages into MemFs" {
+    provide { std.sys.MemFs } {
+        std.sys.Fs.make_dir_all("src")?
+        std.sys.Fs.make_dir_all("content")?
+        std.sys.Fs.write_atomic("src/layout.html", "<!doctype html><title>@title</title><meta name=\"description\" content=\"@desc\"><meta property=\"og:image\" content=\"https://www.comicstories.org/@image\"><link rel=\"canonical\" href=\"/@path\"><main>@body</main>")?
+        std.sys.Fs.write_atomic("src/article.html", "<article><b>@label</b><h1>@name</h1><img src=\"/@slug.webp\">@text</article>")?
+        let mini = Atlas {
+            publishers: [Publisher { id: "DC", label: "DC Comics" }]
+            people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+            events: [Event {
+                id: "superman"
+                year: 1938
+                pub: "DC"
+                name: "Superman"
+                issue: "Action Comics #1"
+                credits: ["siegel"]
+                summary: "Sum"
+                story: "Story"
+                source: "https://example.com"
+                next: "superman"
+                connection: "Conn"
+            }]
+        }
+        std.sys.Fs.write_atomic("content/atlas.json", std.json.encode(mini))?
+        for slug in ["superman", "atom", "four", "hagio", "cover", "about"] {
+            std.sys.Fs.write_atomic("content/${slug}.html", "<p>${slug}</p>")?
+        }
+
+        build_site()?
+
+        let home = std.sys.Fs.read_text("dist/index.html")?
+        assert home.contains("Superman")
+        assert home.contains("data-filter=\"DC\"")
+        assert home.contains("icons.svg#pen")
+        assert home.contains("class=\"dots\"")
+        assert home.contains("https://www.comicstories.org/cover.webp")
+
+        let story_page = std.sys.Fs.read_text("dist/stories/superman/index.html")?
+        assert story_page.contains("https://www.comicstories.org/issues/superman.webp")
+
+        let search = std.sys.Fs.read_text("dist/search/index.html")?
+        assert search.contains("/cover/")
+        assert search.contains("/stories/superman/")
+        assert search.contains("/creators/siegel/")
+
+        let not_found = std.sys.Fs.read_text("dist/404.html")?
+        assert not_found.contains("Page missing")
+
+        let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
+        assert sitemap.contains("https://www.comicstories.org/stories/superman/")
+        assert !sitemap.contains("404.html")
+    }
+}

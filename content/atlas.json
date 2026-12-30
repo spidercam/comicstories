@@ -1,0 +1,536 @@
+{
+  "publishers": [
+    {
+      "id": "DC",
+      "label": "DC Comics"
+    },
+    {
+      "id": "Timely",
+      "label": "Timely / Marvel"
+    },
+    {
+      "id": "Dell",
+      "label": "Dell / Disney"
+    }
+  ],
+  "people": [
+    {
+      "id": "siegel",
+      "name": "Jerry Siegel",
+      "role": "Writer",
+      "bio": "Siegel gave his hero two jobs. Superman could stop a car, while reporter Clark Kent had to convince Lois that he was afraid of a bully. The reader knows why Clark backs down and gets to share his secret."
+    },
+    {
+      "id": "shuster",
+      "name": "Joe Shuster",
+      "role": "Artist",
+      "bio": "On the first Action Comics cover, Shuster tilted the car above Superman’s shoulders. The falling wheel and the men fleeing in different directions let the reader reconstruct the crash from a single image."
+    },
+    {
+      "id": "finger",
+      "name": "Bill Finger",
+      "role": "Writer",
+      "bio": "Finger built Batman’s first published adventure around a chemical company and a string of murders. A year later he helped give the detective a partner. Compare how much explaining Batman does once Robin is there to listen."
+    },
+    {
+      "id": "kane",
+      "name": "Bob Kane",
+      "role": "Artist",
+      "bio": "Kane drew Batman as a silhouette that could be recognized at rooftop distance. Pointed ears and the scalloped cape carry the design even when the figure shrinks to fit a narrow panel."
+    },
+    {
+      "id": "burgos",
+      "name": "Carl Burgos",
+      "role": "Writer & artist",
+      "bio": "Burgos imagined an artificial man who bursts into flame on contact with air. He could tell the story of the Torch learning control simply by changing the shape and reach of the flames."
+    },
+    {
+      "id": "everett",
+      "name": "Bill Everett",
+      "role": "Writer & artist",
+      "bio": "Everett gave Namor pointed ears and tiny wings at his ankles. He also gave him a grievance against the surface world, letting a reader see a New York disaster from the attacker’s point of view."
+    },
+    {
+      "id": "fox",
+      "name": "Gardner Fox",
+      "role": "Writer",
+      "bio": "Fox introduced speedster Jay Garrick as a college student. The same speed that would let Jay fight criminals also let him show off on the football field."
+    },
+    {
+      "id": "lampert",
+      "name": "Harry Lampert",
+      "role": "Artist",
+      "bio": "Lampert drew the first Flash in a winged metal helmet that recalled Mercury, messenger of the gods. The ancient reference made a modern laboratory accident instantly legible."
+    },
+    {
+      "id": "robinson",
+      "name": "Jerry Robinson",
+      "role": "Artist",
+      "bio": "Robinson worked with Kane and Finger on the early Batman stories. His work on Robin brought the bright colors and acrobatics of the circus into a strip built around dark alleys."
+    },
+    {
+      "id": "simon",
+      "name": "Joe Simon",
+      "role": "Writer & editor",
+      "bio": "Simon worked with Jack Kirby on a patriotic hero for Timely. Their first cover turned a political position into an action scene, with Captain America punching Hitler before the United States entered the war."
+    },
+    {
+      "id": "kirby",
+      "name": "Jack Kirby",
+      "role": "Artist & co-creator",
+      "bio": "Kirby sent Captain America lunging across the cover, twisting his shoulders into a punch. Two decades later he used the same sense of weight and momentum to stage the Fantastic Four’s battles."
+    },
+    {
+      "id": "marston",
+      "name": "William Moulton Marston",
+      "role": "Writer",
+      "bio": "A psychologist who wrote as Charles Moulton, Marston wanted girls to have a superhero of their own. His first Wonder Woman story makes both caregiving and athletic competition tests of Diana’s character."
+    },
+    {
+      "id": "peter",
+      "name": "H. G. Peter",
+      "role": "Artist",
+      "bio": "Peter drew the Amazons’ tournament and Diana’s transformation into Wonder Woman. The star-spangled costume visually links an island of myth to the American pilot who washes up there."
+    },
+    {
+      "id": "nodell",
+      "name": "Martin Nodell",
+      "role": "Artist",
+      "bio": "Nodell gave Alan Scott a red shirt, a purple cape and a small green ring. The most powerful object on the page is easy to miss until its glow starts to fill the panel. Look for his early pen name, Mart Dellon."
+    },
+    {
+      "id": "hibbard",
+      "name": "E. E. Hibbard",
+      "role": "Artist",
+      "bio": "Hibbard drew the meeting that holds the first Justice Society adventure together. Around a dinner table, the heroes have to be recognizable even when nobody is running, flying or throwing a punch."
+    },
+    {
+      "id": "weisinger",
+      "name": "Mort Weisinger",
+      "role": "Writer",
+      "bio": "Two features written by Weisinger debuted in the same issue of More Fun Comics. He sent Aquaman out alone at sea and paired Green Arrow with a younger archer, Speedy."
+    },
+    {
+      "id": "norris",
+      "name": "Paul Norris",
+      "role": "Artist",
+      "bio": "Norris drew Aquaman’s first adventure. He moved the action between a ship under attack, a submarine and the open sea, giving readers a sense of what the hero could see that sailors on deck could not."
+    },
+    {
+      "id": "papp",
+      "name": "George Papp",
+      "role": "Artist",
+      "bio": "Papp drew the original Green Arrow and Speedy. A bow gives a cartoonist a useful way to steer the eye. Follow the shaft of an arrow from the archer’s hand toward the next point of action."
+    },
+    {
+      "id": "kanigher",
+      "name": "Robert Kanigher",
+      "role": "Writer",
+      "bio": "Kanigher introduced Black Canary in a story starring the bumbling Johnny Thunder. The more confidently Johnny interprets her actions, the more reason the reader has to question his judgment."
+    },
+    {
+      "id": "infantino",
+      "name": "Carmine Infantino",
+      "role": "Artist",
+      "bio": "Infantino gave the first Black Canary a dark jacket and pale hair. See how quickly that contrast picks her out of a crowded scene, even when Johnny Thunder still has top billing."
+    },
+    {
+      "id": "lee",
+      "name": "Stan Lee",
+      "role": "Writer & editor",
+      "bio": "Before his collaborations with Jack Kirby on the Fantastic Four, Lee wrote wartime adventures at Timely. Compare the Destroyer’s escape from captivity with the undercover work of the Blonde Phantom. Both turn on a hero who can move between two identities."
+    },
+    {
+      "id": "jackbinder",
+      "name": "Jack Binder",
+      "role": "Artist",
+      "bio": "Jack Binder drew the origin of the Destroyer. The striped trousers and skull motif give a resistance fighter a deliberately frightening appearance. His brother Otto also wrote for comics."
+    },
+    {
+      "id": "otto",
+      "name": "Otto Binder",
+      "role": "Writer",
+      "bio": "Binder wrote stories about ordinary people who suddenly found themselves with extraordinary abilities. In the origin generally credited to him for Miss America, Madeline Joyce gets her wish to fly at considerable personal risk."
+    },
+    {
+      "id": "gabriele",
+      "name": "Al Gabriele",
+      "role": "Artist",
+      "bio": "Gabriele worked in both pencils and inks at Timely. The early Miss America art is often attributed to him. Surviving credits for the feature are incomplete, so cataloguers flag that attribution as uncertain."
+    },
+    {
+      "id": "shores",
+      "name": "Syd Shores",
+      "role": "Artist",
+      "bio": "Shores helped introduce the Blonde Phantom. Instead of hiding Louise Grant inside armor, he put her in a sweeping red evening dress. Its hem traces her movement through a fight."
+    },
+    {
+      "id": "karp",
+      "name": "Bob Karp",
+      "role": "Writer",
+      "bio": "Karp adapted material for an unproduced animated film into Donald Duck Finds Pirate Gold. On paper the reader decides how long a pause lasts, so the script and pictures have to make a joke work without a soundtrack."
+    },
+    {
+      "id": "hannah",
+      "name": "Jack Hannah",
+      "role": "Artist",
+      "bio": "Hannah shared the drawing of Donald Duck Finds Pirate Gold with fellow Disney artist Carl Barks. The two divided the pages. Try spotting a change in Donald’s posture as the story switches from one artist to the other."
+    },
+    {
+      "id": "barks",
+      "name": "Carl Barks",
+      "role": "Writer & artist",
+      "bio": "Barks moved from Disney animation to drawing Donald Duck for the printed page. In his long adventures, a family argument could send Donald and his nephews across the world. In 1947 he introduced Scrooge McDuck as a rich, suspicious uncle. By 1952 Scrooge could carry a story himself. Watch how Barks turns money from a prize to be found into a record of places Scrooge has been."
+    }
+  ],
+  "events": [
+    {
+      "id": "superman",
+      "year": 1938,
+      "pub": "DC",
+      "name": "Superman",
+      "issue": "Action Comics #1",
+      "credits": [
+        "siegel",
+        "shuster"
+      ],
+      "summary": "A reporter with a secret steps into the spotlight.",
+      "story": "Clark Kent saves a condemned woman and goes after the men who abduct Lois Lane. The famous car on the cover comes from the rescue. Look at the fleeing figures and try to guess who is in danger before you read the story.",
+      "source": "https://www.loc.gov/exhibitions/comic-art/mid-twentieth-century-1930s-to-1960s/superman/",
+      "next": "batman",
+      "connection": "Compare two secret identities. Superman lets readers in on the secret early. Batman saves it for the last panel."
+    },
+    {
+      "id": "batman",
+      "year": 1939,
+      "pub": "DC",
+      "name": "Batman",
+      "issue": "Detective Comics #27",
+      "credits": [
+        "finger",
+        "kane"
+      ],
+      "summary": "A murder mystery introduces the Bat-Man.",
+      "story": "In “The Case of the Chemical Syndicate,” Commissioner Gordon’s apparently bored friend Bruce Wayne tags along on a murder investigation. Only at the end does the reader learn why Bruce always seems to disappear when the masked detective arrives.",
+      "source": "https://www.dc.com/blog/2024/02/22/the-folio-society-to-publish-dc-batman-hardcover-collection",
+      "next": "robin",
+      "connection": "Watch a solitary detective learn to work in a pair."
+    },
+    {
+      "id": "torch",
+      "year": 1939,
+      "pub": "Timely",
+      "name": "Human Torch",
+      "issue": "Marvel Comics #1",
+      "credits": [
+        "burgos"
+      ],
+      "summary": "An android catches fire at the first breath of air.",
+      "story": "Professor Horton displays an artificial man sealed behind glass. Exposure to oxygen sets his creation ablaze. The central question is whether the Torch can control his own body before others turn him into a weapon.",
+      "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
+      "next": "clash",
+      "connection": "The Torch’s struggle to contain a fire becomes a fight to protect an entire city."
+    },
+    {
+      "id": "namor",
+      "year": 1939,
+      "pub": "Timely",
+      "name": "Sub-Mariner",
+      "issue": "Marvel Comics #1",
+      "credits": [
+        "everett"
+      ],
+      "summary": "Namor views the surface world as the enemy.",
+      "story": "A pair of divers enter the undersea prince’s territory. Everett makes their diving suits look monstrous through Namor’s eyes. A version of the story appeared in the limited Motion Picture Funnies Weekly before reaching newsstands in Marvel Comics.",
+      "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
+      "next": "clash",
+      "connection": "Namor and the Torch share an anthology before they share a battle."
+    },
+    {
+      "id": "flash",
+      "year": 1940,
+      "pub": "DC",
+      "name": "The Flash",
+      "issue": "Flash Comics #1",
+      "credits": [
+        "fox",
+        "lampert"
+      ],
+      "summary": "Jay Garrick turns a lab accident into super-speed.",
+      "story": "Jay inhales experimental fumes and wakes up with astonishing speed. He tries his new ability on the football field before taking on a spy ring. Look for the winged helmet that distinguishes Jay from later versions of the Flash.",
+      "source": "https://www.dc.com/blog/2014/10/02/catching-up-with-the-flashes",
+      "next": "torch",
+      "connection": "Two laboratory accidents give their heroes very different problems of control."
+    },
+    {
+      "id": "robin",
+      "year": 1940,
+      "pub": "DC",
+      "name": "Robin",
+      "issue": "Detective Comics #38",
+      "credits": [
+        "finger",
+        "kane",
+        "robinson"
+      ],
+      "summary": "A circus acrobat becomes Batman’s partner.",
+      "story": "After a racketeer sabotages the Flying Graysons’ act, Bruce Wayne recognizes something of his own childhood loss in young Dick Grayson. Dick’s training lets him take part in bringing the gang to justice.",
+      "source": "https://www.dc.com/characters/robin",
+      "next": "cap",
+      "connection": "Compare Robin with Bucky, another young partner who learns a hero’s secret."
+    },
+    {
+      "id": "clash",
+      "year": 1940,
+      "pub": "Timely",
+      "name": "Torch vs. Namor",
+      "issue": "Marvel Mystery Comics #8–10",
+      "credits": [
+        "burgos",
+        "everett"
+      ],
+      "summary": "Two stars collide in the streets of New York.",
+      "story": "Namor attacks New York and the Torch tries to stop him. As the action crosses between their features, the same disaster looks different depending on whose story you are reading. The anthology becomes a shared world.",
+      "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
+      "next": "namor",
+      "connection": "Return to the underwater point of view that sets the conflict in motion."
+    },
+    {
+      "id": "lantern",
+      "year": 1940,
+      "pub": "DC",
+      "name": "Green Lantern",
+      "issue": "All-American Comics #16",
+      "credits": [
+        "finger",
+        "nodell"
+      ],
+      "summary": "A railway engineer survives a sabotaged bridge crossing.",
+      "story": "Alan Scott emerges from the wreck with a lantern that tells him its own history. The green flame has lived inside several objects before it reaches him. When Alan fashions a ring from the lantern, the story of an ancient object becomes the story of a new hero.",
+      "source": "https://www.comics.org/issue/66633/",
+      "next": "society",
+      "connection": "Look for Alan at the table when heroes from separate features meet over dinner."
+    },
+    {
+      "id": "society",
+      "year": 1940,
+      "pub": "DC",
+      "name": "Justice Society of America",
+      "issue": "All-Star Comics #3",
+      "credits": [
+        "fox",
+        "hibbard"
+      ],
+      "summary": "Eight heroes sit down to dinner and trade adventures.",
+      "story": "The first meeting gives the anthology a new structure. Johnny Thunder listens as the heroes take turns recounting their exploits. Each tale can keep its own artist and setting because the dinner scene brings everyone back to the same room.",
+      "source": "https://www.comics.org/issue/1205/",
+      "next": "squad",
+      "connection": "Six years later Timely tried a different way of fitting several heroes into one issue. One mystery would require the entire team."
+    },
+    {
+      "id": "cap",
+      "year": 1941,
+      "pub": "Timely",
+      "name": "Captain America",
+      "issue": "Captain America Comics #1",
+      "credits": [
+        "simon",
+        "kirby"
+      ],
+      "summary": "Steve Rogers and Bucky take on Nazi spies.",
+      "story": "Rejected by the army, Steve volunteers for an experiment that transforms him into a super-soldier. Bucky discovers his identity and joins him. The cover is dated March 1941, but readers could buy it in December 1940, a year before Pearl Harbor.",
+      "source": "https://share.marvel.com/comics/discover/2481/irish-heroes-and-villains",
+      "next": "wonder",
+      "connection": "Follow two very different routes into the war, one through an experiment and one through a tournament."
+    },
+    {
+      "id": "wonder",
+      "year": 1941,
+      "pub": "DC",
+      "name": "Wonder Woman",
+      "issue": "All-Star Comics #8",
+      "credits": [
+        "marston",
+        "peter"
+      ],
+      "summary": "Diana wins the right to leave Paradise Island.",
+      "story": "When pilot Steve Trevor crashes near the Amazons, Diana nurses him back to health. Forbidden to compete for the chance to escort him home, she enters the contest in disguise. Her victory forces her mother to recognize her as the island’s champion.",
+      "source": "https://guides.loc.gov/american-women-serials/popular-culture/comic-books",
+      "next": "superman",
+      "connection": "Diana hides her identity to show her strength. Clark hides his strength to protect his identity."
+    },
+    {
+      "id": "destroyer",
+      "year": 1941,
+      "pub": "Timely",
+      "name": "The Destroyer",
+      "issue": "Mystic Comics #6",
+      "credits": [
+        "lee",
+        "jackbinder"
+      ],
+      "summary": "A captive reporter takes the fight behind enemy lines.",
+      "story": "Journalist Keen Marlow shares a cell with a scientist imprisoned by the Nazis. A serum gives Marlow the strength to escape. He stays in enemy territory to carry out sabotage. The story credits Stan Lee and Jack Binder by name, a useful clue in an era of unsigned work.",
+      "source": "https://www.comics.org/issue/1711/",
+      "next": "cap",
+      "connection": "Compare two wartime serum stories. Steve Rogers volunteers for a military experiment, while Marlow gets his chance in a prison cell."
+    },
+    {
+      "id": "aquaman",
+      "year": 1941,
+      "pub": "DC",
+      "name": "Aquaman",
+      "issue": "More Fun Comics #73",
+      "credits": [
+        "weisinger",
+        "norris"
+      ],
+      "summary": "A submarine attack reveals an underwater rescuer.",
+      "story": "The first Aquaman tells a rescued sailor how his father found the ruins of Atlantis and trained him to live underwater. The ocean becomes a second point of view on the war. From below the waves Aquaman can approach a submarine that the crew above cannot reach.",
+      "source": "https://dcuguide.com/More_Fun_Comics_73",
+      "next": "arrow",
+      "connection": "Turn to another feature in the very same issue to see what Mort Weisinger did with a pair of archers."
+    },
+    {
+      "id": "arrow",
+      "year": 1941,
+      "pub": "DC",
+      "name": "Green Arrow & Speedy",
+      "issue": "More Fun Comics #73",
+      "credits": [
+        "weisinger",
+        "papp"
+      ],
+      "summary": "Two archers pursue a killer with a taste for history.",
+      "story": "A series of murders points to the names of famous figures from history. Green Arrow and Speedy have to work out the pattern before the next attack. The pair arrive as an established partnership, leaving readers to discover their methods in action.",
+      "source": "https://dcuguide.com/More_Fun_Comics_73",
+      "next": "robin",
+      "connection": "Speedy begins at his mentor’s side. Compare the space devoted to explaining how Robin became Batman’s partner."
+    },
+    {
+      "id": "gold",
+      "year": 1942,
+      "pub": "Dell",
+      "name": "Donald Duck Finds Pirate Gold",
+      "issue": "Four Color #9",
+      "credits": [
+        "karp",
+        "barks",
+        "hannah"
+      ],
+      "summary": "A parrot brings a treasure map to Donald’s restaurant.",
+      "story": "Yellow Beak leads Donald and his nephews on a hunt for pirate treasure. Bob Karp adapted unused animation material, and Carl Barks and Jack Hannah split the drawing duties. Compare the bustle of the restaurant with the broad stretches of sea that follow. The page has to make room for both a family comedy and a voyage.",
+      "source": "https://www.comics.org/issue/1890/",
+      "next": "bear",
+      "connection": "Five years later Barks gave Donald a very different reason to leave home. This time a rich relative supplies the destination."
+    },
+    {
+      "id": "america",
+      "year": 1943,
+      "pub": "Timely",
+      "name": "Miss America",
+      "issue": "Marvel Mystery Comics #49",
+      "credits": [
+        "otto",
+        "gabriele"
+      ],
+      "summary": "Madeline Joyce risks a lightning storm for the power of flight.",
+      "story": "Madeline experiments with a scientist’s electrical equipment during a storm. Her wish to fly lands her in a coma before she discovers what has changed. The story ran inside an anthology with the Human Torch on the cover. Its customary Binder and Gabriele credits are attributions, not confirmed signatures.",
+      "source": "https://www.comics.org/issue/3252/",
+      "next": "squad",
+      "connection": "Find Madeline again as one of the heroes working together in Timely’s postwar team."
+    },
+    {
+      "id": "phantom",
+      "year": 1946,
+      "pub": "Timely",
+      "name": "The Blonde Phantom",
+      "issue": "All Select Comics #11",
+      "credits": [
+        "lee",
+        "shores"
+      ],
+      "summary": "Louise Grant steps out from behind a detective’s desk.",
+      "story": "Louise works for private investigator Mark Mason. With a black mask and a red dress she can take part in the cases he pursues. In this issue the hunt for atomic secrets puts the pair in the same danger while Mark remains unaware of his assistant’s other identity.",
+      "source": "https://www.comics.org/issue/5394/",
+      "next": "canary",
+      "connection": "Compare Louise with another masked woman whose motives are hard for the man beside her to read."
+    },
+    {
+      "id": "squad",
+      "year": 1946,
+      "pub": "Timely",
+      "name": "All-Winners Squad",
+      "issue": "All Winners Comics #19",
+      "credits": [
+        "finger"
+      ],
+      "summary": "A single case brings Timely’s solo stars together.",
+      "story": "Captain America and Bucky, the Human Torch and Toro, Namor, the Whizzer and Miss America face a villain called Isbisa. Splitting the investigation into chapters gives each hero a turn. The pleasure for a reader of Marvel Mystery Comics is seeing former enemies Namor and the Torch on the same side.",
+      "source": "https://en.wikipedia.org/wiki/All-Winners_Squad",
+      "next": "clash",
+      "connection": "Go back to the battle in New York to see just how uneasy that partnership once was."
+    },
+    {
+      "id": "canary",
+      "year": 1947,
+      "pub": "DC",
+      "name": "Black Canary",
+      "issue": "Flash Comics #86",
+      "credits": [
+        "kanigher",
+        "infantino"
+      ],
+      "summary": "A suspected thief upstages Johnny Thunder in his own strip.",
+      "story": "Johnny meets a masked woman who seems to be stealing from criminals. He wants to help her, but his guesses about her intentions keep getting in the way. Her debut plays with an advantage that a supporting character has over the star. She can keep her plans to herself.",
+      "source": "https://dcuguide.com/Flash_Comics_86",
+      "next": "flash",
+      "connection": "The title on the cover belongs to Jay Garrick. Go back to issue one to see where the anthology began."
+    },
+    {
+      "id": "bear",
+      "year": 1947,
+      "pub": "Dell",
+      "name": "Christmas on Bear Mountain",
+      "issue": "Four Color #178",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Scrooge McDuck makes his debut by putting Donald’s courage to the test.",
+      "story": "Donald and his nephews accept a holiday at Uncle Scrooge’s mountain cabin. Scrooge plans to frighten them with a bear costume, but real bears get there too. Barks lets readers see how Donald ends up asleep beside a bear. Scrooge sees only the final arrangement and draws exactly the wrong conclusion.",
+      "source": "https://www.comics.org/issue/5672/",
+      "next": "scrooge",
+      "connection": "The wealthy uncle who watches Donald from a distance takes center stage in his own adventure."
+    },
+    {
+      "id": "andes",
+      "year": 1949,
+      "pub": "Dell",
+      "name": "Donald Duck in Lost in the Andes",
+      "issue": "Four Color #223",
+      "credits": [
+        "barks"
+      ],
+      "summary": "A museum specimen cracks open and sends Donald looking for square eggs.",
+      "story": "Donald discovers that a supposed stone cube is an egg. The search for its source takes the ducks to a valley where even the chickens are square. Barks turns the geometry into a running joke. Once you know the local rules, a round bubble of chewing gum can signal trouble.",
+      "source": "https://www.comics.org/issue/7367/",
+      "next": "gold",
+      "connection": "Compare the egg with Yellow Beak’s map. Both are small objects that send Donald and the boys far from home."
+    },
+    {
+      "id": "scrooge",
+      "year": 1952,
+      "pub": "Dell",
+      "name": "Uncle Scrooge in Only a Poor Old Man",
+      "issue": "Four Color #386",
+      "credits": [
+        "barks"
+      ],
+      "summary": "The Beagle Boys threaten the fortune Scrooge loves to swim in.",
+      "story": "Scrooge moves his money to a reservoir and tries to keep the Beagle Boys away from the dam. Donald sees a pile of interchangeable coins. Scrooge remembers the work behind individual pieces. That difference explains why the richest duck in the story spends so much of it worrying.",
+      "source": "https://www.comics.org/issue/9530/",
+      "next": "andes",
+      "connection": "Barks builds one adventure around a mountain of coins and another around the shape of a single egg."
+    }
+  ]
+}
