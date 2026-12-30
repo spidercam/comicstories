@@ -1,0 +1,23 @@
+[tools]
+node = "26.15.1"
+pnpm = "12.31.0"
+
+[env]
+_.path = ["{{env.HOME}}/.blood/bin"]
+
+[tasks.setup]
+run = "pnpm install --frozen-lockfile"
+
+[tasks.build]
+run = "pnpm build"
+
+[tasks.check]
+run = "blood check && blood lint && pnpm build && node check.mjs"
+
+[tasks.dev]
+depends = ["build"]
+run = "python3 -m http.server 8080 --directory dist --bind 127.0.0.1"
+
+[tasks.deploy]
+depends = ["check"]
+run = "pnpm exec cf deploy dist"

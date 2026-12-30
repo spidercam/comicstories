@@ -1,0 +1,59 @@
+namespace comicstories
+
+priv struct Story {
+    slug: str
+    year: str
+    title: str
+    group: str
+    byline: str
+}
+
+priv struct Page {
+    slug: str
+    title: str
+    body: str
+}
+
+priv fn page(layout: str, p: Page) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let dir = "dist/${p.slug}"
+    std.sys.Fs.make_dir_all(dir)?
+    let html = layout.replace("@title", p.title).replace("@body", p.body).replace("@path", p.slug)
+    std.sys.Fs.write_atomic("${dir}/index.html", html)?
+}
+
+pub fn main() -> u8 needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed } {
+    let layout = std.sys.Fs.read_text("src/layout.html")?
+    let card = std.sys.Fs.read_text("src/card.html")?
+    let article = std.sys.Fs.read_text("src/article.html")?
+    let home = std.sys.Fs.read_text("src/home.html")?
+    let stories = [
+        Story { slug: "superman", year: "1938", title: "The birth of Superman", group: "Superheroes", byline: "Jerry Siegel & Joe Shuster" }
+        Story { slug: "atom", year: "1952", title: "Astro Boy takes flight", group: "Manga", byline: "Osamu Tezuka" }
+        Story { slug: "four", year: "1961", title: "Drawing the Fantastic Four", group: "Superheroes", byline: "Jack Kirby & Stan Lee" }
+        Story { slug: "hagio", year: "1974", title: "Moto Hagio’s quiet revolution", group: "Manga", byline: "Moto Hagio" }
+    ]
+    let cards = ""
+    let timeline = ""
+    let creators = ""
+    let links = ""
+    for s in stories {
+        let item = card.replace("@slug", s.slug).replace("@year", s.year).replace("@group", s.group).replace("@name", s.title).replace("@by", s.byline)
+        cards.push(item)
+        timeline.push("<a class='row' href='/${s.slug}/'><strong>${s.year}</strong> ${s.title} →</a>")
+        creators.push("<a class='row' href='/${s.slug}/'><strong>${s.byline}</strong> ${s.title} →</a>")
+        links.push("<a href='/${s.slug}/'>${s.title}<small>${s.year} · ${s.group} · ${s.byline}</small></a>")
+        let text = std.sys.Fs.read_text("content/${s.slug}.html")?
+        let body = article.replace("@slug", s.slug).replace("@name", s.title).replace("@label", "${s.year} · ${s.group}").replace("@text", text)
+        page(layout, Page { slug: "${s.slug}/", title: s.title.clone(), body: body })?
+    }
+    let feature = std.sys.Fs.read_text("content/cover.html")?
+    let title = "Two worlds, one page"
+    page(layout, Page { slug: "cover/", title: title, body: article.replace("@name", title).replace("@label", "Featured story").replace("@slug", "cover").replace("@text", feature) })?
+    page(layout, Page { slug: "", title: "An illustrated history of comics", body: home.replace("@cards", cards) })?
+    page(layout, Page { slug: "timeline/", title: "Timeline", body: "<section><h1>Timeline</h1>${timeline}</section>" })?
+    page(layout, Page { slug: "creators/", title: "Creators", body: "<section><h1>Creators</h1>${creators}</section>" })?
+    page(layout, Page { slug: "about/", title: "About", body: std.sys.Fs.read_text("content/about.html")? })?
+    std.sys.Fs.make_dir_all("dist/search")?
+    std.sys.Fs.write_atomic("dist/search/index.html", "${links}")?
+    0
+}

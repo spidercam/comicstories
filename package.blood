@@ -1,0 +1,7 @@
+Package {
+    name: "comicstories"
+    version: "0.1.0"
+    toolchain: "0.0.24"
+    entry: "comicstories.main"
+    caps: [.Fs]
+}
