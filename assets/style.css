@@ -232,7 +232,7 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
   .tools{gap:4px}
   main{padding-block:26px 54px}
   main:has(.banner){padding-top:13px}
-  .banner{display:block;padding:22px 12px 0;border-radius:16px;min-height:275px}
+  .banner{display:block;padding:22px 12px 134px;border-radius:16px;min-height:0}
   .banner h1{font-size:clamp(31px,9vw,44px);margin:8px 0}
   .banner p{font-size:14px;max-width:36ch}
   .fan{position:absolute;width:150px;height:160px;bottom:-42px;left:calc(50% - 150px)}
@@ -274,7 +274,6 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
 }
 @media(max-width:385px){
  .filters{display:grid;grid-template-columns:1fr 1fr}
- .banner{min-height:298px}
  nav a{padding-inline:4px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
