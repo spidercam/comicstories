@@ -15,11 +15,12 @@ priv struct Page {
     body: str
 }
 
-priv fn page(layout: str, p: Page) needs { std.sys.Fs } fails { std.sys.IoError } {
+priv fn page(layout: str, p: Page) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
     let dir = "dist/${p.slug}"
     std.sys.Fs.make_dir_all(dir)?
     let html = layout.replace("@title", p.title).replace("@body", p.body).replace("@path", p.slug)
     std.sys.Fs.write_atomic("${dir}/index.html", html)?
+    "<url><loc>https://www.comicstories.org/${p.slug}</loc></url>\n"
 }
 
 pub fn main() -> u8 needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, std.Malformed } {
@@ -31,21 +32,24 @@ pub fn main() -> u8 needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         Story { slug: "four", year: "1961", title: "Drawing the Fantastic Four", group: "Superheroes", byline: "Jack Kirby & Stan Lee" }
         Story { slug: "hagio", year: "1974", title: "Moto Hagio’s quiet revolution", group: "Manga", byline: "Moto Hagio" }
     ]
+    let sitemap = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
     let atlas = std.json.decode<Vec<Page>>(std.sys.Fs.read_text("dist/atlas.json")?)?
     for entry in atlas {
-        page(layout, entry)?
+        sitemap.push(page(layout, entry)?)
     }
     let links = std.sys.Fs.read_text("dist/links.html")?
     for s in stories {
         links.push("<a href='/${s.slug}/'>${s.title}<small>${s.year} · ${s.group} · ${s.byline}</small></a>")
         let text = std.sys.Fs.read_text("content/${s.slug}.html")?
         let body = article.replace("@slug", s.slug).replace("@name", s.title).replace("@label", "${s.year} · ${s.group}").replace("@text", text)
-        page(layout, Page { slug: "${s.slug}/", title: s.title.clone(), body: body })?
+        sitemap.push(page(layout, Page { slug: "${s.slug}/", title: s.title.clone(), body: body })?)
     }
     let feature = std.sys.Fs.read_text("content/cover.html")?
     let title = "Two worlds, one page"
-    page(layout, Page { slug: "cover/", title: title, body: article.replace("@name", title).replace("@label", "Featured story").replace("@slug", "cover").replace("@text", feature) })?
-    page(layout, Page { slug: "about/", title: "About", body: std.sys.Fs.read_text("content/about.html")? })?
+    sitemap.push(page(layout, Page { slug: "cover/", title: title, body: article.replace("@name", title).replace("@label", "Featured story").replace("@slug", "cover").replace("@text", feature) })?)
+    sitemap.push(page(layout, Page { slug: "about/", title: "About", body: std.sys.Fs.read_text("content/about.html")? })?)
+    sitemap.push("</urlset>\n")
+    std.sys.Fs.write_atomic("dist/sitemap.xml", sitemap)?
     std.sys.Fs.make_dir_all("dist/search")?
     std.sys.Fs.write_atomic("dist/search/index.html", "${links}")?
     0

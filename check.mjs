@@ -47,3 +47,13 @@ for (const file of ['dist/index.html','dist/timeline/index.html']) {
     assert.deepEqual([...branch.matchAll(/data-person="([^"]+)"/g)].map(m=>m[1]),event.credits)
   }
 }
+
+const sitemap = readFileSync('dist/sitemap.xml','utf8')
+const robots = readFileSync('dist/robots.txt','utf8')
+assert(robots.includes('Sitemap: https://www.comicstories.org/sitemap.xml'))
+const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])
+const expectedUrls = pages
+  .filter(f => f !== '404.html' && f !== 'search/index.html')
+  .map(f => 'https://www.comicstories.org/' + (f === 'index.html' ? '' : f.replace(/index\.html$/, '')))
+assert.deepEqual(new Set(sitemapUrls), new Set(expectedUrls))
+assert.equal(sitemapUrls.length, expectedUrls.length)
