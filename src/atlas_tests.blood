@@ -139,7 +139,7 @@ test "build_site renders pages into MemFs" {
         let mini = Atlas {
             publishers: [
                 Publisher { id: "DC", label: "DC Comics" }
-                Publisher { id: "Dell", label: "Dell / Disney" }
+                Publisher { id: "Dell", label: "Disney" }
             ]
             people: [
                 Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }
@@ -215,6 +215,7 @@ test "build_site renders pages into MemFs" {
 
         let story_page = std.sys.Fs.read_text("dist/stories/superman/index.html")?
         assert story_page.contains("https://www.comicstories.org/issues/superman.webp")
+        assert story_page.contains("/portraits/siegel.webp")
         assert story_page.contains("<a href=\"/stories/\" aria-current=\"page\"><svg")
         assert story_page.contains("Stories that lead here")
         assert story_page.contains("/stories/oldcastle/")

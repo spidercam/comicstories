@@ -5,12 +5,16 @@
       "label": "DC Comics"
     },
     {
+      "id": "Marvel",
+      "label": "Marvel"
+    },
+    {
       "id": "Timely",
-      "label": "Timely / Marvel"
+      "label": "Timely"
     },
     {
       "id": "Dell",
-      "label": "Dell / Disney"
+      "label": "Disney"
     }
   ],
   "people": [
@@ -1318,7 +1322,7 @@
       "id": "ff",
       "year": 1961,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Fantastic Four",
       "issue": "Fantastic Four #1",
       "credits": [
@@ -1384,7 +1388,7 @@
       "id": "hulk",
       "year": 1962,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Incredible Hulk",
       "issue": "The Incredible Hulk #1",
       "credits": [
@@ -1401,7 +1405,7 @@
       "id": "spiderman",
       "year": 1962,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Spider-Man",
       "issue": "Amazing Fantasy #15",
       "credits": [
@@ -1418,7 +1422,7 @@
       "id": "thor",
       "year": 1962,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Mighty Thor",
       "issue": "Journey into Mystery #83",
       "credits": [
@@ -1435,7 +1439,7 @@
       "id": "doom",
       "year": 1962,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Doctor Doom",
       "issue": "Fantastic Four #5",
       "credits": [
@@ -1452,7 +1456,7 @@
       "id": "antman",
       "year": 1962,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Man in the Ant Hill!",
       "issue": "Tales to Astonish #27",
       "credits": [
@@ -1469,7 +1473,7 @@
       "id": "avengers",
       "year": 1963,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Avengers",
       "issue": "The Avengers #1",
       "credits": [
@@ -1486,7 +1490,7 @@
       "id": "xmen",
       "year": 1963,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The X-Men",
       "issue": "The X-Men #1",
       "credits": [
@@ -1503,7 +1507,7 @@
       "id": "strange",
       "year": 1963,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Doctor Strange",
       "issue": "Strange Tales #110",
       "credits": [
@@ -1520,7 +1524,7 @@
       "id": "ironman",
       "year": 1963,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Iron Man",
       "issue": "Tales of Suspense #39",
       "credits": [
@@ -1536,7 +1540,7 @@
       "id": "watcher",
       "year": 1963,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Watcher",
       "issue": "Fantastic Four #13",
       "credits": [
@@ -1553,7 +1557,7 @@
       "id": "daredevil",
       "year": 1964,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Daredevil",
       "issue": "Daredevil #1",
       "credits": [
@@ -1570,7 +1574,7 @@
       "id": "return",
       "year": 1964,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Captain America Lives Again",
       "issue": "Avengers #4",
       "credits": [
@@ -1603,7 +1607,7 @@
       "id": "goblin",
       "year": 1964,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Green Goblin",
       "issue": "The Amazing Spider-Man #14",
       "credits": [
@@ -1620,7 +1624,7 @@
       "id": "fury",
       "year": 1965,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Nick Fury, Agent of S.H.I.E.L.D.",
       "issue": "Strange Tales #135",
       "credits": [
@@ -1637,7 +1641,7 @@
       "id": "inhumans",
       "year": 1965,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Among Us Hide the Inhumans",
       "issue": "Fantastic Four #45",
       "credits": [
@@ -1671,7 +1675,7 @@
       "id": "galactus",
       "year": 1966,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Coming of Galactus",
       "issue": "Fantastic Four #48",
       "credits": [
@@ -1688,7 +1692,7 @@
       "id": "thisman",
       "year": 1966,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "This Man… This Monster!",
       "issue": "Fantastic Four #51",
       "credits": [
@@ -1705,7 +1709,7 @@
       "id": "master",
       "year": 1966,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Final Chapter",
       "issue": "The Amazing Spider-Man #33",
       "credits": [
@@ -1738,7 +1742,7 @@
       "id": "panther",
       "year": 1966,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Black Panther",
       "issue": "Fantastic Four #52",
       "credits": [
@@ -1772,7 +1776,7 @@
       "id": "surfer",
       "year": 1968,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Origin of the Silver Surfer",
       "issue": "Silver Surfer #1",
       "credits": [
@@ -1788,7 +1792,7 @@
       "id": "sauron",
       "year": 1969,
       "era": "silver",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Sauron",
       "issue": "X-Men #60",
       "credits": [
@@ -1838,7 +1842,7 @@
       "id": "drug",
       "year": 1971,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Green Goblin Reborn!",
       "issue": "The Amazing Spider-Man #96",
       "credits": [
@@ -1920,7 +1924,7 @@
       "id": "sixarms",
       "year": 1971,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Six Arms Saga",
       "issue": "The Amazing Spider-Man #100",
       "credits": [
@@ -1937,7 +1941,7 @@
       "id": "morbius",
       "year": 1971,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Morbius",
       "issue": "The Amazing Spider-Man #101",
       "credits": [
@@ -2018,7 +2022,7 @@
       "id": "gwen",
       "year": 1973,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Night Gwen Stacy Died",
       "issue": "The Amazing Spider-Man #121",
       "credits": [
@@ -2084,7 +2088,7 @@
       "id": "mutants",
       "year": 1975,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The New X-Men Take Over",
       "issue": "X-Men #94",
       "credits": [
@@ -2116,7 +2120,7 @@
       "id": "mad",
       "year": 1976,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Madbomb",
       "issue": "Captain America #193",
       "credits": [
@@ -2132,7 +2136,7 @@
       "id": "phoenix",
       "year": 1976,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Phoenix Rising",
       "issue": "X-Men #101",
       "credits": [
@@ -2148,7 +2152,7 @@
       "id": "madbombfinale",
       "year": 1976,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Madbomb Finale",
       "issue": "Captain America #200",
       "credits": [
@@ -2164,7 +2168,7 @@
       "id": "starjammers",
       "year": 1977,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Starjammers",
       "issue": "X-Men #107",
       "credits": [
@@ -2180,7 +2184,7 @@
       "id": "savage",
       "year": 1978,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Visions of Death!",
       "issue": "X-Men #115",
       "credits": [
@@ -2213,7 +2217,7 @@
       "id": "eye",
       "year": 1979,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Submergence of Japan!",
       "issue": "X-Men #118",
       "credits": [
@@ -2229,7 +2233,7 @@
       "id": "kitty",
       "year": 1980,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Kitty Pryde",
       "issue": "X-Men #129",
       "credits": [
@@ -2245,7 +2249,7 @@
       "id": "dark",
       "year": 1980,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Child of Light and Darkness!",
       "issue": "X-Men #136",
       "credits": [
@@ -2277,7 +2281,7 @@
       "id": "future",
       "year": 1981,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Days of Future Past",
       "issue": "The Uncanny X-Men #141",
       "credits": [
@@ -2293,7 +2297,7 @@
       "id": "elektra",
       "year": 1981,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Elektra",
       "issue": "Daredevil #168",
       "credits": [
@@ -2309,7 +2313,7 @@
       "id": "demonchristmas",
       "year": 1981,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Demon",
       "issue": "The Uncanny X-Men #143",
       "credits": [
@@ -2325,7 +2329,7 @@
       "id": "bullseye",
       "year": 1982,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Last Hand",
       "issue": "Daredevil #181",
       "credits": [
@@ -2341,7 +2345,7 @@
       "id": "brood",
       "year": 1982,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Wolverine and the Brood",
       "issue": "The Uncanny X-Men #162",
       "credits": [
@@ -2357,7 +2361,7 @@
       "id": "roulette",
       "year": 1983,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Roulette",
       "issue": "Daredevil #191",
       "credits": [
@@ -2373,7 +2377,7 @@
       "id": "wedding",
       "year": 1983,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Wedding of Wolverine",
       "issue": "The Uncanny X-Men #172",
       "credits": [
@@ -2389,7 +2393,7 @@
       "id": "forge",
       "year": 1984,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Public Enemy!",
       "issue": "The Uncanny X-Men #185",
       "credits": [
@@ -2437,7 +2441,7 @@
       "id": "storm",
       "year": 1985,
       "era": "bronze",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Lifedeath II",
       "issue": "The Uncanny X-Men #198",
       "credits": [
@@ -2501,7 +2505,7 @@
       "id": "bornagain",
       "year": 1986,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Born Again",
       "issue": "Daredevil #227",
       "credits": [
@@ -2581,7 +2585,7 @@
       "id": "gambit",
       "year": 1990,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Gambit",
       "issue": "The Uncanny X-Men #266",
       "credits": [
@@ -2597,7 +2601,7 @@
       "id": "gauntlet",
       "year": 1991,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "The Infinity Gauntlet",
       "issue": "The Infinity Gauntlet #1",
       "credits": [
@@ -2661,7 +2665,7 @@
       "id": "marvels",
       "year": 1994,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Marvels",
       "issue": "Marvels #1",
       "credits": [
@@ -2725,7 +2729,7 @@
       "id": "thunderbolts",
       "year": 1997,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Justice, Like Lightning",
       "issue": "Thunderbolts #1",
       "credits": [
@@ -2789,7 +2793,7 @@
       "id": "ultimate",
       "year": 2000,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Ultimate Spider-Man",
       "issue": "Ultimate Spider-Man #1",
       "credits": [
@@ -2805,7 +2809,7 @@
       "id": "newx",
       "year": 2001,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "E Is for Extinction",
       "issue": "New X-Men #114",
       "credits": [
@@ -2821,7 +2825,7 @@
       "id": "alias",
       "year": 2001,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Jessica Jones",
       "issue": "Alias #1",
       "credits": [
@@ -2837,7 +2841,7 @@
       "id": "psychicrescue",
       "year": 2002,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Silence: Psychic Rescue",
       "issue": "New X-Men #121",
       "credits": [
@@ -2853,7 +2857,7 @@
       "id": "planet",
       "year": 2003,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Planet X",
       "issue": "New X-Men #146",
       "credits": [
@@ -2885,7 +2889,7 @@
       "id": "disassembled",
       "year": 2004,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Avengers Disassembled",
       "issue": "Avengers #503",
       "credits": [
@@ -2901,7 +2905,7 @@
       "id": "house",
       "year": 2005,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "House of M",
       "issue": "House of M #1",
       "credits": [
@@ -3013,7 +3017,7 @@
       "id": "miles",
       "year": 2011,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Miles Morales",
       "issue": "Ultimate Fallout #1–4",
       "credits": [
@@ -3045,7 +3049,7 @@
       "id": "avx",
       "year": 2012,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Avengers vs. X-Men",
       "issue": "Avengers vs. X-Men #1",
       "credits": [
@@ -3062,7 +3066,7 @@
       "id": "infinity",
       "year": 2013,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Infinity",
       "issue": "Infinity #1",
       "credits": [
@@ -3094,7 +3098,7 @@
       "id": "wars",
       "year": 2015,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Secret Wars",
       "issue": "Secret Wars #1",
       "credits": [
@@ -3158,7 +3162,7 @@
       "id": "krakoa",
       "year": 2019,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "House of X",
       "issue": "House of X #1",
       "credits": [
@@ -3190,7 +3194,7 @@
       "id": "inferno",
       "year": 2021,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Inferno",
       "issue": "Inferno #1",
       "credits": [
@@ -3222,7 +3226,7 @@
       "id": "invasion",
       "year": 2023,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "Ultimate Invasion",
       "issue": "Ultimate Invasion #2",
       "credits": [
@@ -3238,7 +3242,7 @@
       "id": "adult",
       "year": 2024,
       "era": "modern",
-      "pub": "Timely",
+      "pub": "Marvel",
       "name": "A Different Peter Parker",
       "issue": "Ultimate Spider-Man #2",
       "credits": [

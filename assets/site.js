@@ -182,7 +182,7 @@ if (explorer) {
       const imgHtml = image ? image.outerHTML : `<img src="/issues/${coverSlug(e.id)}.webp" alt="" loading="lazy" decoding="async">`
       return `<a class="related" href="/stories/${e.id}/">${imgHtml}<span>${e.name}<small>${e.issue} · ${e.year}</small></span><b>›</b></a>`
     }
-    const personLink = id => `<a href="/creators/${id}/">${byPerson[id].name} <b>›</b></a>`
+    const personLink = id => `<a class="creator-link" href="/creators/${id}/"><img class="portrait" src="/portraits/${id}.webp" alt="" width="34" height="34" loading="lazy" decoding="async"><span>${byPerson[id].name}</span><b>›</b></a>`
     let origin
     let activeId = null
     let trail = []

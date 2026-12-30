@@ -479,6 +479,18 @@ priv fn render_credits(atlas: Atlas, idx: AtlasIndex, e: Event) -> str {
     out
 }
 
+priv fn render_story_credits(atlas: Atlas, idx: AtlasIndex, e: Event) -> str {
+    let out = ""
+    for cid in e.credits {
+        if idx.person_idx.lookup(cid) is .Some(pi) {
+            let person = atlas.people[pi]
+            let role = credit_role(e.id, person)
+            out.push("<a class=\"person\" data-person=\"${person.id}\" href=\"/creators/${person.id}/\"><img class=\"portrait\" src=\"/portraits/${person.id}.webp\" alt=\"\" width=\"56\" height=\"56\" loading=\"lazy\" decoding=\"async\"><div><strong>${escape_html(person.name)}</strong><span>${escape_html(role)}</span></div></a>")
+        }
+    }
+    out
+}
+
 priv fn render_branch(atlas: Atlas, idx: AtlasIndex, e: Event) -> str {
     let pub_label = escape_html(publisher_label(atlas, idx, e.pub))
     "<div class=\"branch ${e.pub}\" data-story=\"${e.id}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\">\n      ${render_art(e.id, false)}\n      <div>\n        <a class=\"node\" href=\"/stories/${e.id}/\"><small>${pub_label}</small><h3>${escape_html(e.name)}</h3><span>${escape_html(e.issue)}</span><p>${escape_html(e.summary)}</p></a>\n        <div class=\"byline\">${render_credits(atlas, idx, e)}</div>\n      </div>\n    </div>"
@@ -665,7 +677,7 @@ pub fn render_timeline_page(atlas: Atlas, idx: AtlasIndex, era_filter: Option<Er
     }
     let subtitle = match era_filter {
         .Some(era) => era.subtitle()
-        .None => "Trace DC, Marvel and Dell stories from Superman’s first rescue to the streets of Absolute Batman."
+        .None => "Trace DC, Marvel, Timely and Disney stories from Superman’s first rescue to the streets of Absolute Batman."
     }
     let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>${heading}</h1>\n    <p>${subtitle}</p>\n  </div>\n  ${right_fan}\n</div>"
     out.push(render_era_tabs(atlas, era_filter))
@@ -765,7 +777,7 @@ pub fn render_creator_detail(atlas: Atlas, idx: AtlasIndex, person: Person) -> (
 pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str) {
     let pub_label = publisher_label(atlas, idx, e.pub)
     let era_name = era_label(e.era)
-    let out = "<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub}\">${render_art(e.id, true)}<div><small>${escape_html(pub_label)} · ${era_name} · ${e.year}</small><h1>${escape_html(e.name)}</h1><strong>${escape_html(e.issue)}</strong><p>${escape_html(e.summary)}</p></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<a href=\"${escape_html(e.source)}\">Further reading ↗</a>"
+    let out = "<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub}\">${render_art(e.id, true)}<div><small>${escape_html(pub_label)} · ${era_name} · ${e.year}</small><h1>${escape_html(e.name)}</h1><strong>${escape_html(e.issue)}</strong><p>${escape_html(e.summary)}</p></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<a href=\"${escape_html(e.source)}\">Further reading ↗</a>"
     out.push("\n<h2>Follow the connection</h2><p>${escape_html(e.connection)}</p>")
     if idx.event_idx.lookup(e.next) is .Some(ni) {
         out.push(render_node(atlas, idx, atlas.events[ni], "h3"))
