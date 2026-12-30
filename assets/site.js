@@ -1,5 +1,5 @@
 const mark = new URLSearchParams(location.search).get('logo')
-if (['panel','bolt','press'].includes(mark)) document.querySelector('header .logo').classList.add(mark)
+if (['panel','bolt','press'].includes(mark)) document.querySelector('header .logo').classList.replace('panel', mark)
 
 const modal = document.querySelector('dialog')
 const input = modal.querySelector('input')
