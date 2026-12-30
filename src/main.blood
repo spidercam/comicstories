@@ -1,14 +1,5 @@
 namespace comicstories
 
-priv struct Story {
-    slug: str
-    year: str
-    title: str
-    group: str
-    byline: str
-    desc: str
-}
-
 priv fn copy_dir(src: str, dst: str) needs { std.sys.Fs } fails { std.sys.IoError } {
     std.sys.Fs.make_dir_all(dst)?
     let entries = std.sys.Fs.list(src)?
@@ -51,13 +42,33 @@ priv struct Page {
     body: str
 }
 
+priv fn active_nav_href(slug: str) -> str {
+    if slug.is_empty() || slug.starts_with("timeline/") {
+        "/timeline/"
+    } else if slug.starts_with("creators/") {
+        "/creators/"
+    } else if slug.starts_with("stories/") {
+        "/stories/"
+    } else if slug.starts_with("support/") {
+        "/support/"
+    } else {
+        ""
+    }
+}
+
 priv fn render_page(layout: str, p: Page) -> str {
-    layout
+    let html = layout
         .replace("@title", p.title)
         .replace("@desc", p.desc)
         .replace("@image", p.image)
         .replace("@body", p.body)
         .replace("@path", p.slug)
+    let nav_href = active_nav_href(p.slug)
+    if !nav_href.is_empty() {
+        html.replace("<a href=\"${nav_href}\"><svg", "<a href=\"${nav_href}\" aria-current=\"page\"><svg")
+    } else {
+        html
+    }
 }
 
 priv fn write_page(layout: str, p: Page) -> str needs { std.sys.Fs } fails { std.sys.IoError } {
@@ -70,13 +81,12 @@ priv fn write_page(layout: str, p: Page) -> str needs { std.sys.Fs } fails { std
 
 pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, std.Malformed, ValidationError } {
     let layout = std.sys.Fs.read_text("src/layout.html")?
-    let article = std.sys.Fs.read_text("src/article.html")?
     let atlas = std.json.decode<Atlas>(std.sys.Fs.read_text("content/atlas.json")?)?
     sort_events_by_year(mut atlas.events)
     validate_atlas(atlas)?
 
     let sitemap = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
-    let search = "<a href=\"/cover/\">Two worlds, one page<small>Superheroes · Manga</small></a>"
+    let search = ""
 
     let timeline_html = render_timeline_page(atlas)
     let home_desc = "An interactive Golden Age timeline of DC, Timely (Marvel), and Dell’s Disney comics, 1938–1952."
@@ -100,34 +110,6 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img, body: detail.0 })?)
         search.push("<a href=\"/${slug}\">${e.name} <small>${detail.1}</small></a>")
     }
-
-    sitemap.push(write_page(layout, Page { slug: "library/", title: "Library", desc: "Further reading across American comics and Japanese manga.", body: render_library_page() })?)
-
-    let essays = [
-        Story { slug: "superman", year: "1938", title: "The birth of Superman", group: "Superheroes", byline: "Jerry Siegel & Joe Shuster", desc: "How Jerry Siegel and Joe Shuster introduced Superman and Clark Kent in Action Comics #1." }
-        Story { slug: "atom", year: "1952", title: "Astro Boy takes flight", group: "Manga", byline: "Osamu Tezuka", desc: "How Osamu Tezuka turned a mechanical boy who never grows into a manga icon." }
-        Story { slug: "four", year: "1961", title: "Drawing the Fantastic Four", group: "Superheroes", byline: "Jack Kirby & Stan Lee", desc: "How Jack Kirby and Stan Lee fused monster-comic spectacle with family drama on Fantastic Four #1." }
-        Story { slug: "hagio", year: "1974", title: "Moto Hagio’s quiet revolution", group: "Manga", byline: "Moto Hagio", desc: "How Moto Hagio’s The Heart of Thomas reshaped shōjo manga." }
-    ]
-    for s in essays {
-        search.push("<a href=\"/${s.slug}/\">${s.title}<small>${s.year} · ${s.group} · ${s.byline}</small></a>")
-        let text = std.sys.Fs.read_text("content/${s.slug}.html")?
-        let body = article
-            .replace("@slug", s.slug)
-            .replace("@name", s.title)
-            .replace("@label", "${s.year} · ${s.group}")
-            .replace("@text", text)
-        sitemap.push(write_page(layout, Page { slug: "${s.slug}/", title: s.title.clone(), desc: s.desc.clone(), image: "${s.slug}.webp", body })?)
-    }
-
-    let feature = std.sys.Fs.read_text("content/cover.html")?
-    let feature_title = "Two worlds, one page"
-    let feature_body = article
-        .replace("@name", feature_title)
-        .replace("@label", "Featured story")
-        .replace("@slug", "cover")
-        .replace("@text", feature)
-    sitemap.push(write_page(layout, Page { slug: "cover/", title: feature_title, desc: "Comparing how American superhero comics and Japanese manga control time on the page.", body: feature_body })?)
 
     let about = std.sys.Fs.read_text("content/about.html")?
     sitemap.push(write_page(layout, Page { slug: "about/", title: "About", desc: "About Comic Stories, historical sources, and image credits.", body: about })?)

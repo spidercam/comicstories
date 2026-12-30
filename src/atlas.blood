@@ -354,9 +354,6 @@ pub fn render_creator_detail(atlas: Atlas, person: Person) -> (str, str) {
     for w in works {
         out.push(render_node(atlas, w, false, "h3"))
     }
-    if person.id == "kirby" {
-        out.push("<a href=\"/four/\">Later work · Fantastic Four (1961) →</a>")
-    }
     if partner_ids.len() > 0 {
         out.push("\n<h2>Collaborators</h2>")
         let idx: u64 = 0
@@ -378,9 +375,6 @@ pub fn render_creator_detail(atlas: Atlas, person: Person) -> (str, str) {
 pub fn render_story_detail(atlas: Atlas, e: Event) -> (str, str) {
     let pub_label = find_publisher(atlas, e.pub)
     let out = "<article><a href=\"/#year-${e.year}\">← Timeline</a><div class=\"detail ${e.pub}\">${render_art(e.id, true)}<div><small>${pub_label} · ${e.year}</small><h1>${e.name}</h1><strong>${e.issue}</strong><p>${e.summary}</p></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_credits(atlas, e)}</div>\n<h2>Inside the story</h2><p>${e.story}</p>\n<a href=\"${e.source}\">Further reading ↗</a>"
-    if e.id == "superman" {
-        out.push(" · <a href=\"/superman/\">Look closer at the cover →</a>")
-    }
     out.push("\n<h2>Follow the connection</h2><p>${e.connection}</p>")
     if find_event(atlas, e.next) is .Some(next_event) {
         out.push(render_node(atlas, next_event, false, "h3"))
@@ -411,20 +405,4 @@ pub fn creator_cover_image(atlas: Atlas, person_id: str) -> str {
         }
     }
     "cover.webp"
-}
-
-pub fn render_library_page() -> str {
-    let essays = [
-        ("cover", "Two worlds, one page")
-        ("superman", "The birth of Superman")
-        ("atom", "Astro Boy takes flight")
-        ("four", "Drawing the Fantastic Four")
-        ("hagio", "Moto Hagio’s quiet revolution")
-    ]
-    let out = "<h1>Library</h1><p>Further reading across American comics and Japanese manga.</p><div class=\"shelf\">"
-    for item in essays {
-        out.push("<a class=\"essay\" href=\"/${item.0}/\"><img src=\"/${item.0}.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"><h2>${item.1}</h2></a>")
-    }
-    out.push("</div>")
-    out
 }

@@ -100,11 +100,6 @@ if (find) {
   }
 }
 
-const current = location.pathname === '/' ? '/timeline/' : location.pathname
-for (const item of document.querySelectorAll('nav a')) {
-  if (current.startsWith(item.pathname) || (item.pathname === '/library/' && document.querySelector('article .tag'))) item.setAttribute('aria-current','page')
-}
-
 const filters = document.querySelector('.filters')
 let selectPublisher
 if (filters) {
