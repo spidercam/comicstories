@@ -1,0 +1,39 @@
+namespace comicstories.dev
+
+pub layer SiteApp: http.App needs { std.sys.Fs } {
+    fn routes(mut b: http.RouterBuilder) fails { http.RouteConflict } {
+        b.add(http.Method.Get, "/", 1)?
+        b.add(http.Method.Get, "/*path", 2)?
+    }
+
+    fn handle(mut req: http.Request) -> http.Response {
+        let rid = req.route_id()
+        let raw_path = if rid == 1 {
+            "index.html"
+        } else {
+            let p = req.param(0) ?? "index.html"
+            if p.is_empty() || p.ends_with("/") {
+                "${p}index.html"
+            } else {
+                p
+            }
+        }
+        let root = std.path.OsPath.from_str("dist")
+        http.serve_file(root, raw_path, req, http.FileOptions {})
+    }
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio, std.sys.Env, std.sys.Net, std.sys.Poll, std.sys.Clock } fails { std.sys.IoError, std.Malformed, std.json.Bad, comicstories.ValidationError, http.RouteConflict } {
+    comicstories.prepare_dist()?
+    comicstories.build_site()?
+
+    let port_str = std.sys.Env.var("PORT") ?? "4306"
+    let port_u64 = (try std.num.parse_u64(port_str)).ok() ?? 4306
+    let port: u16 = if port_u64 > 0 && port_u64 <= 65535 { port_u64.to_u16() } else { 4306u16 }
+
+    std.sys.Stdio.write_out("[dev] Comic Stories Blood server -> http://127.0.0.1:${port}/ (Ctrl+C to stop)\n")?
+    provide { SiteApp } {
+        http.serve(port)?
+    }
+    0
+}

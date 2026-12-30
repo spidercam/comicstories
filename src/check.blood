@@ -1,0 +1,245 @@
+namespace comicstories.check
+
+pub struct CheckError {
+    pub message: str
+}
+
+priv fn check(cond: bool, msg: str) fails { CheckError } {
+    if !cond {
+        fail CheckError { message: msg.clone() }
+    }
+}
+
+priv fn collect_html_files(dir: str, prefix: str, mut out: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    let entries = std.sys.Fs.list(dir)?
+    for entry in entries {
+        let rel = if prefix.is_empty() { entry.name.clone() } else { "${prefix}/${entry.name}" }
+        let full = "${dir}/${entry.name}"
+        match entry.kind {
+            .Dir => collect_html_files(full, rel, mut out)?
+            .File => {
+                if rel.ends_with(".html") {
+                    out.push(rel)
+                }
+            }
+            _ => ()
+        }
+    }
+}
+
+priv fn has_unreplaced_marker(html: str) -> bool {
+    let n = html.len()
+    let i = 0u64
+    while i + 1 < n {
+        if html.byte(i) == '@' {
+            let next = html.byte(i + 1)
+            if next >= 'a' && next <= 'z' {
+                return true
+            }
+        }
+        i += 1
+    }
+    false
+}
+
+priv fn find_sub(haystack: str, needle: str, start: u64) -> Option<u64> {
+    let hlen = haystack.len()
+    let nlen = needle.len()
+    if nlen == 0 || start + nlen > hlen {
+        return .None
+    }
+    let first = needle.byte(0)
+    let i = start
+    while i + nlen <= hlen {
+        if haystack.byte(i) == first {
+            let ok = true
+            let j = 1u64
+            while j < nlen {
+                if haystack.byte(i + j) != needle.byte(j) {
+                    ok = false
+                    break
+                }
+                j += 1
+            }
+            if ok {
+                return .Some(i)
+            }
+        }
+        i += 1
+    }
+    .None
+}
+
+priv fn verify_local_links(file: str, html: str) needs { std.sys.Fs } fails { std.sys.IoError, CheckError } {
+    let attrs = ["href=\"/", "href='/", "src=\"/", "src='/"]
+    for attr in attrs {
+        let quote = attr.byte(attr.len() - 1)
+        let pos = 0u64
+        while find_sub(html, attr, pos) is .Some(idx) {
+            let start = idx + attr.len() - 1
+            let end = start
+            while end < html.len() {
+                let b = html.byte(end)
+                if b == quote || b == '#' || b == '?' {
+                    break
+                }
+                end += 1
+            }
+            let link = html[start..end].clone()
+            let target = if link.ends_with("/") {
+                "dist${link}index.html"
+            } else {
+                "dist${link}"
+            }
+            check(std.sys.Fs.exists(target)?, "${file} -> missing local asset ${link}")?
+            pos = end + 1
+        }
+    }
+}
+
+priv fn verify_og_image(file: str, html: str) needs { std.sys.Fs } fails { std.sys.IoError, CheckError } {
+    let marker = "property=\"og:image\" content=\"https://www.comicstories.org/"
+    let .Some(idx) = find_sub(html, marker, 0) else {
+        fail CheckError { message: "${file} -> missing og:image" }
+    }
+    let start = idx + marker.len()
+    let end = start
+    while end < html.len() && html.byte(end) != '"' {
+        end += 1
+    }
+    let rel = html[start..end].clone()
+    check(!rel.is_empty() && std.sys.Fs.exists("dist/${rel}")?, "${file} -> missing og:image file dist/${rel}")?
+}
+
+priv fn count_occurrences(haystack: str, needle: str) -> u64 {
+    let count = 0u64
+    let pos = 0u64
+    while find_sub(haystack, needle, pos) is .Some(idx) {
+        count += 1
+        pos = idx + needle.len()
+    }
+    count
+}
+
+pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, std.Malformed, CheckError } {
+    let pages: Vec<str> = []
+    collect_html_files("dist", "", mut pages)?
+    check(pages.len() >= 11, "expected at least 11 HTML pages in dist/")?
+
+    for file in pages {
+        let html = std.sys.Fs.read_text("dist/${file}")?
+        check(!has_unreplaced_marker(html), "${file} contains unreplaced @marker")?
+        if file != "search/index.html" {
+            check(html.contains("id=\"theme\""), "${file} missing id=\"theme\"")?
+            let .Some(theme_pos) = find_sub(html, "/theme.js", 0) else {
+                fail CheckError { message: "${file} missing /theme.js" }
+            }
+            let .Some(css_pos) = find_sub(html, "/style.css", 0) else {
+                fail CheckError { message: "${file} missing /style.css" }
+            }
+            check(theme_pos < css_pos, "${file} must load /theme.js before /style.css")?
+            check(html.contains("name=\"description\""), "${file} missing meta description")?
+            verify_og_image(file, html)?
+        }
+        verify_local_links(file, html)?
+    }
+
+    let atlas = std.json.decode<comicstories.Atlas>(std.sys.Fs.read_text("content/atlas.json")?)?
+    let home = std.sys.Fs.read_text("dist/index.html")?
+    let timeline = std.sys.Fs.read_text("dist/timeline/index.html")?
+    check(home.contains("/golden-age/"), "home missing /golden-age/")?
+    check(home.contains("/silver-age/"), "home missing /silver-age/")?
+    check(home.contains("/bronze-age/"), "home missing /bronze-age/")?
+    check(home.contains("/modern-age/"), "home missing /modern-age/")?
+    check(home.contains("/timeline/"), "home missing /timeline/")?
+
+    // Check sorted years, unique IDs, and cross-links across stories and creators.
+    let prev_year = 0u64
+    let seen_events = Set.new<str>()
+    let seen_credits = Set.new<str>()
+    for event in atlas.events {
+        check(event.year >= prev_year, "events not sorted by year at ${event.id}")?
+        prev_year = event.year
+        check(!seen_events.contains(event.id), "duplicate event id: ${event.id}")?
+        seen_events.insert(event.id.clone())
+
+        let url = "/stories/${event.id}/"
+        check(timeline.contains(url), "timeline missing ${url}")?
+        check(timeline.contains("data-filter=\"${event.pub}\""), "timeline missing publisher filter ${event.pub}")?
+        check(timeline.contains("id=\"year-${event.year}\""), "timeline missing year anchor ${event.year}")?
+
+        let page = std.sys.Fs.read_text("dist${url}index.html")?
+        check(page.contains("/${event.era}-age/#year-${event.year}"), "${event.id} missing era timeline link")?
+        if !event.next.is_empty() {
+            check(page.contains("/stories/${event.next}/"), "${event.id} missing next link ${event.next}")?
+        }
+        for cid in event.credits {
+            seen_credits.insert(cid.clone())
+            check(page.contains("/creators/${cid}/"), "${event.id} missing creator link ${cid}")?
+            let creator_page = std.sys.Fs.read_text("dist/creators/${cid}/index.html")?
+            check(creator_page.contains(url), "creator ${cid} missing backlink ${url}")?
+        }
+    }
+    check(seen_credits.len() == atlas.people.len(), "every person in atlas must appear in at least one event credit")?
+
+    for person in atlas.people {
+        let creator_page = std.sys.Fs.read_text("dist/creators/${person.id}/index.html")?
+        check(creator_page.contains("/portraits/${person.id}.webp"), "${person.id} missing portrait")?
+    }
+
+    // Verify connections.json decodes cleanly back to Atlas with matching counts.
+    let conn = std.json.decode<comicstories.Atlas>(std.sys.Fs.read_text("dist/connections.json")?)?
+    check(conn.events.len() == atlas.events.len(), "connections.json events count mismatch")?
+    check(conn.people.len() == atlas.people.len(), "connections.json people count mismatch")?
+    check(conn.publishers.len() == atlas.publishers.len(), "connections.json publishers count mismatch")?
+
+    // Verify era timelines have era tabs, active tab, and matching story counts.
+    let era_ids = ["golden", "silver", "bronze", "modern"]
+    for era in era_ids {
+        let file = "dist/${era}-age/index.html"
+        let html = std.sys.Fs.read_text(file)?
+        for tab in era_ids {
+            check(html.contains("/${tab}-age/"), "${file} missing tab /${tab}-age/")?
+        }
+        check(html.contains("href=\"/${era}-age/\" aria-current=\"page\""), "${file} missing active era tab")?
+        let expected = 0u64
+        for event in atlas.events {
+            if event.era == era {
+                expected += 1
+            }
+        }
+        check(expected > 0, "${file} has no events")?
+        check(count_occurrences(html, "data-story=\"") == expected, "${file} story count mismatch")?
+    }
+    check(count_occurrences(timeline, "data-story=\"") == atlas.events.len(), "timeline story count mismatch")?
+
+    // Verify robots.txt and sitemap.xml.
+    let robots = std.sys.Fs.read_text("dist/robots.txt")?
+    check(robots.contains("Sitemap: https://www.comicstories.org/sitemap.xml"), "robots.txt missing sitemap")?
+    let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
+    let expected_urls = 0u64
+    for file in pages {
+        if file == "404.html" || file == "search/index.html" {
+            continue
+        }
+        expected_urls += 1
+        let slug = if file == "index.html" {
+            ""
+        } else if file.ends_with("index.html") {
+            file[0..file.len() - 10].clone()
+        } else {
+            file.clone()
+        }
+        let loc = "<loc>https://www.comicstories.org/${slug}</loc>"
+        check(sitemap.contains(loc), "sitemap.xml missing ${loc}")?
+    }
+    check(count_occurrences(sitemap, "<loc>") == expected_urls, "sitemap.xml URL count mismatch")?
+
+    pages.len()
+}
+
+pub fn main() -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, std.json.Bad, std.Malformed, CheckError } {
+    let count = verify_dist()?
+    std.sys.Stdio.write_out("Verified local links, templates, atlas, and sitemap across ${count} HTML files\n")?
+    0
+}

@@ -9,15 +9,16 @@ _.path = ["{{env.HOME}}/.blood/bin"]
 run = "pnpm install --frozen-lockfile"
 
 [tasks.build]
-run = "pnpm build"
+description = "Build dist/ using Blood"
+run = "blood run --release"
 
 [tasks.check]
-run = "blood check && blood lint && blood test && pnpm build && node check.mjs"
+description = "Type-check, lint, test, build, and verify dist/ in pure Blood"
+run = "blood check && blood lint && blood test && blood run --release && blood run --release comicstories.check.main"
 
 [tasks.dev]
-description = "Build and serve dist/ on http://127.0.0.1:${PORT:-4306}"
-depends = ["build"]
-run = 'python3 -m http.server "${PORT:-4306}" --directory dist --bind 127.0.0.1'
+description = "Build and serve dist/ on http://127.0.0.1:${PORT:-4306} using Blood"
+run = "blood run --release comicstories.dev.main"
 raw = true
 
 [tasks.deploy]
