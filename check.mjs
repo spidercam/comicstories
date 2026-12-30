@@ -25,3 +25,14 @@ for(const event of events){
   }
 }
 assert.equal(new Set(events.flatMap(e=>e.credits)).size,Object.keys(people).length)
+const map = JSON.parse(readFileSync('dist/connections.json','utf8'))
+assert.deepEqual(map,{people,events})
+for (const file of ['dist/index.html','dist/timeline/index.html']) {
+  const html = readFileSync(file,'utf8')
+  const branches = html.split('data-story="').slice(1)
+  assert.equal(branches.length,events.length)
+  for (const branch of branches) {
+    const event = events.find(e => branch.startsWith(e.id+'"'))
+    assert.deepEqual([...branch.matchAll(/data-person="([^"]+)"/g)].map(m=>m[1]),event.credits)
+  }
+}

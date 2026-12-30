@@ -14,9 +14,23 @@ const node = e => `<a class="node ${e.pub}" href="${link(e)}" data-pub="${e.pub}
 const years = [...new Set(events.map(e=>e.year))]
 const filters = `<div class="filters" hidden><button aria-pressed="true" data-filter="">All</button><button aria-pressed="false" data-filter="DC">DC Comics</button><button aria-pressed="false" data-filter="Timely">Timely / Marvel</button></div>`
 const heading = text => `<div id="timeline" class="bar"><h2><img src="/bolt.svg" alt="">${text}</h2>${filters}</div>`
-const timeline = heading('Timeline') + `<div class="axis">${years.map(y=>`<section><h3>${y}</h3>${events.filter(e=>e.year===y).sort((a,b)=>a.pub.localeCompare(b.pub)).map(node).join('')}</section>`).join('')}</div>
+const personNode = id => {
+  const [name,role] = people[id]
+  const initials = name.split(' ').map(n=>n[0]).slice(-2).join('')
+  return `<a class="person" data-person="${id}" href="/creators/${id}/"><i aria-hidden="true">${initials}</i><div>${name}<span>${role}</span></div></a>`
+}
+const branch = e => `<div class="branch ${e.pub}" data-story="${e.id}" data-pub="${e.pub}">
+  ${node(e)}
+  <svg aria-hidden="true" class="edges"></svg>
+  <div class="credits">${e.credits.map(personNode).join('')}</div>
+</div>`
+const timeline = heading('Timeline') + `
+<div class="explorer">
+<div class="axis">${years.map(y=>`<section><h3>${y}</h3>${events.filter(e=>e.year===y).map(branch).join('')}</section>`).join('')}</div>
+<aside hidden aria-label="Connection details"><button class="close" aria-label="Close details">×</button><div class="inspector" aria-live="polite"></div></aside>
+</div>
 <p class="note">Years follow issue cover dates. DC includes its predecessor publishers. Timely was the early home of Marvel Comics.</p>`
-const banner = `<div class="banner"><b>1938 — 1941</b><h1>The Golden Age</h1><p>Explore the heroes and creators of early DC and Marvel.</p></div>`
+const banner = `<div class="banner"><b>1938 — 1941</b><h1>The Golden Age</h1><p>Trace the connections between early DC and Marvel stories and the people who made them.</p></div>`
 add('','The Golden Age',banner+timeline)
 add('timeline/','Golden Age timeline',banner+timeline)
 add('stories/','Stories',heading('Stories')+`<div class="grid">${events.map(node).join('')}</div>`)
@@ -40,3 +54,5 @@ for(const e of events){
 add('library/','Library','<h1>Library</h1><p>Further reading across American comics and Japanese manga.</p><div class="grid">'+[['cover','Two worlds, one page'],['superman','The birth of Superman'],['atom','Astro Boy takes flight'],['four','Drawing the Fantastic Four'],['hagio','Moto Hagio’s quiet revolution']].map(([id,title])=>`<a class="profile" href="/${id}/"><img src="/${id}.webp" alt=""><h3>${title}</h3></a>`).join('')+'</div>')
 writeFileSync('dist/atlas.json',JSON.stringify(pages))
 writeFileSync('dist/links.html',search)
+
+writeFileSync('dist/connections.json', JSON.stringify({people,events}))
