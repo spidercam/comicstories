@@ -221,17 +221,15 @@ priv fn render_art(event_id: str, eager: bool) -> str {
     }
 }
 
-priv fn render_node(atlas: Atlas, e: Event, show_summary: bool, heading_tag: str) -> str {
+priv fn render_node(atlas: Atlas, e: Event, heading_tag: str) -> str {
     let pub_label = find_publisher(atlas, e.pub)
-    let meta = if show_summary { pub_label } else { "${pub_label} · ${e.year}" }
-    let summary_html = if show_summary { "<p>${e.summary}</p>" } else { "" }
-    "<a class=\"node ${e.pub}\" href=\"/stories/${e.id}/\" data-pub=\"${e.pub}\">${render_art(e.id, false)}<div><small>${meta}</small><${heading_tag}>${e.name}</${heading_tag}><span>${e.issue}</span>${summary_html}</div></a>"
+    "<a class=\"node ${e.pub}\" href=\"/stories/${e.id}/\" data-pub=\"${e.pub}\">${render_art(e.id, false)}<div><small>${pub_label} · ${e.year}</small><${heading_tag}>${e.name}</${heading_tag}><span>${e.issue}</span></div></a>"
 }
 
 priv fn render_person_node(e: Event, person: Person) -> str {
     let role = credit_role(e.id, person)
     let icon_name = if role.starts_with("Writer") { "pen" } else { "pencil" }
-    "<a class=\"person\" data-person=\"${person.id}\" href=\"/creators/${person.id}/\">${render_icon(icon_name)}<span>${role}</span><strong>${person.name}</strong></a>"
+    "<a class=\"person\" data-person=\"${person.id}\" href=\"/creators/${person.id}/\">${render_icon(icon_name)}<span>${role}</span> <strong>${person.name}</strong></a>"
 }
 
 priv fn render_credits(atlas: Atlas, e: Event) -> str {
@@ -245,7 +243,8 @@ priv fn render_credits(atlas: Atlas, e: Event) -> str {
 }
 
 priv fn render_branch(atlas: Atlas, e: Event) -> str {
-    "<div class=\"branch ${e.pub}\" data-story=\"${e.id}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\">\n  ${render_node(atlas, e, true, "h3")}\n  <div class=\"credits\">${render_credits(atlas, e)}</div>\n</div>"
+    let pub_label = find_publisher(atlas, e.pub)
+    "<div class=\"branch ${e.pub}\" data-story=\"${e.id}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\">\n      ${render_art(e.id, false)}\n      <div>\n        <a class=\"node\" href=\"/stories/${e.id}/\"><small>${pub_label}</small><h3>${e.name}</h3><span>${e.issue}</span><p>${e.summary}</p></a>\n        <div class=\"byline\">${render_credits(atlas, e)}</div>\n      </div>\n    </div>"
 }
 
 priv fn render_filters(atlas: Atlas) -> str {
@@ -323,19 +322,6 @@ priv fn render_fan(ids: Vec<str>) -> str {
     out
 }
 
-priv fn render_year_dots(atlas: Atlas, year: u64) -> str {
-    let seen = Vec.new<str>()
-    let out = "<span class=\"dots\" aria-hidden=\"true\">"
-    for e in atlas.events {
-        if e.year == year && !seen.contains(e.pub) {
-            seen.push(e.pub.clone())
-            out.push("<i class=\"${e.pub}\" data-pub=\"${e.pub}\"></i>")
-        }
-    }
-    out.push("</span>")
-    out
-}
-
 priv fn count_events_for_era(atlas: Atlas, era: str) -> u64 {
     let n: u64 = 0
     for e in atlas.events {
@@ -406,7 +392,7 @@ pub fn render_home_page(atlas: Atlas) -> str {
     out.push("\n<section class=\"home-section\" aria-labelledby=\"featured-heading\">\n  <div class=\"section-head\"><h2 id=\"featured-heading\">Key turning points</h2><a href=\"/stories/\">All ${atlas.events.len()} stories →</a></div>\n  <div class=\"grid\">")
     for fid in featured_ids {
         if find_event(atlas, fid) is .Some(ev) {
-            out.push(render_node(atlas, ev, false, "h3"))
+            out.push(render_node(atlas, ev, "h3"))
         }
     }
     out.push("</div>\n</section>")
@@ -465,7 +451,7 @@ pub fn render_timeline_page(atlas: Atlas, era_filter: str) -> str {
                 current_era = era
             }
         }
-        out.push("<section id=\"year-${y}\"><h3>${y}${render_year_dots(scoped, y)}</h3>")
+        out.push("<section id=\"year-${y}\"><h3>${y}</h3>")
         for e in scoped.events {
             if e.year == y {
                 out.push(render_branch(scoped, e))
@@ -482,7 +468,7 @@ pub fn render_stories_page(atlas: Atlas) -> str {
     let out = render_bar(atlas, years, false)
     out.push("<div class=\"grid\">")
     for e in atlas.events {
-        out.push(render_node(atlas, e, false, "h2"))
+        out.push(render_node(atlas, e, "h2"))
     }
     out.push("</div>")
     out
@@ -529,7 +515,7 @@ pub fn render_creator_detail(atlas: Atlas, person: Person) -> (str, str) {
     }
     let out = "<article><a href=\"/creators/\">← Creators</a><div class=\"creator-head\"><img class=\"portrait\" src=\"/portraits/${person.id}.webp\" alt=\"${person.name}\" width=\"108\" height=\"108\" decoding=\"async\"><div><small>${person.role}</small><h1>${person.name}</h1></div></div><p>${person.bio}</p>\n<h2>Stories</h2>"
     for w in works {
-        out.push(render_node(atlas, w, false, "h3"))
+        out.push(render_node(atlas, w, "h3"))
     }
     if partner_ids.len() > 0 {
         out.push("\n<h2>Collaborators</h2>")
@@ -555,7 +541,7 @@ pub fn render_story_detail(atlas: Atlas, e: Event) -> (str, str) {
     let out = "<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub}\">${render_art(e.id, true)}<div><small>${pub_label} · ${era_name} · ${e.year}</small><h1>${e.name}</h1><strong>${e.issue}</strong><p>${e.summary}</p></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_credits(atlas, e)}</div>\n<h2>Inside the story</h2><p>${e.story}</p>\n<a href=\"${e.source}\">Further reading ↗</a>"
     out.push("\n<h2>Follow the connection</h2><p>${e.connection}</p>")
     if find_event(atlas, e.next) is .Some(next_event) {
-        out.push(render_node(atlas, next_event, false, "h3"))
+        out.push(render_node(atlas, next_event, "h3"))
     }
     out.push("</article>")
 

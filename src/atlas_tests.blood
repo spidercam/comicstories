@@ -107,7 +107,6 @@ test "build_site renders pages into MemFs" {
         assert timeline.contains("data-era=\"golden\"")
         assert timeline.contains("Golden Age")
         assert timeline.contains("icons.svg#pen")
-        assert timeline.contains("class=\"dots\"")
         assert timeline.contains("<a href=\"/timeline/\" aria-current=\"page\"><svg")
 
         let golden = std.sys.Fs.read_text("dist/golden-age/index.html")?

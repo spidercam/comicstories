@@ -117,7 +117,7 @@ if (filters) {
   }
   function apply(pub) {
     for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === pub)
-    for (const item of document.querySelectorAll('.branch, .grid [data-pub], .dots [data-pub]')) item.hidden = !!pub && item.dataset.pub !== pub
+    for (const item of document.querySelectorAll('.branch, .grid [data-pub]')) item.hidden = !!pub && item.dataset.pub !== pub
     for (const year of document.querySelectorAll('.axis section')) year.hidden = !year.querySelector('.branch:not([hidden])')
     for (const head of document.querySelectorAll('.era-head')) head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
     if (jump) {

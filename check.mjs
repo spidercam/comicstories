@@ -65,7 +65,9 @@ for (const [file, expectedEvents] of timelineChecks) {
   for (const branch of branches) {
     const event = expectedEvents.find(e => branch.startsWith(e.id + '"'))
     assert(event, file + ' unexpected branch')
-    assert.deepEqual([...branch.matchAll(/data-person="([^"]+)"/g)].map(m => m[1]), event.credits)
+    const byline = branch.match(/<div class="byline">([\s\S]*?)<\/div>/)?.[1]
+    assert(byline, event.id + ' missing inline credits')
+    assert.deepEqual([...byline.matchAll(/data-person="([^"]+)" href="\/creators\/\1\/"/g)].map(m => m[1]), event.credits)
   }
 }
 
