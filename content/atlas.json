@@ -267,6 +267,12 @@
       "bio": "Waid often gives the reader a seat beside someone watching a hero work. In Kingdom Come a minister struggles to follow a superhuman battle. In Tower of Babel the Justice League gets a disturbing look at Batman’s working methods."
     },
     {
+      "id": "busiek",
+      "name": "Kurt Busiek",
+      "role": "Writer",
+      "bio": "Busiek looks at superheroes from street level. In Marvels he hands the camera to a news photographer watching the Human Torch and Galactus from the sidewalk. In Thunderbolts he asks what happens when villains discover they like being cheered."
+    },
+    {
       "id": "bendis",
       "name": "Brian Michael Bendis",
       "role": "Writer",
@@ -377,6 +383,7 @@
       "name": "Why Batman Wears the Cowl",
       "issue": "Detective Comics #33",
       "credits": [
+        "finger",
         "fox",
         "kane"
       ],
@@ -697,6 +704,24 @@
       "era": "golden"
     },
     {
+      "id": "batsignal",
+      "year": 1942,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Bat-Signal",
+      "issue": "Detective Comics #60",
+      "credits": [
+        "finger",
+        "kane",
+        "robinson"
+      ],
+      "summary": "Gotham’s police send a message that everyone in the city can see.",
+      "story": "A searchlight puts the silhouette of a bat above the rooftops. That simple device solves a problem for Commissioner Gordon. He can summon a detective whose address he does not know, and everyone he wants to catch gets the message too.",
+      "source": "https://dcuguide.com/Detective_Comics_60",
+      "next": "batman",
+      "connection": "Go back to the days when Gordon could discuss Batman with Bruce Wayne without knowing whom he was talking to."
+    },
+    {
       "id": "twoface",
       "year": 1942,
       "era": "golden",
@@ -713,23 +738,6 @@
       "source": "https://en.wikipedia.org/wiki/Two-Face",
       "next": "joker",
       "connection": "Contrast Two-Face’s tragic fall from ally to villain with the Joker’s theatrical debut two years earlier."
-    },
-    {
-      "id": "batsignal",
-      "year": 1942,
-      "era": "golden",
-      "pub": "DC",
-      "name": "The Bat-Signal",
-      "issue": "Detective Comics #60",
-      "credits": [
-        "kane",
-        "robinson"
-      ],
-      "summary": "Gotham’s police send a message that everyone in the city can see.",
-      "story": "A searchlight puts the silhouette of a bat above the rooftops. That simple device solves a problem for Commissioner Gordon. He can summon a detective whose address he does not know, and everyone he wants to catch gets the message too.",
-      "source": "https://dcuguide.com/Detective_Comics_60",
-      "next": "batman",
-      "connection": "Go back to the days when Gordon could discuss Batman with Bruce Wayne without knowing whom he was talking to."
     },
     {
       "id": "america",
@@ -995,20 +1003,20 @@
       "era": "golden"
     },
     {
-      "id": "beagles",
+      "id": "financialfable",
       "year": 1951,
+      "era": "golden",
       "pub": "Dell",
-      "name": "The Beagle Boys",
-      "issue": "Walt Disney’s Comics and Stories #134",
+      "name": "A Financial Fable",
+      "issue": "Walt Disney’s Comics and Stories #126",
       "credits": [
         "barks"
       ],
-      "summary": "Scrooge’s money bin and his most persistent rivals arrive in the same ten-page story.",
-      "story": "Uncle Scrooge hires Donald to guard the giant vault on Killmotor Hill against a matching gang of masked burglars. Even in a short lead story, Barks establishes the visual shorthand—numbered prison plates, domino masks and a looming bin of cash—that powered decades of Duckburg capers.",
-      "source": "https://en.wikipedia.org/wiki/Beagle_Boys",
+      "summary": "A cyclone scatters Scrooge’s money, and nearly everyone decides to retire.",
+      "story": "Donald and Gladstone suddenly have enough cash to buy anything. Finding somebody willing to raise chickens or grow vegetables is another matter. Scrooge keeps working on the farm and waits for his neighbors to get hungry.",
+      "source": "https://en.wikipedia.org/wiki/A_Financial_Fable",
       "next": "scrooge",
-      "connection": "See the Beagle Boys return in force a year later when Scrooge tries to hide his fortune in a reservoir.",
-      "era": "golden"
+      "connection": "Compare Scrooge’s patience on the farm with the extraordinary trouble he takes to protect his money bin."
     },
     {
       "id": "hood",
@@ -1027,20 +1035,20 @@
       "connection": "The Killing Joke returns to the chemical plant and lets the man under the helmet remember it several ways."
     },
     {
-      "id": "financialfable",
+      "id": "beagles",
       "year": 1951,
-      "era": "golden",
       "pub": "Dell",
-      "name": "A Financial Fable",
-      "issue": "Walt Disney’s Comics and Stories #126",
+      "name": "The Beagle Boys",
+      "issue": "Walt Disney’s Comics and Stories #134",
       "credits": [
         "barks"
       ],
-      "summary": "A cyclone scatters Scrooge’s money, and nearly everyone decides to retire.",
-      "story": "Donald and Gladstone suddenly have enough cash to buy anything. Finding somebody willing to raise chickens or grow vegetables is another matter. Scrooge keeps working on the farm and waits for his neighbors to get hungry.",
-      "source": "https://en.wikipedia.org/wiki/A_Financial_Fable",
+      "summary": "Scrooge’s money bin and his most persistent rivals arrive in the same ten-page story.",
+      "story": "Uncle Scrooge hires Donald to guard the giant vault on Killmotor Hill against a matching gang of masked burglars. Even in a short lead story, Barks establishes the visual shorthand—numbered prison plates, domino masks and a looming bin of cash—that powered decades of Duckburg capers.",
+      "source": "https://en.wikipedia.org/wiki/Beagle_Boys",
       "next": "scrooge",
-      "connection": "Compare Scrooge’s patience on the farm with the extraordinary trouble he takes to protect his money bin."
+      "connection": "See the Beagle Boys return in force a year later when Scrooge tries to hide his fortune in a reservoir.",
+      "era": "golden"
     },
     {
       "id": "scrooge",
@@ -1448,6 +1456,7 @@
       "name": "The Man in the Ant Hill!",
       "issue": "Tales to Astonish #27",
       "credits": [
+        "lee",
         "kirby"
       ],
       "summary": "Hank Pym shrinks himself and leaves the antidote out of reach.",
@@ -1676,21 +1685,21 @@
       "connection": "Compare the cosmic sweep of Galactus with the Fantastic Four’s modest, bickering debut five years earlier."
     },
     {
-      "id": "panther",
+      "id": "thisman",
       "year": 1966,
       "era": "silver",
       "pub": "Timely",
-      "name": "Black Panther",
-      "issue": "Fantastic Four #52",
+      "name": "This Man… This Monster!",
+      "issue": "Fantastic Four #51",
       "credits": [
         "lee",
         "kirby"
       ],
-      "summary": "King T’Challa invites the Fantastic Four to Wakanda and outmaneuvers all four.",
-      "story": "Months after Galactus, Stan Lee and Jack Kirby introduce T’Challa, ruler and scientist-warrior of a hidden, technologically advanced African nation. As mainstream American comics’ first Black superhero, he defeats the Fantastic Four one by one to test his readiness.",
-      "source": "https://en.wikipedia.org/wiki/Black_Panther_(character)",
-      "next": "galactus",
-      "connection": "See how Lee and Kirby’s landmark 1966 run jumped straight from cosmic spectacle to Wakanda."
+      "summary": "A stranger steals the Thing’s strength and walks into the Baxter Building.",
+      "story": "Ben Grimm wakes up human. The man wearing his rocky hide gets the welcome Ben expected for himself. Then Reed Richards asks his trusted friend to hold the one line that can bring him home from an experiment.",
+      "source": "https://en.wikipedia.org/wiki/This_Man..._This_Monster!",
+      "next": "ff",
+      "connection": "Return to the flight that first made Ben wish he could look human again."
     },
     {
       "id": "master",
@@ -1726,21 +1735,21 @@
       "connection": "Compare two early encounters in which Batman lets his feelings complicate an arrest."
     },
     {
-      "id": "thisman",
+      "id": "panther",
       "year": 1966,
       "era": "silver",
       "pub": "Timely",
-      "name": "This Man… This Monster!",
-      "issue": "Fantastic Four #51",
+      "name": "Black Panther",
+      "issue": "Fantastic Four #52",
       "credits": [
         "lee",
         "kirby"
       ],
-      "summary": "A stranger steals the Thing’s strength and walks into the Baxter Building.",
-      "story": "Ben Grimm wakes up human. The man wearing his rocky hide gets the welcome Ben expected for himself. Then Reed Richards asks his trusted friend to hold the one line that can bring him home from an experiment.",
-      "source": "https://en.wikipedia.org/wiki/This_Man..._This_Monster!",
-      "next": "ff",
-      "connection": "Return to the flight that first made Ben wish he could look human again."
+      "summary": "King T’Challa invites the Fantastic Four to Wakanda and outmaneuvers all four.",
+      "story": "Months after Galactus, Stan Lee and Jack Kirby introduce T’Challa, ruler and scientist-warrior of a hidden, technologically advanced African nation. As mainstream American comics’ first Black superhero, he defeats the Fantastic Four one by one to test his readiness.",
+      "source": "https://en.wikipedia.org/wiki/Black_Panther_(character)",
+      "next": "galactus",
+      "connection": "See how Lee and Kirby’s landmark 1966 run jumped straight from cosmic spectacle to Wakanda."
     },
     {
       "id": "batgirl",
@@ -2088,6 +2097,22 @@
       "connection": "Jean Grey’s return to the team leads to a desperate flight home."
     },
     {
+      "id": "joker75",
+      "year": 1975,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "The Joker’s Double Jeopardy",
+      "issue": "The Joker #1",
+      "credits": [
+        "oneil"
+      ],
+      "summary": "Batman’s greatest foe headlines his own ongoing series for the first time.",
+      "story": "Denny O’Neil and Irv Novick put the Joker at the center of a caper against Two-Face, letting Gotham’s villains scheme without Batman in the room. Even under the Comics Code’s rule that crime could never pay, the Joker steals every scene he enters.",
+      "source": "https://dcuguide.com/Joker_1",
+      "next": "twoface",
+      "connection": "Look back to Two-Face’s Golden Age debut, long before he and the Joker traded double-crosses in their own spotlight."
+    },
+    {
       "id": "mad",
       "year": 1976,
       "era": "bronze",
@@ -2201,6 +2226,22 @@
       "connection": "Return to Japan when Logan and Mariko plan to marry."
     },
     {
+      "id": "kitty",
+      "year": 1980,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Kitty Pryde",
+      "issue": "X-Men #129",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Two very different schools send recruiters to a teenager’s home in Illinois.",
+      "story": "Kitty has headaches and a habit of waking up on the wrong floor of her house. Emma Frost arrives with an offer of private schooling. The other visitors come with a particularly persuasive introduction to the possibilities of mutant life.",
+      "source": "https://uncannyxmen.net/comics/issue/x-men-1st-series-129",
+      "next": "demonchristmas",
+      "connection": "See how much Kitty has learned when she has to defend the school by herself."
+    },
+    {
       "id": "dark",
       "year": 1980,
       "era": "bronze",
@@ -2217,20 +2258,20 @@
       "connection": "A few issues later, the team faces consequences that have yet to happen."
     },
     {
-      "id": "kitty",
+      "id": "newtitans",
       "year": 1980,
       "era": "bronze",
-      "pub": "Timely",
-      "name": "Kitty Pryde",
-      "issue": "X-Men #129",
+      "pub": "DC",
+      "name": "The New Teen Titans",
+      "issue": "The New Teen Titans #1",
       "credits": [
-        "claremont"
+        "perez"
       ],
-      "summary": "Two very different schools send recruiters to a teenager’s home in Illinois.",
-      "story": "Kitty has headaches and a habit of waking up on the wrong floor of her house. Emma Frost arrives with an offer of private schooling. The other visitors come with a particularly persuasive introduction to the possibilities of mutant life.",
-      "source": "https://uncannyxmen.net/comics/issue/x-men-1st-series-129",
-      "next": "demonchristmas",
-      "connection": "See how much Kitty has learned when she has to defend the school by herself."
+      "summary": "Robin and the former sidekicks unite with Raven, Starfire and Cyborg to face an alien invasion.",
+      "story": "Marv Wolfman and George Pérez rebuild DC’s teen team into a character-driven powerhouse. Every panel of the Gordanians’ arrival is packed with personality—from Starfire’s fiery escape to Cyborg’s reluctance to join a team at all.",
+      "source": "https://dcuguide.com/New_Teen_Titans_1",
+      "next": "titans",
+      "connection": "Compare this 1980 reinvention with the original 1966 Teen Titans debut."
     },
     {
       "id": "future",
@@ -2361,6 +2402,22 @@
       "connection": "Follow Ororo home as she learns to live without command of the weather."
     },
     {
+      "id": "anatomy",
+      "year": 1984,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "The Anatomy Lesson",
+      "issue": "The Saga of the Swamp Thing #21",
+      "credits": [
+        "moore"
+      ],
+      "summary": "An autopsy overturns everything Swamp Thing believed about his own humanity.",
+      "story": "Alan Moore, Stephen Bissette and John Totleben turn a routine monster book into literary horror. As the Floronic Man studies the creature’s organs, he realizes Swamp Thing is not a man turned into a plant, but a plant that only thought it was a man.",
+      "source": "https://dcuguide.com/Saga_of_the_Swamp_Thing_21",
+      "next": "animal",
+      "connection": "Follow the wave of British writers reshaping DC’s horror and surreal titles into Grant Morrison’s Animal Man."
+    },
+    {
       "id": "crisis",
       "year": 1985,
       "era": "bronze",
@@ -2391,6 +2448,22 @@
       "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
       "next": "gambit",
       "connection": "When Ororo loses much of her memory, another survivor recognizes her talent for getting out of trouble."
+    },
+    {
+      "id": "fortheman",
+      "year": 1985,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "For the Man Who Has Everything",
+      "issue": "Superman Annual #11",
+      "credits": [
+        "moore"
+      ],
+      "summary": "Batman, Robin and Wonder Woman visit the Fortress of Solitude on Superman’s birthday and find him trapped in a dream of Krypton.",
+      "story": "Alan Moore and Dave Gibbons trap Clark Kent inside a Black Mercy plant that grants his deepest wish: an ordinary life on a Krypton that never exploded. While his friends fight Mongul in the snow, Superman has to give up a son who never existed.",
+      "source": "https://en.wikipedia.org/wiki/For_the_Man_Who_Has_Everything",
+      "next": "watch",
+      "connection": "See Alan Moore and Dave Gibbons reunite the very next year to deconstruct superheroes in Watchmen."
     },
     {
       "id": "returns",
@@ -2585,6 +2658,22 @@
       "connection": "Compare Bart’s trip into the past with the invitation three future teenagers bring to Superboy."
     },
     {
+      "id": "marvels",
+      "year": 1994,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Marvels",
+      "issue": "Marvels #1",
+      "credits": [
+        "busiek"
+      ],
+      "summary": "News photographer Phil Sheldon witnesses the dawn of the Marvel Universe from the streets of 1939 New York.",
+      "story": "Kurt Busiek and painter Alex Ross retell the arrival of the Human Torch and Namor through the eyes of an ordinary New Yorker. Seen from the sidewalk instead of the rooftops, a superhero battle feels awe-inspiring and terrifying at once.",
+      "source": "https://en.wikipedia.org/wiki/Marvels",
+      "next": "torch",
+      "connection": "Return to Marvel Comics #1 to see the 1939 Human Torch debut that Phil Sheldon watches unfold."
+    },
+    {
       "id": "underworld",
       "year": 1995,
       "era": "modern",
@@ -2631,6 +2720,22 @@
       "source": "https://dcuguide.com/JLA_1",
       "next": "tower",
       "connection": "The League’s next problem with trust comes from one of its own members."
+    },
+    {
+      "id": "thunderbolts",
+      "year": 1997,
+      "era": "modern",
+      "pub": "Timely",
+      "name": "Justice, Like Lightning",
+      "issue": "Thunderbolts #1",
+      "credits": [
+        "busiek"
+      ],
+      "summary": "A gleaming new team of heroes steps into the void left by the Avengers—until the final page.",
+      "story": "Kurt Busiek and Mark Bagley introduce Citizen V and his earnest new recruits as New York’s latest saviors. Everything reads like a classic Silver Age debut until the last page pulls off the masks and reveals the Masters of Evil.",
+      "source": "https://en.wikipedia.org/wiki/Thunderbolts_(comics)",
+      "next": "avengers",
+      "connection": "Jump back to the original Avengers #1 debut whose legacy the Thunderbolts step in to claim."
     },
     {
       "id": "prometheus",
@@ -2759,6 +2864,22 @@
       "source": "https://uncannyxmen.net/comics/issue/new-x-men-1st-series-146",
       "next": "xmen",
       "connection": "Compare the threat inside the classroom with the man Xavier’s first students faced on their first mission."
+    },
+    {
+      "id": "birthright",
+      "year": 2003,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Superman: Birthright",
+      "issue": "Superman: Birthright #1",
+      "credits": [
+        "waid"
+      ],
+      "summary": "A young Clark Kent travels the world as a journalist before putting on the cape in Metropolis.",
+      "story": "Mark Waid and Leinil Francis Yu open Superman’s origin in West Africa rather than Smallville. Watching Clark report on a local activist before he ever flies gives his later decision to wear the S-shield a personal urgency.",
+      "source": "https://en.wikipedia.org/wiki/Superman:_Birthright",
+      "next": "allstar",
+      "connection": "Compare this modern retelling of Superman’s beginning with Grant Morrison’s celebration of his legend in All-Star Superman."
     },
     {
       "id": "disassembled",

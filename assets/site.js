@@ -91,13 +91,25 @@ modal.addEventListener('keydown', event => {
 })
 
 const find = document.querySelector('.find')
+let activePub = ''
+function filterGrid() {
+  const query = find ? find.value.trim().toLowerCase() : ''
+  const cards = document.querySelectorAll('.grid .profile, .grid [data-pub]')
+  if (!cards.length) return
+  let anyVisible = false
+  for (const card of cards) {
+    const pubOk = !activePub || !card.dataset.pub || card.dataset.pub === activePub
+    const textOk = !query || card.textContent.toLowerCase().includes(query)
+    const show = pubOk && textOk
+    card.hidden = !show
+    if (show) anyVisible = true
+  }
+  const empty = document.querySelector('#empty')
+  if (empty) empty.hidden = anyVisible
+}
 if (find) {
   find.hidden = false
-  const profiles = document.querySelectorAll('.profile')
-  find.oninput = () => {
-    for (const card of profiles) card.hidden = !card.textContent.toLowerCase().includes(find.value.trim().toLowerCase())
-    document.querySelector('#empty').hidden = !!document.querySelector('.profile:not([hidden])')
-  }
+  find.oninput = filterGrid
 }
 
 const filters = document.querySelector('.filters')
@@ -116,8 +128,10 @@ if (filters) {
     }
   }
   function apply(pub) {
-    for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === pub)
-    for (const item of document.querySelectorAll('.branch, .grid [data-pub]')) item.hidden = !!pub && item.dataset.pub !== pub
+    activePub = pub || ''
+    for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === activePub)
+    for (const item of document.querySelectorAll('.branch')) item.hidden = !!activePub && item.dataset.pub !== activePub
+    filterGrid()
     for (const year of document.querySelectorAll('.axis section')) year.hidden = !year.querySelector('.branch:not([hidden])')
     for (const head of document.querySelectorAll('.era-head')) head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
     if (jump) {
@@ -207,6 +221,7 @@ if (explorer) {
       aside.className = (e || connected[0]).pub
       const person = byPerson[id]
       const next = e && byId[e.next]
+      const incoming = e ? events.filter(t => t.next === id && t.id !== id) : []
       const partners = e ? [] : [...new Set(connected.flatMap(t=>t.credits))].filter(p=>p!==id)
       const prevId = trail.length > 1 ? trail[trail.length - 2] : null
       const backBtn = prevId ? `<button class="back" type="button" data-trail-back aria-label="Back to ${itemLabel(prevId)}" title="Back to ${itemLabel(prevId)}">←</button>` : ''
@@ -223,7 +238,8 @@ if (explorer) {
         `<small>${byPub[e.pub]} · ${e.era[0].toUpperCase() + e.era.slice(1) + ' Age'} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
         <p>${e.story}</p><a class="full" href="/stories/${id}/">Open story ↗</a>
         <h3>Creators</h3>${connected.map(personLink).join('')}
-        <h3>Story connection</h3><p>${e.connection}</p>${storyLink(next)}` :
+        <h3>Story connection</h3><p>${e.connection}</p>${storyLink(next)}
+        ${incoming.length ? '<h3>Leads here</h3>'+incoming.map(storyLink).join('') : ''}` :
         `<small>${person.role}</small><h2>${person.name}</h2><p>${person.bio}</p><a class="full" href="/creators/${id}/">View profile ↗</a>
         <h3>Stories</h3>${connected.map(storyLink).join('')}
         ${partners.length ? '<h3>Collaborators</h3>'+partners.map(personLink).join('') : ''}`)

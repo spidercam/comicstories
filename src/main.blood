@@ -32,6 +32,21 @@ priv fn prepare_dist() needs { std.sys.Fs } fails { std.sys.IoError } {
     }
 }
 
+pub fn validate_assets(atlas: Atlas) needs { std.sys.Fs } fails { std.sys.IoError, ValidationError } {
+    for p in atlas.people {
+        let path = "assets/portraits/${p.id}.webp"
+        if !std.sys.Fs.exists(path)? {
+            fail ValidationError { message: "missing portrait asset: ${path}" }
+        }
+    }
+    for e in atlas.events {
+        let path = "assets/issues/${cover_slug(e.id)}.webp"
+        if !std.sys.Fs.exists(path)? {
+            fail ValidationError { message: "missing issue cover asset: ${path}" }
+        }
+    }
+}
+
 priv struct Page {
     slug: str
     title: str
@@ -56,11 +71,11 @@ priv fn active_nav_href(slug: str) -> str {
 
 priv fn render_page(layout: str, p: Page) -> str {
     let html = layout
-        .replace("@title", p.title)
-        .replace("@desc", p.desc)
-        .replace("@image", p.image)
+        .replace("@title", escape_html(p.title))
+        .replace("@desc", escape_html(p.desc))
+        .replace("@image", escape_html(p.image))
         .replace("@body", p.body)
-        .replace("@path", p.slug)
+        .replace("@path", escape_html(p.slug))
     let nav_href = active_nav_href(p.slug)
     if !nav_href.is_empty() {
         html.replace("<a href=\"${nav_href}\"><svg", "<a href=\"${nav_href}\" aria-current=\"page\"><svg")
@@ -74,7 +89,7 @@ priv fn write_page(layout: str, p: Page) -> str needs { std.sys.Fs } fails { std
     std.sys.Fs.make_dir_all(dir)?
     let html = render_page(layout, p)
     std.sys.Fs.write_atomic("${dir}/index.html", html)?
-    "<url><loc>https://www.comicstories.org/${p.slug}</loc></url>\n"
+    "<url><loc>https://www.comicstories.org/${escape_html(p.slug)}</loc></url>\n"
 }
 
 pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, std.Malformed, ValidationError } {
@@ -82,36 +97,37 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     let atlas = std.json.decode<Atlas>(std.sys.Fs.read_text("content/atlas.json")?)?
     sort_events_by_year(mut atlas.events)
     validate_atlas(atlas)?
+    if std.sys.Fs.exists("assets")? {
+        validate_assets(atlas)?
+    }
+    let idx = AtlasIndex.build(atlas)
 
     let sitemap = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
     let search = ""
 
     let home_desc = "An interactive Golden, Silver, Bronze and Modern Age atlas of DC, Timely (Marvel), and Dell’s Disney comics, 1938 to the present."
-    let golden_desc = "Explore the Golden Age of American comics (1938–1955) across DC, Timely (Marvel), and Dell’s Disney stories."
-    let silver_desc = "Explore the Silver Age of American comics (1956–1970) from Showcase #4 and the Marvel Universe to Green Lantern / Green Arrow."
-    sitemap.push(write_page(layout, Page { slug: "", title: "Four Ages of Comics", desc: home_desc.clone(), body: render_home_page(atlas) })?)
-    sitemap.push(write_page(layout, Page { slug: "timeline/", title: "Comic book timeline", desc: home_desc, body: render_timeline_page(atlas, "") })?)
-    sitemap.push(write_page(layout, Page { slug: "golden-age/", title: "The Golden Age", desc: golden_desc, body: render_timeline_page(atlas, "golden") })?)
-    sitemap.push(write_page(layout, Page { slug: "silver-age/", title: "The Silver Age", desc: silver_desc, body: render_timeline_page(atlas, "silver") })?)
-    sitemap.push(write_page(layout, Page { slug: "bronze-age/", title: "The Bronze Age", desc: "Explore the Bronze Age of American comics (1971–1985), from Batman and the X-Men to Crisis on Infinite Earths.", body: render_timeline_page(atlas, "bronze") })?)
-    sitemap.push(write_page(layout, Page { slug: "modern-age/", title: "The Modern Age", desc: "Explore American comics from 1986 to the present, from Watchmen and The Dark Knight Returns to Miles Morales and Absolute Batman.", body: render_timeline_page(atlas, "modern") })?)
-    sitemap.push(write_page(layout, Page { slug: "stories/", title: "Stories", desc: "Browse milestone Golden, Silver, Bronze and Modern Age comic stories across DC, Timely / Marvel, and Dell / Disney.", body: render_stories_page(atlas) })?)
-    sitemap.push(write_page(layout, Page { slug: "creators/", title: "Creators", desc: "Writers and artists who shaped the Golden, Silver, Bronze and Modern Ages of American comics.", body: render_creators_page(atlas) })?)
+    sitemap.push(write_page(layout, Page { slug: "", title: "Four Ages of Comics", desc: home_desc.clone(), body: render_home_page(atlas, idx) })?)
+    sitemap.push(write_page(layout, Page { slug: "timeline/", title: "Comic book timeline", desc: home_desc, body: render_timeline_page(atlas, idx, .None) })?)
+    for era in Era.all() {
+        sitemap.push(write_page(layout, Page { slug: era.slug(), title: era.title(), desc: era.desc(), body: render_timeline_page(atlas, idx, .Some(era)) })?)
+    }
+    sitemap.push(write_page(layout, Page { slug: "stories/", title: "Stories", desc: "Browse milestone Golden, Silver, Bronze and Modern Age comic stories across DC, Timely / Marvel, and Dell / Disney.", body: render_stories_page(atlas, idx) })?)
+    sitemap.push(write_page(layout, Page { slug: "creators/", title: "Creators", desc: "Writers and artists who shaped the Golden, Silver, Bronze and Modern Ages of American comics.", body: render_creators_page(atlas, idx) })?)
 
     for person in atlas.people {
-        let detail = render_creator_detail(atlas, person)
+        let detail = render_creator_detail(atlas, idx, person)
         let slug = "creators/${person.id}/"
-        let img = creator_cover_image(atlas, person.id)
+        let img = creator_cover_image(atlas, idx, person.id)
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden, Silver, Bronze and Modern Age comic stories and collaborators.", image: img, body: detail.0 })?)
-        search.push("<a href=\"/${slug}\">${person.name} <small>${detail.1}</small></a>")
+        search.push("<a href=\"/${slug}\">${escape_html(person.name)} <small>${detail.1}</small></a>")
     }
 
     for e in atlas.events {
-        let detail = render_story_detail(atlas, e)
+        let detail = render_story_detail(atlas, idx, e)
         let slug = "stories/${e.id}/"
         let img = "issues/${cover_slug(e.id)}.webp"
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img, body: detail.0 })?)
-        search.push("<a href=\"/${slug}\">${e.name} <small>${detail.1}</small></a>")
+        search.push("<a href=\"/${slug}\">${escape_html(e.name)} <small>${detail.1}</small></a>")
     }
 
     let about = std.sys.Fs.read_text("content/about.html")?

@@ -243,6 +243,12 @@ article>small,.tag,.creator-head small{background:var(--soft);color:var(--second
 .detail h1{margin:10px 0 8px;line-height:1.08}
 .detail strong{font-size:15px;font-weight:550;color:var(--muted)}
 .detail p{margin-bottom:0;font-size:17px;line-height:1.55}
+.story-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.story-nav a{display:flex;flex-direction:column;gap:4px;padding:14px 18px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);color:var(--ink)!important;text-decoration:none!important}
+.story-nav a:hover{border-color:var(--edge);box-shadow:var(--lift)}
+.story-nav small{color:var(--muted);font-variant-numeric:tabular-nums}
+.story-nav strong{font-size:15px;font-weight:600;line-height:1.35}
+.story-nav .story-next{grid-column:2;text-align:right;align-items:flex-end}
 hr{border:0;border-top:1px solid var(--line);margin:32px 0}
 /* Support page */
 .support{text-align:center;width:min(640px,100%);margin:clamp(16px,4vw,44px) auto}
@@ -400,6 +406,8 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
   .creator-head h1{font-size:clamp(26px,7vw,34px)}
   article{font-size:16px}
   article h2{font-size:22px}
+  .story-nav{grid-template-columns:1fr}
+  .story-nav .story-next{grid-column:auto;text-align:left;align-items:flex-start}
   footer{gap:14px;font-size:12px;flex-wrap:wrap}
   footer .logo{font-size:13px}
 }

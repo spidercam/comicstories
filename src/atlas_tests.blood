@@ -15,55 +15,120 @@ test "cover_slug maps shared covers" {
     assert cover_slug("superman") == "superman"
 }
 
-test "era_label formats era ids" {
+test "era_label and Era methods handle all four eras" {
     assert era_label("golden") == "Golden Age"
-    assert era_label("modern") == "Modern Age"
-    assert era_label("bronze") == "Bronze Age"
     assert era_label("silver") == "Silver Age"
+    assert era_label("bronze") == "Bronze Age"
+    assert era_label("modern") == "Modern Age"
+    assert Era.from_str("unknown").is_none()
+
+    assert Era.Golden.contains_year(1938)
+    assert Era.Golden.contains_year(1955)
+    assert !Era.Golden.contains_year(1956)
+    assert Era.Silver.contains_year(1956)
+    assert Era.Silver.contains_year(1970)
+    assert !Era.Silver.contains_year(1971)
+    assert Era.Bronze.contains_year(1971)
+    assert Era.Bronze.contains_year(1985)
+    assert !Era.Bronze.contains_year(1986)
+    assert Era.Modern.contains_year(1986)
+    assert Era.Modern.contains_year(2026)
 }
 
-test "validate_atlas catches broken references" {
-    let valid = Atlas {
-        publishers: [Publisher { id: "DC", label: "DC Comics" }]
-        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
-        events: [Event {
-            id: "superman"
-            year: 1938
-            era: "golden"
-            pub: "DC"
-            name: "Superman"
-            issue: "Action Comics #1"
-            credits: ["siegel"]
-            summary: "Sum"
-            story: "Story"
-            source: "https://example.com"
-            next: "superman"
-            connection: "Conn"
-        }]
-    }
-    let ok = try { validate_atlas(valid)?; true } catch { ValidationError { .. } => false }
-    assert ok
+test "escape_html escapes HTML special characters and preserves plain text" {
+    assert escape_html("Plain text 1938–2026") == "Plain text 1938–2026"
+    assert escape_html("Writer & artist") == "Writer &amp; artist"
+    assert escape_html("<script>\"a & b\"</script>") == "&lt;script&gt;&quot;a &amp; b&quot;&lt;/script&gt;"
+}
 
-    let broken = Atlas {
-        publishers: [Publisher { id: "DC", label: "DC Comics" }]
-        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
-        events: [Event {
-            id: "superman"
-            year: 1938
-            era: "golden"
-            pub: "DC"
-            name: "Superman"
-            issue: "Action Comics #1"
-            credits: ["siegel"]
-            summary: "Sum"
-            story: "Story"
-            source: "https://example.com"
-            next: "missing"
-            connection: "Conn"
-        }]
+priv fn sample_event(id: str, year: u64, era: str, next: str) -> Event {
+    Event {
+        id: id.clone()
+        year
+        era: era.clone()
+        pub: "DC"
+        name: "Story"
+        issue: "Issue #1"
+        credits: ["siegel"]
+        summary: "Sum"
+        story: "Story"
+        source: "https://example.com"
+        next: next.clone()
+        connection: "Conn"
     }
-    let failed = try { validate_atlas(broken)?; false } catch { ValidationError { .. } => true }
-    assert failed
+}
+
+priv fn validation_fails(atlas: Atlas) -> bool {
+    try {
+        validate_atlas(atlas)?
+        false
+    } catch {
+        ValidationError { .. } => true
+    }
+}
+
+test "validate_atlas catches broken references and invariants" {
+    let base_pubs: Vec<Publisher> = [Publisher { id: "DC", label: "DC Comics" }]
+    let base_people: Vec<Person> = [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+
+    let valid = Atlas {
+        publishers: base_pubs.clone()
+        people: base_people.clone()
+        events: [sample_event("superman", 1938, "golden", "superman")]
+    }
+    assert !validation_fails(valid)
+
+    let broken_next = Atlas {
+        publishers: base_pubs.clone()
+        people: base_people.clone()
+        events: [sample_event("superman", 1938, "golden", "missing")]
+    }
+    assert validation_fails(broken_next)
+
+    let wrong_era_year = Atlas {
+        publishers: base_pubs.clone()
+        people: base_people.clone()
+        events: [sample_event("barry", 1956, "golden", "barry")]
+    }
+    assert validation_fails(wrong_era_year)
+
+    let self_loop = Atlas {
+        publishers: base_pubs.clone()
+        people: base_people.clone()
+        events: [
+            sample_event("superman", 1938, "golden", "superman")
+            sample_event("batman", 1939, "golden", "superman")
+        ]
+    }
+    assert validation_fails(self_loop)
+
+    let bad_source = Event { source: "ftp://example.com", ..sample_event("superman", 1938, "golden", "superman") }
+    assert validation_fails(Atlas { publishers: base_pubs.clone(), people: base_people.clone(), events: [bad_source] })
+
+    let dup_credit = Event { credits: ["siegel", "siegel"], ..sample_event("superman", 1938, "golden", "superman") }
+    assert validation_fails(Atlas { publishers: base_pubs.clone(), people: base_people.clone(), events: [dup_credit] })
+
+    let empty_credit = Event { credits: [], ..sample_event("superman", 1938, "golden", "superman") }
+    assert validation_fails(Atlas { publishers: base_pubs, people: base_people, events: [empty_credit] })
+}
+
+test "validate_assets checks portrait and issue files in MemFs" {
+    provide { std.sys.MemFs } {
+        let mini = Atlas {
+            publishers: [Publisher { id: "DC", label: "DC Comics" }]
+            people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+            events: [sample_event("superman", 1938, "golden", "superman")]
+        }
+        let missing = try { validate_assets(mini)?; false } catch { ValidationError { .. } => true, _ => ? }
+        assert missing
+
+        std.sys.Fs.make_dir_all("assets/portraits")?
+        std.sys.Fs.make_dir_all("assets/issues")?
+        std.sys.Fs.write_atomic("assets/portraits/siegel.webp", "ok")?
+        std.sys.Fs.write_atomic("assets/issues/superman.webp", "ok")?
+        let ok = try { validate_assets(mini)?; true } catch { ValidationError { .. } => false, _ => ? }
+        assert ok
+    }
 }
 
 test "build_site renders pages into MemFs" {
@@ -72,22 +137,44 @@ test "build_site renders pages into MemFs" {
         std.sys.Fs.make_dir_all("content")?
         std.sys.Fs.write_atomic("src/layout.html", "<!doctype html><title>@title</title><meta name=\"description\" content=\"@desc\"><meta property=\"og:image\" content=\"https://www.comicstories.org/@image\"><link rel=\"canonical\" href=\"/@path\"><nav><a href=\"/timeline/\"><svg></svg>Timeline</a><a href=\"/creators/\"><svg></svg>Creators</a><a href=\"/stories/\"><svg></svg>Stories</a><a href=\"/support/\"><svg></svg>Support</a></nav><main>@body</main>")?
         let mini = Atlas {
-            publishers: [Publisher { id: "DC", label: "DC Comics" }]
-            people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
-            events: [Event {
-                id: "superman"
-                year: 1938
-                era: "golden"
-                pub: "DC"
-                name: "Superman"
-                issue: "Action Comics #1"
-                credits: ["siegel"]
-                summary: "Sum"
-                story: "Story"
-                source: "https://example.com"
-                next: "superman"
-                connection: "Conn"
-            }]
+            publishers: [
+                Publisher { id: "DC", label: "DC Comics" }
+                Publisher { id: "Dell", label: "Dell / Disney" }
+            ]
+            people: [
+                Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }
+                Person { id: "barks", name: "Carl Barks", role: "Writer & artist", bio: "Duckburg" }
+            ]
+            events: [
+                Event {
+                    id: "superman"
+                    year: 1938
+                    era: "golden"
+                    pub: "DC"
+                    name: "Superman"
+                    issue: "Action Comics #1"
+                    credits: ["siegel"]
+                    summary: "Sum"
+                    story: "Story"
+                    source: "https://example.com"
+                    next: "oldcastle"
+                    connection: "Conn"
+                }
+                Event {
+                    id: "oldcastle"
+                    year: 1948
+                    era: "golden"
+                    pub: "Dell"
+                    name: "The Old Castle’s Secret"
+                    issue: "Four Color #189"
+                    credits: ["barks"]
+                    summary: "Scrooge & Donald hunt treasure."
+                    story: "Story"
+                    source: "https://example.com"
+                    next: "superman"
+                    connection: "Conn"
+                }
+            ]
         }
         std.sys.Fs.write_atomic("content/atlas.json", std.json.encode(mini))?
         for slug in ["about", "support"] {
@@ -109,6 +196,7 @@ test "build_site renders pages into MemFs" {
         assert timeline.contains("data-era=\"golden\"")
         assert timeline.contains("Golden Age")
         assert timeline.contains("icons.svg#pen")
+        assert timeline.contains("Writer &amp; artist")
         assert timeline.contains("<a href=\"/timeline/\" aria-current=\"page\"><svg")
 
         let golden = std.sys.Fs.read_text("dist/golden-age/index.html")?
@@ -128,14 +216,27 @@ test "build_site renders pages into MemFs" {
         let story_page = std.sys.Fs.read_text("dist/stories/superman/index.html")?
         assert story_page.contains("https://www.comicstories.org/issues/superman.webp")
         assert story_page.contains("<a href=\"/stories/\" aria-current=\"page\"><svg")
+        assert story_page.contains("Stories that lead here")
+        assert story_page.contains("/stories/oldcastle/")
+        assert story_page.contains("class=\"story-nav\"")
+        assert story_page.contains("Next (1948)")
 
-        let creator_page = std.sys.Fs.read_text("dist/creators/siegel/index.html")?
-        assert creator_page.contains("/portraits/siegel.webp")
-        assert creator_page.contains("<a href=\"/creators/\" aria-current=\"page\"><svg")
+        let oldcastle_page = std.sys.Fs.read_text("dist/stories/oldcastle/index.html")?
+        assert oldcastle_page.contains("← Previous (1938)")
+
+        let stories_index = std.sys.Fs.read_text("dist/stories/index.html")?
+        assert stories_index.contains("class=\"find\"")
+        assert stories_index.contains("id=\"empty\"")
+
+        let barks_page = std.sys.Fs.read_text("dist/creators/barks/index.html")?
+        assert barks_page.contains("/portraits/barks.webp")
+        assert barks_page.contains("Writer &amp; artist")
+        assert barks_page.contains("<a href=\"/creators/\" aria-current=\"page\"><svg")
 
         let search = std.sys.Fs.read_text("dist/search/index.html")?
         assert search.contains("/stories/superman/")
         assert search.contains("/creators/siegel/")
+        assert search.contains("Donald Duck Scrooge McDuck")
 
         let not_found = std.sys.Fs.read_text("dist/404.html")?
         assert not_found.contains("Page missing")
