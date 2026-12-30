@@ -27,21 +27,37 @@ for (const item of document.querySelectorAll('nav a')) {
   if (current.startsWith(item.pathname)) item.setAttribute('aria-current','page')
 }
 const filters = document.querySelector('.filters')
+let selectPublisher
 if (filters) {
   filters.hidden = false
+  const jump = document.querySelector('#year')
+  if (jump) {
+    jump.hidden = false
+    jump.onchange = () => {
+      if (!jump.value) return
+      const section = document.getElementById('year-'+jump.value)
+      section.querySelector('.branch:not([hidden]) .node').focus({preventScroll:true})
+      section.scrollIntoView({block:'start'})
+      jump.value = ''
+    }
+  }
   function apply(pub) {
     for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === pub)
     for (const item of document.querySelectorAll('.branch, .grid [data-pub]')) item.hidden = !!pub && item.dataset.pub !== pub
     for (const year of document.querySelectorAll('.axis section')) year.hidden = !year.querySelector('.branch:not([hidden])')
+    if (jump) for (const option of jump.options) {
+      if (option.value) option.hidden = option.disabled = document.getElementById('year-'+option.value).hidden
+    }
     document.dispatchEvent(new Event("filterchange"))
   }
   const params = new URLSearchParams(location.search)
-  if (['DC','Timely'].includes(params.get('pub'))) apply(params.get('pub'))
-  filters.onclick = ({target}) => {
-    if (!target.matches('button')) return
-    const pub = target.dataset.filter
+  if ([...filters.children].some(b=>b.dataset.filter===params.get('pub'))) apply(params.get('pub'))
+  selectPublisher = pub => {
     apply(pub)
     history.replaceState(null,'',location.pathname + (pub ? '?pub='+pub : '') + location.hash)
+  }
+  filters.onclick = ({target}) => {
+    if (target.matches('button')) selectPublisher(target.dataset.filter)
   }
 }
 
@@ -53,7 +69,7 @@ if (explorer) {
     explorer.querySelector('aside').hidden = true
   })
 
-  function inspect({people,events}) {
+  function inspect({people,events,publishers}) {
     const aside = explorer.querySelector('aside')
     const info = aside.querySelector('.inspector')
     const mobile = matchMedia('(max-width: 900px)')
@@ -78,14 +94,15 @@ if (explorer) {
       aside.className = (e || connected[0]).pub
       const [name,role,bio] = people[id] || []
       const next = e && byId[e.next]
+      const partners = e ? [] : [...new Set(connected.flatMap(t=>t.credits))].filter(p=>p!==id)
       info.innerHTML = e ?
-        `<small>${e.pub==='DC'?'DC Comics':'Timely / Marvel'} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
+        `<small>${publishers[e.pub]} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
         <p>${e.summary}</p><a class="full" href="/stories/${id}/">Explore story ↗</a>
         <h4>Creators</h4>${connected.map(personLink).join('')}
         <h4>Story connection</h4><p>${e.connection}</p>${storyLink(next)}` :
         `<small>${role}</small><h2>${name}</h2><p>${bio}</p><a class="full" href="/creators/${id}/">View profile ↗</a>
         <h4>Stories</h4>${connected.map(storyLink).join('')}
-        <h4>Collaborators</h4>${[...new Set(connected.flatMap(t=>t.credits))].filter(p=>p!==id).map(personLink).join('')}`
+        ${partners.length ? '<h4>Collaborators</h4>'+partners.map(personLink).join('') : ''}`
       aside.scrollTop=0
     }
     function close() {
@@ -118,8 +135,9 @@ if (explorer) {
       ev.preventDefault()
       const fromPanel = aside.contains(a)
       if (!fromPanel) origin=a
-      const branch=branches.find(b=>b.dataset.story===id || byId[b.dataset.story].credits.includes(id))
-      if (branch.hidden) filters.querySelector('[data-filter=""]').click()
+      const matches=branches.filter(b=>b.dataset.story===id || byId[b.dataset.story].credits.includes(id))
+      const branch=matches.find(b=>!b.hidden) || matches[0]
+      if (branch.hidden) selectPublisher('')
       show(id)
       if (mobile.matches || fromPanel) {
         aside.querySelector('button').focus({preventScroll:true})

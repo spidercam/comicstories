@@ -11,7 +11,7 @@ for(const file of pages) {
 }
 console.log('Verified local links and templates in',pages.length,'HTML files')
 
-import {events,people} from './content/atlas.mjs'
+import {events,people,publishers} from './content/atlas.mjs'
 const home = readFileSync('dist/index.html','utf8')
 assert.equal(new Set(events.map(e=>e.id)).size,events.length)
 for(const event of events){
@@ -26,7 +26,14 @@ for(const event of events){
 }
 assert.equal(new Set(events.flatMap(e=>e.credits)).size,Object.keys(people).length)
 const map = JSON.parse(readFileSync('dist/connections.json','utf8'))
-assert.deepEqual(map,{people,events})
+assert.deepEqual(map,{people,events,publishers})
+assert.deepEqual(events.map(e=>e.year),events.map(e=>e.year).sort((a,b)=>a-b))
+for (const event of events) {
+  assert(Object.hasOwn(publishers,event.pub))
+  assert(home.includes('data-filter="'+event.pub+'"'))
+  assert(home.includes('id="year-'+event.year+'"'))
+  assert(event.credits.every(id=>Object.hasOwn(people,id)))
+}
 for (const file of ['dist/index.html','dist/timeline/index.html']) {
   const html = readFileSync(file,'utf8')
   const branches = html.split('data-story="').slice(1)

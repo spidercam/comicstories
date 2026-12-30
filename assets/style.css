@@ -182,3 +182,18 @@ header .logo{white-space:nowrap;flex-shrink:0}
   header .wrap{gap:14px}
   nav{gap:14px;font-size:15px}
 }
+.Dell{--color:#12674e;--wash:#e4f6ee}
+.Dell small{color:var(--color)}
+.bar{gap:18px}
+#year{background:white;border:var(--line);border-radius:22px;font:700 14px Sans;padding:9px 12px;color:inherit;cursor:pointer}
+.axis section{scroll-margin-top:18px}
+.bar .filters{margin-left:auto}
+@media(max-width:960px){
+ .bar{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px}
+ .bar .filters{grid-column:1/-1;margin:0;width:fit-content;max-width:100%}
+}
+@media(max-width:520px){
+ .bar .filters{display:grid;grid-template-columns:1fr 1fr;width:100%;border-radius:19px}
+ .filters button{padding:9px 3px}
+ #year{padding:8px;font-size:13px}
+}

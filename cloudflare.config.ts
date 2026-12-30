@@ -5,7 +5,7 @@ export default defineConfig({
     name: "comicstories",
     compatibilityDate: "2026-12-01",
     workersDev: true,
-    domains: ["comicstories.org", "www.comicstories.org"],
+    domains: ["www.comicstories.org"],
     assets: { notFoundHandling: "404-page" },
   },
 });
