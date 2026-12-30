@@ -84,7 +84,8 @@ main:has(.banner){padding-top:26px}
 .filters [aria-pressed=true],.filters [aria-pressed=true]:hover{color:var(--ink);background:var(--surface);box-shadow:var(--shadow),0 0 0 1px var(--line)}
 .year{position:relative;padding:0;gap:0}
 .year svg{position:absolute;left:12px;pointer-events:none}
-select{padding:9px 8px 9px 36px;color:var(--secondary);font-size:13px}
+.year svg:last-child{left:auto;right:12px;width:15px;height:15px}
+select{appearance:none;padding:9px 36px;color:var(--secondary);font-size:13px}
 option{background:var(--surface)}
 .DC{--pub:var(--blue)}
 .Timely{--pub:var(--red)}

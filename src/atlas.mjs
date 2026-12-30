@@ -14,7 +14,7 @@ const link = e => `/stories/${e.id}/`
 const node = (e, { summary = false, tag = 'h3' } = {}) => `<a class="node ${e.pub}" href="${link(e)}" data-pub="${e.pub}">${art(e)}<div><small>${publishers[e.pub]}${summary ? "" : " · "+e.year}</small><${tag}>${e.name}</${tag}><span>${e.issue}</span>${summary ? `<p>${e.summary}</p>` : ""}</div></a>`
 const years = [...new Set(events.map(e=>e.year))]
 const filters = `<div class="filters" role="group" aria-label="Publisher" hidden><button aria-pressed="true" data-filter="">All</button>${Object.entries(publishers).map(([key,label])=>`<button aria-pressed="false" data-filter="${key}">${label}</button>`).join('')}</div>`
-const jump = `<label class="year" hidden>${icon("calendar")}<select aria-label="Jump to year" id="year"><option value="">Jump to year</option>${years.map(y=>`<option>${y}</option>`).join('')}</select></label>`
+const jump = `<label class="year" hidden>${icon("calendar")}<select aria-label="Jump to year" id="year"><option value="">Jump to year</option>${years.map(y=>`<option>${y}</option>`).join('')}</select>${icon("chevron")}</label>`
 const heading = text => `<div id="timeline" class="bar">${text==='Timeline' ? '<h2>Timeline</h2>' : '<h1>Stories</h1>'}${filters}${text==='Timeline'?jump:''}</div>`
 const personNode = (id,event) => {
   const [name] = people[id]
