@@ -6,7 +6,7 @@ pnpm = "12.31.0"
 _.path = ["{{env.HOME}}/.blood/bin"]
 
 [tasks.setup]
-run = "pnpm install --frozen-lockfile"
+run = "pnpm install --frozen-lockfile && blood pkg fetch"
 
 [tasks.build]
 description = "Build dist/ using Blood"
