@@ -229,6 +229,24 @@
       "name": "Neal Adams",
       "role": "Artist",
       "bio": "Adams brought lifelike anatomy, dramatic shadows and cinematic framing to superhero comics. His covers and interiors for Green Lantern / Green Arrow helped close the Silver Age and launch the Bronze Age."
+    },
+    {
+      "id": "claremont",
+      "name": "Chris Claremont",
+      "role": "Writer",
+      "bio": "Claremont let his X-Men grow up over years. A few words of Japanese from Wolverine opened a door into his past. Storm’s loss of her powers gave him room to explore what made her a leader."
+    },
+    {
+      "id": "miller",
+      "name": "Frank Miller",
+      "role": "Writer & artist",
+      "bio": "Miller drew Daredevil before he took over the scripts. He could make a rooftop chase feel fast, then stretch a conversation at a hospital bedside across an entire issue."
+    },
+    {
+      "id": "perez",
+      "name": "George Pérez",
+      "role": "Artist",
+      "bio": "Pérez made a crowd readable. In Crisis on Infinite Earths he gave heroes from different decades their own silhouettes and gestures, even when dozens shared a page."
     }
   ],
   "events": [
@@ -522,6 +540,23 @@
       "era": "golden"
     },
     {
+      "id": "penguin",
+      "year": 1941,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Penguin",
+      "issue": "Detective Comics #58",
+      "credits": [
+        "finger",
+        "kane"
+      ],
+      "summary": "An umbrella gives a newcomer to Gotham’s underworld a very long reach.",
+      "story": "A little man in formal clothes walks into a gang’s headquarters with stolen art. His hosts laugh at him. By the time they see what he keeps inside his umbrella, he has the upper hand.",
+      "source": "https://en.wikipedia.org/wiki/Penguin_(character)",
+      "next": "joker",
+      "connection": "Compare the way two Gotham criminals turn a signature prop into a warning."
+    },
+    {
       "id": "gold",
       "year": 1942,
       "pub": "Dell",
@@ -608,6 +643,23 @@
       "era": "golden"
     },
     {
+      "id": "alfred",
+      "year": 1943,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Here Comes Alfred",
+      "issue": "Batman #16",
+      "credits": [
+        "kane",
+        "robinson"
+      ],
+      "summary": "An aspiring detective arrives at Wayne Manor looking for work.",
+      "story": "Bruce and Dick would rather run the house themselves. Their new butler’s habit of investigating things soon leads him straight to the secret his employers have the most reason to hide.",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
+      "next": "robin",
+      "connection": "Go back to the day Bruce first made room for a partner at home."
+    },
+    {
       "id": "giganta",
       "year": 1944,
       "pub": "DC",
@@ -623,6 +675,22 @@
       "next": "wonder",
       "connection": "Return to Diana’s first story to see how Marston and Peter carried her blend of myth and invention into her solo title.",
       "era": "golden"
+    },
+    {
+      "id": "mxyz",
+      "year": 1944,
+      "era": "golden",
+      "pub": "DC",
+      "name": "The Imp from the Fifth Dimension",
+      "issue": "Superman #30",
+      "credits": [
+        "siegel"
+      ],
+      "summary": "Superman meets an opponent he has to outwit with a word.",
+      "story": "An imp takes a sightseeing trip to Metropolis and makes the city his playground. His name doubles as the solution to the problem, provided Superman can get him to say it backwards.",
+      "source": "https://en.wikipedia.org/wiki/Mister_Mxyzptlk",
+      "next": "kryptonite",
+      "connection": "Compare a trick that can send the imp home with a piece of home that can hurt Superman."
     },
     {
       "id": "superboy",
@@ -740,6 +808,22 @@
       "era": "golden"
     },
     {
+      "id": "kryptonite",
+      "year": 1949,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Superman Returns to Krypton",
+      "issue": "Superman #61",
+      "credits": [
+        "finger"
+      ],
+      "summary": "A mysterious green stone sends Superman looking for his birthplace.",
+      "story": "Superman follows a meteor’s path back through time. He watches a doomed planet’s last hours and sees a baby escape in a rocket. The investigation gives him both a family history and a reason to fear the rocks that followed him.",
+      "source": "https://en.wikipedia.org/wiki/Kryptonite",
+      "next": "krypto",
+      "connection": "Another rocket carries an unexpected survivor of Krypton."
+    },
+    {
       "id": "persia",
       "year": 1950,
       "pub": "Dell",
@@ -838,6 +922,38 @@
       "connection": "Compare the desert traps of Cibola with the hidden valley Barks imagined in Lost in the Andes."
     },
     {
+      "id": "krypto",
+      "year": 1955,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Krypto the Superdog",
+      "issue": "Adventure Comics #210",
+      "credits": [
+        "otto"
+      ],
+      "summary": "A dog with a familiar set of powers lands in Smallville.",
+      "story": "Jor-El once tested a rocket with the family dog aboard. Years later, the passenger catches up with Superboy. Otto Binder gets a whole comedy out of the difference between training a puppy and training one that can fly.",
+      "source": "https://en.wikipedia.org/wiki/Krypto",
+      "next": "ace",
+      "connection": "See how Batman handles a dog with a much more recognizable face."
+    },
+    {
+      "id": "ace",
+      "year": 1955,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Ace the Bat-Hound",
+      "issue": "Batman #92",
+      "credits": [
+        "finger"
+      ],
+      "summary": "Robin makes a mask for a dog with a conspicuous marking.",
+      "story": "Bruce Wayne has advertised for the owner of a rescued dog. When the dog follows Batman and Robin on a case, the same marking that might help find his owner could give away Bruce’s identity.",
+      "source": "https://www.comics.org/issue/12089/",
+      "next": "alfred",
+      "connection": "Meet another member of the Wayne household who insists on helping."
+    },
+    {
       "id": "barry",
       "year": 1956,
       "era": "silver",
@@ -856,6 +972,38 @@
       "connection": "Jump back to Jay Garrick’s 1940 debut—the very comic Barry Allen is reading when his story begins."
     },
     {
+      "id": "challengers",
+      "year": 1957,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Challengers of the Unknown",
+      "issue": "Showcase #6",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "Four survivors of a plane crash decide to spend their borrowed time together.",
+      "story": "The men walk away from wreckage that should have killed them. Their first great gamble as a team involves a mysterious box and a series of tests. Watch how Jack Kirby gives each specialist something different to do.",
+      "source": "https://en.wikipedia.org/wiki/Challengers_of_the_Unknown",
+      "next": "ff",
+      "connection": "Kirby returns to four adventurers on a dangerous flight, with very different consequences."
+    },
+    {
+      "id": "legion",
+      "year": 1958,
+      "era": "silver",
+      "pub": "DC",
+      "name": "The Legion of Super-Heroes",
+      "issue": "Adventure Comics #247",
+      "credits": [
+        "otto"
+      ],
+      "summary": "Three teenagers from the future invite Superboy to try out for their club.",
+      "story": "Cosmic Boy, Saturn Girl and Lightning Boy know Clark’s biggest secret before he knows their names. A trip to the future turns the hero everyone admires into the anxious new kid taking an entrance exam.",
+      "source": "https://en.wikipedia.org/wiki/Legion_of_Super-Heroes",
+      "next": "supergirl",
+      "connection": "Another young visitor has to work out where she belongs in Superman’s world."
+    },
+    {
       "id": "hal",
       "year": 1959,
       "era": "silver",
@@ -871,6 +1019,22 @@
       "source": "https://en.wikipedia.org/wiki/Hal_Jordan",
       "next": "lantern",
       "connection": "Compare Hal Jordan’s cosmic recruitment with the magical railway lantern Alan Scott discovered in 1940."
+    },
+    {
+      "id": "supergirl",
+      "year": 1959,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Supergirl",
+      "issue": "Action Comics #252",
+      "credits": [
+        "otto"
+      ],
+      "summary": "A rocket opens and Superman meets his cousin Kara.",
+      "story": "Kara’s memories of Argo City give Superman something a history lesson could never supply. Here is a relative who actually grew up among Kryptonians. On Earth she has to learn how to live as Linda Lee.",
+      "source": "https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El)",
+      "next": "kryptonite",
+      "connection": "See how Superman first reconstructed the loss of his home planet."
     },
     {
       "id": "jla",
@@ -991,6 +1155,23 @@
       "connection": "Follow Thor as his rivalry with Loki pulls Marvel’s solo heroes together into the Avengers."
     },
     {
+      "id": "doom",
+      "year": 1962,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Doctor Doom",
+      "issue": "Fantastic Four #5",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Doctor Doom sends three of the Fantastic Four back to the age of pirates.",
+      "story": "Doom wants Blackbeard’s treasure. His time platform puts the Thing in a pirate costume, and Ben finds that the crew likes him rather well. For once, he has a good reason to stay exactly as he is.",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Doom",
+      "next": "inhumans",
+      "connection": "Meet a whole community whose unusual appearances are ordinary at home."
+    },
+    {
       "id": "avengers",
       "year": 1963,
       "era": "silver",
@@ -1059,6 +1240,57 @@
       "connection": "Jump back twenty-five years to Bill Everett’s first Marvel milestone, the Sub-Mariner in 1939."
     },
     {
+      "id": "return",
+      "year": 1964,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Captain America Lives Again",
+      "issue": "Avengers #4",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "The Avengers pull a familiar shield and its owner out of the sea.",
+      "story": "Steve Rogers wakes up with the memory of losing Bucky still fresh. For his rescuers the war ended years ago. The gap between those two experiences gives the Avengers a veteran who also needs their help.",
+      "source": "https://en.wikipedia.org/wiki/Captain_America",
+      "next": "cap",
+      "connection": "Return to the wartime cover that introduced Steve Rogers."
+    },
+    {
+      "id": "fury",
+      "year": 1965,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Nick Fury, Agent of S.H.I.E.L.D.",
+      "issue": "Strange Tales #135",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "A veteran soldier takes command of a spy agency in the sky.",
+      "story": "Nick Fury finds himself surrounded by doubles, hidden machinery and the threat of Hydra. Kirby saves one of the biggest surprises for the moment Fury learns just where his new headquarters is floating.",
+      "source": "https://en.wikipedia.org/wiki/Nick_Fury",
+      "next": "omac",
+      "connection": "Compare Fury’s flying command center with a satellite that commands its own soldier."
+    },
+    {
+      "id": "inhumans",
+      "year": 1965,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Among Us Hide the Inhumans",
+      "issue": "Fantastic Four #45",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Johnny Storm follows a mysterious girl into a hidden family reunion.",
+      "story": "Crystal mistakes Johnny for one of her own people. His flames seem perfectly ordinary to her. That small misunderstanding lets readers meet the Inhumans through a teenager’s crush before the two families come to blows.",
+      "source": "https://en.wikipedia.org/wiki/Inhumans",
+      "next": "panther",
+      "connection": "Another invitation leads the Four into a society they know little about."
+    },
+    {
       "id": "titans",
       "year": 1966,
       "era": "silver",
@@ -1110,6 +1342,23 @@
       "connection": "See how Lee and Kirby’s landmark 1966 run jumped straight from cosmic spectacle to Wakanda."
     },
     {
+      "id": "master",
+      "year": 1966,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Final Chapter",
+      "issue": "The Amazing Spider-Man #33",
+      "credits": [
+        "lee",
+        "ditko"
+      ],
+      "summary": "Peter Parker lies trapped under machinery as water pours in.",
+      "story": "Aunt May needs the serum just beyond Peter’s reach. Steve Ditko stretches a single effort across several pages. Follow the widening panels as Peter inches his shoulders upward and finally has room to stand.",
+      "source": "https://en.wikipedia.org/wiki/If_This_Be_My_Destiny...",
+      "next": "spiderman",
+      "connection": "Go back to the loss Peter remembers as he struggles to lift the weight."
+    },
+    {
       "id": "batgirl",
       "year": 1967,
       "era": "silver",
@@ -1127,6 +1376,38 @@
       "connection": "Compare Barbara Gordon’s bright, resourceful debut with Batman’s shadowy 1939 mystery."
     },
     {
+      "id": "surfer",
+      "year": 1968,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Origin of the Silver Surfer",
+      "issue": "Silver Surfer #1",
+      "credits": [
+        "lee"
+      ],
+      "summary": "Norrin Radd offers to find other worlds if Galactus spares his own.",
+      "story": "From Earth the Surfer looks like a herald of destruction. From Zenn-La he looks like the young man who saved everyone. Stan Lee and John Buscema tell the story from the planet he had to leave behind.",
+      "source": "https://en.wikipedia.org/wiki/Silver_Surfer",
+      "next": "galactus",
+      "connection": "Read the arrival of Galactus again from the perspective of the planet in his path."
+    },
+    {
+      "id": "sauron",
+      "year": 1969,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Sauron",
+      "issue": "X-Men #60",
+      "credits": [
+        "adams"
+      ],
+      "summary": "A doctor treating Havok takes more than he bargained for.",
+      "story": "Karl Lykos lives by draining energy from others. A dose of mutant energy transforms him into a winged predator. Neal Adams gives the creature an enormous wingspan to unfold in the streets of New York.",
+      "source": "https://en.wikipedia.org/wiki/Sauron_(comics)",
+      "next": "savage",
+      "connection": "Follow Lykos to a landscape where a flying reptile fits right in."
+    },
+    {
       "id": "glga",
       "year": 1970,
       "era": "silver",
@@ -1142,6 +1423,361 @@
       "source": "https://en.wikipedia.org/wiki/Green_Lantern/Green_Arrow",
       "next": "hal",
       "connection": "Jump back to Hal Jordan’s 1959 debut to see how far DC’s sci-fi optimism had evolved by 1970."
+    },
+    {
+      "id": "ra",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Daughter of the Demon",
+      "issue": "Batman #232",
+      "credits": [
+        "oneil",
+        "adams"
+      ],
+      "summary": "A stranger walks into the Batcave and calls Batman by his real name.",
+      "story": "Robin has disappeared. Ra’s al Ghul claims his daughter Talia has vanished too. The trail takes Batman far from Gotham, where the apparent rescue mission begins to look suspiciously like a test of his qualifications.",
+      "source": "https://en.wikipedia.org/wiki/Ra%27s_al_Ghul",
+      "next": "jokerback",
+      "connection": "Watch the same creative team bring Batman back to a very different enemy in Gotham."
+    },
+    {
+      "id": "drug",
+      "year": 1971,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Green Goblin Reborn!",
+      "issue": "The Amazing Spider-Man #96",
+      "credits": [
+        "lee",
+        "gilkane"
+      ],
+      "summary": "A rooftop rescue opens a Spider-Man story published without the Comics Code seal.",
+      "story": "Peter can catch a young man who steps off a roof under the influence of drugs. Helping a friend with a similar problem proves much harder. Marvel ran the three-part story despite the Code’s restrictions on depicting drug use.",
+      "source": "https://en.wikipedia.org/wiki/Green_Goblin_Reborn!",
+      "next": "glga",
+      "connection": "Compare two early attempts to draw superhero readers into contemporary social problems."
+    },
+    {
+      "id": "demon",
+      "year": 1972,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "The Demon",
+      "issue": "The Demon #1",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "Merlin binds a demon to a man as Camelot falls.",
+      "story": "Jason Blood collects the past for a living, but a visit to an old tomb brings back far more than he expects. Kirby cuts between medieval siege and modern mystery until Jason and Etrigan share the same space.",
+      "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon",
+      "next": "kamandi",
+      "connection": "Kirby’s other 1972 launch opens among the ruins of a much more familiar civilization."
+    },
+    {
+      "id": "kamandi",
+      "year": 1972,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Kamandi",
+      "issue": "Kamandi, the Last Boy on Earth #1",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "A boy paddles through the ruins of New York City.",
+      "story": "The Statue of Liberty is still recognizable. Almost everything else has changed. Intelligent animals hold power, and Kamandi has to persuade the creatures he meets that a human being can think and speak.",
+      "source": "https://en.wikipedia.org/wiki/Kamandi",
+      "next": "omac",
+      "connection": "Compare two futures Kirby imagined for DC, one after catastrophe and one trying to prevent it."
+    },
+    {
+      "id": "gwen",
+      "year": 1973,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "The Night Gwen Stacy Died",
+      "issue": "The Amazing Spider-Man #121",
+      "credits": [
+        "gilkane"
+      ],
+      "summary": "Spider-Man reaches Gwen with a web line on the way down.",
+      "story": "Gerry Conway and Gil Kane leave a tiny sound effect beside Gwen’s head as the web catches her. Peter is still congratulating himself on the rescue. The reader has a few panels to understand what he has missed.",
+      "source": "https://en.wikipedia.org/wiki/The_Night_Gwen_Stacy_Died",
+      "next": "master",
+      "connection": "Compare the moment Peter’s strength fails him with the day it saved Aunt May."
+    },
+    {
+      "id": "jokerback",
+      "year": 1973,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "The Joker’s Five-Way Revenge!",
+      "issue": "Batman #251",
+      "credits": [
+        "oneil",
+        "adams"
+      ],
+      "summary": "Batman races to save five men who once worked for the Joker.",
+      "story": "The Joker knows a former accomplice betrayed him. He has no idea which one. Batman’s best chance of catching him lies in protecting the very people he once put behind bars.",
+      "source": "https://dcuguide.com/Batman_251",
+      "next": "joker",
+      "connection": "Compare the countdown of threatened victims with the Joker’s first public challenges."
+    },
+    {
+      "id": "omac",
+      "year": 1974,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "One-Man Army Corps",
+      "issue": "OMAC #1",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "A satellite turns factory worker Buddy Blank into a one-man army.",
+      "story": "Buddy works at a factory where even companionship comes off an assembly line. Brother Eye can rebuild his body from orbit. That makes the question of who controls the machinery uncomfortably personal.",
+      "source": "https://dcuguide.com/OMAC_1",
+      "next": "mad",
+      "connection": "Kirby brings another weapon that changes human behavior to Captain America."
+    },
+    {
+      "id": "mutants",
+      "year": 1975,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "The New X-Men Take Over",
+      "issue": "X-Men #94",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Most of Xavier’s original students leave just as a new team moves in.",
+      "story": "Cyclops stays behind to train a group whose members barely know one another. A threat at a military installation cuts their practice short. Chris Claremont makes the question of who will stay as important as the mission.",
+      "source": "https://en.wikipedia.org/wiki/Uncanny_X-Men",
+      "next": "phoenix",
+      "connection": "Jean Grey’s return to the team leads to a desperate flight home."
+    },
+    {
+      "id": "mad",
+      "year": 1976,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Madbomb",
+      "issue": "Captain America #193",
+      "credits": [
+        "kirby"
+      ],
+      "summary": "Captain America and the Falcon face a weapon that turns neighbors against each other.",
+      "story": "A small device can set an entire street fighting. Somewhere there is a much larger model. Jack Kirby opens his Bicentennial adventure by asking what happens when the people Captain America protects become the immediate danger.",
+      "source": "https://wellcomecollection.org/works/zwmbhjc9",
+      "next": "return",
+      "connection": "Look back at the world Steve Rogers woke up in after the war."
+    },
+    {
+      "id": "phoenix",
+      "year": 1976,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Phoenix Rising",
+      "issue": "X-Men #101",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Jean Grey bursts out of Jamaica Bay with a new name.",
+      "story": "Jean pilots a damaged shuttle through a solar storm while her friends shelter behind shielding. When the craft crashes, the others reach the surface first. Dave Cockrum gives Jean’s return the space of a great bird unfolding its wings.",
+      "source": "https://en.wikipedia.org/wiki/Jean_Grey",
+      "next": "dark",
+      "connection": "Follow the Phoenix story to the moment Cyclops holds Jean in his arms."
+    },
+    {
+      "id": "starjammers",
+      "year": 1977,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "The Starjammers",
+      "issue": "X-Men #107",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "A band of space pirates joins the X-Men against the Imperial Guard.",
+      "story": "A rescue mission brings the team to the far side of a galactic conflict. Among the strangers who come to their aid is Corsair, a pirate whose connection to Cyclops reaches all the way back to a childhood plane crash.",
+      "source": "https://en.wikipedia.org/wiki/Starjammers",
+      "next": "dark",
+      "connection": "The Shi’ar will have a much more personal reason to seek out the X-Men."
+    },
+    {
+      "id": "savage",
+      "year": 1978,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Visions of Death!",
+      "issue": "X-Men #115",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "The X-Men encounter a familiar predator in the Savage Land.",
+      "story": "The team has barely survived Magneto’s Antarctic base. Now Sauron can turn the heroes’ own senses against them. Watch how John Byrne draws the difference between what Wolverine sees and what his teammates see.",
+      "source": "https://en.wikipedia.org/wiki/Sauron_(comics)",
+      "next": "sauron",
+      "connection": "Meet the doctor behind the wings in his first encounter with the X-Men."
+    },
+    {
+      "id": "eye",
+      "year": 1979,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "The Submergence of Japan!",
+      "issue": "X-Men #118",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "The journey home takes the X-Men to a city under attack in Japan.",
+      "story": "In the midst of a national emergency, Wolverine meets Mariko Yashida. His teammates learn he speaks Japanese. A few quiet exchanges suggest that the man they know as a brawler has lived a life they know almost nothing about.",
+      "source": "https://uncannyxmen.net/comics/issue/x-men-1st-series-118",
+      "next": "wedding",
+      "connection": "Return to Japan when Logan and Mariko plan to marry."
+    },
+    {
+      "id": "dark",
+      "year": 1980,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Child of Light and Darkness!",
+      "issue": "X-Men #136",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "The X-Men try to bring Jean Grey home before the universe calls her to account.",
+      "story": "The battle moves to the street outside Jean’s family home. Professor Xavier fights for control of her mind. For a moment the team seems to have won, until the consequences of what happened among the stars catch up with them.",
+      "source": "https://en.wikipedia.org/wiki/The_Dark_Phoenix_Saga",
+      "next": "future",
+      "connection": "A few issues later, the team faces consequences that have yet to happen."
+    },
+    {
+      "id": "future",
+      "year": 1981,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Days of Future Past",
+      "issue": "The Uncanny X-Men #141",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "An older Kate Pryde sends her mind back to her teenage body.",
+      "story": "In 2013 the Sentinels rule and most of the X-Men are dead. In 1980 Kitty Pryde is still finding her way around the mansion. Chris Claremont and John Byrne switch between those two lives as Kate tries to stop an assassination.",
+      "source": "https://en.wikipedia.org/wiki/Days_of_Future_Past",
+      "next": "crisis",
+      "connection": "Compare a fight to erase one future with a fight to preserve whole universes."
+    },
+    {
+      "id": "elektra",
+      "year": 1981,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Elektra",
+      "issue": "Daredevil #168",
+      "credits": [
+        "miller"
+      ],
+      "summary": "Matt Murdock recognizes a bounty hunter from his college days.",
+      "story": "A pursuit keeps slipping back into memories of the young woman Matt once loved. Frank Miller takes over the writing as well as the drawing, letting a shared gesture connect the students they were with the fighters they have become.",
+      "source": "https://en.wikipedia.org/wiki/Elektra_(character)",
+      "next": "bullseye",
+      "connection": "Elektra’s place in the Kingpin’s organization makes her a target."
+    },
+    {
+      "id": "bullseye",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Last Hand",
+      "issue": "Daredevil #181",
+      "credits": [
+        "miller"
+      ],
+      "summary": "Bullseye wants his old job back, and Elektra stands in his way.",
+      "story": "The killer tells much of the story himself. He treats Elektra as a professional obstacle. When the action reaches Matt’s doorstep, the distance between that cold calculation and what Matt has lost becomes unbearable.",
+      "source": "https://en.wikipedia.org/wiki/Bullseye_(character)",
+      "next": "roulette",
+      "connection": "Matt gets another chance to decide what Bullseye deserves."
+    },
+    {
+      "id": "roulette",
+      "year": 1983,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Roulette",
+      "issue": "Daredevil #191",
+      "credits": [
+        "miller"
+      ],
+      "summary": "Daredevil brings a revolver to Bullseye’s hospital room.",
+      "story": "Matt tells his silent enemy about a boy who tried to imitate his hero. Each turn of the cylinder interrupts the story with the same question. What exactly has the boy learned from watching Daredevil solve problems with his fists?",
+      "source": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
+      "next": "elektra",
+      "connection": "Go back to Miller’s first issue as writer to see where Matt’s grief began."
+    },
+    {
+      "id": "wedding",
+      "year": 1983,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "The Wedding of Wolverine",
+      "issue": "The Uncanny X-Men #172",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Logan’s friends arrive in Japan for a wedding and find a family feud.",
+      "story": "The guests include Rogue, whose past attacks make her an unwelcome teammate. When poison puts most of the X-Men out of action, Wolverine has to depend on the very person he wanted to send away.",
+      "source": "https://en.wikipedia.org/wiki/Mariko_Yashida",
+      "next": "eye",
+      "connection": "Revisit the quiet meeting that first brought Logan and Mariko together."
+    },
+    {
+      "id": "forge",
+      "year": 1984,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Public Enemy!",
+      "issue": "The Uncanny X-Men #185",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Storm flies into the path of a weapon meant for Rogue.",
+      "story": "A government agent fires a device designed to take away mutant powers. Storm falls from the sky. Forge can pull her from the water, but his part in building the weapon makes the rescue only the start of their story.",
+      "source": "https://en.wikipedia.org/wiki/Forge_(character)",
+      "next": "storm",
+      "connection": "Follow Ororo home as she learns to live without command of the weather."
+    },
+    {
+      "id": "crisis",
+      "year": 1985,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Crisis on Infinite Earths",
+      "issue": "Crisis on Infinite Earths #1",
+      "credits": [
+        "perez"
+      ],
+      "summary": "A wall of white sweeps across parallel Earths.",
+      "story": "Marv Wolfman and George Pérez open their twelve-part series with the destruction of worlds. Pérez fills the panels with people trying to escape, then lets blank space swallow the detail. The Monitor assembles an unlikely group of survivors and defenders.",
+      "source": "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+      "next": "two_worlds",
+      "connection": "Go back to the meeting of two Flashes that helped put DC’s parallel Earths on the map."
+    },
+    {
+      "id": "storm",
+      "year": 1985,
+      "era": "bronze",
+      "pub": "Timely",
+      "name": "Lifedeath II",
+      "issue": "The Uncanny X-Men #198",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Without her powers, Ororo crosses a drought-stricken landscape on foot.",
+      "story": "Storm meets a pregnant woman on the way to her village. Once Ororo could have called down rain. Chris Claremont and Barry Windsor-Smith ask what she can still give, one exhausting step at a time.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "next": "forge",
+      "connection": "Return to the shot that took Storm out of the sky."
     }
   ]
 }

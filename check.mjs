@@ -27,12 +27,14 @@ const home = readFileSync('dist/index.html', 'utf8')
 const timeline = readFileSync('dist/timeline/index.html', 'utf8')
 assert(home.includes('/golden-age/'))
 assert(home.includes('/silver-age/'))
+assert(home.includes('/bronze-age/'))
 assert(home.includes('/timeline/'))
 assert.equal(new Set(events.map(e => e.id)).size, events.length)
 for (const event of events) {
   const url = '/stories/' + event.id + '/'
   assert(timeline.includes(url))
   const page = readFileSync('dist' + url + 'index.html', 'utf8')
+  assert(page.includes('/' + event.era + '-age/#year-' + event.year), event.id + ' timeline link')
   assert(page.includes('/stories/' + event.next + '/'))
   for (const id of event.credits) {
     assert(page.includes('/creators/' + id + '/'))
@@ -56,10 +58,17 @@ for (const event of events) {
 const timelineChecks = [
   ['dist/timeline/index.html', events],
   ['dist/golden-age/index.html', events.filter(e => e.era === 'golden')],
+  ['dist/bronze-age/index.html', events.filter(e => e.era === 'bronze')],
   ['dist/silver-age/index.html', events.filter(e => e.era === 'silver')],
 ]
 for (const [file, expectedEvents] of timelineChecks) {
   const html = readFileSync(file, 'utf8')
+  const route = file.replace(/^dist/, '').replace(/index\.html$/, '')
+  assert(html.includes('href="' + route + '" aria-current="page"'), file + ' active tab')
+  assert(expectedEvents.length > 0, file + ' empty timeline')
+  for (const pub of publishers) {
+    assert.equal(html.includes('data-filter="' + pub.id + '"'), expectedEvents.some(e => e.pub === pub.id))
+  }
   const branches = html.split('data-story="').slice(1)
   assert.equal(branches.length, expectedEvents.length, file)
   for (const branch of branches) {

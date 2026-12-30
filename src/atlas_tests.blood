@@ -17,6 +17,7 @@ test "cover_slug maps shared covers" {
 
 test "era_label formats era ids" {
     assert era_label("golden") == "Golden Age"
+    assert era_label("bronze") == "Bronze Age"
     assert era_label("silver") == "Silver Age"
 }
 
@@ -95,7 +96,7 @@ test "build_site renders pages into MemFs" {
         build_site()?
 
         let home = std.sys.Fs.read_text("dist/index.html")?
-        assert home.contains("Golden &amp; Silver Ages")
+        assert home.contains("Three Ages of Comics")
         assert home.contains("/golden-age/")
         assert home.contains("/silver-age/")
         assert home.contains("/timeline/")
@@ -140,6 +141,7 @@ test "build_site renders pages into MemFs" {
         let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
         assert sitemap.contains("https://www.comicstories.org/golden-age/")
         assert sitemap.contains("https://www.comicstories.org/silver-age/")
+        assert sitemap.contains("https://www.comicstories.org/bronze-age/")
         assert sitemap.contains("https://www.comicstories.org/stories/superman/")
         assert sitemap.contains("https://www.comicstories.org/support/")
         assert !sitemap.contains("404.html")

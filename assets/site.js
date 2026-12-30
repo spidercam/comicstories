@@ -220,7 +220,7 @@ if (explorer) {
           }).join('')}</nav>`
         : ''
       info.innerHTML = `<div class="panel-title">${backBtn}<svg aria-hidden="true"><use href="/icons.svg#${e?'book':'people'}"/></svg>${e?'Story details':'Creator details'}</div>` + trailHtml + (e ?
-        `<small>${byPub[e.pub]} · ${e.era === 'silver' ? 'Silver Age' : 'Golden Age'} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
+        `<small>${byPub[e.pub]} · ${e.era[0].toUpperCase() + e.era.slice(1) + ' Age'} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
         <p>${e.story}</p><a class="full" href="/stories/${id}/">Open story ↗</a>
         <h3>Creators</h3>${connected.map(personLink).join('')}
         <h3>Story connection</h3><p>${e.connection}</p>${storyLink(next)}` :
