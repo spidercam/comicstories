@@ -793,11 +793,11 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
         out.push("\n<nav class=\"story-nav\" aria-label=\"Chronological navigation\">")
         if pos > 0 {
             let prev_ev = atlas.events[pos - 1]
-            out.push("<a class=\"story-prev\" href=\"/stories/${prev_ev.id}/\"><small>← Previous (${prev_ev.year})</small><strong>${escape_html(prev_ev.name)}</strong></a>")
+            out.push("<a class=\"story-prev\" rel=\"prev\" href=\"/stories/${prev_ev.id}/\">${render_icon("arrow")}<span><small>Previous · ${prev_ev.year}</small><strong>${escape_html(prev_ev.name)}</strong></span></a>")
         }
         if pos + 1 < atlas.events.len() {
             let next_ev = atlas.events[pos + 1]
-            out.push("<a class=\"story-next\" href=\"/stories/${next_ev.id}/\"><small>Next (${next_ev.year}) →</small><strong>${escape_html(next_ev.name)}</strong></a>")
+            out.push("<a class=\"story-next\" rel=\"next\" href=\"/stories/${next_ev.id}/\"><span><small>Next · ${next_ev.year}</small><strong>${escape_html(next_ev.name)}</strong></span>${render_icon("arrow")}</a>")
         }
         out.push("</nav>")
     }

@@ -220,10 +220,10 @@ test "build_site renders pages into MemFs" {
         assert story_page.contains("Stories that lead here")
         assert story_page.contains("/stories/oldcastle/")
         assert story_page.contains("class=\"story-nav\"")
-        assert story_page.contains("Next (1948)")
+        assert story_page.contains("Next · 1948")
 
         let oldcastle_page = std.sys.Fs.read_text("dist/stories/oldcastle/index.html")?
-        assert oldcastle_page.contains("← Previous (1938)")
+        assert oldcastle_page.contains("Previous · 1938")
 
         let stories_index = std.sys.Fs.read_text("dist/stories/index.html")?
         assert stories_index.contains("class=\"find\"")
