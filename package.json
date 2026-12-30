@@ -6,9 +6,8 @@
     "build": "node prepare.mjs && PATH=$HOME/.blood/bin:$PATH blood run --release && rm dist/atlas.json dist/links.html"
   },
   "devDependencies": {
-    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/inter": "^6.0.1",
     "@fontsource/anton": "^6.0.1",
-    "@fontsource/bangers": "^6.0.1",
     "cf": "^1.4.0"
   },
   "packageManager": "pnpm@12.31.0"

@@ -5,6 +5,10 @@ assert(pages.length >= 11)
 for(const file of pages) {
   const html = readFileSync('dist/'+file,'utf8')
   assert(!/@[a-z]+/.test(html),file)
+  if (file !== 'search/index.html') {
+    assert(html.includes('id="theme"'),file)
+    assert(html.includes('/theme.js') && html.indexOf('/theme.js') < html.indexOf('/style.css'),file)
+  }
   for(const [,link] of html.matchAll(/(?:href|src)=["'](\/[^"'#]*)/g)){
     assert(existsSync('dist'+link+(link.endsWith('/')?'index.html':'')),file+' → '+link)
   }

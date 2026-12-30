@@ -3,19 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>@title | Comic Stories</title>
 <link rel="canonical" href="https://www.comicstories.org/@path">
+<script src="/theme.js"></script>
+<link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="/bolt.svg">
 <script defer src="/site.js"></script>
 </head>
 <body>
+<a class="skip" href="#content">Skip to content</a>
 <header><div class="wrap">
-<a class="logo panel" aria-label="Comic Stories" href="/">Comic<span>Stories</span></a>
-<nav><a href="/timeline/">Timeline</a><a href="/creators/">Creators</a><a href="/stories/">Stories</a><a href="/library/">Library</a></nav>
-<button id="search" aria-label="Search stories"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></button>
-</div></header>
-<main class="wrap">@body</main>
-<footer class="wrap"><a class="logo" href="/">Comic<span>Stories</span></a><a href="/about/">About this project</a></footer>
-<dialog aria-label="Search stories"><form method="dialog"><input type="search" placeholder="Search stories, years or creators" aria-label="Search" autofocus><button aria-label="Close">×</button></form><div id="results"></div><p hidden>No matching stories.</p></dialog>
+<a class="logo" aria-label="Comic Stories" href="/">Comic <span>Stories</span></a>
+<nav aria-label="Main">
+<a href="/timeline/"><svg aria-hidden="true"><use href="/icons.svg#timeline"/></svg>Timeline</a>
+<a href="/creators/"><svg aria-hidden="true"><use href="/icons.svg#people"/></svg>Creators</a>
+<a href="/stories/"><svg aria-hidden="true"><use href="/icons.svg#book"/></svg>Stories</a>
+<a href="/library/"><svg aria-hidden="true"><use href="/icons.svg#library"/></svg>Library</a>
+</nav>
+<div class="tools">
+<button id="search" aria-label="Search the collection" aria-keyshortcuts="/"><svg aria-hidden="true"><use href="/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button>
+<button id="theme" aria-label="Change theme"><svg aria-hidden="true"><use href="/icons.svg#moon"/></svg><svg aria-hidden="true"><use href="/icons.svg#sun"/></svg></button>
+</div></div></header>
+<main id="content" class="wrap">@body</main>
+<footer class="wrap"><a class="logo" href="/" aria-label="Comic Stories">Comic <span>Stories</span></a><a href="/about/">About &amp; sources</a><a href="https://github.com/spidercam/comicstories">GitHub ↗</a></footer>
+<dialog id="lookup" aria-label="Search the collection"><form method="dialog"><svg aria-hidden="true"><use href="/icons.svg#search"/></svg><input type="search" placeholder="Find a creator, story or year…" aria-label="Search" autofocus><button aria-label="Close search"><svg aria-hidden="true"><use href="/icons.svg#close"/></svg></button></form><div id="results"></div><p hidden>No matches. Try a different name or year.</p></dialog>
 </body></html>

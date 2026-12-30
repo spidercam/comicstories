@@ -1,7 +1,4 @@
-const mark = new URLSearchParams(location.search).get('logo')
-if (['panel','bolt','press'].includes(mark)) document.querySelector('header .logo').classList.replace('panel', mark)
-
-const modal = document.querySelector('dialog')
+const modal = document.querySelector("#lookup")
 const input = modal.querySelector('input')
 const results = modal.querySelector('#results')
 document.querySelector('#search').onclick = async () => {
@@ -22,9 +19,28 @@ input.oninput = () => {
   }
   modal.querySelector('p').hidden = !!results.querySelector('a:not([hidden])')
 }
+document.addEventListener('keydown', event => {
+  if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey &&
+      !event.target.matches('input,textarea,select') && !modal.open) {
+    event.preventDefault()
+    document.querySelector('#search').click()
+  }
+})
+modal.addEventListener('click', event => {
+  if (event.target === modal) modal.close()
+})
+const find = document.querySelector('.find')
+if (find) {
+  find.hidden = false
+  const profiles = document.querySelectorAll('.profile')
+  find.oninput = () => {
+    for (const card of profiles) card.hidden = !card.textContent.toLowerCase().includes(find.value.trim().toLowerCase())
+    document.querySelector('#empty').hidden = !!document.querySelector('.profile:not([hidden])')
+  }
+}
 const current = location.pathname === '/' ? '/timeline/' : location.pathname
 for (const item of document.querySelectorAll('nav a')) {
-  if (current.startsWith(item.pathname)) item.setAttribute('aria-current','page')
+  if (current.startsWith(item.pathname) || (item.pathname === '/library/' && document.querySelector('article .tag'))) item.setAttribute('aria-current','page')
 }
 const filters = document.querySelector('.filters')
 let selectPublisher
@@ -32,7 +48,7 @@ if (filters) {
   filters.hidden = false
   const jump = document.querySelector('#year')
   if (jump) {
-    jump.hidden = false
+    jump.parentElement.hidden = false
     jump.onchange = () => {
       if (!jump.value) return
       const section = document.getElementById('year-'+jump.value)
@@ -75,8 +91,11 @@ if (explorer) {
     const mobile = matchMedia('(max-width: 900px)')
     const byId = Object.fromEntries(events.map(e=>[e.id,e]))
     const first = () => branches.find(b=>!b.hidden).dataset.story
-    const storyLink = e => `<a href="/stories/${e.id}/">${e.name} · ${e.year} <b>→</b></a>`
-    const personLink = id => `<a href="/creators/${id}/">${people[id][0]} <b>→</b></a>`
+    const storyLink = e => {
+      const image = document.querySelector(`[data-story="${e.id}"] img`)
+      return `<a class="related" href="/stories/${e.id}/">${image.outerHTML}<span>${e.name}<small>${e.issue} · ${e.year}</small></span><b>›</b></a>`
+    }
+    const personLink = id => `<a href="/creators/${id}/">${people[id][0]} <b>›</b></a>`
     let origin
     function show(id) {
       const e = byId[id]
@@ -95,14 +114,14 @@ if (explorer) {
       const [name,role,bio] = people[id] || []
       const next = e && byId[e.next]
       const partners = e ? [] : [...new Set(connected.flatMap(t=>t.credits))].filter(p=>p!==id)
-      info.innerHTML = e ?
+      info.innerHTML = `<div class="panel-title"><svg aria-hidden="true"><use href="/icons.svg#${e?'book':'people'}"/></svg>${e?'Story details':'Creator details'}</div>` + (e ?
         `<small>${publishers[e.pub]} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
-        <p>${e.summary}</p><a class="full" href="/stories/${id}/">Explore story ↗</a>
-        <h4>Creators</h4>${connected.map(personLink).join('')}
-        <h4>Story connection</h4><p>${e.connection}</p>${storyLink(next)}` :
+        <p>${e.story}</p><a class="full" href="/stories/${id}/">Open story ↗</a>
+        <h3>Creators</h3>${connected.map(personLink).join('')}
+        <h3>Story connection</h3><p>${e.connection}</p>${storyLink(next)}` :
         `<small>${role}</small><h2>${name}</h2><p>${bio}</p><a class="full" href="/creators/${id}/">View profile ↗</a>
-        <h4>Stories</h4>${connected.map(storyLink).join('')}
-        ${partners.length ? '<h4>Collaborators</h4>'+partners.map(personLink).join('') : ''}`
+        <h3>Stories</h3>${connected.map(storyLink).join('')}
+        ${partners.length ? '<h3>Collaborators</h3>'+partners.map(personLink).join('') : ''}`)
       aside.scrollTop=0
     }
     function close() {
@@ -112,14 +131,14 @@ if (explorer) {
     }
     aside.querySelector('button').onclick=close
     document.addEventListener('click', ev=>{
-      if(mobile.matches && !aside.hidden && !ev.composedPath().includes(aside)){
+      if(!modal.open && mobile.matches && !aside.hidden && !ev.composedPath().includes(aside)){
         ev.preventDefault()
         ev.stopPropagation()
         close()
       }
     },true)
     document.addEventListener('keydown',ev=>{
-      if(modal.open || aside.hidden) return
+      if(modal.open || aside.hidden || ev.defaultPrevented) return
       if(ev.key==='Escape') close()
       if(mobile.matches && ev.key==='Tab'){
         const first=aside.querySelector('button'), last=info.lastElementChild
@@ -154,3 +173,10 @@ if (explorer) {
     if(!mobile.matches) show(first())
   }
 }
+modal.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    event.preventDefault()
+    event.stopPropagation()
+    modal.close()
+  }
+})
