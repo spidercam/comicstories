@@ -4,7 +4,7 @@ An interactive Golden, Silver, Bronze and Modern Age timeline of DC, Timely (Mar
 
 ## Local development
 
-Install [mise](https://mise.jdx.dev/) and [Blood](https://blood-lang.org/) 0.0.24. The mise configuration adds ~/.blood/bin to PATH. In this directory, review mise.toml and run:
+Install [mise](https://mise.jdx.dev/) and [Blood](https://blood-lang.org/) 0.0.25. The mise configuration adds ~/.blood/bin to PATH. In this directory, review mise.toml and run:
 
 ```sh
 mise trust
