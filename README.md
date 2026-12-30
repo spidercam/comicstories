@@ -26,4 +26,6 @@ pnpm manages the Cloudflare CLI and self-hosted fonts. prepare.mjs copies the as
 
 ## Deployment
 
-From master, authenticate with Cloudflare CLI using `pnpm exec cf auth login` if needed. Run `mise run deploy` to check and publish Workers Static Assets to both configured domains and the workers.dev address. Git pushes do not trigger deployments.
+Pushes to `master` automatically run `.github/workflows/deploy.yml`, which checks, builds, and deploys Workers Static Assets to Cloudflare (requires `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets).
+
+To deploy manually from `master`, authenticate with the Cloudflare CLI using `pnpm exec cf auth login` if needed, then run `mise run deploy`.

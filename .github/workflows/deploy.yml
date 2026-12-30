@@ -1,0 +1,99 @@
+name: Build and Deploy to Cloudflare
+
+on:
+  push:
+    branches: ["master"]
+  pull_request:
+    branches: ["master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "cloudflare-deploy-${{ github.ref }}"
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  BLOOD_VERSION: "0.0.24"
+  CF_SEND_TELEMETRY: "false"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup mise (Node & pnpm)
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
+
+      - name: Use installed Clang or install it if missing
+        run: |
+          if command -v clang; then
+            clang --version
+            exit 0
+          fi
+          for compiler in /usr/bin/clang-[0-9]*; do
+            if [[ "$compiler" =~ /clang-[0-9]+$ ]] && "$compiler" --version; then
+              mkdir -p "$RUNNER_TEMP/clang-bin"
+              ln -s "$compiler" "$RUNNER_TEMP/clang-bin/clang"
+              echo "$RUNNER_TEMP/clang-bin" >> "$GITHUB_PATH"
+              exit 0
+            fi
+          done
+          sudo apt-get update
+          sudo apt-get install -y clang
+
+      - name: Cache Blood toolchain
+        id: cache-blood-toolchain
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.blood
+          key: blood-toolchain-${{ runner.os }}-${{ runner.arch }}-${{ env.BLOOD_VERSION }}
+
+      - name: Install Blood ${{ env.BLOOD_VERSION }} (verified release archive)
+        if: steps.cache-blood-toolchain.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          ver="${BLOOD_VERSION}"
+          archive="blood-${ver}-linux-x86_64.tar.gz"
+          base="https://github.com/anomalyco/blood/releases/download/v${ver}"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 \
+            "${base}/${archive}" -o "${tmp}/${archive}"
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 \
+            "${base}/SHA256SUMS.txt" -o "${tmp}/SHA256SUMS.txt"
+
+          (cd "$tmp" && grep "  ${archive}\$" SHA256SUMS.txt | sha256sum -c -)
+
+          dest="$HOME/.blood/toolchains/v${ver}"
+          mkdir -p "$dest" "$HOME/.blood/bin"
+          tar -xzf "${tmp}/${archive}" -C "$dest"
+          ln -sfn "$dest" "$HOME/.blood/default"
+          ln -sfn "../default/blood" "$HOME/.blood/bin/blood"
+
+      - name: Add Blood to PATH
+        run: echo "$HOME/.blood/bin" >> "$GITHUB_PATH"
+
+      - name: Install dependencies
+        run: mise run setup
+
+      - name: Check and build site
+        run: mise run check
+
+      - name: Dry-run Cloudflare deploy
+        if: github.event_name == 'pull_request'
+        run: pnpm exec cf deploy dist --dry-run
+
+      - name: Deploy to Cloudflare Workers Static Assets
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
+        run: pnpm exec cf deploy dist
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
