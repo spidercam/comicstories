@@ -15,6 +15,14 @@
     {
       "id": "Dell",
       "label": "Disney"
+    },
+    {
+      "id": "Image",
+      "label": "Image"
+    },
+    {
+      "id": "Indie",
+      "label": "Indie"
     }
   ],
   "people": [
@@ -293,6 +301,108 @@
       "name": "Scott Snyder",
       "role": "Writer",
       "bio": "Snyder builds mysteries out of the streets beneath Batman’s feet. In Absolute Batman, Bruce Wayne’s knowledge of how Gotham was built gives him an advantage that money once bought."
+    },
+    {
+      "id": "sim",
+      "name": "Dave Sim",
+      "role": "Writer & artist",
+      "bio": "Sim turned a black-and-white barbarian parody into a 300-issue self-published epic. By keeping full ownership of Cerebus, he proved an independent cartoonist could build a lasting career outside the major publishers."
+    },
+    {
+      "id": "eastman",
+      "name": "Kevin Eastman",
+      "role": "Writer & artist",
+      "bio": "Working at a kitchen table in New Hampshire, Eastman sketched a masked turtle holding nunchucks as a late-night joke. His gritty brushwork helped turn a self-published spoof into a global phenomenon."
+    },
+    {
+      "id": "laird",
+      "name": "Peter Laird",
+      "role": "Writer & artist",
+      "bio": "Laird teamed with Kevin Eastman to self-publish Teenage Mutant Ninja Turtles under Mirage Studios. His clean linework and science-fiction instincts grounded their absurd premise in earnest martial-arts adventure."
+    },
+    {
+      "id": "sakai",
+      "name": "Stan Sakai",
+      "role": "Writer & artist",
+      "bio": "Sakai blends painstaking research into Edo-period Japan with crisp, expressive cartooning. Across four decades of Usagi Yojimbo, his wandering rabbit samurai moves effortlessly between quiet folklore and sudden swordplay."
+    },
+    {
+      "id": "jsmith",
+      "name": "Jeff Smith",
+      "role": "Writer & artist",
+      "bio": "Smith self-published Bone through his own Cartoon Books imprint, pairing slapstick Duckburg-style cartooning with a sweeping fantasy saga. His expressive characters carry humor and dread in the same panel."
+    },
+    {
+      "id": "mignola",
+      "name": "Mike Mignola",
+      "role": "Writer & artist",
+      "bio": "Mignola carves stories out of deep black shadow, ancient folklore and understated deadpan humor. With Hellboy he fused pulp monsters, European myth and Jack Kirby’s sense of monumental scale."
+    },
+    {
+      "id": "mcfarlane",
+      "name": "Todd McFarlane",
+      "role": "Writer & artist",
+      "bio": "McFarlane reinvented Spider-Man’s posture and webbing with elastic energy and intricate detail. In 1992 he helped launch Image Comics, turning his creator-owned antihero Spawn into a pillar of the decade."
+    },
+    {
+      "id": "jimlee",
+      "name": "Jim Lee",
+      "role": "Artist & co-creator",
+      "bio": "Lee’s sleek, high-impact layouts defined the look of 1990s superhero comics. After co-creating the best-selling X-Men #1, he founded WildStorm as one of the original partners of Image Comics."
+    },
+    {
+      "id": "liefeld",
+      "name": "Rob Liefeld",
+      "role": "Writer & artist",
+      "bio": "Liefeld brought kinetic, larger-than-life bravado to Marvel’s mutant titles, co-creating Cable and Deadpool. As an Image co-founder, his Youngblood #1 became the new publisher’s very first release."
+    },
+    {
+      "id": "larsen",
+      "name": "Erik Larsen",
+      "role": "Writer & artist",
+      "bio": "Larsen channels the muscular energy of classic superhero comics into a single, uninterrupted creator-owned saga. Writing and drawing The Savage Dragon for decades, he lets his cast age and change in real time."
+    },
+    {
+      "id": "silvestri",
+      "name": "Marc Silvestri",
+      "role": "Artist & co-creator",
+      "bio": "Silvestri honed his moody, razor-sharp linework on Uncanny X-Men and Wolverine before helping found Image Comics. Through Top Cow and Cyberforce, he brought high-contrast sci-fi action to the 1990s boom."
+    },
+    {
+      "id": "david",
+      "name": "Peter David",
+      "role": "Writer",
+      "bio": "David built a reputation for sharp dialogue, long-form character work and inventive genre twists. On Spider-Man 2099 he crafted a brand-new hero whose corporate dystopia felt distinct from Peter Parker’s New York."
+    },
+    {
+      "id": "leonardi",
+      "name": "Rick Leonardi",
+      "role": "Artist",
+      "bio": "Leonardi’s fluid, angular figures gave Marvel’s futuristic 2099 line its signature silhouette. His design for Miguel O’Hara’s dark blue and red costume immediately stood out on crowded 1990s racks."
+    },
+    {
+      "id": "jfmoore",
+      "name": "John Francis Moore",
+      "role": "Writer",
+      "bio": "Moore anchored the wider Marvel 2099 universe, guiding both Doom 2099 and X-Men 2099. He used the distant future to test whether classic Marvel ideals could survive in a world run by megacorporations."
+    },
+    {
+      "id": "kirkman",
+      "name": "Robert Kirkman",
+      "role": "Writer & co-creator",
+      "bio": "Kirkman reshaped modern creator-owned comics by treating genre premises as long-haul soap operas where consequences stick. Through Invincible, The Walking Dead and Skybound, he proved indie titles could rival any franchise."
+    },
+    {
+      "id": "vaughan",
+      "name": "Brian K. Vaughan",
+      "role": "Writer",
+      "bio": "Vaughan builds high-concept speculative worlds around intimate human relationships and sharp cliffhangers. With Saga he turned a sprawling space opera into a deeply personal story about parenthood in wartime."
+    },
+    {
+      "id": "staples",
+      "name": "Fiona Staples",
+      "role": "Artist",
+      "bio": "Staples pairs painterly color with expressive, character-first acting on every page of Saga. Her imaginative alien designs and warm lighting make an impossible galaxy feel lived-in and immediate."
     }
   ],
   "events": [
@@ -2181,6 +2291,22 @@
       "connection": "The Shi’ar will have a much more personal reason to seek out the X-Men."
     },
     {
+      "id": "cerebus",
+      "year": 1977,
+      "era": "bronze",
+      "pub": "Indie",
+      "name": "Cerebus",
+      "issue": "Cerebus #1",
+      "credits": [
+        "sim"
+      ],
+      "summary": "A self-published sword-and-sorcery parody stars a gruff, three-foot aardvark.",
+      "story": "Dave Sim launched Cerebus under his own Aardvark-Vanaheim imprint as a tongue-in-cheek answer to Conan the Barbarian. What began as a sharp black-and-white spoof soon grew into a 6,000-page saga of politics, religion and ambition. Its direct-market success helped prove that independent creators could survive without Big Two backing.",
+      "source": "https://en.wikipedia.org/wiki/Cerebus_the_Aardvark",
+      "next": "tmnt",
+      "connection": "See how another black-and-white self-published comic turned parody into an independent phenomenon."
+    },
+    {
       "id": "savage",
       "year": 1978,
       "era": "bronze",
@@ -2422,6 +2548,39 @@
       "connection": "Follow the wave of British writers reshaping DC’s horror and surreal titles into Grant Morrison’s Animal Man."
     },
     {
+      "id": "tmnt",
+      "year": 1984,
+      "era": "bronze",
+      "pub": "Indie",
+      "name": "Teenage Mutant Ninja Turtles",
+      "issue": "Teenage Mutant Ninja Turtles #1",
+      "credits": [
+        "eastman",
+        "laird"
+      ],
+      "summary": "Four mutated reptiles trained in ninjutsu take to the rooftops of New York.",
+      "story": "Funded with a tax refund and a family loan, Kevin Eastman and Peter Laird printed 3,000 oversized black-and-white copies of Mirage Studios’ debut issue. Packed with moody shadows and playful nods to Frank Miller’s Daredevil, the book sold out almost overnight. It ignited the mid-1980s black-and-white indie boom and created four pop-culture icons.",
+      "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)",
+      "next": "elektra",
+      "connection": "Look back at Frank Miller’s Daredevil, whose ninjas and gritty rooftops inspired Eastman and Laird’s spoof."
+    },
+    {
+      "id": "usagi",
+      "year": 1984,
+      "era": "bronze",
+      "pub": "Indie",
+      "name": "Usagi Yojimbo’s Debut",
+      "issue": "Albedo Anthropomorphics #2",
+      "credits": [
+        "sakai"
+      ],
+      "summary": "A masterless rabbit samurai wanders feudal Japan in a quiet anthology debut.",
+      "story": "Stan Sakai introduced Miyamoto Usagi in an eight-page black-and-white backup for Thoughts & Images’ Albedo Anthropomorphics. Inspired by classic samurai cinema and the historical swordsman Miyamoto Musashi, the story balances lighthearted visual charm with strict bushido honor. Readers immediately took to the wandering bodyguard’s calm resolve.",
+      "source": "https://en.wikipedia.org/wiki/Usagi_Yojimbo",
+      "next": "usagi87",
+      "connection": "Follow Miyamoto Usagi from his anthology debut into his own ongoing series."
+    },
+    {
       "id": "crisis",
       "year": 1985,
       "era": "bronze",
@@ -2468,6 +2627,22 @@
       "source": "https://en.wikipedia.org/wiki/For_the_Man_Who_Has_Everything",
       "next": "watch",
       "connection": "See Alan Moore and Dave Gibbons reunite the very next year to deconstruct superheroes in Watchmen."
+    },
+    {
+      "id": "miracleman",
+      "year": 1985,
+      "era": "bronze",
+      "pub": "Indie",
+      "name": "Miracleman",
+      "issue": "Miracleman #1",
+      "credits": [
+        "moore"
+      ],
+      "summary": "A middle-aged journalist remembers the magic word that once made him a god.",
+      "story": "Published in America by Eclipse Comics after its British debut in Warrior, Alan Moore’s revival strips away decades of cheerful superhero nostalgia. Michael Moran’s forgotten past returns in a burst of lightning, forcing an ordinary man to confront the terrifying reality of superhuman power. Alongside Swamp Thing, it signaled the arrival of a darker, literary era.",
+      "source": "https://en.wikipedia.org/wiki/Miracleman_(comic_book)",
+      "next": "olympus",
+      "connection": "See where Alan Moore takes the idea of a superhuman loose in the real world three years later."
     },
     {
       "id": "returns",
@@ -2534,6 +2709,22 @@
       "connection": "Compare Gordon’s private doubts here with his first appearance as Bruce Wayne’s dinner companion."
     },
     {
+      "id": "usagi87",
+      "year": 1987,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Usagi Yojimbo",
+      "issue": "Usagi Yojimbo #1",
+      "credits": [
+        "sakai"
+      ],
+      "summary": "Miyamoto Usagi steps into his own ongoing saga of feudal adventure and folklore.",
+      "story": "Fantagraphics Books gave Stan Sakai’s ronin a solo title where every village holds a new moral test or hidden ambush. Sakai’s crisp, uncluttered ink work makes sword duels easy to read while weaving real Edo customs into the background. The series went on to become one of the longest-running single-creator comics in history.",
+      "source": "https://en.wikipedia.org/wiki/Usagi_Yojimbo",
+      "next": "tmnt",
+      "connection": "Meet the fellow black-and-white indie heroes who became frequent crossover allies of the wandering samurai."
+    },
+    {
       "id": "joke",
       "year": 1988,
       "era": "modern",
@@ -2564,6 +2755,38 @@
       "source": "https://en.wikipedia.org/wiki/Animal_Man_(comic_book)",
       "next": "adult",
       "connection": "Another parent tries to fit a new life in costume around family obligations."
+    },
+    {
+      "id": "venom",
+      "year": 1988,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Venom",
+      "issue": "The Amazing Spider-Man #300",
+      "credits": [
+        "mcfarlane"
+      ],
+      "summary": "Spider-Man’s discarded alien costume bonds with a vengeful rival.",
+      "story": "Written by David Michelinie and drawn by Todd McFarlane, the 300th anniversary issue gives Peter Parker a terrifying dark mirror. Eddie Brock knows Spider-Man’s secret identity, cancels out his spider-sense and wears a grinning, monstrous version of his old black suit. McFarlane’s wild anatomy and contorted poses made Venom an instant fan favorite.",
+      "source": "https://www.marvel.com/comics/issue/6701/the_amazing_spider-man_1963_300",
+      "next": "torment",
+      "connection": "Follow Todd McFarlane from defining Spider-Man’s most famous modern villain to launching his own solo title."
+    },
+    {
+      "id": "olympus",
+      "year": 1988,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Olympus",
+      "issue": "Miracleman #15",
+      "credits": [
+        "moore"
+      ],
+      "summary": "A battle between superhumans lays waste to London and reshapes the world.",
+      "story": "In the climax of Alan Moore and John Totleben’s Eclipse run, Kid Miracleman’s return turns a superhero brawl into an unflinching catastrophe. Rather than resetting the status quo, Miracleman steps out of the rubble to remake human civilization from above. Few comics have pushed the consequences of absolute power further.",
+      "source": "https://en.wikipedia.org/wiki/Miracleman_(comic_book)",
+      "next": "watch",
+      "connection": "Compare two Alan Moore stories that ask what happens when godlike heroes stop playing by human rules."
     },
     {
       "id": "arkham",
@@ -2598,6 +2821,22 @@
       "connection": "See how Ororo survived an earlier loss of the powers she once took for granted."
     },
     {
+      "id": "torment",
+      "year": 1990,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Torment",
+      "issue": "Spider-Man #1",
+      "credits": [
+        "mcfarlane"
+      ],
+      "summary": "A solo-authored Spider-Man launch shatters sales records with gothic atmosphere.",
+      "story": "Marvel gave superstar artist Todd McFarlane both writing and art duties on a brand-new Spider-Man series. Sending Peter Parker into the sewers after a crazed Lizard, McFarlane filled every page with dense spaghetti webbing and moody shadows. Selling more than two million copies, it proved fans followed star creators as much as famous characters.",
+      "source": "https://www.marvel.com/comics/issue/10801/spider-man_1990_1",
+      "next": "spawn",
+      "connection": "See what happened when McFarlane took his dark, hyper-detailed style out of Marvel to co-found Image Comics."
+    },
+    {
       "id": "gauntlet",
       "year": 1991,
       "era": "modern",
@@ -2612,6 +2851,55 @@
       "source": "https://en.wikipedia.org/wiki/The_Infinity_Gauntlet",
       "next": "crisis",
       "connection": "Compare how Pérez draws the disappearance of a person and the destruction of an entire world."
+    },
+    {
+      "id": "deadpool",
+      "year": 1991,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Deadpool",
+      "issue": "The New Mutants #98",
+      "credits": [
+        "liefeld"
+      ],
+      "summary": "A wisecracking mercenary in red and black crashes Cable’s team.",
+      "story": "Co-created by Rob Liefeld and Fabian Nicieza, Wade Wilson arrives as a hired assassin sent to take down Cable and the New Mutants. Even in his brief first appearance, Deadpool’s motor-mouthed banter and acrobatic swordplay stood out from the grim tone of early-1990s action books. Within a few issues, the series transformed into the blockbuster X-Force.",
+      "source": "https://www.marvel.com/comics/issue/10455/new_mutants_1983_98",
+      "next": "youngblood",
+      "connection": "Follow Rob Liefeld from his breakout mutant antihero to the very first comic released by Image."
+    },
+    {
+      "id": "xmen91",
+      "year": 1991,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Mutant Genesis",
+      "issue": "X-Men #1",
+      "credits": [
+        "claremont",
+        "jimlee"
+      ],
+      "summary": "Two rosters of X-Men unite against Magneto in the best-selling comic of all time.",
+      "story": "Chris Claremont and Jim Lee relaunched Marvel’s mutants with four interlocking covers and a massive cast led by Cyclops, Wolverine and Storm. Lee’s dynamic character designs defined how a generation pictured the X-Men, even as creative tensions soon sent both creators down different paths. Over eight million copies made it the peak of the 1990s comics boom.",
+      "source": "https://www.marvel.com/comics/issue/14281/x-men_1991_1",
+      "next": "wildcats",
+      "connection": "See where Jim Lee went after setting the single-issue sales record on X-Men."
+    },
+    {
+      "id": "bone",
+      "year": 1991,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Out from Boneville",
+      "issue": "Bone #1",
+      "credits": [
+        "jsmith"
+      ],
+      "summary": "Three cartoon cousins get chased out of town and stumble into an epic valley.",
+      "story": "Jeff Smith launched Bone through his own Cartoon Books imprint, dropping three expressive white cartoon figures into a richly drawn wilderness of dragons and rat creatures. Fone Bone’s earnestness and Phoney Bone’s schemes keep the opening light, yet hints of a deeper fantasy quickly gather. Its collected editions later helped introduce a whole generation to graphic novels.",
+      "source": "https://en.wikipedia.org/wiki/Bone_(comics)",
+      "next": "scrooge",
+      "connection": "Trace Jeff Smith’s expressive cartoon adventure back to Carl Barks’s Duckburg epics."
     },
     {
       "id": "borntorun",
@@ -2630,6 +2918,119 @@
       "connection": "See the accident that made Wally’s hero the fastest man alive."
     },
     {
+      "id": "youngblood",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Youngblood",
+      "issue": "Youngblood #1",
+      "credits": [
+        "liefeld"
+      ],
+      "summary": "A government-backed celebrity superhero team launches Image Comics.",
+      "story": "When seven top Marvel artists walked away to keep ownership of their creations, Rob Liefeld’s Youngblood #1 was the first book to hit stands. Framing superheroes as media stars with press agents and rival squads, it delivered wall-to-wall splash pages and kinetic 1990s spectacle. Its debut proved a creator-owned startup could immediately rival the Big Two.",
+      "source": "https://en.wikipedia.org/wiki/Youngblood_(comics)",
+      "next": "spawn",
+      "connection": "Compare Image’s opening salvo with the supernatural antihero that became the studio’s longest-running flagship."
+    },
+    {
+      "id": "spawn",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Spawn",
+      "issue": "Spawn #1",
+      "credits": [
+        "mcfarlane"
+      ],
+      "summary": "A murdered soldier makes a devil’s bargain and returns to the alleys of New York.",
+      "story": "Todd McFarlane introduced Al Simmons as a haunted antihero wrapped in living chains and a billowing crimson cape. Trading bright superhero rooftops for shadowed alleys, supernatural horror and tabloid newscasts, Spawn #1 sold 1.7 million copies. It became Image Comics’ signature title and one of the longest-running independent series in history.",
+      "source": "https://imagecomics.com/comics/releases/spawn-1",
+      "next": "invincible",
+      "connection": "Jump forward a decade to see how a new generation of creators used Image’s creator-owned model."
+    },
+    {
+      "id": "dragon",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Image",
+      "name": "The Savage Dragon",
+      "issue": "The Savage Dragon #1",
+      "credits": [
+        "larsen"
+      ],
+      "summary": "A green-finned powerhouse wakes up in a burning Chicago field with no past.",
+      "story": "Erik Larsen’s Image launch drops an amnesiac giant into a city overrun by super-powered gangs, where the Chicago police recruit him onto the force. Blending Jack Kirby’s bold kineticism with wry humor, Larsen’s story unfolds in real time as characters grow older and lives change permanently. He has written and drawn the series almost single-handedly ever since.",
+      "source": "https://imagecomics.com/comics/series/savage-dragon",
+      "next": "ff",
+      "connection": "Compare Erik Larsen’s solo, decades-long superhero soap opera with the Silver Age family that inspired it."
+    },
+    {
+      "id": "wildcats",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Image",
+      "name": "WildC.A.T.s",
+      "issue": "WildC.A.T.s: Covert Action Teams #1",
+      "credits": [
+        "jimlee"
+      ],
+      "summary": "A covert strike force uncovers an ancient alien war hidden beneath modern society.",
+      "story": "Jim Lee launched his WildStorm studio at Image with a high-gloss blend of espionage, cybernetics and cosmic rivalry. Characters like Grifter, Zealot and Spartan brought X-Men-scale team drama to a sleek new universe of creators. WildStorm would go on to become a major incubator for 1990s and 2000s superhero talent.",
+      "source": "https://en.wikipedia.org/wiki/Wildcats_(comics)",
+      "next": "xmen91",
+      "connection": "Look back at the blockbuster mutant relaunch that made Jim Lee a household name."
+    },
+    {
+      "id": "cyberforce",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Cyberforce",
+      "issue": "Cyberforce #1",
+      "credits": [
+        "silvestri"
+      ],
+      "summary": "Enhanced fugitives rebel against the corporation that rebuilt their bodies.",
+      "story": "Marc Silvestri anchored his Top Cow Productions studio with a band of cybernetic outcasts fighting free of the ruthless Cyberdata conglomerate. Silvestri’s razor-sharp crosshatching and moody lighting gave the book an unmistakable cyberpunk edge. Together with its sister titles, Cyberforce helped cement Image’s first-year dominance.",
+      "source": "https://en.wikipedia.org/wiki/Cyberforce",
+      "next": "brood",
+      "connection": "Compare Marc Silvestri’s cybernetic action team with the cosmic X-Men era that shaped his early career."
+    },
+    {
+      "id": "spidey2099",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Spider-Man 2099",
+      "issue": "Spider-Man 2099 #1",
+      "credits": [
+        "david",
+        "leonardi"
+      ],
+      "summary": "In the corporate towers of Nueva York, geneticist Miguel O’Hara becomes a new Spider-Man.",
+      "story": "Peter David and Rick Leonardi headlined Marvel’s futuristic 2099 imprint with a hero who is no mere copy of Peter Parker. Brilliant, sharp-tongued and trapped by the megacorporation Alchemax, Miguel gains talons, fangs and organic webbing after a sabotaged experiment. His neon-lit world became the breakout hit of 1990s Marvel sci-fi.",
+      "source": "https://www.marvel.com/comics/issue/20185/spider-man_2099_1992_1",
+      "next": "spiderman",
+      "connection": "Compare Miguel O’Hara’s corporate cyberpunk future with Peter Parker’s original bite thirty years earlier."
+    },
+    {
+      "id": "ravage2099",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Ravage 2099",
+      "issue": "Ravage 2099 #1",
+      "credits": [
+        "lee"
+      ],
+      "summary": "Stan Lee returns to script a corporate enforcer cast into a polluted wasteland.",
+      "story": "To help launch the Marvel 2099 imprint alongside Spider-Man 2099, Stan Lee created Paul-Phillip Ravage, an executive who turns against the corrupt Eco-Corporation he once served. Drawn by Paul Ryan, the issue mixes classic Lee melodrama with 1990s cyberpunk dystopia. It marked one of Lee’s rare returns to writing a brand-new ongoing Marvel hero.",
+      "source": "https://www.marvel.com/comics/issue/19766/ravage_2099_1992_1",
+      "next": "spidey2099",
+      "connection": "Visit the most enduring corner of Marvel’s 2099 line, launched the very same year."
+    },
+    {
       "id": "barryreturn",
       "year": 1993,
       "era": "modern",
@@ -2644,6 +3045,38 @@
       "source": "https://dcuguide.com/Flash_Vol._2_74",
       "next": "borntorun",
       "connection": "Revisit Wally’s memory of the first summer he spent with Barry."
+    },
+    {
+      "id": "doom2099",
+      "year": 1993,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Doom 2099",
+      "issue": "Doom 2099 #1",
+      "credits": [
+        "jfmoore"
+      ],
+      "summary": "Victor von Doom awakens in 2099 to find his kingdom conquered by corporate tyrants.",
+      "story": "John Francis Moore and Pat Broderick drop Marvel’s greatest monarch into a future where Latveria lies in ruins and megacorporations rule the globe. Stripped of his throne and haunted by gaps in his memory, Doom sets out to reclaim his country—and eventually challenge America itself. The series turned a classic villain into 2099’s sharpest political thriller.",
+      "source": "https://www.marvel.com/comics/issue/15994/doom_2099_1993_1",
+      "next": "doom",
+      "connection": "Compare the futuristic, amnesiac conqueror with Doctor Doom’s first appearance against the Fantastic Four."
+    },
+    {
+      "id": "xmen2099",
+      "year": 1993,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "X-Men 2099",
+      "issue": "X-Men 2099 #1",
+      "credits": [
+        "jfmoore"
+      ],
+      "summary": "A ragtag band of futuristic outlaws revives the forgotten name of the X-Men.",
+      "story": "Written by John Francis Moore and drawn by Ron Lim, X-Men 2099 imagines a century where Charles Xavier’s original team has faded into rumor. Leader Xi’an Chi Xan gathers young mutants like Meanstreak, Skullfire and Cerebra to survive in a hostile desert metropolis. Rather than nostalgia, the book built a brand-new mutant mythos from scratch.",
+      "source": "https://www.marvel.com/comics/issue/20798/x-men_2099_1993_1",
+      "next": "future",
+      "connection": "Compare a 2099 world without Xavier’s dream to the dystopian timeline of Days of Future Past."
     },
     {
       "id": "impulse",
@@ -2676,6 +3109,22 @@
       "source": "https://en.wikipedia.org/wiki/Marvels",
       "next": "torch",
       "connection": "Return to Marvel Comics #1 to see the 1939 Human Torch debut that Phil Sheldon watches unfold."
+    },
+    {
+      "id": "hellboy",
+      "year": 1994,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Seed of Destruction",
+      "issue": "Hellboy: Seed of Destruction #1",
+      "credits": [
+        "mignola"
+      ],
+      "summary": "A demon summoned in World War II grows up to investigate the occult.",
+      "story": "Published by Dark Horse Comics, Mike Mignola’s creator-owned debut pairs gothic horror with dry, working-class wit. Raised by human scholars and armed with a giant stone right hand, Hellboy investigates frog monsters and Rasputin’s return alongside Abe Sapien and Liz Sherman. Mignola’s heavy shadows and stark shapes made it an instant modern classic.",
+      "source": "https://www.darkhorse.com/Comics/93-199/Hellboy-Seed-of-Destruction-1",
+      "next": "newgods",
+      "connection": "Trace Mike Mignola’s bold silhouettes and cosmic mythology back to Jack Kirby’s Fourth World."
     },
     {
       "id": "underworld",
@@ -2886,6 +3335,38 @@
       "connection": "Compare this modern retelling of Superman’s beginning with Grant Morrison’s celebration of his legend in All-Star Superman."
     },
     {
+      "id": "invincible",
+      "year": 2003,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Invincible",
+      "issue": "Invincible #1",
+      "credits": [
+        "kirkman"
+      ],
+      "summary": "A teenager finally inherits the superpowers of Earth’s mightiest hero.",
+      "story": "Co-created by Robert Kirkman and Cory Walker, Mark Grayson begins like a classic teenage superhero eager to live up to his father, Omni-Man. Beneath the bright costumes and high-school jokes, however, Kirkman lays the fuse for shocking twists and lasting emotional fallout. Over 144 issues, Invincible delivered a complete, start-to-finish superhero epic.",
+      "source": "https://imagecomics.com/comics/releases/invincible-1",
+      "next": "superman",
+      "connection": "Compare Mark Grayson’s coming-of-age twist on heritage and power with the original alien hero."
+    },
+    {
+      "id": "walkingdead",
+      "year": 2003,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Days Gone Bye",
+      "issue": "The Walking Dead #1",
+      "credits": [
+        "kirkman"
+      ],
+      "summary": "A small-town sheriff wakes from a coma to find the dead walking the streets.",
+      "story": "Robert Kirkman and Tony Moore opened their black-and-white survival drama with a deceptively simple question: what happens after a zombie movie would normally end? Following Rick Grimes as he searches for his family, the comic treats the undead as a constant backdrop while focusing on what people do to survive. It became one of the defining independent comics of the twenty-first century.",
+      "source": "https://imagecomics.com/comics/releases/the-walking-dead-1",
+      "next": "negan",
+      "connection": "Jump ahead to issue #100, when Rick Grimes’s fragile community meets its most ruthless rival."
+    },
+    {
       "id": "disassembled",
       "year": 2004,
       "era": "modern",
@@ -3063,6 +3544,39 @@
       "connection": "Return to the shuttle crash that first brought the Phoenix into the X-Men’s lives."
     },
     {
+      "id": "saga",
+      "year": 2012,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Saga",
+      "issue": "Saga #1",
+      "credits": [
+        "vaughan",
+        "staples"
+      ],
+      "summary": "Two soldiers from warring worlds flee across the galaxy with their newborn daughter.",
+      "story": "Brian K. Vaughan and Fiona Staples launched their Image space opera with a breathless birth scene and a galaxy full of bounty hunters, television-headed royals and spectral babysitters. Narrated by the infant Hazel looking back on her family’s flight, Saga pairs wild invention with frank, tender humor. It quickly became the flagship of 2010s creator-owned comics.",
+      "source": "https://imagecomics.com/comics/releases/saga-1",
+      "next": "walkingdead",
+      "connection": "Compare two defining 21st-century Image series that proved creator-owned comics could top the charts without capes."
+    },
+    {
+      "id": "negan",
+      "year": 2012,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Something to Fear",
+      "issue": "The Walking Dead #100",
+      "credits": [
+        "kirkman"
+      ],
+      "summary": "Rick Grimes’s survivors are ambushed by Negan and his barbed-wire bat.",
+      "story": "For the landmark 100th issue with artist Charlie Adlard, Robert Kirkman shattered the hard-won security Rick’s group had built. Surrounded in the dark by the Saviors, the survivors face Negan’s chilling showmanship and a brutal loss that reshapes the rest of the series. The issue proved an independent black-and-white comic could command event-level attention.",
+      "source": "https://imagecomics.com/comics/releases/the-walking-dead-100",
+      "next": "walkingdead",
+      "connection": "Return to the quiet hospital corridor where Rick Grimes first woke up to a changed world."
+    },
+    {
       "id": "infinity",
       "year": 2013,
       "era": "modern",
@@ -3237,6 +3751,22 @@
       "source": "https://en.wikipedia.org/wiki/Ultimate_Invasion",
       "next": "adult",
       "connection": "Meet the Peter Parker who missed his appointment with a radioactive spider."
+    },
+    {
+      "id": "voidrivals",
+      "year": 2023,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Void Rivals",
+      "issue": "Void Rivals #1",
+      "credits": [
+        "kirkman"
+      ],
+      "summary": "Two stranded enemy pilots must cooperate on a barren planetoid—and wake a hidden universe.",
+      "story": "Robert Kirkman and Lorenzo De Felici opened a vibrant sci-fi rivalry around the Sacred Ring, where two feuding peoples fight over dwindling resources. Midway through the premiere, a surprise cameo quietly launches Skybound’s shared Energon Universe alongside Transformers and G.I. Joe. It showcased how modern Image titles can build original worlds and shared franchises alike.",
+      "source": "https://imagecomics.com/comics/releases/void-rivals-1",
+      "next": "invincible",
+      "connection": "Compare Robert Kirkman’s shared Energon Universe launch with the superhero epic that made his name."
     },
     {
       "id": "adult",
