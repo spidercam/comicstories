@@ -117,8 +117,11 @@ option{background:var(--surface)}
 .person span{width:clamp(130px,14vw,180px)}
 .person strong{font-weight:550}
 .person+.person{border-top:1px solid var(--line)}
-.person:first-child{border-radius:inherit}
+.person:first-child{border-radius:15px 15px 0 0}
 .person:last-child{border-radius:0 0 15px 15px}
+.person:only-child{border-radius:15px}
+.branch .person:first-child{border-radius:0}
+.branch .person:last-child{border-radius:0 0 15px 15px}
 .person.selected,.branch .node.linked{background:var(--tint);color:var(--accent)}
 .node:hover,.profile:hover,.essay:hover{box-shadow:var(--lift);border-color:var(--edge)}
 .branch .node:hover,.person:hover,.inspector a:not(.full):hover{background:var(--hover);box-shadow:none}
