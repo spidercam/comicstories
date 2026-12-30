@@ -18,6 +18,7 @@ pub struct Person {
 pub struct Event {
     id: str
     year: u64
+    era: str
     pub: str
     name: str
     issue: str
@@ -140,12 +141,25 @@ pub fn credit_role(event_id: str, person: Person) -> str {
     person.role.clone()
 }
 
+pub fn era_label(era: str) -> str {
+    if era == "golden" {
+        return "Golden Age"
+    }
+    if era == "silver" {
+        return "Silver Age"
+    }
+    era.clone()
+}
+
 pub fn cover_slug(event_id: str) -> str {
     if event_id == "namor" {
         return "torch"
     }
     if event_id == "arrow" {
         return "aquaman"
+    }
+    if event_id == "catwoman" {
+        return "joker"
     }
     event_id.clone()
 }
@@ -171,6 +185,9 @@ pub fn validate_atlas(atlas: Atlas) fails { ValidationError } {
         }
         if !pub_ids.contains(e.pub) {
             fail ValidationError { message: "unknown publisher ${e.pub} in event ${e.id}" }
+        }
+        if e.era != "golden" && e.era != "silver" {
+            fail ValidationError { message: "unknown era ${e.era} in event ${e.id}" }
         }
         for c in e.credits {
             if !person_ids.contains(c) {
@@ -228,7 +245,7 @@ priv fn render_credits(atlas: Atlas, e: Event) -> str {
 }
 
 priv fn render_branch(atlas: Atlas, e: Event) -> str {
-    "<div class=\"branch ${e.pub}\" data-story=\"${e.id}\" data-pub=\"${e.pub}\">\n  ${render_node(atlas, e, true, "h3")}\n  <div class=\"credits\">${render_credits(atlas, e)}</div>\n</div>"
+    "<div class=\"branch ${e.pub}\" data-story=\"${e.id}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\">\n  ${render_node(atlas, e, true, "h3")}\n  <div class=\"credits\">${render_credits(atlas, e)}</div>\n</div>"
 }
 
 priv fn render_filters(atlas: Atlas) -> str {
@@ -241,10 +258,51 @@ priv fn render_filters(atlas: Atlas) -> str {
     out
 }
 
-priv fn render_jump(years: Vec<u64>) -> str {
+priv fn year_era(atlas: Atlas, year: u64) -> str {
+    for e in atlas.events {
+        if e.year == year {
+            return e.era.clone()
+        }
+    }
+    "golden"
+}
+
+priv fn era_year_span(atlas: Atlas, era: str) -> str {
+    let first: u64 = 0
+    let last: u64 = 0
+    for e in atlas.events {
+        if e.era == era {
+            if first == 0 {
+                first = e.year
+            }
+            last = e.year
+        }
+    }
+    if first == 0 {
+        ""
+    } else if first == last {
+        "${first}"
+    } else {
+        "${first}–${last}"
+    }
+}
+
+priv fn render_jump(atlas: Atlas, years: Vec<u64>) -> str {
     let out = "<label class=\"year\" hidden>${render_icon("calendar")}<select aria-label=\"Jump to year\" id=\"year\"><option value=\"\">Jump to year</option>"
+    let current_era = ""
     for y in years {
+        let era = year_era(atlas, y)
+        if era != current_era {
+            if !current_era.is_empty() {
+                out.push("</optgroup>")
+            }
+            out.push("<optgroup label=\"${era_label(era)}\">")
+            current_era = era
+        }
         out.push("<option>${y}</option>")
+    }
+    if !current_era.is_empty() {
+        out.push("</optgroup>")
     }
     out.push("</select>${render_icon("chevron")}</label>")
     out
@@ -252,7 +310,7 @@ priv fn render_jump(years: Vec<u64>) -> str {
 
 priv fn render_bar(atlas: Atlas, years: Vec<u64>, is_timeline: bool) -> str {
     let heading = if is_timeline { "<h2>Timeline</h2>" } else { "<h1>Stories</h1>" }
-    let jump = if is_timeline { render_jump(years) } else { "" }
+    let jump = if is_timeline { render_jump(atlas, years) } else { "" }
     "<div id=\"timeline\" class=\"bar\">${heading}${render_filters(atlas)}${jump}</div>"
 }
 
@@ -278,20 +336,139 @@ priv fn render_year_dots(atlas: Atlas, year: u64) -> str {
     out
 }
 
-pub fn render_timeline_page(atlas: Atlas) -> str {
+priv fn count_events_for_era(atlas: Atlas, era: str) -> u64 {
+    let n: u64 = 0
+    for e in atlas.events {
+        if e.era == era {
+            n = n + 1
+        }
+    }
+    n
+}
+
+priv fn filter_atlas_by_era(atlas: Atlas, era: str) -> Atlas {
+    if era.is_empty() {
+        return Atlas {
+            publishers: atlas.publishers.clone()
+            people: atlas.people.clone()
+            events: atlas.events.clone()
+        }
+    }
+    let filtered = Vec.new<Event>()
+    for e in atlas.events {
+        if e.era == era {
+            filtered.push(e.clone())
+        }
+    }
+    Atlas {
+        publishers: atlas.publishers.clone()
+        people: atlas.people.clone()
+        events: filtered
+    }
+}
+
+priv fn render_era_tabs(atlas: Atlas, active_era: str) -> str {
+    let all_n = atlas.events.len()
+    let golden_n = count_events_for_era(atlas, "golden")
+    let silver_n = count_events_for_era(atlas, "silver")
+    let all_cur = if active_era.is_empty() { " aria-current=\"page\"" } else { "" }
+    let golden_cur = if active_era == "golden" { " aria-current=\"page\"" } else { "" }
+    let silver_cur = if active_era == "silver" { " aria-current=\"page\"" } else { "" }
+    "<nav class=\"era-tabs\" aria-label=\"Era\"><a href=\"/timeline/\"${all_cur}>All eras <span class=\"count\">${all_n}</span></a><a href=\"/golden-age/\"${golden_cur}>Golden Age <span class=\"count\">${golden_n}</span></a><a href=\"/silver-age/\"${silver_cur}>Silver Age <span class=\"count\">${silver_n}</span></a></nav>"
+}
+
+priv fn render_era_card(atlas: Atlas, era: str, title: str, blurb: str, covers: Vec<str>) -> str {
+    let span = era_year_span(atlas, era)
+    let count = count_events_for_era(atlas, era)
+    let noun = if count == 1 { "story" } else { "stories" }
+    let stack = "<div class=\"era-covers\" aria-hidden=\"true\">"
+    for id in covers {
+        stack.push("<img alt=\"\" src=\"/issues/${id}.webp\" decoding=\"async\">")
+    }
+    stack.push("</div>")
+    "<a class=\"era-card ${era}\" href=\"/${era}-age/\">${stack}<div class=\"era-card-body\"><small>${span} · ${count} ${noun}</small><h2>${title}</h2><p>${blurb}</p><span class=\"era-cta\">Explore ${title} →</span></div></a>"
+}
+
+pub fn render_home_page(atlas: Atlas) -> str {
     let years = unique_years(atlas)
     let first_year = if years.len() > 0 { years[0] } else { 1938 }
-    let last_year = if years.len() > 0 { years[years.len() - 1] } else { 1952 }
+    let last_year = if years.len() > 0 { years[years.len() - 1] } else { 1970 }
     let left_fan = render_fan(["flash", "batman", "superman"])
-    let right_fan = render_fan(["bear", "torch", "cap"])
-    let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>The Golden Age</h1>\n    <p>Explore the early heroes of DC and Marvel and the Disney adventures of Carl Barks.</p>\n  </div>\n  ${right_fan}\n</div>"
-    out.push(render_bar(atlas, years, true))
+    let right_fan = render_fan(["spiderman", "ff", "barry"])
+    let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>Golden &amp; Silver Ages</h1>\n    <p>An interactive atlas of the creators, milestone issues, and connections that shaped American comics.</p>\n    <div class=\"home-actions\"><a class=\"btn-primary\" href=\"/timeline/\">Explore full timeline →</a><a class=\"btn-secondary\" href=\"/creators/\">Browse ${atlas.people.len()} creators</a></div>\n  </div>\n  ${right_fan}\n</div>"
+
+    out.push("\n<section class=\"home-section\" aria-labelledby=\"eras-heading\">\n  <div class=\"section-head\"><h2 id=\"eras-heading\">Explore by era</h2><a href=\"/timeline/\">View complete ${first_year}–${last_year} timeline →</a></div>\n  <div class=\"era-cards\">")
+    out.push(render_era_card(atlas, "golden", "The Golden Age", "Superheroes are born, wartime icons take flight, and Carl Barks builds Duckburg.", ["superman", "batman", "cap"]))
+    out.push(render_era_card(atlas, "silver", "The Silver Age", "DC’s science-fiction revivals, the Marvel Universe explosion, and the road to the Bronze Age.", ["barry", "ff", "spiderman"]))
+    out.push("</div>\n</section>")
+
+    let featured_ids = ["superman", "batman", "scrooge", "barry", "ff", "glga"]
+    out.push("\n<section class=\"home-section\" aria-labelledby=\"featured-heading\">\n  <div class=\"section-head\"><h2 id=\"featured-heading\">Key turning points</h2><a href=\"/stories/\">All ${atlas.events.len()} stories →</a></div>\n  <div class=\"grid\">")
+    for fid in featured_ids {
+        if find_event(atlas, fid) is .Some(ev) {
+            out.push(render_node(atlas, ev, false, "h3"))
+        }
+    }
+    out.push("</div>\n</section>")
+
+    out.push("\n<section class=\"home-section\" aria-labelledby=\"pubs-heading\">\n  <div class=\"section-head\"><h2 id=\"pubs-heading\">Explore by publisher</h2></div>\n  <div class=\"pub-cards\">")
+    for p in atlas.publishers {
+        let n = count_events_for_pub(atlas, p.id)
+        out.push("<a class=\"pub-card ${p.id}\" href=\"/timeline/?pub=${p.id}\"><small>${p.label}</small><strong>${n}</strong><span>milestone stories →</span></a>")
+    }
+    out.push("</div>\n</section>")
+    out
+}
+
+pub fn render_timeline_page(atlas: Atlas, era_filter: str) -> str {
+    let scoped = filter_atlas_by_era(atlas, era_filter)
+    let years = unique_years(scoped)
+    let first_year = if years.len() > 0 { years[0] } else { 1938 }
+    let last_year = if years.len() > 0 { years[years.len() - 1] } else { 1970 }
+    let left_fan = if era_filter == "silver" {
+        render_fan(["barry", "hal", "jla"])
+    } else {
+        render_fan(["flash", "batman", "superman"])
+    }
+    let right_fan = if era_filter == "golden" {
+        render_fan(["cap", "wonder", "scrooge"])
+    } else if era_filter == "silver" {
+        render_fan(["spiderman", "ff", "glga"])
+    } else {
+        render_fan(["spiderman", "ff", "barry"])
+    }
+    let heading = if era_filter == "golden" {
+        "The Golden Age"
+    } else if era_filter == "silver" {
+        "The Silver Age"
+    } else {
+        "Golden &amp; Silver Ages"
+    }
+    let subtitle = if era_filter == "golden" {
+        "Explore the Golden Age milestones of DC, Timely (Marvel), and Carl Barks’s Disney adventures."
+    } else if era_filter == "silver" {
+        "Follow DC’s science-fiction revivals, the rise of the Marvel Universe, and the turning points toward the Bronze Age."
+    } else {
+        "Explore the Golden and Silver Age milestones of DC, Marvel, and Carl Barks’s Disney adventures."
+    }
+    let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>${heading}</h1>\n    <p>${subtitle}</p>\n  </div>\n  ${right_fan}\n</div>"
+    out.push(render_era_tabs(atlas, era_filter))
+    out.push(render_bar(scoped, years, true))
     out.push("\n<div class=\"explorer\">\n<div class=\"axis\">")
+    let current_era = ""
     for y in years {
-        out.push("<section id=\"year-${y}\"><h3>${y}${render_year_dots(atlas, y)}</h3>")
-        for e in atlas.events {
+        if era_filter.is_empty() {
+            let era = year_era(scoped, y)
+            if era != current_era {
+                let span = era_year_span(scoped, era)
+                out.push("<div class=\"era-head\" id=\"era-${era}\" data-era=\"${era}\"><span>${era_label(era)}</span><small>${span}</small></div>")
+                current_era = era
+            }
+        }
+        out.push("<section id=\"year-${y}\"><h3>${y}${render_year_dots(scoped, y)}</h3>")
+        for e in scoped.events {
             if e.year == y {
-                out.push(render_branch(atlas, e))
+                out.push(render_branch(scoped, e))
             }
         }
         out.push("</section>")
@@ -374,7 +551,8 @@ pub fn render_creator_detail(atlas: Atlas, person: Person) -> (str, str) {
 
 pub fn render_story_detail(atlas: Atlas, e: Event) -> (str, str) {
     let pub_label = find_publisher(atlas, e.pub)
-    let out = "<article><a href=\"/#year-${e.year}\">← Timeline</a><div class=\"detail ${e.pub}\">${render_art(e.id, true)}<div><small>${pub_label} · ${e.year}</small><h1>${e.name}</h1><strong>${e.issue}</strong><p>${e.summary}</p></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_credits(atlas, e)}</div>\n<h2>Inside the story</h2><p>${e.story}</p>\n<a href=\"${e.source}\">Further reading ↗</a>"
+    let era_name = era_label(e.era)
+    let out = "<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub}\">${render_art(e.id, true)}<div><small>${pub_label} · ${era_name} · ${e.year}</small><h1>${e.name}</h1><strong>${e.issue}</strong><p>${e.summary}</p></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_credits(atlas, e)}</div>\n<h2>Inside the story</h2><p>${e.story}</p>\n<a href=\"${e.source}\">Further reading ↗</a>"
     out.push("\n<h2>Follow the connection</h2><p>${e.connection}</p>")
     if find_event(atlas, e.next) is .Some(next_event) {
         out.push(render_node(atlas, next_event, false, "h3"))
@@ -384,8 +562,9 @@ pub fn render_story_detail(atlas: Atlas, e: Event) -> (str, str) {
     let terms = Vec.new<str>()
     terms.push(e.issue.clone())
     terms.push("${e.year}")
+    terms.push(era_name)
     terms.push(pub_label)
-    if e.id == "bear" || e.id == "beagles" {
+    if e.id == "bear" || e.id == "beagles" || e.id == "klondike" || e.id == "cibola" || e.id == "magica" {
         terms.push("Donald Duck Scrooge McDuck")
     } else if e.id == "scrooge" {
         terms.push("Scrooge McDuck")

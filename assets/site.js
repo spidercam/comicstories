@@ -119,8 +119,14 @@ if (filters) {
     for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === pub)
     for (const item of document.querySelectorAll('.branch, .grid [data-pub], .dots [data-pub]')) item.hidden = !!pub && item.dataset.pub !== pub
     for (const year of document.querySelectorAll('.axis section')) year.hidden = !year.querySelector('.branch:not([hidden])')
-    if (jump) for (const option of jump.options) {
-      if (option.value) option.hidden = option.disabled = document.getElementById('year-'+option.value).hidden
+    for (const head of document.querySelectorAll('.era-head')) head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
+    if (jump) {
+      for (const option of jump.options) {
+        if (option.value) option.hidden = option.disabled = document.getElementById('year-'+option.value).hidden
+      }
+      for (const group of jump.querySelectorAll('optgroup')) {
+        group.hidden = ![...group.children].some(o => !o.hidden)
+      }
     }
     document.dispatchEvent(new Event("filterchange"))
   }
@@ -155,10 +161,12 @@ if (explorer) {
     const byId = Object.fromEntries(events.map(e=>[e.id,e]))
     const byPerson = Object.fromEntries(people.map(p=>[p.id,p]))
     const byPub = Object.fromEntries(publishers.map(p=>[p.id,p.label]))
-    const first = () => branches.find(b=>!b.hidden).dataset.story
+    const coverSlug = id => id === 'namor' ? 'torch' : id === 'arrow' ? 'aquaman' : id === 'catwoman' ? 'joker' : id
+    const first = () => branches.find(b=>!b.hidden)?.dataset.story
     const storyLink = e => {
       const image = document.querySelector(`[data-story="${e.id}"] img`)
-      return `<a class="related" href="/stories/${e.id}/">${image.outerHTML}<span>${e.name}<small>${e.issue} · ${e.year}</small></span><b>›</b></a>`
+      const imgHtml = image ? image.outerHTML : `<img src="/issues/${coverSlug(e.id)}.webp" alt="" loading="lazy" decoding="async">`
+      return `<a class="related" href="/stories/${e.id}/">${imgHtml}<span>${e.name}<small>${e.issue} · ${e.year}</small></span><b>›</b></a>`
     }
     const personLink = id => `<a href="/creators/${id}/">${byPerson[id].name} <b>›</b></a>`
     let origin
@@ -212,7 +220,7 @@ if (explorer) {
           }).join('')}</nav>`
         : ''
       info.innerHTML = `<div class="panel-title">${backBtn}<svg aria-hidden="true"><use href="/icons.svg#${e?'book':'people'}"/></svg>${e?'Story details':'Creator details'}</div>` + trailHtml + (e ?
-        `<small>${byPub[e.pub]} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
+        `<small>${byPub[e.pub]} · ${e.era === 'silver' ? 'Silver Age' : 'Golden Age'} · ${e.year}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
         <p>${e.story}</p><a class="full" href="/stories/${id}/">Open story ↗</a>
         <h3>Creators</h3>${connected.map(personLink).join('')}
         <h3>Story connection</h3><p>${e.connection}</p>${storyLink(next)}` :
@@ -300,14 +308,15 @@ if (explorer) {
       if (!a || a.matches('.full') || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return
       const id=a.pathname.split('/')[2]
       if (!byPerson[id] && !byId[id]) return
+      const matches=branches.filter(b=>b.dataset.story===id || byId[b.dataset.story].credits.includes(id))
+      const branch=matches.find(b=>!b.hidden) || matches[0]
+      if (!branch) return
       ev.preventDefault()
       const fromPanel = aside.contains(a)
       if (!fromPanel) {
         origin = a
         if (aside.hidden) trail = []
       }
-      const matches=branches.filter(b=>b.dataset.story===id || byId[b.dataset.story].credits.includes(id))
-      const branch=matches.find(b=>!b.hidden) || matches[0]
       if (branch.hidden) selectPublisher('')
       show(id)
       if (mobile.matches || fromPanel) {
@@ -324,7 +333,9 @@ if (explorer) {
       const stillVisible = activeId && branches.some(b => !b.hidden && (b.dataset.story === activeId || byId[b.dataset.story].credits.includes(activeId)))
       if (!stillVisible) {
         trail = []
-        show(first())
+        const nextFirst = first()
+        if (nextFirst) show(nextFirst)
+        else close()
       }
     })
 

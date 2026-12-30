@@ -1,6 +1,6 @@
 # Comic Stories
 
-An interactive Golden Age timeline of DC, Timely (Marvel), and Dell’s Disney comics, 1938–1952, at [www.comicstories.org](https://www.comicstories.org). Explore connected stories and creators. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
+An interactive Golden and Silver Age timeline of DC, Timely (Marvel), and Dell’s Disney comics, 1938–1970, at [www.comicstories.org](https://www.comicstories.org). Explore connected stories and creators. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
 
 ## Local development
 

@@ -13,7 +13,7 @@ for (const file of pages) {
     const ogImg = html.match(/property="og:image"\s+content="https:\/\/www\.comicstories\.org\/([^"]+)"/)
     assert(ogImg && existsSync('dist/' + ogImg[1]), file + ' → og:image')
   }
-  for (const [, link] of html.matchAll(/(?:href|src)=["'](\/[^"'#]*)/g)) {
+  for (const [, link] of html.matchAll(/(?:href|src)=["'](\/[^"'#?]*)/g)) {
     assert(existsSync('dist' + link + (link.endsWith('/') ? 'index.html' : '')), file + ' → ' + link)
   }
 }
@@ -24,10 +24,14 @@ const {publishers, people, events} = atlas
 const pubIds = new Set(publishers.map(p => p.id))
 const personIds = new Set(people.map(p => p.id))
 const home = readFileSync('dist/index.html', 'utf8')
+const timeline = readFileSync('dist/timeline/index.html', 'utf8')
+assert(home.includes('/golden-age/'))
+assert(home.includes('/silver-age/'))
+assert(home.includes('/timeline/'))
 assert.equal(new Set(events.map(e => e.id)).size, events.length)
 for (const event of events) {
   const url = '/stories/' + event.id + '/'
-  assert(home.includes(url))
+  assert(timeline.includes(url))
   const page = readFileSync('dist' + url + 'index.html', 'utf8')
   assert(page.includes('/stories/' + event.next + '/'))
   for (const id of event.credits) {
@@ -45,16 +49,22 @@ assert.deepEqual(map, {publishers, people, events})
 assert.deepEqual(events.map(e => e.year), events.map(e => e.year).sort((a, b) => a - b))
 for (const event of events) {
   assert(pubIds.has(event.pub))
-  assert(home.includes('data-filter="' + event.pub + '"'))
-  assert(home.includes('id="year-' + event.year + '"'))
+  assert(timeline.includes('data-filter="' + event.pub + '"'))
+  assert(timeline.includes('id="year-' + event.year + '"'))
   assert(event.credits.every(id => personIds.has(id)))
 }
-for (const file of ['dist/index.html', 'dist/timeline/index.html']) {
+const timelineChecks = [
+  ['dist/timeline/index.html', events],
+  ['dist/golden-age/index.html', events.filter(e => e.era === 'golden')],
+  ['dist/silver-age/index.html', events.filter(e => e.era === 'silver')],
+]
+for (const [file, expectedEvents] of timelineChecks) {
   const html = readFileSync(file, 'utf8')
   const branches = html.split('data-story="').slice(1)
-  assert.equal(branches.length, events.length)
+  assert.equal(branches.length, expectedEvents.length, file)
   for (const branch of branches) {
-    const event = events.find(e => branch.startsWith(e.id + '"'))
+    const event = expectedEvents.find(e => branch.startsWith(e.id + '"'))
+    assert(event, file + ' unexpected branch')
     assert.deepEqual([...branch.matchAll(/data-person="([^"]+)"/g)].map(m => m[1]), event.credits)
   }
 }

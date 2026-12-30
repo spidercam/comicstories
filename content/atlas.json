@@ -181,6 +181,54 @@
       "name": "Carl Barks",
       "role": "Writer & artist",
       "bio": "Barks moved from Disney animation to drawing Donald Duck for the printed page. In his long adventures, a family argument could send Donald and his nephews across the world. In 1947 he introduced Scrooge McDuck as a rich, suspicious uncle. By 1952 Scrooge could carry a story himself. Watch how Barks turns money from a prize to be found into a record of places Scrooge has been."
+    },
+    {
+      "id": "broome",
+      "name": "John Broome",
+      "role": "Writer",
+      "bio": "Broome helped turn DC’s 1950s revivals into science-fiction adventures. Working with editor Julius Schwartz, he gave Barry Allen a crime lab and Hal Jordan a dying alien’s ring, trading Golden Age mystery for modern wonder."
+    },
+    {
+      "id": "gilkane",
+      "name": "Gil Kane",
+      "role": "Artist",
+      "bio": "Kane drew Hal Jordan with lean, athletic figures that seemed to leap straight off the page. His dynamic camera angles and stark silhouettes made Green Lantern’s light constructs feel weighty and immediate."
+    },
+    {
+      "id": "sekowsky",
+      "name": "Mike Sekowsky",
+      "role": "Artist",
+      "bio": "Sekowsky penciled the early Justice League of America, juggling DC’s biggest solo stars in crowded splash pages and alien invasions. His brisk layouts kept seven distinct heroes legible in the same fight."
+    },
+    {
+      "id": "ditko",
+      "name": "Steve Ditko",
+      "role": "Artist & co-creator",
+      "bio": "Ditko gave Spider-Man a full-face mask and a wiry, acrobatic frame that looked nothing like a square-jawed muscleman. In crowded school hallways and rain-slicked alleys, his expressive shadows turned teenage anxiety into visual drama."
+    },
+    {
+      "id": "haney",
+      "name": "Bob Haney",
+      "role": "Writer",
+      "bio": "Haney wrote DC’s boldest team-ups with brisk, irreverent energy. By giving Robin, Kid Flash, Aqualad and Wonder Girl their own book as the Teen Titans, he turned sidekicks into a generation of heroes speaking in their own voice."
+    },
+    {
+      "id": "cardy",
+      "name": "Nick Cardy",
+      "role": "Artist",
+      "bio": "Cardy brought clean, expressive draftsmanship and lively body language to Teen Titans. His figures moved with youthful grace rather than stiff heroic poses, giving DC’s covers a modern polish."
+    },
+    {
+      "id": "oneil",
+      "name": "Denny O’Neil",
+      "role": "Writer",
+      "bio": "O’Neil steered DC out of Silver Age fantasy and onto American highways. Pairing cosmic cop Hal Jordan with street-level rebel Oliver Queen, he asked whether superpowers could solve everyday injustice."
+    },
+    {
+      "id": "adams",
+      "name": "Neal Adams",
+      "role": "Artist",
+      "bio": "Adams brought lifelike anatomy, dramatic shadows and cinematic framing to superhero comics. His covers and interiors for Green Lantern / Green Arrow helped close the Silver Age and launch the Bronze Age."
     }
   ],
   "events": [
@@ -198,7 +246,8 @@
       "story": "Clark Kent saves a condemned woman and goes after the men who abduct Lois Lane. The famous car on the cover comes from the rescue. Look at the fleeing figures and try to guess who is in danger before you read the story.",
       "source": "https://www.loc.gov/exhibitions/comic-art/mid-twentieth-century-1930s-to-1960s/superman/",
       "next": "batman",
-      "connection": "Compare two secret identities. Superman lets readers in on the secret early. Batman saves it for the last panel."
+      "connection": "Compare two secret identities. Superman lets readers in on the secret early. Batman saves it for the last panel.",
+      "era": "golden"
     },
     {
       "id": "batman",
@@ -214,7 +263,8 @@
       "story": "In “The Case of the Chemical Syndicate,” Commissioner Gordon’s apparently bored friend Bruce Wayne tags along on a murder investigation. Only at the end does the reader learn why Bruce always seems to disappear when the masked detective arrives.",
       "source": "https://www.dc.com/blog/2024/02/22/the-folio-society-to-publish-dc-batman-hardcover-collection",
       "next": "robin",
-      "connection": "Watch a solitary detective learn to work in a pair."
+      "connection": "Watch a solitary detective learn to work in a pair.",
+      "era": "golden"
     },
     {
       "id": "torch",
@@ -229,7 +279,8 @@
       "story": "Professor Horton displays an artificial man sealed behind glass. Exposure to oxygen sets his creation ablaze. The central question is whether the Torch can control his own body before others turn him into a weapon.",
       "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
       "next": "clash",
-      "connection": "The Torch’s struggle to contain a fire becomes a fight to protect an entire city."
+      "connection": "The Torch’s struggle to contain a fire becomes a fight to protect an entire city.",
+      "era": "golden"
     },
     {
       "id": "namor",
@@ -244,7 +295,8 @@
       "story": "A pair of divers enter the undersea prince’s territory. Everett makes their diving suits look monstrous through Namor’s eyes. A version of the story appeared in the limited Motion Picture Funnies Weekly before reaching newsstands in Marvel Comics.",
       "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
       "next": "clash",
-      "connection": "Namor and the Torch share an anthology before they share a battle."
+      "connection": "Namor and the Torch share an anthology before they share a battle.",
+      "era": "golden"
     },
     {
       "id": "flash",
@@ -260,7 +312,8 @@
       "story": "Jay inhales experimental fumes and wakes up with astonishing speed. He tries his new ability on the football field before taking on a spy ring. Look for the winged helmet that distinguishes Jay from later versions of the Flash.",
       "source": "https://www.dc.com/blog/2014/10/02/catching-up-with-the-flashes",
       "next": "torch",
-      "connection": "Two laboratory accidents give their heroes very different problems of control."
+      "connection": "Two laboratory accidents give their heroes very different problems of control.",
+      "era": "golden"
     },
     {
       "id": "robin",
@@ -277,7 +330,8 @@
       "story": "After a racketeer sabotages the Flying Graysons’ act, Bruce Wayne recognizes something of his own childhood loss in young Dick Grayson. Dick’s training lets him take part in bringing the gang to justice.",
       "source": "https://www.dc.com/characters/robin",
       "next": "cap",
-      "connection": "Compare Robin with Bucky, another young partner who learns a hero’s secret."
+      "connection": "Compare Robin with Bucky, another young partner who learns a hero’s secret.",
+      "era": "golden"
     },
     {
       "id": "joker",
@@ -294,7 +348,8 @@
       "story": "Batman’s first solo title opens with a villain who tells the police exactly whom he will rob next. His pale face, green hair and theatrical boasts turn Gotham’s dark alleys into a stage. Jerry Robinson’s playing-card motif gives Batman an opposite built for spectacle.",
       "source": "https://en.wikipedia.org/wiki/Batman_(comic_book)",
       "next": "batman",
-      "connection": "Go back to Batman’s first case to see how quickly his rogues’ gallery shifted from ordinary gangsters to flamboyant rivals."
+      "connection": "Go back to Batman’s first case to see how quickly his rogues’ gallery shifted from ordinary gangsters to flamboyant rivals.",
+      "era": "golden"
     },
     {
       "id": "clash",
@@ -310,7 +365,8 @@
       "story": "Namor attacks New York and the Torch tries to stop him. As the action crosses between their features, the same disaster looks different depending on whose story you are reading. The anthology becomes a shared world.",
       "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
       "next": "namor",
-      "connection": "Return to the underwater point of view that sets the conflict in motion."
+      "connection": "Return to the underwater point of view that sets the conflict in motion.",
+      "era": "golden"
     },
     {
       "id": "lantern",
@@ -326,7 +382,8 @@
       "story": "Alan Scott emerges from the wreck with a lantern that tells him its own history. The green flame has lived inside several objects before it reaches him. When Alan fashions a ring from the lantern, the story of an ancient object becomes the story of a new hero.",
       "source": "https://www.comics.org/issue/66633/",
       "next": "society",
-      "connection": "Look for Alan at the table when heroes from separate features meet over dinner."
+      "connection": "Look for Alan at the table when heroes from separate features meet over dinner.",
+      "era": "golden"
     },
     {
       "id": "society",
@@ -342,7 +399,42 @@
       "story": "The first meeting gives the anthology a new structure. Johnny Thunder listens as the heroes take turns recounting their exploits. Each tale can keep its own artist and setting because the dinner scene brings everyone back to the same room.",
       "source": "https://www.comics.org/issue/1205/",
       "next": "squad",
-      "connection": "Six years later Timely tried a different way of fitting several heroes into one issue. One mystery would require the entire team."
+      "connection": "Six years later Timely tried a different way of fitting several heroes into one issue. One mystery would require the entire team.",
+      "era": "golden"
+    },
+    {
+      "id": "luthor",
+      "year": 1940,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Lex Luthor",
+      "issue": "Action Comics #23",
+      "credits": [
+        "siegel",
+        "shuster"
+      ],
+      "summary": "A scheming mastermind challenges Superman from a floating fortress.",
+      "story": "In a Europe-spanning plot to profit from war, Superman meets a red-haired scientist named Luthor who fights with intellect and super-weapons rather than fists. The issue also introduces the Daily Planet name, giving Clark Kent’s newsroom its lasting identity.",
+      "source": "https://en.wikipedia.org/wiki/Lex_Luthor",
+      "next": "superman",
+      "connection": "Compare Superman’s street-level debut in Action Comics #1 with his first clash against a recurring scientific rival."
+    },
+    {
+      "id": "catwoman",
+      "year": 1940,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Catwoman",
+      "issue": "Batman #1",
+      "credits": [
+        "finger",
+        "kane"
+      ],
+      "summary": "A jewel thief known only as the Cat outsmarts Batman on a luxury yacht.",
+      "story": "Sharing Batman’s first solo issue with the Joker, the Cat slips past guards in disguise to steal an emerald necklace. When Batman lets her leap overboard to escape, the series finds a foil defined by charm and ambiguity rather than pure menace.",
+      "source": "https://en.wikipedia.org/wiki/Catwoman",
+      "next": "joker",
+      "connection": "Two of Batman’s most enduring rivals debuted in the same issue—one built for chaos, the other for wit and temptation."
     },
     {
       "id": "cap",
@@ -358,7 +450,8 @@
       "story": "Rejected by the army, Steve volunteers for an experiment that transforms him into a super-soldier. Bucky discovers his identity and joins him. The cover is dated March 1941, but readers could buy it in December 1940, a year before Pearl Harbor.",
       "source": "https://share.marvel.com/comics/discover/2481/irish-heroes-and-villains",
       "next": "wonder",
-      "connection": "Follow two very different routes into the war, one through an experiment and one through a tournament."
+      "connection": "Follow two very different routes into the war, one through an experiment and one through a tournament.",
+      "era": "golden"
     },
     {
       "id": "wonder",
@@ -374,7 +467,8 @@
       "story": "When pilot Steve Trevor crashes near the Amazons, Diana nurses him back to health. Forbidden to compete for the chance to escort him home, she enters the contest in disguise. Her victory forces her mother to recognize her as the island’s champion.",
       "source": "https://guides.loc.gov/american-women-serials/popular-culture/comic-books",
       "next": "superman",
-      "connection": "Diana hides her identity to show her strength. Clark hides his strength to protect his identity."
+      "connection": "Diana hides her identity to show her strength. Clark hides his strength to protect his identity.",
+      "era": "golden"
     },
     {
       "id": "destroyer",
@@ -390,7 +484,8 @@
       "story": "Journalist Keen Marlow shares a cell with a scientist imprisoned by the Nazis. A serum gives Marlow the strength to escape. He stays in enemy territory to carry out sabotage. The story credits Stan Lee and Jack Binder by name, a useful clue in an era of unsigned work.",
       "source": "https://www.comics.org/issue/1711/",
       "next": "cap",
-      "connection": "Compare two wartime serum stories. Steve Rogers volunteers for a military experiment, while Marlow gets his chance in a prison cell."
+      "connection": "Compare two wartime serum stories. Steve Rogers volunteers for a military experiment, while Marlow gets his chance in a prison cell.",
+      "era": "golden"
     },
     {
       "id": "aquaman",
@@ -406,7 +501,8 @@
       "story": "The first Aquaman tells a rescued sailor how his father found the ruins of Atlantis and trained him to live underwater. The ocean becomes a second point of view on the war. From below the waves Aquaman can approach a submarine that the crew above cannot reach.",
       "source": "https://dcuguide.com/More_Fun_Comics_73",
       "next": "arrow",
-      "connection": "Turn to another feature in the very same issue to see what Mort Weisinger did with a pair of archers."
+      "connection": "Turn to another feature in the very same issue to see what Mort Weisinger did with a pair of archers.",
+      "era": "golden"
     },
     {
       "id": "arrow",
@@ -422,7 +518,8 @@
       "story": "A series of murders points to the names of famous figures from history. Green Arrow and Speedy have to work out the pattern before the next attack. The pair arrive as an established partnership, leaving readers to discover their methods in action.",
       "source": "https://dcuguide.com/More_Fun_Comics_73",
       "next": "robin",
-      "connection": "Speedy begins at his mentor’s side. Compare the space devoted to explaining how Robin became Batman’s partner."
+      "connection": "Speedy begins at his mentor’s side. Compare the space devoted to explaining how Robin became Batman’s partner.",
+      "era": "golden"
     },
     {
       "id": "gold",
@@ -439,7 +536,8 @@
       "story": "Yellow Beak leads Donald and his nephews on a hunt for pirate treasure. Bob Karp adapted unused animation material, and Carl Barks and Jack Hannah split the drawing duties. Compare the bustle of the restaurant with the broad stretches of sea that follow. The page has to make room for both a family comedy and a voyage.",
       "source": "https://www.comics.org/issue/1890/",
       "next": "mummy",
-      "connection": "A year later Barks took over both script and art for his first solo long-form Donald Duck adventure."
+      "connection": "A year later Barks took over both script and art for his first solo long-form Donald Duck adventure.",
+      "era": "golden"
     },
     {
       "id": "commandos",
@@ -455,7 +553,26 @@
       "story": "After leaving Timely, Joe Simon and Jack Kirby moved to DC and turned their Detective Comics backup into one of the era’s biggest hits. Without superpowers, the boys rely on grit, banter and Kirby’s packed battle layouts to push across the page.",
       "source": "https://en.wikipedia.org/wiki/Boy_Commandos",
       "next": "cap",
-      "connection": "Compare Simon and Kirby’s DC wartime squad with the super-soldier they launched at Timely a year earlier."
+      "connection": "Compare Simon and Kirby’s DC wartime squad with the super-soldier they launched at Timely a year earlier.",
+      "era": "golden"
+    },
+    {
+      "id": "twoface",
+      "year": 1942,
+      "era": "golden",
+      "pub": "DC",
+      "name": "Two-Face",
+      "issue": "Detective Comics #66",
+      "credits": [
+        "finger",
+        "kane",
+        "robinson"
+      ],
+      "summary": "A scarred prosecutor leaves every crime to the flip of a silver dollar.",
+      "story": "Handsome district attorney Harvey Kent (later Dent) is disfigured by acid during a mob trial and turns to a two-headed coin to decide between good and evil. Finger, Kane and Robinson craft a tragedy that mirrors Batman’s own split identity.",
+      "source": "https://en.wikipedia.org/wiki/Two-Face",
+      "next": "joker",
+      "connection": "Contrast Two-Face’s tragic fall from ally to villain with the Joker’s theatrical debut two years earlier."
     },
     {
       "id": "america",
@@ -471,7 +588,8 @@
       "story": "Madeline experiments with a scientist’s electrical equipment during a storm. Her wish to fly lands her in a coma before she discovers what has changed. The story ran inside an anthology with the Human Torch on the cover. Its customary Binder and Gabriele credits are attributions, not confirmed signatures.",
       "source": "https://www.comics.org/issue/3252/",
       "next": "squad",
-      "connection": "Find Madeline again as one of the heroes working together in Timely’s postwar team."
+      "connection": "Find Madeline again as one of the heroes working together in Timely’s postwar team.",
+      "era": "golden"
     },
     {
       "id": "mummy",
@@ -486,7 +604,8 @@
       "story": "When a frantic stranger hands Donald a ring marked with three serpents, Huey gets it stuck on his finger and Donald ends up shipped to Egypt inside a sarcophagus. As Carl Barks’s first solo long adventure, it set the globe-trotting pattern that defined his Duckburg epics.",
       "source": "https://en.wikipedia.org/wiki/Donald_Duck_and_the_Mummy%27s_Ring",
       "next": "bear",
-      "connection": "Follow Barks’s expanding cast from an overseas mystery to the debut of Uncle Scrooge."
+      "connection": "Follow Barks’s expanding cast from an overseas mystery to the debut of Uncle Scrooge.",
+      "era": "golden"
     },
     {
       "id": "giganta",
@@ -502,7 +621,8 @@
       "story": "Professor Zool’s experiment creates Giganta and triggers a wave of prehistoric chaos, complete with saber-toothed beasts and stone-age raiders. Marston and H. G. Peter treat science fiction as a moral playground, having Wonder Woman outwit the crisis and restore the machine with a kite and a bolt of lightning.",
       "source": "https://en.wikipedia.org/wiki/Giganta",
       "next": "wonder",
-      "connection": "Return to Diana’s first story to see how Marston and Peter carried her blend of myth and invention into her solo title."
+      "connection": "Return to Diana’s first story to see how Marston and Peter carried her blend of myth and invention into her solo title.",
+      "era": "golden"
     },
     {
       "id": "superboy",
@@ -518,7 +638,8 @@
       "story": "Tucked inside an anthology led on the cover by Green Arrow and Speedy, Superboy showed readers what Clark Kent’s powers looked like before Metropolis. Jerry Siegel had pitched the idea years earlier; once published, it opened up a whole new chapter of Smallville stories.",
       "source": "https://en.wikipedia.org/wiki/Superboy_(Kal-El)",
       "next": "superman",
-      "connection": "Compare the young Clark learning to hide his strength with the adult reporter in Action Comics #1."
+      "connection": "Compare the young Clark learning to hide his strength with the adult reporter in Action Comics #1.",
+      "era": "golden"
     },
     {
       "id": "phantom",
@@ -534,7 +655,8 @@
       "story": "Louise works for private investigator Mark Mason. With a black mask and a red dress she can take part in the cases he pursues. In this issue the hunt for atomic secrets puts the pair in the same danger while Mark remains unaware of his assistant’s other identity.",
       "source": "https://www.comics.org/issue/5394/",
       "next": "canary",
-      "connection": "Compare Louise with another masked woman whose motives are hard for the man beside her to read."
+      "connection": "Compare Louise with another masked woman whose motives are hard for the man beside her to read.",
+      "era": "golden"
     },
     {
       "id": "squad",
@@ -549,7 +671,8 @@
       "story": "Captain America and Bucky, the Human Torch and Toro, Namor, the Whizzer and Miss America face a villain called Isbisa. Splitting the investigation into chapters gives each hero a turn. The pleasure for a reader of Marvel Mystery Comics is seeing former enemies Namor and the Torch on the same side.",
       "source": "https://en.wikipedia.org/wiki/All-Winners_Squad",
       "next": "clash",
-      "connection": "Go back to the battle in New York to see just how uneasy that partnership once was."
+      "connection": "Go back to the battle in New York to see just how uneasy that partnership once was.",
+      "era": "golden"
     },
     {
       "id": "canary",
@@ -565,7 +688,8 @@
       "story": "Johnny meets a masked woman who seems to be stealing from criminals. He wants to help her, but his guesses about her intentions keep getting in the way. Her debut plays with an advantage that a supporting character has over the star. She can keep her plans to herself.",
       "source": "https://dcuguide.com/Flash_Comics_86",
       "next": "flash",
-      "connection": "The title on the cover belongs to Jay Garrick. Go back to issue one to see where the anthology began."
+      "connection": "The title on the cover belongs to Jay Garrick. Go back to issue one to see where the anthology began.",
+      "era": "golden"
     },
     {
       "id": "bear",
@@ -580,7 +704,8 @@
       "story": "Donald and his nephews accept a holiday at Uncle Scrooge’s mountain cabin. Scrooge plans to frighten them with a bear costume, but real bears get there too. Barks lets readers see how Donald ends up asleep beside a bear. Scrooge sees only the final arrangement and draws exactly the wrong conclusion.",
       "source": "https://www.comics.org/issue/5672/",
       "next": "scrooge",
-      "connection": "The wealthy uncle who watches Donald from a distance takes center stage in his own adventure."
+      "connection": "The wealthy uncle who watches Donald from a distance takes center stage in his own adventure.",
+      "era": "golden"
     },
     {
       "id": "twogun",
@@ -595,7 +720,8 @@
       "story": "Ranch hand Clay Harder rides into trouble on his horse Cyclone in a debut drawn by Syd Shores. As readers drifted away from costumed wartime heroes in the late 1940s, Westerns, crime and romance kept newsstands crowded and gave Timely a new mainstay.",
       "source": "https://en.wikipedia.org/wiki/Two-Gun_Kid",
       "next": "phantom",
-      "connection": "Compare Syd Shores’s dust-kicking Western action with the masked noir thriller he drew for Timely two years earlier."
+      "connection": "Compare Syd Shores’s dust-kicking Western action with the masked noir thriller he drew for Timely two years earlier.",
+      "era": "golden"
     },
     {
       "id": "andes",
@@ -610,7 +736,8 @@
       "story": "Donald discovers that a supposed stone cube is an egg. The search for its source takes the ducks to a valley where even the chickens are square. Barks turns the geometry into a running joke. Once you know the local rules, a round bubble of chewing gum can signal trouble.",
       "source": "https://www.comics.org/issue/7367/",
       "next": "persia",
-      "connection": "Follow Barks a year later to another hidden civilization built around a single uncanny idea."
+      "connection": "Follow Barks a year later to another hidden civilization built around a single uncanny idea.",
+      "era": "golden"
     },
     {
       "id": "persia",
@@ -625,7 +752,8 @@
       "story": "Kidnapped and flown across the desert, Donald and his nephews uncover the ruins of Itsa Faka, whose ancient inhabitants preserved themselves as dust to be revived by an electrical spark. Barks balances eerie ruins and royal pomp with Donald’s usual impatience.",
       "source": "https://en.wikipedia.org/wiki/Donald_Duck_in_Ancient_Persia",
       "next": "beagles",
-      "connection": "Return from the desert ruins to Duckburg, where Scrooge’s fortune attracts a gang of its own."
+      "connection": "Return from the desert ruins to Duckburg, where Scrooge’s fortune attracts a gang of its own.",
+      "era": "golden"
     },
     {
       "id": "beagles",
@@ -640,7 +768,8 @@
       "story": "Uncle Scrooge hires Donald to guard the giant vault on Killmotor Hill against a matching gang of masked burglars. Even in a short lead story, Barks establishes the visual shorthand—numbered prison plates, domino masks and a looming bin of cash—that powered decades of Duckburg capers.",
       "source": "https://en.wikipedia.org/wiki/Beagle_Boys",
       "next": "scrooge",
-      "connection": "See the Beagle Boys return in force a year later when Scrooge tries to hide his fortune in a reservoir."
+      "connection": "See the Beagle Boys return in force a year later when Scrooge tries to hide his fortune in a reservoir.",
+      "era": "golden"
     },
     {
       "id": "scrooge",
@@ -655,7 +784,364 @@
       "story": "Scrooge moves his money to a reservoir and tries to keep the Beagle Boys away from the dam. Donald sees a pile of interchangeable coins. Scrooge remembers the work behind individual pieces. That difference explains why the richest duck in the story spends so much of it worrying.",
       "source": "https://www.comics.org/issue/9530/",
       "next": "andes",
-      "connection": "Barks builds one adventure around a mountain of coins and another around the shape of a single egg."
+      "connection": "Barks builds one adventure around a mountain of coins and another around the shape of a single egg.",
+      "era": "golden"
+    },
+    {
+      "id": "klondike",
+      "year": 1953,
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Back to the Klondike",
+      "issue": "Four Color #456",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Scrooge returns to the Yukon and confronts the woman who stole his gold.",
+      "story": "Memory pills send Uncle Scrooge back to White Agony Creek to recover a buried cache—and settle an old debt with saloon singer Glittering Goldie. Barks gives the miser a bittersweet past, showing that Scrooge’s toughest memories aren’t about money at all.",
+      "source": "https://en.wikipedia.org/wiki/Back_to_the_Klondike",
+      "next": "scrooge",
+      "connection": "See how Barks deepens Scrooge’s history just a year after establishing his solo title."
+    },
+    {
+      "id": "youngmen",
+      "year": 1953,
+      "era": "golden",
+      "pub": "Timely",
+      "name": "The Golden Age Trio Returns",
+      "issue": "Young Men #24",
+      "credits": [
+        "lee",
+        "burgos",
+        "everett"
+      ],
+      "summary": "Captain America, the Human Torch and Sub-Mariner stage a brief 1950s comeback.",
+      "story": "During Timely’s Atlas era, editor Stan Lee reunited original creators Carl Burgos and Bill Everett alongside Captain America to test whether wartime superheroes could find a Cold War audience. The revival lasted barely a year, marking a quiet pause before the Silver Age.",
+      "source": "https://en.wikipedia.org/wiki/Young_Men_(comics)",
+      "next": "squad",
+      "connection": "Look back at the All-Winners Squad to see Timely’s heroes at the height of their postwar run."
+    },
+    {
+      "id": "cibola",
+      "year": 1954,
+      "era": "golden",
+      "pub": "Dell",
+      "name": "The Seven Cities of Cibola",
+      "issue": "Uncle Scrooge #7",
+      "credits": [
+        "barks"
+      ],
+      "summary": "A desert expedition uncovers a booby-trapped city of gold—and the Beagle Boys right behind.",
+      "story": "Following ancient arrowheads into the Southwest, Scrooge, Donald and the nephews trigger an idol pedestal that unleashes a giant rolling boulder. Barks’s suspenseful staging later inspired filmmakers George Lucas and Steven Spielberg.",
+      "source": "https://en.wikipedia.org/wiki/The_Seven_Cities_of_Cibola_(comics)",
+      "next": "andes",
+      "connection": "Compare the desert traps of Cibola with the hidden valley Barks imagined in Lost in the Andes."
+    },
+    {
+      "id": "barry",
+      "year": 1956,
+      "era": "silver",
+      "pub": "DC",
+      "name": "The Silver Age Flash",
+      "issue": "Showcase #4",
+      "credits": [
+        "kanigher",
+        "broome",
+        "infantino"
+      ],
+      "summary": "Lightning strikes a police lab and launches the Silver Age of comics.",
+      "story": "Forensic scientist Barry Allen is doused in electrified chemicals and discovers he can outrun bullets. Remembering the Golden Age Flash comic he read as a boy, he adopts the name in a sleek red suit drawn by Carmine Infantino—reigniting the superhero genre.",
+      "source": "https://en.wikipedia.org/wiki/Showcase_(comics)#The_Flash",
+      "next": "flash",
+      "connection": "Jump back to Jay Garrick’s 1940 debut—the very comic Barry Allen is reading when his story begins."
+    },
+    {
+      "id": "hal",
+      "year": 1959,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Green Lantern (Hal Jordan)",
+      "issue": "Showcase #22",
+      "credits": [
+        "broome",
+        "gilkane"
+      ],
+      "summary": "A dying alien passes his power ring to a fearless test pilot.",
+      "story": "Summoned to a crashed starship in the desert, pilot Hal Jordan inherits Abin Sur’s ring and joins an intergalactic police corps. Broome and Gil Kane replace Alan Scott’s mystic flame with space-age science fiction.",
+      "source": "https://en.wikipedia.org/wiki/Hal_Jordan",
+      "next": "lantern",
+      "connection": "Compare Hal Jordan’s cosmic recruitment with the magical railway lantern Alan Scott discovered in 1940."
+    },
+    {
+      "id": "jla",
+      "year": 1960,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Justice League of America",
+      "issue": "The Brave and the Bold #28",
+      "credits": [
+        "fox",
+        "sekowsky"
+      ],
+      "summary": "DC’s top heroes unite to stop Starro the Conqueror.",
+      "story": "Twenty years after scripting the Justice Society’s first meeting, Gardner Fox teamed with artist Mike Sekowsky to gather Wonder Woman, Flash, Green Lantern, Aquaman and Martian Manhunter against a giant alien starfish. Its runaway sales caught the eye of rival publishers.",
+      "source": "https://en.wikipedia.org/wiki/Justice_League",
+      "next": "society",
+      "connection": "Compare the Justice League’s alien invasion with the Golden Age Justice Society’s dinner-table debut."
+    },
+    {
+      "id": "two_worlds",
+      "year": 1961,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Flash of Two Worlds",
+      "issue": "The Flash #123",
+      "credits": [
+        "fox",
+        "infantino"
+      ],
+      "summary": "Barry Allen vibrates onto Earth-Two and meets the Golden Age Flash.",
+      "story": "Performing a charity trick, Barry Allen accidentally crosses into a parallel Earth where his childhood comic-book hero Jay Garrick is real. Gardner Fox and Carmine Infantino invent the comic-book multiverse and literally bridge the Golden and Silver Ages.",
+      "source": "https://en.wikipedia.org/wiki/Flash_of_Two_Worlds",
+      "next": "barry",
+      "connection": "Return to Showcase #4, where Jay Garrick first appeared inside Barry’s world as a fictional comic."
+    },
+    {
+      "id": "ff",
+      "year": 1961,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Fantastic Four",
+      "issue": "Fantastic Four #1",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Cosmic rays transform four bickering explorers into Marvel’s first family.",
+      "story": "Prompted by the success of DC’s Justice League, Stan Lee and Jack Kirby created heroes with no secret identities, real tempers and visible scars. Ben Grimm’s grief over becoming the Thing announced a new, more human kind of superhero story.",
+      "source": "https://en.wikipedia.org/wiki/Fantastic_Four",
+      "next": "torch",
+      "connection": "See how Johnny Storm revives the Human Torch name Carl Burgos introduced in Marvel Comics #1."
+    },
+    {
+      "id": "magica",
+      "year": 1961,
+      "era": "silver",
+      "pub": "Dell",
+      "name": "The Midas Touch",
+      "issue": "Uncle Scrooge #36",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Sorceress Magica De Spell arrives from Mount Vesuvius to steal Scrooge’s first dime.",
+      "story": "Believing that a coin touched by the world’s richest duck can be melted into a Midas amulet, Magica De Spell launches a magical siege on Duckburg. Even in the Silver Age, Carl Barks kept inventing rivals who tested Scrooge’s wits.",
+      "source": "https://en.wikipedia.org/wiki/Magica_De_Spell",
+      "next": "beagles",
+      "connection": "Compare Magica’s obsession with a single lucky dime to the Beagle Boys’ schemes for the whole money bin."
+    },
+    {
+      "id": "hulk",
+      "year": 1962,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Incredible Hulk",
+      "issue": "The Incredible Hulk #1",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "A gamma bomb test turns physicist Bruce Banner into a hunted giant.",
+      "story": "Rushing onto a test range to save teenager Rick Jones, Bruce Banner absorbs a blast of gamma radiation and begins transforming into a gray-skinned brute at nightfall. Lee and Kirby fuse Cold War science anxiety with classic monster movies.",
+      "source": "https://en.wikipedia.org/wiki/Hulk",
+      "next": "ff",
+      "connection": "Compare Bruce Banner’s tragic transformation with Ben Grimm’s debut in Fantastic Four #1."
+    },
+    {
+      "id": "spiderman",
+      "year": 1962,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Spider-Man",
+      "issue": "Amazing Fantasy #15",
+      "credits": [
+        "lee",
+        "ditko"
+      ],
+      "summary": "A radioactive spider bite teaches teenager Peter Parker a devastating lesson.",
+      "story": "Shy high-schooler Peter Parker uses his newfound powers for television fame until his refusal to stop a fleeing burglar costs Uncle Ben’s life. In eleven brisk pages, Stan Lee and Steve Ditko turn a teenage sidekick archetype into a reluctant solo star.",
+      "source": "https://en.wikipedia.org/wiki/Amazing_Fantasy",
+      "next": "ff",
+      "connection": "See how Spider-Man carries the grounded, everyday flaws of the Fantastic Four into high school."
+    },
+    {
+      "id": "thor",
+      "year": 1962,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Mighty Thor",
+      "issue": "Journey into Mystery #83",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "A vacationing doctor finds a gnarled stick in Norway and summons the god of thunder.",
+      "story": "Trapped in a cave by alien Stone Men from Saturn, Dr. Donald Blake strikes a wooden cane against a boulder and transforms into Norse thunder god Thor, wielding the enchanted hammer Mjolnir. Kirby’s mythic scale expands the Marvel Universe overnight.",
+      "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+      "next": "avengers",
+      "connection": "Follow Thor as his rivalry with Loki pulls Marvel’s solo heroes together into the Avengers."
+    },
+    {
+      "id": "avengers",
+      "year": 1963,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Avengers",
+      "issue": "The Avengers #1",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Loki’s trap accidentally unites Thor, Iron Man, Hulk, Ant-Man and the Wasp.",
+      "story": "When Loki manipulates the Hulk to lure Thor into battle, Rick Jones’s radio call reaches Marvel’s other heroes instead. Unlike DC’s smooth Justice League, the Avengers spend half their debut arguing—and soon lose the Hulk altogether.",
+      "source": "https://en.wikipedia.org/wiki/The_Avengers_(comic_book)",
+      "next": "jla",
+      "connection": "Compare Marvel’s combustible team assembly with DC’s Justice League debut three years earlier."
+    },
+    {
+      "id": "xmen",
+      "year": 1963,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The X-Men",
+      "issue": "The X-Men #1",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Five teenage mutants train at Professor Xavier’s school to face Magneto.",
+      "story": "Instead of another lab accident or cosmic ray, Stan Lee and Jack Kirby introduce heroes born with their abilities—and feared by the world they protect. Cyclops, Marvel Girl, Angel, Beast and Iceman clash with Magneto over humanity’s future.",
+      "source": "https://en.wikipedia.org/wiki/X-Men",
+      "next": "avengers",
+      "connection": "Compare the young, untested X-Men with the veteran solo stars who formed the Avengers the same month."
+    },
+    {
+      "id": "strange",
+      "year": 1963,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Doctor Strange",
+      "issue": "Strange Tales #110",
+      "credits": [
+        "lee",
+        "ditko"
+      ],
+      "summary": "A master of the mystic arts slips into a nightmare dimension to save a haunted man.",
+      "story": "In a five-page backup tale, Steve Ditko and Stan Lee trade Manhattan rooftops for floating staircases, spectral hands and surreal dreamscapes. Doctor Strange opens a cosmic, psychedelic corridor inside the Marvel Universe.",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Strange",
+      "next": "spiderman",
+      "connection": "Compare Steve Ditko’s surreal dreamscapes in Doctor Strange with his grounded high-school alleys in Spider-Man."
+    },
+    {
+      "id": "daredevil",
+      "year": 1964,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Daredevil",
+      "issue": "Daredevil #1",
+      "credits": [
+        "lee",
+        "everett"
+      ],
+      "summary": "A blinded law student turns his heightened senses toward Hell’s Kitchen.",
+      "story": "Blinded by radioactive waste while saving a pedestrian, Matt Murdock trains his remaining senses to acrobatic perfection—and puts on a costume after mobsters kill his boxer father. Golden Age veteran Bill Everett returned to co-create him with Stan Lee.",
+      "source": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
+      "next": "namor",
+      "connection": "Jump back twenty-five years to Bill Everett’s first Marvel milestone, the Sub-Mariner in 1939."
+    },
+    {
+      "id": "titans",
+      "year": 1966,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Teen Titans",
+      "issue": "Teen Titans #1",
+      "credits": [
+        "haney",
+        "cardy"
+      ],
+      "summary": "Robin, Kid Flash, Aqualad and Wonder Girl launch their own series.",
+      "story": "After teaming up in The Brave and the Bold, DC’s teenage sidekicks step out of their mentors’ shadows with Nick Cardy’s sleek art and Bob Haney’s youth-culture scripts—testing whether a superhero book could speak directly to 1960s teenagers.",
+      "source": "https://en.wikipedia.org/wiki/Teen_Titans",
+      "next": "robin",
+      "connection": "Look back at Robin’s 1940 debut to see how the original sidekick grew into a team leader."
+    },
+    {
+      "id": "galactus",
+      "year": 1966,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "The Coming of Galactus",
+      "issue": "Fantastic Four #48",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "The Silver Surfer heralds a planet-devouring giant above New York.",
+      "story": "When the skies over Manhattan catch fire, the Watcher breaks his oath to warn the Fantastic Four of Galactus—an entity beyond ordinary villainy. Jack Kirby and Stan Lee push Silver Age comics to operatic, mythic scale.",
+      "source": "https://en.wikipedia.org/wiki/The_Galactus_Trilogy",
+      "next": "ff",
+      "connection": "Compare the cosmic sweep of Galactus with the Fantastic Four’s modest, bickering debut five years earlier."
+    },
+    {
+      "id": "panther",
+      "year": 1966,
+      "era": "silver",
+      "pub": "Timely",
+      "name": "Black Panther",
+      "issue": "Fantastic Four #52",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "King T’Challa invites the Fantastic Four to Wakanda and outmaneuvers all four.",
+      "story": "Months after Galactus, Stan Lee and Jack Kirby introduce T’Challa, ruler and scientist-warrior of a hidden, technologically advanced African nation. As mainstream American comics’ first Black superhero, he defeats the Fantastic Four one by one to test his readiness.",
+      "source": "https://en.wikipedia.org/wiki/Black_Panther_(character)",
+      "next": "galactus",
+      "connection": "See how Lee and Kirby’s landmark 1966 run jumped straight from cosmic spectacle to Wakanda."
+    },
+    {
+      "id": "batgirl",
+      "year": 1967,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Batgirl",
+      "issue": "Detective Comics #359",
+      "credits": [
+        "fox",
+        "infantino"
+      ],
+      "summary": "Librarian Barbara Gordon foils Killer Moth on her way to a masquerade ball.",
+      "story": "Commissioned in tandem with the 1960s Batman television series, Gardner Fox and Carmine Infantino created a sharp, self-reliant hero who earned her place alongside Batman and Robin without waiting for an invitation.",
+      "source": "https://en.wikipedia.org/wiki/Barbara_Gordon",
+      "next": "batman",
+      "connection": "Compare Barbara Gordon’s bright, resourceful debut with Batman’s shadowy 1939 mystery."
+    },
+    {
+      "id": "glga",
+      "year": 1970,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Green Lantern / Green Arrow",
+      "issue": "Green Lantern #76",
+      "credits": [
+        "oneil",
+        "adams"
+      ],
+      "summary": "Green Arrow challenges Hal Jordan to look past the cosmos at injustice on Earth.",
+      "story": "In “No Evil Shall Escape My Sight,” Denny O’Neil and Neal Adams confront space-faring Green Lantern with an elderly Black tenant who asks what he has done for people on Earth. The issue marks the twilight of the Silver Age and the dawn of the Bronze Age.",
+      "source": "https://en.wikipedia.org/wiki/Green_Lantern/Green_Arrow",
+      "next": "hal",
+      "connection": "Jump back to Hal Jordan’s 1959 debut to see how far DC’s sci-fi optimism had evolved by 1970."
     }
   ]
 }

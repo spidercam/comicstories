@@ -43,7 +43,7 @@ priv struct Page {
 }
 
 priv fn active_nav_href(slug: str) -> str {
-    if slug.is_empty() || slug.starts_with("timeline/") {
+    if slug.starts_with("timeline/") || slug.starts_with("golden-age/") || slug.starts_with("silver-age/") {
         "/timeline/"
     } else if slug.starts_with("creators/") {
         "/creators/"
@@ -88,18 +88,21 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     let sitemap = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
     let search = ""
 
-    let timeline_html = render_timeline_page(atlas)
-    let home_desc = "An interactive Golden Age timeline of DC, Timely (Marvel), and Dell’s Disney comics, 1938–1952."
-    sitemap.push(write_page(layout, Page { slug: "", title: "The Golden Age", desc: home_desc.clone(), body: timeline_html.clone() })?)
-    sitemap.push(write_page(layout, Page { slug: "timeline/", title: "Golden Age timeline", desc: home_desc, body: timeline_html })?)
-    sitemap.push(write_page(layout, Page { slug: "stories/", title: "Stories", desc: "Browse milestone Golden Age comic stories across DC, Timely / Marvel, and Dell / Disney.", body: render_stories_page(atlas) })?)
-    sitemap.push(write_page(layout, Page { slug: "creators/", title: "Creators", desc: "Writers and artists who shaped the Golden Age of American comics.", body: render_creators_page(atlas) })?)
+    let home_desc = "An interactive Golden and Silver Age atlas of DC, Timely (Marvel), and Dell’s Disney comics, 1938–1970."
+    let golden_desc = "Explore the Golden Age of American comics (1938–1954) across DC, Timely (Marvel), and Dell’s Disney stories."
+    let silver_desc = "Explore the Silver Age of American comics (1956–1970) from Showcase #4 and the Marvel Universe to Green Lantern / Green Arrow."
+    sitemap.push(write_page(layout, Page { slug: "", title: "Golden &amp; Silver Ages", desc: home_desc.clone(), body: render_home_page(atlas) })?)
+    sitemap.push(write_page(layout, Page { slug: "timeline/", title: "Golden &amp; Silver Age timeline", desc: home_desc, body: render_timeline_page(atlas, "") })?)
+    sitemap.push(write_page(layout, Page { slug: "golden-age/", title: "The Golden Age", desc: golden_desc, body: render_timeline_page(atlas, "golden") })?)
+    sitemap.push(write_page(layout, Page { slug: "silver-age/", title: "The Silver Age", desc: silver_desc, body: render_timeline_page(atlas, "silver") })?)
+    sitemap.push(write_page(layout, Page { slug: "stories/", title: "Stories", desc: "Browse milestone Golden and Silver Age comic stories across DC, Timely / Marvel, and Dell / Disney.", body: render_stories_page(atlas) })?)
+    sitemap.push(write_page(layout, Page { slug: "creators/", title: "Creators", desc: "Writers and artists who shaped the Golden and Silver Ages of American comics.", body: render_creators_page(atlas) })?)
 
     for person in atlas.people {
         let detail = render_creator_detail(atlas, person)
         let slug = "creators/${person.id}/"
         let img = creator_cover_image(atlas, person.id)
-        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden Age comic stories and collaborators.", image: img, body: detail.0 })?)
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden and Silver Age comic stories and collaborators.", image: img, body: detail.0 })?)
         search.push("<a href=\"/${slug}\">${person.name} <small>${detail.1}</small></a>")
     }
 

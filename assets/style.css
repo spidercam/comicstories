@@ -73,6 +73,48 @@ main:has(.banner){padding-top:26px}
 .era svg{width:14px}
 .banner h1{font-size:clamp(46px,5vw,70px);letter-spacing:-.068em;font-weight:610;margin:10px 0}
 .banner p{font-size:clamp(15px,1.25vw,18px);line-height:1.5;color:var(--secondary);max-width:43ch;text-wrap:balance;margin:auto}
+.home-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.home-actions a{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:10px;font-size:14px;font-weight:580;line-height:1.2}
+.btn-primary{background:var(--ink);color:var(--bg);box-shadow:var(--shadow)}
+.btn-primary:hover{opacity:.88}
+.btn-secondary{background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-secondary:hover{background:var(--soft);border-color:var(--edge)}
+.home-section{margin-top:42px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.section-head h2{font-size:24px}
+.section-head a{font-size:14px;font-weight:540;color:var(--accent)}
+.section-head a:hover{text-decoration:underline;text-underline-offset:3px}
+.era-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.era-card{display:flex;flex-direction:column;overflow:hidden;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.era-card:hover{box-shadow:var(--lift);border-color:var(--edge)}
+.era-covers{position:relative;display:flex;justify-content:center;align-items:flex-end;height:190px;padding-top:24px;overflow:hidden;background:radial-gradient(ellipse at 25% 100%,var(--sky),transparent 65%),radial-gradient(ellipse at 80% 100%,var(--rose),transparent 65%),var(--soft);border-bottom:1px solid var(--line)}
+.era-card.silver .era-covers{background:radial-gradient(ellipse at 20% 100%,var(--rose),transparent 65%),radial-gradient(ellipse at 80% 100%,var(--violet),transparent 65%),var(--soft)}
+.era-covers img{width:104px;aspect-ratio:.69;object-fit:cover;border-radius:6px;box-shadow:0 4px 16px #10142038;transition:transform .2s ease}
+.era-covers img:first-child{transform:translate(16px,14px) rotate(-9deg)}
+.era-covers img:nth-child(2){position:relative;z-index:2;transform:translateY(4px)}
+.era-covers img:last-child{transform:translate(-16px,14px) rotate(9deg)}
+.era-card:hover .era-covers img:first-child{transform:translate(12px,8px) rotate(-11deg)}
+.era-card:hover .era-covers img:nth-child(2){transform:translateY(-2px)}
+.era-card:hover .era-covers img:last-child{transform:translate(-12px,8px) rotate(11deg)}
+.era-card-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.era-card-body small{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:600}
+.era-card-body h2{font-size:26px}
+.era-card-body p{font-size:15px;color:var(--secondary);line-height:1.55}
+.era-cta{margin-top:auto;padding-top:10px;font-size:14px;font-weight:580;color:var(--ink)}
+.era-card:hover .era-cta{color:var(--accent)}
+.pub-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pub-card{display:flex;flex-direction:column;gap:4px;padding:20px 22px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.pub-card:hover{box-shadow:var(--lift);border-color:var(--edge)}
+.pub-card small{color:var(--pub);display:inline-flex;align-items:center;gap:6px;font-weight:600}
+.pub-card small:before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+.pub-card strong{font-size:32px;line-height:1.15;letter-spacing:-.04em;font-weight:650;font-variant-numeric:tabular-nums;margin-top:4px}
+.pub-card span{font-size:13px;color:var(--muted)}
+.era-tabs{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;margin:24px 0 0;border-radius:12px;background:var(--soft)}
+.era-tabs a{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:540;color:var(--muted)}
+.era-tabs a:hover{background:var(--hover);color:var(--ink)}
+.era-tabs a[aria-current]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow),0 0 0 1px var(--line)}
+.era-tabs .count{font-size:11px;font-variant-numeric:tabular-nums;opacity:.78}
+.era-tabs+.bar{margin:18px 0 22px}
 .fan{height:100%;position:relative;z-index:-1}
 .fan img{position:absolute;width:54%;aspect-ratio:.69;object-fit:cover;border-radius:5%;box-shadow:0 2px 5px #1113,0 15px 32px #12152236;top:19%;left:-17%;transform:rotate(-19deg)}
 .fan img:nth-child(2){left:7%;top:13%;transform:rotate(-9deg)}
@@ -101,6 +143,10 @@ option{background:var(--surface)}
 .explorer:has(aside[hidden]){display:block;max-width:880px;margin:auto}
 .axis{position:relative;padding-left:87px}
 .axis:before{position:absolute;content:'';left:63px;inset-block:23px 0;width:1px;background:var(--line)}
+.era-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:8px 0 18px;padding:10px 16px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}
+.era-head:not(:first-child){margin-top:34px}
+.era-head span{font-size:14px;font-weight:640;letter-spacing:-.02em;color:var(--ink)}
+.era-head small{font-variant-numeric:tabular-nums}
 .axis section{position:relative;scroll-margin-top:12px}
 .axis section>h3{position:absolute;top:21px;left:-87px;font:620 15px/20px Inter;letter-spacing:-.03em;font-variant-numeric:tabular-nums;transition:color .16s}
 .axis section:has(.selected)>h3{color:var(--accent)}
@@ -269,6 +315,8 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
   .filters{order:3;margin:2px 0 0;width:100%}
   .filters button{flex:auto}
   .banner{grid-template-columns:1fr 55% 1fr}
+  .era-cards{grid-template-columns:1fr}
+  .pub-cards{grid-template-columns:1fr}
   .fan img{width:82%}
   .fan img:last-child{left:10%}
   .fan:last-child img:last-child{left:auto;right:10%}
@@ -295,6 +343,13 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
   .fan:last-child img:nth-child(2){right:28%;transform:rotate(9deg)}
   .fan:last-child img:last-child{right:49%;transform:rotate(4deg)}
   .banner+.bar{margin:16px 0 20px}
+  .era-tabs{display:flex;width:100%;margin-top:16px}
+  .era-tabs a{flex:1;justify-content:center;padding:7px 6px;font-size:12px}
+  .era-tabs .count{display:none}
+  .era-covers{height:164px}
+  .era-covers img{width:88px}
+  .era-card-body{padding:18px}
+  .home-section{margin-top:32px}
   .bar h2{font-size:22px}
   .filters{gap:2px}
   .filters button{font-size:12px;padding:6px 4px}
@@ -302,6 +357,8 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
   .year select{padding-block:7px}
   .axis{padding-left:17px}
   .axis:before{left:2px}
+  .era-head{padding:8px 12px;margin:4px 0 14px}
+  .era-head:not(:first-child){margin-top:26px}
   .axis section>h3{position:relative;left:0;top:0;margin-bottom:10px;display:flex;align-items:center;gap:8px}
   .dots{margin-top:0}
   .branch:before{left:-22px;top:21px}

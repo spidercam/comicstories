@@ -11,7 +11,13 @@ test "credit_role handles overrides and default role" {
 test "cover_slug maps shared covers" {
     assert cover_slug("namor") == "torch"
     assert cover_slug("arrow") == "aquaman"
+    assert cover_slug("catwoman") == "joker"
     assert cover_slug("superman") == "superman"
+}
+
+test "era_label formats era ids" {
+    assert era_label("golden") == "Golden Age"
+    assert era_label("silver") == "Silver Age"
 }
 
 test "validate_atlas catches broken references" {
@@ -21,6 +27,7 @@ test "validate_atlas catches broken references" {
         events: [Event {
             id: "superman"
             year: 1938
+            era: "golden"
             pub: "DC"
             name: "Superman"
             issue: "Action Comics #1"
@@ -41,6 +48,7 @@ test "validate_atlas catches broken references" {
         events: [Event {
             id: "superman"
             year: 1938
+            era: "golden"
             pub: "DC"
             name: "Superman"
             issue: "Action Comics #1"
@@ -67,6 +75,7 @@ test "build_site renders pages into MemFs" {
             events: [Event {
                 id: "superman"
                 year: 1938
+                era: "golden"
                 pub: "DC"
                 name: "Superman"
                 issue: "Action Comics #1"
@@ -86,12 +95,29 @@ test "build_site renders pages into MemFs" {
         build_site()?
 
         let home = std.sys.Fs.read_text("dist/index.html")?
-        assert home.contains("Superman")
-        assert home.contains("data-filter=\"DC\"")
-        assert home.contains("icons.svg#pen")
-        assert home.contains("class=\"dots\"")
+        assert home.contains("Golden &amp; Silver Ages")
+        assert home.contains("/golden-age/")
+        assert home.contains("/silver-age/")
+        assert home.contains("/timeline/")
         assert home.contains("https://www.comicstories.org/cover.webp")
-        assert home.contains("<a href=\"/timeline/\" aria-current=\"page\"><svg")
+
+        let timeline = std.sys.Fs.read_text("dist/timeline/index.html")?
+        assert timeline.contains("Superman")
+        assert timeline.contains("data-filter=\"DC\"")
+        assert timeline.contains("data-era=\"golden\"")
+        assert timeline.contains("Golden Age")
+        assert timeline.contains("icons.svg#pen")
+        assert timeline.contains("class=\"dots\"")
+        assert timeline.contains("<a href=\"/timeline/\" aria-current=\"page\"><svg")
+
+        let golden = std.sys.Fs.read_text("dist/golden-age/index.html")?
+        assert golden.contains("The Golden Age")
+        assert golden.contains("Superman")
+        assert golden.contains("<a href=\"/timeline/\" aria-current=\"page\"><svg")
+
+        let silver = std.sys.Fs.read_text("dist/silver-age/index.html")?
+        assert silver.contains("The Silver Age")
+        assert !silver.contains("data-story=\"superman\"")
 
         let story_page = std.sys.Fs.read_text("dist/stories/superman/index.html")?
         assert story_page.contains("https://www.comicstories.org/issues/superman.webp")
@@ -113,6 +139,8 @@ test "build_site renders pages into MemFs" {
         assert support_page.contains("<a href=\"/support/\" aria-current=\"page\"><svg")
 
         let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
+        assert sitemap.contains("https://www.comicstories.org/golden-age/")
+        assert sitemap.contains("https://www.comicstories.org/silver-age/")
         assert sitemap.contains("https://www.comicstories.org/stories/superman/")
         assert sitemap.contains("https://www.comicstories.org/support/")
         assert !sitemap.contains("404.html")
