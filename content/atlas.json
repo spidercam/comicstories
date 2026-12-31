@@ -583,6 +583,114 @@
       "name": "Al Ewing",
       "role": "Writer",
       "bio": "British writer who fused classic Marvel continuity with body horror and cosmic philosophy in the acclaimed 50-issue run The Immortal Hulk."
+    },
+    {
+      "id": "gottfredson",
+      "name": "Floyd Gottfredson",
+      "role": "Writer & artist",
+      "bio": "Cartoonist who steered the Mickey Mouse daily comic strip for 45 years, turning Mickey into a fearless globe-trotting adventurer whose Dell reprints shaped generations."
+    },
+    {
+      "id": "rosa",
+      "name": "Don Rosa",
+      "role": "Writer & artist",
+      "bio": "Eisner-winning cartoonist and devoted heir to Carl Barks whose intricately researched duck epics—led by The Life and Times of Scrooge McDuck—expanded Duckburg’s canon."
+    },
+    {
+      "id": "wein",
+      "name": "Len Wein",
+      "role": "Writer",
+      "bio": "Writer and editor who co-created Swamp Thing, Wolverine, Storm, Nightcrawler, and Colossus, relaunching the X-Men in Giant-Size X-Men #1."
+    },
+    {
+      "id": "shooter",
+      "name": "Jim Shooter",
+      "role": "Writer",
+      "bio": "Teenage Legion of Super-Heroes prodigy turned Marvel Editor-in-Chief who scripted the original 1984 Secret Wars crossover and helped define 1980s superhero publishing."
+    },
+    {
+      "id": "pak",
+      "name": "Greg Pak",
+      "role": "Writer",
+      "bio": "Filmmaker and comics writer celebrated for high-stakes emotional epics including Planet Hulk, World War Hulk, Magneto: Testament, and Darth Vader."
+    },
+    {
+      "id": "fraction",
+      "name": "Matt Fraction",
+      "role": "Writer",
+      "bio": "Eisner-winning writer whose stylish, character-first storytelling defined The Immortal Iron Fist, Hawkeye, Fear Itself, and Image Comics hit Sex Criminals."
+    },
+    {
+      "id": "aja",
+      "name": "David Aja",
+      "role": "Artist",
+      "bio": "Spanish illustrator and designer whose minimalist layouts, graphic icons, and expressive storytelling with Matt Fraction transformed The Immortal Iron Fist and Hawkeye."
+    },
+    {
+      "id": "aaron",
+      "name": "Jason Aaron",
+      "role": "Writer",
+      "bio": "Writer whose sweeping seven-year Thor saga—opening with The God Butcher—alongside Scalped, Southern Bastards, and Avengers cemented him as a modern Marvel cornerstone."
+    },
+    {
+      "id": "slott",
+      "name": "Dan Slott",
+      "role": "Writer",
+      "bio": "Longtime Amazing Spider-Man architect whose decade-spanning run delivered bold reinventions including The Superior Spider-Man and the multiversal Spider-Verse."
+    },
+    {
+      "id": "wilson",
+      "name": "G. Willow Wilson",
+      "role": "Writer",
+      "bio": "Novelist and comics writer who co-created Kamala Khan as Ms. Marvel, bringing fresh heart, humor, and cultural specificity to a new generation of Marvel heroes."
+    },
+    {
+      "id": "king",
+      "name": "Tom King",
+      "role": "Writer",
+      "bio": "Former CIA officer turned Eisner-winning comics writer whose psychological miniseries—beginning with Marvel’s The Vision and continuing in Mister Miracle—redefined superhero tragedy."
+    },
+    {
+      "id": "liu",
+      "name": "Marjorie Liu",
+      "role": "Writer & co-creator",
+      "bio": "Novelist and comics writer who became the first woman to win the Eisner Award for Best Writer for her lush dark-fantasy Image epic Monstress."
+    },
+    {
+      "id": "takeda",
+      "name": "Sana Takeda",
+      "role": "Artist & co-creator",
+      "bio": "Japanese illustrator whose painterly, Art Deco–inflected fantasy art on Image Comics’ Monstress earned multiple Hugo and Eisner Awards."
+    },
+    {
+      "id": "remender",
+      "name": "Rick Remender",
+      "role": "Writer",
+      "bio": "Writer of propulsive sci-fi and crime dramas who followed acclaimed Marvel runs with a powerhouse slate of Image series including Black Science and Deadly Class."
+    },
+    {
+      "id": "lemire",
+      "name": "Jeff Lemire",
+      "role": "Writer",
+      "bio": "Canadian cartoonist and writer blending intimate family drama with speculative worlds across Essex County, Sweet Tooth, Descender, and Gideon Falls."
+    },
+    {
+      "id": "gillen",
+      "name": "Kieron Gillen",
+      "role": "Writer",
+      "bio": "British writer whose pop-mythology flair shaped Marvel’s Young Avengers and X-Men alongside Image’s modern fantasy phenomenon The Wicked + The Divine."
+    },
+    {
+      "id": "layman",
+      "name": "John Layman",
+      "role": "Writer",
+      "bio": "Writer and co-creator of Image Comics’ Eisner-winning culinary detective comedy Chew, turning a wildly inventive premise into a beloved 60-issue indie classic."
+    },
+    {
+      "id": "dwjohnson",
+      "name": "Daniel Warren Johnson",
+      "role": "Writer & artist",
+      "bio": "High-octane writer-artist whose kinetic inkwork and heartfelt storytelling propelled Murder Falcon, Do a Powerbomb!, and Skybound/Image’s acclaimed 2023 Transformers relaunch."
     }
   ],
   "events": [
@@ -1220,6 +1328,30 @@
       "span": ""
     },
     {
+      "id": "mickeygleam",
+      "year": 1942,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Mickey Mouse: The Gleam",
+      "issue": "Walt Disney’s Comics and Stories #22–26",
+      "credits": [
+        "gottfredson"
+      ],
+      "summary": "A sinister hypnotist known as the Gleam uses a glowing jewel to bend citizens to his will, forcing Mickey Mouse into a tense noir chase.",
+      "story": "Floyd Gottfredson and Merrill De Maris’s suspenseful 1942 serial—reprinted for millions of Dell readers—showcased Mickey Mouse at his sharpest as a clever, courageous Golden Age detective.",
+      "source": "https://en.wikipedia.org/wiki/The_Gleam",
+      "next": "gold",
+      "connection": "Gottfredson’s serialized Mickey Mouse adventures set the storytelling standard at Dell right as Carl Barks launched his classic Donald Duck era in Pirate Gold.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg",
+        "Milestone"
+      ]
+    },
+    {
       "id": "america",
       "year": 1943,
       "pub": "Timely",
@@ -1484,6 +1616,29 @@
       "span": ""
     },
     {
+      "id": "grotto",
+      "year": 1947,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "The Ghost of the Grotto",
+      "issue": "Four Color #159",
+      "credits": [
+        "barks"
+      ],
+      "summary": "While sailing the Caribbean for kelp, Donald and the nephews encounter a towering ghostly guardian protecting a centuries-old Spanish galleon.",
+      "story": "Carl Barks blended eerie maritime gothic atmosphere with slapstick comedy and a poignant reveal, crafting one of the finest adventure stories of the late 1940s.",
+      "source": "https://en.wikipedia.org/wiki/The_Ghost_of_the_Grotto",
+      "next": "bear",
+      "connection": "Fresh off The Ghost of the Grotto’s atmospheric mastery, Barks returned just months later with Christmas on Bear Mountain—and the debut of Uncle Scrooge.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
+    },
+    {
       "id": "twogun",
       "year": 1948,
       "pub": "Timely",
@@ -1528,6 +1683,75 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "winterwager",
+      "year": 1948,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Wintertime Wager",
+      "issue": "Walt Disney’s Comics and Stories #88",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Donald’s unbearably smug cousin Gladstone Gander arrives to collect on a rash midwinter swimming bet.",
+      "story": "Carl Barks introduced Gladstone Gander—whose effortless good fortune forever foils Donald’s hard work—creating Duckburg’s funniest and most enduring sibling-like rivalry.",
+      "source": "https://en.wikipedia.org/wiki/Wintertime_Wager",
+      "next": "lucknorth",
+      "connection": "Gladstone Gander’s debut rivalry with Donald escalated into a full Arctic expedition the very next year in Luck of the North.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
+    },
+    {
+      "id": "bulletvalley",
+      "year": 1948,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Sheriff of Bullet Valley",
+      "issue": "Four Color #199",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Appointed deputy in a dusty western town, Donald Duck tracks down a ring of cattle rustlers using more luck and stubbornness than skill.",
+      "story": "Carl Barks’s affectionate western parody packed crisp pacing, cinematic desert vistas, and classic Donald Duck bravado into one of his most beloved Four Color features.",
+      "source": "https://en.wikipedia.org/wiki/Sheriff_of_Bullet_Valley",
+      "next": "goldentree",
+      "connection": "Barks followed his sun-baked western romp with the darker fairytale magic of The Golden Christmas Tree later that same year.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
+    },
+    {
+      "id": "goldentree",
+      "year": 1948,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "The Golden Christmas Tree",
+      "issue": "Four Color #203",
+      "credits": [
+        "barks"
+      ],
+      "summary": "A wicked witch kidnaps Huey, Dewey, and Louie to brew a potion using the tears of children, sending Donald into an enchanted forest.",
+      "story": "Unusually fantastical even for Barks, The Golden Christmas Tree paired Brothers Grimm menace with warm holiday heart and dazzling woodland illustration.",
+      "source": "https://en.wikipedia.org/wiki/The_Golden_Christmas_Tree",
+      "next": "andes",
+      "connection": "Barks’s mastery of mythic adventure in 1948 carried straight into his all-time masterpiece Lost in the Andes the following spring.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
     },
     {
       "id": "andes",
@@ -1576,6 +1800,29 @@
       "span": ""
     },
     {
+      "id": "lucknorth",
+      "year": 1949,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Luck of the North",
+      "issue": "Four Color #256",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Donald plants a fake treasure map to send boastful cousin Gladstone Gander to the Yukon—only for Gladstone’s absurd luck to turn the hoax real.",
+      "story": "Carl Barks elevated Gladstone Gander’s uncanny fortune into a full-length polar adventure, balancing laugh-out-loud irony with dramatic Arctic survival.",
+      "source": "https://en.wikipedia.org/wiki/Luck_of_the_North",
+      "next": "vacation50",
+      "connection": "Luck of the North solidified Donald’s rivalry with Gladstone right before Barks celebrated Duckburg’s wider cast in Vacation Time.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
+    },
+    {
       "id": "persia",
       "year": 1950,
       "pub": "Dell",
@@ -1597,6 +1844,29 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "vacation50",
+      "year": 1950,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Vacation Time",
+      "issue": "Walt Disney’s Vacation Parade #1",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Donald’s dream of a peaceful camping trip in the woods collapses into bear chases, forest fires, and relentless bad luck.",
+      "story": "Headlining Dell’s inaugural summer giant, Carl Barks turned a simple family camping outing into a 33-page tour de force of escalating physical comedy and wilderness drawing.",
+      "source": "https://en.wikipedia.org/wiki/Vacation_Time_(1950)",
+      "next": "oldcalifornia",
+      "connection": "Barks’s love of American landscapes in Vacation Time carried straight into his historical California road-trip classic, In Old California!.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
     },
     {
       "id": "financialfable",
@@ -1668,6 +1938,29 @@
       "span": ""
     },
     {
+      "id": "oldcalifornia",
+      "year": 1951,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "In Old California!",
+      "issue": "Four Color #328",
+      "credits": [
+        "barks"
+      ],
+      "summary": "While touring California’s historic missions, Donald and the nephews are hypnotized into reliving the 1848 Gold Rush era.",
+      "story": "One of Carl Barks’s most lyrical and atmospheric works, In Old California! wove frontier history, wistful nostalgia, and gentle satire into an unforgettable Golden Age tale.",
+      "source": "https://en.wikipedia.org/wiki/Old_California",
+      "next": "shacktown",
+      "connection": "Barks followed his sun-drenched California reverie with his most emotionally poignant Duckburg classic, A Christmas for Shacktown.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
+    },
+    {
       "id": "scrooge",
       "year": 1952,
       "pub": "Dell",
@@ -1712,6 +2005,52 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "shacktown",
+      "year": 1952,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "A Christmas for Shacktown",
+      "issue": "Four Color #367",
+      "credits": [
+        "barks"
+      ],
+      "summary": "To fund a holiday party for Duckburg’s poorest children, Donald and the nephews try to melt Scrooge McDuck’s famously tight fist—and save his collapsing money bin.",
+      "story": "Carl Barks delivered a Dickensian holiday classic that introduced Scrooge’s iconic Money Bin in full glory while giving Duckburg real social warmth and heart.",
+      "source": "https://en.wikipedia.org/wiki/A_Christmas_for_Shacktown",
+      "next": "scrooge",
+      "connection": "Shacktown’s starring turn for Scrooge and his Money Bin directly preceded Scrooge’s own solo comic launch in Only a Poor Old Man.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
+    },
+    {
+      "id": "gildedman",
+      "year": 1952,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "The Gilded Man",
+      "issue": "Four Color #422",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Hunting a priceless British Guiana stamp in South America, Donald and the nephews stumble into the lost jungle realm of El Dorado.",
+      "story": "Carl Barks’s grand adventure paired philatelic obsession with high-stakes treasure hunting, inspiring filmmakers like George Lucas and Steven Spielberg decades later.",
+      "source": "https://en.wikipedia.org/wiki/The_Gilded_Man_(comics)",
+      "next": "cibola",
+      "connection": "The Gilded Man’s lost-city quest set the template for Barks’s iconic Uncle Scrooge expedition in The Seven Cities of Cibola.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
     },
     {
       "id": "klondike",
@@ -1762,6 +2101,29 @@
       "span": ""
     },
     {
+      "id": "flipdecision",
+      "year": 1953,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Flip Decision",
+      "issue": "Walt Disney’s Comics and Stories #149",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Swindled by a self-help guru preaching ‘Flipism,’ Donald lets a coin toss dictate every single choice in his life—with chaotic results.",
+      "story": "A razor-sharp ten-page satire of pop philosophy and conformity, Flip Decision stands among Carl Barks’s wittiest short stories and remains a textbook example of comic timing.",
+      "source": "https://en.wikipedia.org/wiki/Flip_Decision",
+      "next": "trallala",
+      "connection": "Barks’s biting philosophical satire in Flip Decision grew into a full-length economic fable the very next year in Tralla La.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
+    },
+    {
       "id": "cibola",
       "year": 1954,
       "era": "golden",
@@ -1783,6 +2145,29 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "trallala",
+      "year": 1954,
+      "span": "",
+      "kind": "issue",
+      "era": "golden",
+      "pub": "Dell",
+      "name": "Tralla La",
+      "issue": "Uncle Scrooge #6",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Overwhelmed by stress, Scrooge McDuck flees to a hidden Himalayan paradise without money—only for a single bottle cap to ruin its utopia.",
+      "story": "Carl Barks turned a Shangri-La parody into a devastatingly funny fable about greed and inflation, cementing Uncle Scrooge as one of the sharpest satirical comics in America.",
+      "source": "https://en.wikipedia.org/wiki/Tralla_La",
+      "next": "secondrichest",
+      "connection": "Scrooge’s philosophical misadventures in Tralla La paved the way for his ultimate test of wealth and rivalry in The Second-Richest Duck.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
     },
     {
       "id": "krypto",
@@ -1877,6 +2262,29 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "secondrichest",
+      "year": 1956,
+      "span": "",
+      "kind": "issue",
+      "era": "silver",
+      "pub": "Dell",
+      "name": "The Second-Richest Duck",
+      "issue": "Uncle Scrooge #15",
+      "credits": [
+        "barks"
+      ],
+      "summary": "Scrooge McDuck travels to South Africa to settle a bitter contest over the world’s largest fortune against ruthless rival Flintheart Glomgold.",
+      "story": "Carl Barks introduced Scrooge’s dark mirror image, Flintheart Glomgold, in a globe-trotting battle of wits and giant balls of string that became a DuckTales and Disney comics staple.",
+      "source": "https://en.wikipedia.org/wiki/The_Second-Richest_Duck",
+      "next": "magica",
+      "connection": "Flintheart Glomgold joined the Beagle Boys in Scrooge’s growing rogues gallery, soon rounded out by Magica De Spell in The Midas Touch.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ]
     },
     {
       "id": "challengers",
@@ -3207,6 +3615,29 @@
       "span": ""
     },
     {
+      "id": "giantsizexmen",
+      "year": 1975,
+      "span": "",
+      "kind": "issue",
+      "era": "bronze",
+      "pub": "Marvel",
+      "name": "Second Genesis",
+      "issue": "Giant-Size X-Men #1",
+      "credits": [
+        "wein"
+      ],
+      "summary": "Professor X recruits an international team—Storm, Wolverine, Nightcrawler, and Colossus—to rescue the original X-Men from Krakoa.",
+      "story": "Len Wein and Dave Cockrum revived a dormant Silver Age title with a diverse global cast, laying the exact foundation Chris Claremont would turn into comics’ biggest phenomenon.",
+      "source": "https://en.wikipedia.org/wiki/Giant-Size_X-Men",
+      "next": "mutants",
+      "connection": "Giant-Size X-Men #1 introduced the all-new, all-different team that immediately took over the ongoing series in X-Men #94.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ]
+    },
+    {
       "id": "mad",
       "year": 1976,
       "era": "bronze",
@@ -3595,6 +4026,54 @@
       "span": ""
     },
     {
+      "id": "deathcapmarvel",
+      "year": 1982,
+      "span": "",
+      "kind": "issue",
+      "era": "bronze",
+      "pub": "Marvel",
+      "name": "The Death of Captain Marvel",
+      "issue": "Marvel Graphic Novel #1",
+      "credits": [
+        "starlin"
+      ],
+      "summary": "Kree hero Mar-Vell faces a foe no cosmic power can punch—terminal cancer—as Earth’s heroes gather to say goodbye.",
+      "story": "Jim Starlin launched Marvel’s Prestige graphic novel line with an intimate, permanent meditation on mortality that proved superhero comics could confront grief with quiet dignity.",
+      "source": "https://en.wikipedia.org/wiki/The_Death_of_Captain_Marvel",
+      "next": "gauntlet",
+      "connection": "Starlin’s cosmic sensibility and emotional gravity in Mar-Vell’s farewell carried directly into his Thanos saga in The Infinity Gauntlet.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Cosmic",
+        "Milestone"
+      ]
+    },
+    {
+      "id": "wolverine82",
+      "year": 1982,
+      "span": "1982",
+      "kind": "run",
+      "era": "bronze",
+      "pub": "Marvel",
+      "name": "Wolverine",
+      "issue": "Wolverine #1–4",
+      "credits": [
+        "claremont",
+        "miller"
+      ],
+      "summary": "Logan travels to Japan to win back Mariko Yashida, clashing with ninja assassins and his own feral rage.",
+      "story": "Chris Claremont and Frank Miller’s four-issue miniseries transformed Wolverine from a prickly X-Men teammate into Marvel’s breakout solo antihero, defined by samurai honor and stark noir framing.",
+      "source": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)",
+      "next": "wedding",
+      "connection": "The Japan saga’s romance with Mariko Yashida led straight into the X-Men’s return to Tokyo in Uncanny X-Men #172.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ]
+    },
+    {
       "id": "roulette",
       "year": 1983,
       "era": "bronze",
@@ -3757,6 +4236,32 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "secretwars84",
+      "year": 1984,
+      "span": "1984–1985",
+      "kind": "run",
+      "era": "bronze",
+      "pub": "Marvel",
+      "name": "Marvel Super Heroes Secret Wars",
+      "issue": "Secret Wars #1–12",
+      "credits": [
+        "shooter",
+        "zeck"
+      ],
+      "summary": "The omnipotent Beyonder abducts Marvel’s greatest heroes and villains to Battleworld to fight for their ultimate desires.",
+      "story": "Written by Jim Shooter with art by Mike Zeck and Bob Layton, Secret Wars pioneered the modern company-wide crossover event—and handed Spider-Man the black alien suit that would become Venom.",
+      "source": "https://en.wikipedia.org/wiki/Secret_Wars",
+      "next": "venom",
+      "connection": "Spider-Man’s mysterious black costume from Battleworld eventually revealed itself as a living symbiote and spawned Venom.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Spider-Man",
+        "X-Men"
+      ]
     },
     {
       "id": "crisis",
@@ -4017,6 +4522,29 @@
       "role_overrides": {},
       "tags": [
         "Spider-Man"
+      ]
+    },
+    {
+      "id": "sonofthesun",
+      "year": 1987,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Dell",
+      "name": "The Son of the Sun",
+      "issue": "Uncle Scrooge #219",
+      "credits": [
+        "rosa"
+      ],
+      "summary": "Scrooge McDuck and Flintheart Glomgold race across the Andes for the lost Incan treasure of Manco Capac in Don Rosa’s explosive debut.",
+      "story": "Don Rosa’s very first Disney comic story revived the rich historical adventure and dense visual gags of Carl Barks’s classic Dell era, earning a Harvey Award nomination and launching a modern Duckburg renaissance.",
+      "source": "https://en.wikipedia.org/wiki/The_Son_of_the_Sun",
+      "next": "lifeandtimes",
+      "connection": "The Son of the Sun established Don Rosa as Barks’s spiritual successor, leading directly to his twelve-part magnum opus The Life and Times of Scrooge McDuck.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
       ]
     },
     {
@@ -4303,6 +4831,29 @@
       "span": ""
     },
     {
+      "id": "xforce91",
+      "year": 1991,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "X-Force",
+      "issue": "X-Force #1",
+      "credits": [
+        "liefeld"
+      ],
+      "summary": "Cable transforms the New Mutants into a proactive paramilitary strike team battling Stryfe’s Mutant Liberation Front.",
+      "story": "Rob Liefeld and Fabian Nicieza’s debut sold five million copies with polybagged trading cards, capturing the explosive peak of early-1990s speculator fever right before Liefeld co-founded Image Comics.",
+      "source": "https://en.wikipedia.org/wiki/X-Force",
+      "next": "youngblood",
+      "connection": "X-Force #1’s record-shattering sales convinced Rob Liefeld he could launch his own creator-owned hits at Image Comics with Youngblood.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ]
+    },
+    {
       "id": "borntorun",
       "year": 1992,
       "era": "modern",
@@ -4509,6 +5060,30 @@
       "tags": [
         "Superman",
         "Justice League"
+      ]
+    },
+    {
+      "id": "lifeandtimes",
+      "year": 1992,
+      "span": "1992–1994",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Dell",
+      "name": "The Life and Times of Scrooge McDuck",
+      "issue": "12-Chapter Biography · Uncle Scrooge #285–296",
+      "credits": [
+        "rosa"
+      ],
+      "summary": "From a ten-year-old Scottish shoeshine boy to the Klondike Gold Rush and the founding of Duckburg, every chapter of Scrooge McDuck’s past unfolds.",
+      "story": "Don Rosa painstakingly stitched every offhand historical reference from Carl Barks’s classic comics into a sweeping, Eisner-winning twelve-part biography that stands among the greatest comic runs ever written.",
+      "source": "https://en.wikipedia.org/wiki/The_Life_and_Times_of_Scrooge_McDuck",
+      "next": "kalevala",
+      "connection": "Rosa’s encyclopedic mastery of Scrooge’s history carried into his mythic later adventures, including The Quest for Kalevala.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg",
+        "Milestone"
       ]
     },
     {
@@ -4747,6 +5322,29 @@
       ]
     },
     {
+      "id": "witchblade",
+      "year": 1995,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Witchblade",
+      "issue": "Witchblade #1",
+      "credits": [
+        "silvestri"
+      ],
+      "summary": "NYPD detective Sara Pezzini bonds with an ancient sentient gauntlet that grants supernatural armor—and draws relentless dark forces.",
+      "story": "Co-created by Marc Silvestri, Michael Turner, David Wohl, and Brian Haberlin at Top Cow/Image, Witchblade became a defining 1990s urban-fantasy franchise spanning comics, television, and anime.",
+      "source": "https://en.wikipedia.org/wiki/Witchblade",
+      "next": "darkness96",
+      "connection": "Witchblade’s Top Cow universe expanded the very next year with the supernatural mob thriller The Darkness.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
       "id": "kingdom",
       "year": 1996,
       "era": "modern",
@@ -4792,6 +5390,29 @@
       "role_overrides": {},
       "tags": [
         "Batman"
+      ]
+    },
+    {
+      "id": "darkness96",
+      "year": 1996,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Image",
+      "name": "The Darkness",
+      "issue": "The Darkness #1",
+      "credits": [
+        "silvestri"
+      ],
+      "summary": "On his twenty-first birthday, Mafia hitman Jackie Estacado inherits an ancient cosmic shadow force that bends darkness to his will.",
+      "story": "Created by Marc Silvestri, Garth Ennis, and David Wohl, The Darkness fused mob noir with gothic horror and launched one of Top Cow and Image Comics’ most enduring antiheroes.",
+      "source": "https://en.wikipedia.org/wiki/The_Darkness_(comics)",
+      "next": "spawn",
+      "connection": "Alongside Todd McFarlane’s Spawn, The Darkness cemented supernatural dark-fantasy antiheroes as a hallmark of 1990s Image Comics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
       ]
     },
     {
@@ -4864,6 +5485,29 @@
       "span": ""
     },
     {
+      "id": "avengersforever",
+      "year": 1998,
+      "span": "1998–1999",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Avengers Forever",
+      "issue": "Avengers Forever #1–12",
+      "credits": [
+        "busiek"
+      ],
+      "summary": "Rick Jones summons seven Avengers plucked from across past, present, and future to stop Immortus from erasing humanity’s cosmic destiny.",
+      "story": "Kurt Busiek, Roger Stern, and Carlos Pacheco wove thirty-five years of tangled Avengers continuity into a thrilling time-travel mystery that celebrated every era of Earth’s Mightiest Heroes.",
+      "source": "https://en.wikipedia.org/wiki/Avengers_Forever",
+      "next": "disassembled",
+      "connection": "Busiek’s encyclopedic love letter to classic Avengers history set the contrast for Brian Michael Bendis’s radical reinvention in Avengers Disassembled.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
       "id": "avalanche",
       "year": 1999,
       "era": "modern",
@@ -4908,6 +5552,29 @@
       "role_overrides": {},
       "tags": [
         "Batman"
+      ]
+    },
+    {
+      "id": "kalevala",
+      "year": 1999,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Dell",
+      "name": "The Quest for Kalevala",
+      "issue": "Uncle Scrooge #334",
+      "credits": [
+        "rosa"
+      ],
+      "summary": "Scrooge, Donald, and the nephews travel to Finland to uncover the Sampo—a mythical mill of endless gold from the national epic Kalevala.",
+      "story": "Don Rosa blended Finnish folklore, Gyro Gearloose invention, and heartfelt reflections on Scrooge’s old Klondike memories into one of his most beloved international epics.",
+      "source": "https://en.wikipedia.org/wiki/The_Quest_for_Kalevala",
+      "next": "klondike",
+      "connection": "The Quest for Kalevala echoed the bittersweet Klondike longing Carl Barks first captured in Back to the Klondike.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
       ]
     },
     {
@@ -5074,6 +5741,29 @@
       "span": ""
     },
     {
+      "id": "ultimates",
+      "year": 2002,
+      "span": "2002–2004",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The Ultimates",
+      "issue": "The Ultimates #1–13",
+      "credits": [
+        "millar"
+      ],
+      "summary": "Nick Fury assembles a post-9/11 superhuman strike force—Captain America, Iron Man, Thor, and the Hulk—under S.H.I.E.L.D. command.",
+      "story": "Mark Millar and Bryan Hitch reimagined the Avengers in widescreen blockbuster style, introducing a Samuel L. Jackson–inspired Nick Fury and directly shaping the visual language of the Marvel Cinematic Universe.",
+      "source": "https://en.wikipedia.org/wiki/The_Ultimates_(comic_book)",
+      "next": "civilwar",
+      "connection": "The Ultimates’ gritty, cinematic politics carried directly into Mark Millar’s main-universe blockbuster event, Civil War.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
       "id": "planet",
       "year": 2003,
       "era": "modern",
@@ -5165,6 +5855,29 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "runaways",
+      "year": 2003,
+      "span": "2003–2004",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Runaways",
+      "issue": "Runaways #1–18",
+      "credits": [
+        "vaughan"
+      ],
+      "summary": "Six Los Angeles teenagers discover their parents are a cabal of supervillains called the Pride and go on the run to stop them.",
+      "story": "Brian K. Vaughan and Adrian Alphona delivered a razor-sharp teen coming-of-age saga set in the corners of the Marvel Universe, proving fresh, original characters could still break through at Marvel.",
+      "source": "https://en.wikipedia.org/wiki/Runaways_(comics)",
+      "next": "msmarvel14",
+      "connection": "Runaways’ teen-driven voice and bookstore popularity helped pave the way for Marvel’s next generation of breakout young heroes like Ms. Marvel.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ]
     },
     {
       "id": "disassembled",
@@ -5356,6 +6069,31 @@
       ]
     },
     {
+      "id": "immortalironfist",
+      "year": 2006,
+      "span": "2006–2008",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The Immortal Iron Fist",
+      "issue": "The Immortal Iron Fist #1–16",
+      "credits": [
+        "brubaker",
+        "fraction",
+        "aja"
+      ],
+      "summary": "Danny Rand uncovers a hidden lineage of past Iron Fists and enters a martial-arts tournament among the Seven Capital Cities of Heaven.",
+      "story": "Ed Brubaker, Matt Fraction, and David Aja transformed a 1970s kung-fu cult hero into a pulp-drenched generational epic, forging the Fraction–Aja partnership that would later reinvent Hawkeye.",
+      "source": "https://en.wikipedia.org/wiki/The_Immortal_Iron_Fist",
+      "next": "hawkeye12",
+      "connection": "The sleek visual rhythm Matt Fraction and David Aja perfected on Immortal Iron Fist blossomed into their Eisner-sweeping Hawkeye run.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ]
+    },
+    {
       "id": "bethlehem",
       "year": 2007,
       "era": "modern",
@@ -5403,6 +6141,29 @@
       ]
     },
     {
+      "id": "worldwarhulk",
+      "year": 2007,
+      "span": "2007",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "World War Hulk",
+      "issue": "World War Hulk #1–5",
+      "credits": [
+        "pak"
+      ],
+      "summary": "Exiled to space by the Illuminati and bereaved of his alien world, a gladiator Hulk returns to Earth to demand reckoning.",
+      "story": "Greg Pak and John Romita Jr. paid off the acclaimed Planet Hulk saga with an operatic revenge crossover that turned Manhattan into an arena and forced Marvel’s smartest heroes to answer for their hubris.",
+      "source": "https://en.wikipedia.org/wiki/World_War_Hulk",
+      "next": "immortalhulk",
+      "connection": "Pak’s mythic elevation of the Hulk’s rage set a modern benchmark later answered by Al Ewing’s horror reinvention in The Immortal Hulk.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
       "id": "final",
       "year": 2008,
       "era": "modern",
@@ -5424,6 +6185,52 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "secretinvasion",
+      "year": 2008,
+      "span": "2008",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Secret Invasion",
+      "issue": "Secret Invasion #1–8",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "Shapeshifting Skrulls have spent years secretly replacing key Marvel heroes, triggering an all-out paranoid war for Earth.",
+      "story": "Brian Michael Bendis and Leinil Francis Yu paid off years of New Avengers seeds in a high-tension thriller whose finale handed control of S.H.I.E.L.D. to Norman Osborn.",
+      "source": "https://en.wikipedia.org/wiki/Secret_Invasion",
+      "next": "siege",
+      "connection": "Norman Osborn’s shock rise at the end of Secret Invasion launched the Dark Reign era that culminated in Siege.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
+      "id": "oldmanlogan",
+      "year": 2008,
+      "span": "2008–2009",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Old Man Logan",
+      "issue": "Wolverine #66–72 · Giant-Size Old Man Logan",
+      "credits": [
+        "millar"
+      ],
+      "summary": "Fifty years after supervillains conquered America, an aged pacifist Logan agrees to one last cross-country road trip with a blind Hawkeye.",
+      "story": "Mark Millar and Steve McNiven blended Unforgiven-style western grit with post-apocalyptic Marvel lore, creating one of Wolverine’s most enduring alternate-future epics and inspiring the film Logan.",
+      "source": "https://en.wikipedia.org/wiki/Old_Man_Logan",
+      "next": "wars",
+      "connection": "Old Man Logan’s wasteland became a key domain of Battleworld during Jonathan Hickman’s Secret Wars, bringing the grizzled Logan into main continuity.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ]
     },
     {
       "id": "reborn",
@@ -5474,6 +6281,29 @@
       ]
     },
     {
+      "id": "chew",
+      "year": 2009,
+      "span": "2009–2016",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Chew",
+      "issue": "Chew #1–60",
+      "credits": [
+        "layman"
+      ],
+      "summary": "FDA detective Tony Chu is a cibopath who gets psychic impressions from everything he eats—a grim superpower in a world where chicken is outlawed.",
+      "story": "John Layman and Rob Guillory’s Eisner-winning comedy-noir proved Image Comics could thrive far outside superheroes, running 60 wildly inventive issues and opening the floodgates for 2010s creator-owned hits.",
+      "source": "https://en.wikipedia.org/wiki/Chew_(comics)",
+      "next": "saga",
+      "connection": "Chew’s critical and retail breakout showed Image’s new era could launch genre-bending originals, paving the way for Saga.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
       "id": "brucereturns",
       "year": 2010,
       "era": "modern",
@@ -5518,6 +6348,29 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "siege",
+      "year": 2010,
+      "span": "2010",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Siege",
+      "issue": "Siege #1–4",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "Norman Osborn leads his Dark Avengers in a brazen invasion of Asgard, forcing Captain America, Iron Man, and Thor to reunite.",
+      "story": "Brian Michael Bendis and Olivier Coipel closed seven years of fractured Marvel continuity—from Disassembled through Civil War and Secret Invasion—by restoring the classic Avengers trio for the Heroic Age.",
+      "source": "https://en.wikipedia.org/wiki/Siege_(comics)",
+      "next": "fearitself",
+      "connection": "Asgard’s fall in Siege left the Nine Realms exposed, setting the stage for Matt Fraction’s next Marvel-wide event, Fear Itself.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
     },
     {
       "id": "miles",
@@ -5590,6 +6443,29 @@
         "Flash",
         "Justice League",
         "Batman"
+      ]
+    },
+    {
+      "id": "fearitself",
+      "year": 2011,
+      "span": "2011",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Fear Itself",
+      "issue": "Fear Itself #1–7",
+      "credits": [
+        "fraction"
+      ],
+      "summary": "Odin’s ancient brother, the God of Fear, awakens and drops seven enchanted hammers across Earth to turn heroes and villains into the Worthy.",
+      "story": "Matt Fraction and Stuart Immonen fused Norse apocalypse with global superhero crisis as Tony Stark forged Asgardian armor for the Avengers in a desperate stand against Cul Borson.",
+      "source": "https://en.wikipedia.org/wiki/Fear_Itself_(comics)",
+      "next": "godbutcher",
+      "connection": "Fear Itself’s spotlight on Asgardian mythology led straight into Jason Aaron’s landmark reinvention of Thor in The God Butcher.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
       ]
     },
     {
@@ -5666,6 +6542,77 @@
       "span": ""
     },
     {
+      "id": "hawkeye12",
+      "year": 2012,
+      "span": "2012–2015",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Hawkeye: My Life as a Weapon",
+      "issue": "Hawkeye #1–22",
+      "credits": [
+        "fraction",
+        "aja"
+      ],
+      "summary": "Between Avengers missions, Clint Barton and Kate Bishop defend a Brooklyn apartment building from tracksuit mobsters—with help from Pizza Dog.",
+      "story": "Matt Fraction and David Aja stripped superhero storytelling down to razor-sharp street-level comedy, formalist design, and a dog’s-eye mystery issue, becoming one of the most influential Marvel runs of the 2010s.",
+      "source": "https://en.wikipedia.org/wiki/Hawkeye_(Clint_Barton)",
+      "next": "vision15",
+      "connection": "Hawkeye’s intimate, design-driven prestige approach opened the door for daring Marvel character studies like Tom King’s The Vision.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
+      "id": "godbutcher",
+      "year": 2012,
+      "span": "2012–2013",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The God Butcher",
+      "issue": "Thor: God of Thunder #1–11",
+      "credits": [
+        "aaron"
+      ],
+      "summary": "Three Thors—young Viking, modern Avenger, and aged All-Father—unite across millennia to stop Gorr the God Butcher from slaying every deity.",
+      "story": "Jason Aaron and Esad Ribić launched a seven-year Thor epic with painted cosmic horror and a haunting question about whether gods are worthy of mortal prayers.",
+      "source": "https://en.wikipedia.org/wiki/Thor:_God_of_Thunder",
+      "next": "simonsonthor",
+      "connection": "Aaron’s mythic scale and multi-era storytelling stood alongside Walt Simonson’s Surtur Saga as a defining pinnacle of Thor comics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
+      "id": "fatale",
+      "year": 2012,
+      "span": "2012–2014",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Fatale",
+      "issue": "Fatale #1–24",
+      "credits": [
+        "brubaker",
+        "phillips"
+      ],
+      "summary": "An immortal femme fatale named Josephine flees a Lovecraftian cult across decades of 1950s Los Angeles, 1970s San Francisco, and the present.",
+      "story": "Ed Brubaker and Sean Phillips brought their acclaimed crime-noir partnership to Image Comics with a cosmic-horror twist, inaugurating a prolific creator-owned run at the publisher.",
+      "source": "https://en.wikipedia.org/wiki/Fatale_(Image_Comics)",
+      "next": "killorbekilled",
+      "connection": "Fatale’s dark genre fusion established Brubaker and Phillips at Image, leading directly into their vigilante thriller Kill or Be Killed.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
       "id": "infinity",
       "year": 2013,
       "era": "modern",
@@ -5713,6 +6660,145 @@
       "span": ""
     },
     {
+      "id": "superiorspidey",
+      "year": 2013,
+      "span": "2013–2014",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The Superior Spider-Man",
+      "issue": "The Superior Spider-Man #1–31",
+      "credits": [
+        "slott"
+      ],
+      "summary": "Having swapped minds with a dying Peter Parker, Otto Octavius vows to prove he can be a smarter, more ruthless Spider-Man.",
+      "story": "Dan Slott, Ryan Stegman, and Giuseppe Camuncoli sustained a fearless year-long status-quo flip that turned Doctor Octopus into an arrogant antihero—before forcing him to realize only Peter can save New York.",
+      "source": "https://en.wikipedia.org/wiki/The_Superior_Spider-Man",
+      "next": "spiderverse",
+      "connection": "Otto Octavius’s time-displaced stint as Superior Spider-Man played a pivotal role in Dan Slott’s very next blockbuster event, Spider-Verse.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ]
+    },
+    {
+      "id": "youngavengers13",
+      "year": 2013,
+      "span": "2013–2014",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Young Avengers",
+      "issue": "Young Avengers Vol. 2 #1–15",
+      "credits": [
+        "gillen"
+      ],
+      "summary": "Wiccan, Hulkling, Kate Bishop, America Chavez, and Kid Loki battle an interdimensional parasite disguised as their parents.",
+      "story": "Kieron Gillen and Jamie McKelvie infused Marvel’s teen heroes with pop-music energy, dazzling page design, and queer coming-of-age heart before carrying that creative chemistry into The Wicked + The Divine.",
+      "source": "https://en.wikipedia.org/wiki/Young_Avengers",
+      "next": "wickdiv",
+      "connection": "Kieron Gillen and Jamie McKelvie’s kinetic pop-mythology style on Young Avengers immediately evolved into their Image hit, The Wicked + The Divine.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
+      "id": "lazarus",
+      "year": 2013,
+      "span": "2013–2018",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Lazarus",
+      "issue": "Lazarus #1–28",
+      "credits": [
+        "rucka"
+      ],
+      "summary": "In a feudal near-future ruled by sixteen corporate Families, genetically engineered protector Forever Carlyle questions the dynasty she serves.",
+      "story": "Greg Rucka and Michael Lark built a meticulously researched dystopian political epic with dense world-building and grounded espionage action that became a pillar of Image’s 2010s sci-fi boom.",
+      "source": "https://en.wikipedia.org/wiki/Lazarus_(comics)",
+      "next": "eastofwest",
+      "connection": "Alongside Jonathan Hickman’s East of West, Lazarus defined Image Comics’ golden age of high-concept geopolitical sci-fi.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
+      "id": "blackscience",
+      "year": 2013,
+      "span": "2013–2019",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Black Science",
+      "issue": "Black Science #1–43",
+      "credits": [
+        "remender"
+      ],
+      "summary": "Anarchist scientist Grant McKay punches through the barriers of reality with the Pillar, stranding his team and children across hostile dimensions.",
+      "story": "Rick Remender and Matteo Scalera channelled EC-era pulp sci-fi at breakneck speed, pairing kaleidoscopic alien worlds with a raw reckoning over ambition and family.",
+      "source": "https://en.wikipedia.org/wiki/Black_Science_(comics)",
+      "next": "deadlyclass",
+      "connection": "Remender followed Black Science’s dimension-hopping launch just months later with his semi-autobiographical 1980s punk thriller, Deadly Class.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
+      "id": "sexcriminals",
+      "year": 2013,
+      "span": "2013–2020",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Sex Criminals",
+      "issue": "Sex Criminals #1–30",
+      "credits": [
+        "fraction"
+      ],
+      "summary": "Suzie and Jon discover they can freeze time together—and use the quirk to rob the bank threatening to close Suzie’s beloved library.",
+      "story": "Matt Fraction and Chip Zdarsky’s Eisner-winning comedy balanced outrageous heist humor with candid, compassionate storytelling about mental health and intimacy, broadening Image’s readership.",
+      "source": "https://en.wikipedia.org/wiki/Sex_Criminals",
+      "next": "wickdiv",
+      "connection": "Sex Criminals’ irreverent wit and breakout bookstore success helped fuel Image’s wave of bold, voice-driven series like The Wicked + The Divine.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
+      "id": "jupiterslegacy",
+      "year": 2013,
+      "span": "2013–2015",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Jupiter’s Legacy",
+      "issue": "Jupiter’s Legacy #1–5",
+      "credits": [
+        "millar",
+        "quitely"
+      ],
+      "summary": "The children of 1930s superhero icons struggle under their parents’ towering shadow as a generational rift erupts into a coup.",
+      "story": "Mark Millar and Frank Quitely teamed up at Image for a sumptuous generational superhero tragedy contrasting Golden Age idealism with modern celebrity cynicism.",
+      "source": "https://en.wikipedia.org/wiki/Jupiter%27s_Legacy_(comic)",
+      "next": "invincible",
+      "connection": "Like Robert Kirkman’s Invincible, Jupiter’s Legacy used Image’s creator-owned freedom to examine superhero legacy across generations.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
       "id": "multiversity",
       "year": 2014,
       "era": "modern",
@@ -5734,6 +6820,122 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "msmarvel14",
+      "year": 2014,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Ms. Marvel: No Normal",
+      "issue": "Ms. Marvel #1",
+      "credits": [
+        "wilson"
+      ],
+      "summary": "Jersey City teenager and Avengers superfan Kamala Khan gains shapeshifting powers and steps into her idol Carol Danvers’s legacy.",
+      "story": "G. Willow Wilson, Sana Amanat, and Adrian Alphona captured the classic Peter Parker teen-hero spirit for a new century, turning Kamala Khan into Marvel’s biggest breakout character of the 2010s.",
+      "source": "https://en.wikipedia.org/wiki/Ms._Marvel_(Kamala_Khan)",
+      "next": "miles",
+      "connection": "Alongside Miles Morales, Kamala Khan defined Marvel’s modern legacy generation of teenage heroes.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Milestone"
+      ]
+    },
+    {
+      "id": "spiderverse",
+      "year": 2014,
+      "span": "2014–2015",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Spider-Verse",
+      "issue": "The Amazing Spider-Man #9–15",
+      "credits": [
+        "slott"
+      ],
+      "summary": "Every Spider-hero across the multiverse—including Peter Parker, Miles Morales, Spider-Gwen, and Spider-Ham—unites against the totem-hunting Inheritors.",
+      "story": "Dan Slott and Olivier Coipel turned decades of Spider-Man variants into an exuberant multiversal crossover that introduced Spider-Gwen to the wider world and inspired the Oscar-winning animated films.",
+      "source": "https://en.wikipedia.org/wiki/Spider-Verse",
+      "next": "miles",
+      "connection": "Spider-Verse teamed Peter Parker with Miles Morales on a grand multiversal stage, cementing the Spider-family as a modern pop-culture pillar.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ]
+    },
+    {
+      "id": "deadlyclass",
+      "year": 2014,
+      "span": "2014–2022",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Deadly Class",
+      "issue": "Deadly Class #1–56",
+      "credits": [
+        "remender"
+      ],
+      "summary": "In 1987 San Francisco, homeless teen Marcus Lopez is recruited into King’s Dominion, a secret high school training the children of crime syndicates.",
+      "story": "Rick Remender and Wes Craig captured late-1980s punk rebellion and adolescent alienation with razor-sharp pacing and bold color storytelling across fifty-six acclaimed issues.",
+      "source": "https://en.wikipedia.org/wiki/Deadly_Class",
+      "next": "papergirls",
+      "connection": "Alongside Brian K. Vaughan’s Paper Girls, Deadly Class turned 1980s teen nostalgia into gripping modern genre drama at Image.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
+      "id": "wickdiv",
+      "year": 2014,
+      "span": "2014–2019",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "The Wicked + The Divine",
+      "issue": "The Wicked + The Divine #1–45",
+      "credits": [
+        "gillen"
+      ],
+      "summary": "Every ninety years, twelve gods reincarnate as young pop stars—loved, hated, and destined to die within two years.",
+      "story": "Kieron Gillen, Jamie McKelvie, and Matt Wilson fused mythology, pop stardom, and murder mystery into a dazzling visual sensation that defined 2010s creator-owned comics.",
+      "source": "https://en.wikipedia.org/wiki/The_Wicked_%2B_The_Divine",
+      "next": "monstress",
+      "connection": "The Wicked + The Divine’s lush fantasy ambition ran right alongside Marjorie Liu and Sana Takeda’s breakout Image epic, Monstress.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
+      "id": "wytches",
+      "year": 2014,
+      "span": "2014–2015",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Wytches",
+      "issue": "Wytches #1–6",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "After moving to a quiet New Hampshire town for a fresh start, teenager Sailor Rooks discovers ancient, predatory horrors lurking in the woods.",
+      "story": "Scott Snyder and Jock brought visceral folk-horror dread and raw parental anxiety to Image Comics, pairing splatter-ink textures with relentless psychological tension.",
+      "source": "https://en.wikipedia.org/wiki/Wytches_(comics)",
+      "next": "gideonfalls",
+      "connection": "Wytches’ atmospheric folk-horror success helped pave the way for Image’s next wave of prestige horror hits like Jeff Lemire’s Gideon Falls.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
     },
     {
       "id": "wars",
@@ -5782,6 +6984,76 @@
       "span": ""
     },
     {
+      "id": "vision15",
+      "year": 2015,
+      "span": "2015–2016",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The Vision",
+      "issue": "The Vision #1–12",
+      "credits": [
+        "king"
+      ],
+      "summary": "Seeking an ordinary suburban life in Virginia, the synthezoid Avenger builds himself a robot wife and two teenage children—with tragic consequences.",
+      "story": "Tom King and Gabriel Hernandez Walta turned a classic Avenger into an eerie suburban gothic masterpiece about assimilation, free will, and the terror of wanting to be human.",
+      "source": "https://en.wikipedia.org/wiki/Vision_(2015_comic_book)",
+      "next": "immortalhulk",
+      "connection": "The Vision’s critically acclaimed genre reinvention helped usher in Marvel’s late-2010s wave of bold, auteur-driven runs like The Immortal Hulk.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ]
+    },
+    {
+      "id": "monstress",
+      "year": 2015,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Monstress",
+      "issue": "Monstress #1",
+      "credits": [
+        "liu",
+        "takeda"
+      ],
+      "summary": "In a matriarchal steampunk Asia scarred by war, teenage Arcanic Maika Halfwolf searches for her mother’s past while hosting an ancient monster within.",
+      "story": "Marjorie Liu and Sana Takeda’s sweeping dark-fantasy debut swept the Eisner and Hugo Awards, showcasing painterly world-building and fierce emotional complexity at Image Comics.",
+      "source": "https://en.wikipedia.org/wiki/Monstress_(comics)",
+      "next": "saga",
+      "connection": "Like Saga, Monstress demonstrated how richly illustrated fantasy epics could become global trade-paperback juggernauts at Image.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
+      "id": "descender",
+      "year": 2015,
+      "span": "2015–2018",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Descender",
+      "issue": "Descender #1–32",
+      "credits": [
+        "lemire"
+      ],
+      "summary": "A decade after giant Harvesters decimated the galaxy and outlawed robots, a boy-shaped android named TIM-21 wakes up holding the key to their mystery.",
+      "story": "Jeff Lemire and watercolorist Dustin Nguyen crafted a tender, sweeping space opera about found family and artificial humanity across thirty-two gorgeously painted issues.",
+      "source": "https://en.wikipedia.org/wiki/Descender_(comics)",
+      "next": "gideonfalls",
+      "connection": "Following Descender’s sci-fi triumph, Jeff Lemire returned to Image for his Eisner-winning rural mystery horror series, Gideon Falls.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
+    },
+    {
       "id": "allstarbatman",
       "year": 2016,
       "era": "modern",
@@ -5803,6 +7075,30 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "killorbekilled",
+      "year": 2016,
+      "span": "2016–2018",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Kill or Be Killed",
+      "issue": "Kill or Be Killed #1–20",
+      "credits": [
+        "brubaker",
+        "phillips"
+      ],
+      "summary": "After surviving a suicide attempt, depressed graduate student Dylan strikes a Faustian bargain with a demon: kill one bad person every month to stay alive.",
+      "story": "Ed Brubaker and Sean Phillips twisted classic 1970s vigilante thrillers into an unnerving psychological noir questioning obsession, delusion, and modern alienation.",
+      "source": "https://en.wikipedia.org/wiki/Kill_or_Be_Killed_(comics)",
+      "next": "criminal",
+      "connection": "Kill or Be Killed extended Brubaker and Phillips’s signature noir craft from Criminal into haunted urban-vigilante territory.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
     },
     {
       "id": "metal",
@@ -5874,6 +7170,29 @@
       "tags": [
         "Avengers",
         "Milestone"
+      ]
+    },
+    {
+      "id": "gideonfalls",
+      "year": 2018,
+      "span": "2018–2020",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Gideon Falls",
+      "issue": "Gideon Falls #1–27",
+      "credits": [
+        "lemire"
+      ],
+      "summary": "A reclusive young man sifting city trash and a disgraced small-town priest are drawn together by the legend of the mysterious Black Barn.",
+      "story": "Jeff Lemire and Andrea Sorrentino won the Eisner Award for Best New Series with mind-bending panel architecture and Lynchian small-town terror across twenty-seven issues.",
+      "source": "https://en.wikipedia.org/wiki/Gideon_Falls",
+      "next": "walkingdead",
+      "connection": "Gideon Falls carried Image’s prestige horror legacy forward as Robert Kirkman’s The Walking Dead approached its landmark conclusion.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
       ]
     },
     {
@@ -6018,6 +7337,29 @@
       ],
       "kind": "issue",
       "span": ""
+    },
+    {
+      "id": "transformers23",
+      "year": 2023,
+      "span": "",
+      "kind": "issue",
+      "era": "modern",
+      "pub": "Image",
+      "name": "Transformers",
+      "issue": "Transformers #1",
+      "credits": [
+        "dwjohnson"
+      ],
+      "summary": "Optimus Prime and the Autobots crash-land on Earth as a brutal Decepticon assault tests what it means to protect fragile human lives.",
+      "story": "Daniel Warren Johnson’s explosive Skybound/Image relaunch—part of Robert Kirkman’s Energon Universe—won Eisner Awards for its visceral action and raw emotional heart.",
+      "source": "https://en.wikipedia.org/wiki/Transformers_(Skybound_Entertainment)",
+      "next": "voidrivals",
+      "connection": "Launching months after Void Rivals #1, Daniel Warren Johnson’s Transformers cemented Skybound’s Energon Universe as Image’s 2020s breakout hit.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ]
     },
     {
       "id": "adult",
