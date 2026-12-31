@@ -73,10 +73,10 @@ pub fn Era.desc(era: Era) -> str {
 
 pub fn Era.blurb(era: Era) -> str {
     match era {
-        .Golden => "Superheroes are born, wartime icons take flight, and Carl Barks builds Duckburg."
-        .Silver => "DC’s science-fiction revivals, the Marvel Universe explosion, and the road to the Bronze Age."
-        .Bronze => "Batman faces Ra’s al Ghul, the X-Men glimpse their future, and DC’s worlds collide."
-        .Modern => "Watchmen puts heroes under scrutiny, Image and indie creators break out, and Batman starts over."
+        .Golden => "Superman lifts a car, Carl Barks builds Duckburg, and Astro Boy takes flight."
+        .Silver => "The Flash gets a fresh start, Marvel introduces Spider-Man, and Dororo joins a demon hunter."
+        .Bronze => "The X-Men glimpse their future, Akira takes us to Neo-Tokyo, and DC’s worlds collide."
+        .Modern => "Watchmen questions heroism, Image launches Spawn, and Naruto trains to be a ninja."
     }
 }
 
@@ -91,10 +91,10 @@ pub fn Era.subtitle(era: Era) -> str {
 
 pub fn Era.card_covers(era: Era) -> Vec<str> {
     match era {
-        .Golden => ["superman", "batman", "cap"]
-        .Silver => ["barry", "ff", "spiderman"]
-        .Bronze => ["ra", "future", "crisis"]
-        .Modern => ["returns", "watch", "absolute"]
+        .Golden => ["superman", "batman", "astroboy"]
+        .Silver => ["dororo", "ff", "spiderman"]
+        .Bronze => ["akira", "future", "crisis"]
+        .Modern => ["returns", "watch", "naruto"]
     }
 }
 
@@ -716,34 +716,55 @@ priv fn render_era_card(atlas: Atlas, era: Era) -> str {
     "<a class=\"era-card ${era.id()}\" href=\"/${era.slug()}\">${stack}<div class=\"era-card-body\"><small>${span} · ${count} ${noun}</small><h2>${title}</h2><p>${era.blurb()}</p><span class=\"era-cta\">Explore ${title} →</span></div></a>"
 }
 
+priv fn render_shelf(atlas: Atlas, idx: AtlasIndex, label: str, ids: Vec<str>) -> str {
+    let hidden = if label == "Highlights" { "" } else { " hidden" }
+    let out = "<div class=\"shelf\" data-shelf=\"${label}\"${hidden}>"
+    for id in ids {
+        if idx.event_idx.lookup(id) is .Some(ei) {
+            let e = atlas.events[ei]
+            let publisher = escape_html(publisher_label(atlas, idx, e.pub))
+            out.push("<a href=\"/stories/${id}/\">${render_art(e, false)}<h3>${escape_html(e.name)}</h3><small>${publisher} · ${e.year}</small></a>")
+        }
+    }
+    out.push("</div>")
+    out
+}
+
 pub fn render_home_page(atlas: Atlas, idx: AtlasIndex) -> str {
     let all_indices = event_indices_for_era(atlas, .None)
     let years = unique_years_for(atlas, all_indices)
     let first_year = if years.len() > 0 { years[0] } else { 1938 }
     let last_year = if years.len() > 0 { years[years.len() - 1] } else { first_year }
-    let left_fan = render_fan(["flash", "batman", "superman"])
-    let right_fan = render_fan(["spiderman", "future", "watch"])
-    let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>Four Ages of Comics</h1>\n    <p>An interactive atlas of the creators, stories, and connections that shaped American comics and Japanese manga.</p>\n    <div class=\"home-actions\"><a class=\"btn-primary\" href=\"/timeline/\">Explore full timeline →</a><a class=\"btn-secondary\" href=\"/creators/\">Browse ${atlas.people.len()} creators</a></div>\n  </div>\n  ${right_fan}\n</div>"
+    let out = "<div class=\"home-hero\"><div class=\"home-copy\"><span>${first_year} — ${last_year}</span><h1>Explore comics<br>&amp; <em>manga</em></h1>"
+    out.push("<p>Trace the stories and creators that shaped American comics and Japanese manga.</p><div class=\"home-actions\"><a href=\"/timeline/\">Explore timeline ${render_icon("arrow")}</a><a href=\"/stories/\">${render_icon("book")} Browse stories</a></div></div>")
+    out.push("<div class=\"cover-stack\">")
+    for id in ["spiderman", "onepiece", "returns"] {
+        if idx.event_idx.lookup(id) is .Some(ei) {
+            let e = atlas.events[ei]
+            out.push("<a href=\"/stories/${id}/\" aria-label=\"${escape_html(e.name)}\">${render_art(e, true)}</a>")
+        }
+    }
+    out.push("</div></div>")
 
-    out.push("\n<section class=\"home-section\" aria-labelledby=\"eras-heading\">\n  <div class=\"section-head\"><h2 id=\"eras-heading\">Explore by era</h2><a href=\"/timeline/\">View complete ${first_year}–${last_year} timeline →</a></div>\n  <div class=\"era-cards\">")
+    out.push("<section class=\"home-section picks\" aria-labelledby=\"picks-heading\"><div class=\"section-head\"><h2 id=\"picks-heading\">Find your next story</h2><a href=\"/stories/\">All ${atlas.events.len()} stories →</a></div><div class=\"shelf-choices\" role=\"group\" aria-label=\"Story collections\" hidden></div>")
+    out.push(render_shelf(atlas, idx, "Highlights", ["superman", "akira", "watch", "dragonball", "spawn", "sailormoon"]))
+    out.push(render_shelf(atlas, idx, "Manga", ["astroboy", "naruto", "slamdunk", "berserk", "fullmetal", "demonslayer"]))
+    out.push(render_shelf(atlas, idx, "Superheroes", ["batman", "miles", "wonder", "invincible", "heroacademia", "hulk181"]))
+    out.push(render_shelf(atlas, idx, "Sci-fi", ["saga", "pluto", "future", "papergirls", "domu", "descender"]))
+    out.push(render_shelf(atlas, idx, "Horror", ["uzumaki", "walkingdead", "hellboy", "tomie", "swampthing1", "siktc"]))
+    out.push(render_shelf(atlas, idx, "Indie", ["bone", "maus", "tmnt", "ghostworld", "usagi", "scottpilgrim"]))
+    out.push("<a class=\"match-link\" href=\"/discover/\">${render_icon("compass")} Get recommendations based on your favorites →</a></section>")
+
+    out.push("<section class=\"home-section\" aria-labelledby=\"eras-heading\"><div class=\"section-head\"><h2 id=\"eras-heading\">Four Ages of Comics</h2><a href=\"/timeline/\">Full timeline →</a></div><div class=\"era-cards\">")
     for era in Era.all() {
         out.push(render_era_card(atlas, era))
-    }
-    out.push("</div>\n</section>")
-
-    let featured_ids = ["superman", "scrooge", "barry", "ff", "future", "crisis", "watch", "miles", "absolute"]
-    out.push("\n<section class=\"home-section\" aria-labelledby=\"featured-heading\">\n  <div class=\"section-head\"><h2 id=\"featured-heading\">Key turning points</h2><a href=\"/stories/\">All ${atlas.events.len()} stories →</a></div>\n  <div class=\"grid\">")
-    for fid in featured_ids {
-        if idx.event_idx.lookup(fid) is .Some(ei) {
-            out.push(render_node(atlas, idx, atlas.events[ei], "h3"))
-        }
     }
     out.push("</div>\n</section>")
 
     let run_count = count_runs(atlas, all_indices)
     if run_count > 0 {
         out.push("\n<section class=\"home-section\" aria-labelledby=\"runs-heading\"><div class=\"section-head\"><h2 id=\"runs-heading\">Iconic story runs</h2><a href=\"/stories/?kind=run\">All ${run_count} story runs →</a></div><div class=\"grid\">")
-        for fid in ["deathofsuperman", "knightfall", "sandmanrun", "kravenslasthunt", "longhalloween", "civilwar"] {
+        for fid in ["deathofsuperman", "knightfall", "onepiece", "sandmanrun", "monster", "civilwar"] {
             if idx.event_idx.lookup(fid) is .Some(ei) {
                 out.push(render_node(atlas, idx, atlas.events[ei], "h3"))
             }
@@ -753,7 +774,7 @@ pub fn render_home_page(atlas: Atlas, idx: AtlasIndex) -> str {
 
     if atlas.characters.len() > 0 {
         out.push("\n<section class=\"home-section\" aria-labelledby=\"chars-heading\"><div class=\"section-head\"><h2 id=\"chars-heading\">Follow iconic characters</h2><a href=\"/characters/\">All ${atlas.characters.len()} characters →</a></div><div class=\"grid character-grid\">")
-        for chid in ["superman", "batman", "spider-man", "hulk", "wonder-woman", "wolverine", "captain-america", "scrooge-mcduck", "invincible"] {
+        for chid in ["superman", "goku", "spider-man", "luffy", "wonder-woman", "wolverine", "sailor-moon", "scrooge-mcduck", "invincible"] {
             if idx.character_idx.lookup(chid) is .Some(ci) {
                 out.push(render_character_card(atlas, idx, atlas.characters[ci], "h3"))
             }

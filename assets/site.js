@@ -655,3 +655,18 @@ if (explorer) {
     }
   }
 }
+
+const choices = document.querySelector('.shelf-choices')
+if (choices) {
+  const shelves = document.querySelectorAll('[data-shelf]')
+  for (const shelf of shelves) {
+    const button = element('button', shelf.dataset.shelf)
+    button.setAttribute('aria-pressed', !shelf.hidden)
+    button.addEventListener('click', () => {
+      for (const item of shelves) item.hidden = item !== shelf
+      for (const choice of choices.children) choice.setAttribute('aria-pressed', choice === button)
+    })
+    choices.append(button)
+  }
+  choices.hidden = false
+}

@@ -224,6 +224,8 @@ test "build_site renders pages into MemFs" {
 
         let home = std.sys.Fs.read_text("dist/index.html")?
         assert home.contains("Four Ages of Comics")
+        assert home.contains("Browse stories")
+        assert home.contains("data-shelf=\"Manga\"")
         assert home.contains("/golden-age/")
         assert home.contains("/silver-age/")
         assert home.contains("/timeline/")
@@ -330,7 +332,7 @@ test "story runs show dates, format controls and home highlights" {
     assert detail.0.contains("1992–1993 <span class=\"run-badge\">Story run</span>")
     assert detail.1.contains("1992–1993")
     let home = render_home_page(atlas, idx)
-    assert home.contains("Key turning points")
+    assert home.contains("Find your next story")
     assert home.contains("Iconic story runs")
     assert home.contains("/stories/?kind=run\">All 2 story runs →")
     assert home.contains("/stories/deathofsuperman/")
