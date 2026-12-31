@@ -1,0 +1,39 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import atlas from '../dist/connections.json' with { type: 'json' }
+import { catalog } from '../assets/recommendations.js'
+
+const { picks, recommend, search } = catalog(atlas)
+const pick = key => picks.get(key)
+
+test('every favorite produces distinct, explained matches and never recommends itself', () => {
+  for (const e of atlas.events) assert.ok(pick('story:' + e.id))
+  for (const p of atlas.people) assert.ok(pick('creator:' + p.id))
+  for (const p of picks.values()) {
+    const results = recommend([p])
+    assert.ok(results.length, p.key)
+    assert.equal(new Set(results.map(r => r.e.id)).size, results.length)
+    for (const { e, reasons } of results) {
+      assert.notEqual(p.key, 'story:' + e.id)
+      assert.ok(reasons.length && reasons.every(r => r && !r.includes('undefined')))
+    }
+  }
+})
+
+test('title and issue searches distinguish favorites and group volume variants', () => {
+  assert.equal(pick('title:Marvel:avengers').works.length, 6)
+  assert.ok(pick('title:Marvel:daredevil').works.some(e => e.issue.includes('Vol.')))
+  assert.ok(search('Spider Man #50', []).some(p => p.detail.includes('#50')))
+  assert.ok(search('batman', []).some(p => p.key === 'title:DC:batman'))
+  assert.ok(search('batman', []).some(p => p.key === 'story:batman'))
+})
+
+test('editorial links, blended favorites, disputed credits and publisher filters', () => {
+  const watch = pick('story:watch')
+  const moore = pick('creator:moore')
+  assert.ok(recommend([watch]).some(r => r.reasons.includes(watch.works[0].connection)))
+  assert.ok(recommend([watch, moore])[0].reasons.includes('By Alan Moore'))
+  const outside = recommend([watch], true)
+  assert.ok(outside.length && outside.every(r => r.e.pub !== 'DC'))
+  assert.ok(!pick('creator:mignola').works.some(e => e.id === 'headlopper'))
+})

@@ -64,6 +64,8 @@ priv fn active_nav_href(slug: str) -> str {
         "/creators/"
     } else if slug.starts_with("stories/") {
         "/stories/"
+    } else if slug.starts_with("discover/") {
+        "/discover/"
     } else if slug.starts_with("support/") {
         "/support/"
     } else {
@@ -140,6 +142,9 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img.clone(), body: detail.0 })?)
         search.push("<a href=\"/${slug}\" data-kind=\"story\" data-format=\"${e.kind}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-img=\"/${img}\">${escape_html(e.name)} <small>${detail.1}</small></a>")
     }
+
+    let discover = std.sys.Fs.read_text("content/discover.html")?
+    sitemap.push(write_page(layout, Page { slug: "discover/", title: "Discover comics", desc: "Find your next comic based on stories, creators and titles you love. See what connects each recommendation to your favorites.", body: discover })?)
 
     let about = std.sys.Fs.read_text("content/about.html")?
     sitemap.push(write_page(layout, Page { slug: "about/", title: "About", desc: "About Comic Stories, historical sources, and image credits.", body: about })?)

@@ -423,16 +423,16 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
 }
 /* Keep all five destinations visible, even at intermediate widths. */
 header nav a{white-space:nowrap}
-@media(max-width:1170px){
+@media(max-width:1240px){
   header .wrap{grid-template-columns:auto 1fr auto;gap:12px}
   header nav a{padding-inline:8px;gap:5px}
   .tools kbd{display:none}
 }
-@media(max-width:1020px){
+@media(max-width:1110px){
   header nav a svg{display:none}
   .tools span{display:none}
 }
-@media(max-width:810px){
+@media(max-width:940px){
   header .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 0 8px}
   header nav{order:3;width:100%;justify-content:space-between;gap:0}
   header nav a{flex:auto;justify-content:center;font-size:clamp(11px,3.1vw,14px);padding:9px 1px}
@@ -598,3 +598,80 @@ small .run-badge,.badges .run-badge{
   .bar .publishers button{padding-inline:7px;gap:4px}
   .short-era{display:inline}
 }
+
+/* Discover */
+@media(max-width:370px){header nav{display:grid;grid-template-columns:repeat(3,1fr)}}
+.d-intro{text-align:center;padding:clamp(16px,3vw,38px) 0 12px}
+.d-intro h1{font-size:clamp(32px,4.6vw,56px);letter-spacing:-.055em}
+#discover-form{display:block;max-width:820px;margin:32px auto 24px;text-align:left}
+.d-label,.d-actions{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.d-label{margin-bottom:10px;font-size:18px;font-weight:650}
+#discover-form button{width:auto;height:auto}
+#clear-picks{color:var(--muted);padding:3px 6px}
+.d-picker{position:relative}
+.d-field{cursor:text;padding:10px 12px;background:var(--surface);border:1px solid var(--muted);border-radius:5px}
+.d-field:focus-within{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+#favorite{display:block;width:100%;height:36px;padding:0 3px;outline:0;font-size:17px}
+#favorites:not(:empty){display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+#favorites button{max-width:100%;overflow-wrap:anywhere;padding:5px 9px;gap:9px;text-align:left;background:var(--tint);color:var(--accent);border:1px solid var(--edge);border-radius:3px;font-size:15px;font-weight:500}
+#favorites span{font-size:18px;color:inherit}
+#pick-help{max-width:68ch;color:var(--secondary);font-size:14px;margin-top:10px}
+.d-actions{margin-top:24px}
+.d-actions label{display:flex;align-items:center;gap:9px;color:var(--secondary);cursor:pointer}
+#outside{width:17px;height:17px;margin:0;accent-color:var(--ink)}
+#find-comics{padding:12px 20px;background:var(--ink);color:var(--surface);font-weight:600;border-radius:5px}
+#find-comics:disabled{opacity:.5;cursor:default}
+#find-comics:enabled:hover{background:var(--secondary)}
+#suggestions{position:absolute;top:calc(100% + 8px);width:100%;z-index:3;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 45px #10182026;max-height:min(44vh,420px);overflow:auto;padding:6px}
+#suggestions [role=option],#suggestions p{display:flex;align-items:center;gap:14px;padding:8px 12px;cursor:pointer;border-radius:8px;font-weight:600}
+#suggestions [role=option]:is(:hover,[aria-selected]){background:var(--tint)}
+#suggestions small{display:block}
+#suggestions em{margin-left:auto;font:500 12px Inter,sans-serif;text-transform:capitalize;color:var(--accent)}
+#suggestions img{width:32px;height:44px;object-fit:cover;border-radius:3px}
+#discover img[src^="/portraits"]{height:auto;aspect-ratio:1;border-radius:50%}
+#makers,.d-bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#makers button,#more{border:1px solid var(--line);border-radius:30px;padding:6px 16px 6px 7px;gap:10px;background:var(--surface);box-shadow:var(--shadow)}
+#favorites button:hover,#makers button:hover,#more:hover{background:var(--hover);border-color:var(--edge)}
+#makers img{width:36px}
+#makers{margin-top:18px}
+#notice{text-align:center;color:var(--secondary)}
+.d-bar{padding:22px 0 18px;border-top:1px solid var(--line);margin-top:12px;gap:16px}
+.d-bar h2{margin-right:auto}
+.d-bar button,#recommendations button{color:var(--accent);padding:6px;border-radius:6px}
+#shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-bottom:40px}
+#shelf button{display:block;align-self:start;text-align:left;background:none}
+#shelf img,#recommendations img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:top;border-radius:5px;box-shadow:0 2px 4px #12172120,0 8px 18px #12172114;transition:transform .2s}
+#shelf strong{display:block;font-size:16px;letter-spacing:-.03em;margin:14px 0 4px}
+#shelf button:hover,#recommendations a:hover h3{color:var(--accent)}
+@media(prefers-reduced-motion:no-preference){#shelf button:hover img{transform:translateY(-5px)}}
+#recommendations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#recommendations>div{--art:clamp(92px,10vw,134px);padding:18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+#recommendations>div:has(a:hover){border-color:var(--edge);box-shadow:var(--lift)}
+#recommendations a{display:grid;grid-template-columns:var(--art) 1fr;gap:18px}
+#recommendations h3{margin:4px 0;font-size:21px}
+#recommendations strong{font-size:13px;color:var(--secondary);font-weight:550}
+#recommendations p{margin-top:10px;font-size:14px;color:var(--secondary)}
+#recommendations button{margin:8px 0 0 calc(var(--art) + 12px)}
+#more{margin:28px auto;padding:10px 22px}
+@media(max-width:900px){
+  #shelf{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}
+  #recommendations{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .d-bar{gap:8px}
+  .d-bar h2,#starters h2{font-size:20px}
+  #matches h2{width:100%}
+  #shelf{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #recommendations>div{--art:76px;padding:12px}
+  #recommendations a{gap:12px}
+  #recommendations button{margin-left:calc(var(--art) + 6px)}
+  #recommendations h3{font-size:18px}
+  .d-field{padding:8px 10px}
+  .d-actions{align-items:stretch;flex-direction:column;gap:18px}
+  #discover-form{margin-top:24px}
+}
+
+#titles{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;margin-top:14px}
+#titles button{color:var(--accent);padding:4px;font-size:13px;border-radius:5px}
+.d-intro:has(#favorites button) #titles{display:none}
+#recommendations a>div>div{margin-top:12px;padding-left:10px;border-left:2px solid var(--edge);font-size:13px;color:var(--secondary)}

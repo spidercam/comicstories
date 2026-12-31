@@ -909,7 +909,7 @@ pub fn render_creator_detail(atlas: Atlas, idx: AtlasIndex, person: Person) -> (
     pills.push("</div>")
     let escaped_name = escape_html(person.name)
     let splash = render_splash("portraits/${person.id}")
-    let out = "${splash}<article><a href=\"/creators/\">← Creators</a><div class=\"creator-head\"><img class=\"portrait\" src=\"/portraits/${person.id}.webp\" alt=\"${escaped_name}\" width=\"108\" height=\"108\" decoding=\"async\"><div><small>${escape_html(person.role)}</small><h1>${escaped_name}</h1>${pills}</div></div><p>${escape_html(person.bio)}</p>\n<h2>Stories</h2>"
+    let out = "${splash}<article><a href=\"/creators/\">← Creators</a><div class=\"creator-head\"><img class=\"portrait\" src=\"/portraits/${person.id}.webp\" alt=\"${escaped_name}\" width=\"108\" height=\"108\" decoding=\"async\"><div><small>${escape_html(person.role)}</small><h1>${escaped_name}</h1>${pills}</div></div><p>${escape_html(person.bio)}</p><a href=\"/discover/?pick=creator:${person.id}\">Find stories based on this creator →</a>\n<h2>Stories</h2>"
     for ei in works {
         out.push(render_node(atlas, idx, atlas.events[ei], "h3"))
     }
@@ -940,7 +940,7 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
         tag_html.push("</div>")
     }
     let splash = render_splash("issues/${event_cover_slug(e)}")
-    let out = "${splash}<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub}\">${render_art(e, true)}<div><small>${escape_html(pub_label)} · ${era_name} · ${story_meta(e)}</small><h1>${escape_html(e.name)}</h1><strong>${escape_html(e.issue)}</strong><p>${escape_html(e.summary)}</p>${tag_html}</div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<a href=\"${escape_html(e.source)}\">Further reading ↗</a>"
+    let out = "${splash}<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub}\">${render_art(e, true)}<div><small>${escape_html(pub_label)} · ${era_name} · ${story_meta(e)}</small><h1>${escape_html(e.name)}</h1><strong>${escape_html(e.issue)}</strong><p>${escape_html(e.summary)}</p>${tag_html}<a href=\"/discover/?pick=story:${e.id}\">Find more like this →</a></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<a href=\"${escape_html(e.source)}\">Further reading ↗</a>"
     if e.characters.len() > 0 {
         out.push("\n<h2>Follow character histories</h2><div class=\"story-characters\">")
         for chid in e.characters {

@@ -24,6 +24,14 @@ Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dis
 
 pnpm manages the Cloudflare CLI and self-hosted fonts. The reader needs JavaScript only for filtering, inspection, and search.
 
+## Discover
+
+Readers can combine up to five favorites at `/discover/`. Story and creator pages prefill the editable list. Selecting **Find comics like these** generates recommendations. Shared results links restore the submitted list and publisher filter. Rankings run in the browser against the generated `connections.json`.
+
+`assets/recommendations.js` groups numbered titles by publisher and name across volumes. Only titles with multiple entries have a separate title choice. A selected creator or title favors its own works, while selected stories are excluded. Each favorite contributes its strongest match through editorial links, credits, characters, or titles. A connection through one intermediate story is a fallback. General atlas tags are excluded because several are inconsistent.
+
+When correcting credits for ShadowHawk, Head Lopper or The Ultimates (2024), review the disputed credit exclusions in the matcher. Run `mise run check` to rebuild the site and check every favorite against the generated data.
+
 ## Deployment
 
 Pushes to `master` automatically run `.github/workflows/deploy.yml`, which checks, builds, and deploys Workers Static Assets to Cloudflare (requires `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets).

@@ -8576,7 +8576,8 @@
       "name": "The Darkness",
       "issue": "The Darkness #1",
       "credits": [
-        "silvestri"
+        "silvestri",
+        "ennis"
       ],
       "summary": "On his twenty-first birthday, Mafia hitman Jackie Estacado inherits an ancient cosmic shadow force that bends darkness to his will.",
       "story": "Created by Marc Silvestri, Garth Ennis, and David Wohl, The Darkness fused mob noir with gothic horror and launched one of Top Cow and Image Comics’ most enduring antiheroes.",
@@ -9242,7 +9243,8 @@
       "name": "Spawn #100",
       "issue": "Spawn #100",
       "credits": [
-        "mcfarlane"
+        "mcfarlane",
+        "capullo"
       ],
       "summary": "Al Simmons confronts Malebolgia in a milestone hundredth issue that proves creator-owned comics can go the distance.",
       "story": "Todd McFarlane and Greg Capullo mark a historic benchmark for independent publishing as Spawn finally battles his demonic creator Malebolgia, cementing Spawn as the longest-running creator-owned superhero title.",
@@ -11207,7 +11209,8 @@
       "name": "The Viltrumite War",
       "issue": "Invincible #75",
       "credits": [
-        "kirkman"
+        "kirkman",
+        "ottley"
       ],
       "summary": "Mark Grayson, Omni-Man, and their allies clash with the Viltrumite Empire in a planet-shattering cosmic war.",
       "story": "Robert Kirkman and Ryan Ottley escalated Invincible from teen superhero drama into brutal widescreen space opera, proving a creator-owned superhero universe could rival the Big Two in sheer scale.",
@@ -11961,7 +11964,8 @@
       "name": "Sex Criminals",
       "issue": "Sex Criminals #1–30",
       "credits": [
-        "fraction"
+        "fraction",
+        "zdarsky"
       ],
       "summary": "Suzie and Jon discover they can freeze time together—and use the quirk to rob the bank threatening to close Suzie’s beloved library.",
       "story": "Matt Fraction and Chip Zdarsky’s Eisner-winning comedy balanced outrageous heist humor with candid, compassionate storytelling about mental health and intimacy, broadening Image’s readership.",
@@ -11969,7 +11973,9 @@
       "next": "wickdiv",
       "connection": "Sex Criminals’ irreverent wit and breakout bookstore success helped fuel Image’s wave of bold, voice-driven series like The Wicked + The Divine.",
       "cover": "",
-      "role_overrides": {},
+      "role_overrides": {
+        "zdarsky": "Artist"
+      },
       "tags": [
         "Creator-Owned"
       ],
@@ -14431,7 +14437,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "batman"
+        "batman",
+        "wonder-woman"
       ]
     }
   ]

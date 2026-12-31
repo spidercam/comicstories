@@ -13,8 +13,8 @@ description = "Build dist/ using Blood"
 run = "blood run --release"
 
 [tasks.check]
-description = "Type-check, lint, test, build, and verify dist/ in pure Blood"
-run = "blood check && blood lint && blood test && blood run --release && blood run --release comicstories.check.main"
+description = "Type-check, lint, test, build, and verify dist/ and test recommendations"
+run = "blood check && blood lint && blood test && blood run --release && blood run --release comicstories.check.main && node --test tests/recommendations.test.js"
 
 [tasks.dev]
 description = "Build and serve dist/ on http://127.0.0.1:${PORT:-4306} using Blood"

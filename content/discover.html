@@ -1,0 +1,41 @@
+<section id="discover">
+  <div class="d-intro">
+    <h1>What should I read next?</h1>
+    <form id="discover-form">
+      <div class="d-label">
+        <label for="favorite">Comics you like</label>
+        <button type="button" id="clear-picks" hidden>Clear all</button>
+      </div>
+      <div class="d-picker">
+        <div class="d-field">
+          <div id="favorites"></div>
+          <input aria-describedby="pick-help" id="favorite" type="text" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list" autocomplete="off" maxlength="100" placeholder="Try Watchmen, Jack Kirby or Batman…" disabled>
+        </div>
+        <div id="suggestions" role="listbox" aria-label="Matching favorites" hidden></div>
+      </div>
+      <p id="pick-help">Start typing a title, story or creator. Choose a suggestion or press Enter to add it. You can add up to five favorites.</p>
+      <div class="d-actions">
+        <label><input type="checkbox" id="outside"> Other publishers only</label>
+        <button type="submit" id="find-comics" disabled>Find comics like these</button>
+      </div>
+    </form>
+    <div id="titles" aria-label="Suggested titles"></div>
+  </div>
+  <noscript>Enable JavaScript to get recommendations, or <a href="/stories/">browse all stories</a>.</noscript>
+  <p id="notice" role="status"></p>
+  <div id="starters" hidden>
+    <div class="d-bar"><h2>Start with a favorite</h2><button id="shuffle">Shuffle covers ↻</button></div>
+    <div id="shelf"></div>
+    <h2>Or pick a creator</h2>
+    <div id="makers"></div>
+  </div>
+  <div id="matches" hidden>
+    <div class="d-bar">
+      <h2 id="match-heading" tabindex="-1" aria-live="polite">Your reading list</h2>
+      <button id="copy">Copy link</button>
+    </div>
+    <div id="recommendations"></div>
+    <button id="more">Show more</button>
+  </div>
+</section>
+<script type="module" src="/discover.js"></script>

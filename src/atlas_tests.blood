@@ -216,7 +216,7 @@ test "build_site renders pages into MemFs" {
             ]
         }
         std.sys.Fs.write_atomic("content/atlas.json", std.json.encode(mini))?
-        for slug in ["about", "support"] {
+        for slug in ["about", "support", "discover"] {
             std.sys.Fs.write_atomic("content/${slug}.html", "<p>${slug}</p>")?
         }
 
@@ -294,6 +294,7 @@ test "build_site renders pages into MemFs" {
         assert sitemap.contains("https://www.comicstories.org/modern-age/")
         assert sitemap.contains("https://www.comicstories.org/stories/superman/")
         assert sitemap.contains("https://www.comicstories.org/support/")
+        assert sitemap.contains("https://www.comicstories.org/discover/")
         assert !sitemap.contains("404.html")
     }
 }
