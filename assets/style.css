@@ -248,7 +248,7 @@ option{background:var(--surface)}
 .branch>img,.node img,.detail img,.related img{width:76px;border-radius:5px;box-shadow:0 1px 4px #1113,0 3px 9px #1111;flex:none}
 .node :is(h2,h3){margin:5px 0 3px}
 .node small,.detail small,.inspector>small{color:var(--pub);display:inline-flex;flex-wrap:wrap;gap:6px;align-items:baseline;line-height:1.2;font-weight:600}
-.node small:before,.detail small:before,.inspector>small:before{content:'';align-self:center;width:6px;height:6px;background:currentColor;border-radius:50%}
+.node small:before,.detail small:not(.story-meta):before,.inspector>small:before{content:'';align-self:center;width:6px;height:6px;background:currentColor;border-radius:50%}
 .node span,.profile span,.note{font-size:13px;color:var(--muted)}
 .node p{font-size:14px;color:var(--secondary);margin-top:9px}
 .branch .node{display:block;padding:0;background:none;border:0;box-shadow:none}
@@ -346,7 +346,11 @@ main:has(>.detail-splash){position:relative;isolation:isolate;width:100%;padding
 .detail{display:flex;align-items:center;gap:36px;padding-bottom:30px;border-bottom:1px solid var(--line)}
 .detail img{width:29%;border-radius:9px;box-shadow:0 6px 16px #1112}
 .detail small{background:var(--soft);border-radius:8px;padding:5px 10px;font-size:13px}
+.story-heading{display:flex;flex-direction:column;gap:6px}
+.story-heading .story-meta{display:block;background:none;padding:0;line-height:1.4}
+.story-meta>span{white-space:nowrap}
 .detail h1{margin:10px 0 8px;line-height:1.08}
+.story-heading h1{margin:0}
 .detail strong{font-size:15px;font-weight:550;color:var(--muted)}
 .detail p{margin-bottom:0;font-size:17px;line-height:1.55}
 .story-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:14px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
@@ -588,6 +592,13 @@ header nav a{white-space:nowrap}
   .detail{gap:18px;align-items:start;flex-wrap:wrap}
   .detail img{width:26%}
   .detail div{flex:1}
+  .story-detail{display:grid;grid-template-columns:28% minmax(0,1fr);gap:16px;align-items:center}
+  .story-detail img{width:100%}
+  .story-detail>div{display:contents}
+  .story-detail>div>:not(.story-heading){grid-column:1/-1;margin:0}
+  .story-heading strong{font-size:14px;line-height:1.35}
+  .story-meta .story-era{display:none}
+  .story-detail>div>a{justify-self:start}
   .detail h1{font-size:clamp(24px,6vw,32px)}
   .detail p{font-size:15px}
   .creator-head{gap:16px;margin-bottom:18px}
