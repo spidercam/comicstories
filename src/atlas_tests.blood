@@ -3,16 +3,23 @@ namespace comicstories
 test "credit_role handles overrides and default role" {
     let barks = Person { id: "barks", name: "Carl Barks", role: "Writer & artist", bio: "" }
     let otto = Person { id: "otto", name: "Otto Binder", role: "Writer", bio: "" }
-    assert credit_role("gold", barks) == "Artist"
-    assert credit_role("bear", barks) == "Writer & artist"
-    assert credit_role("america", otto) == "Writer (attributed)"
+    let gold_roles = Map.new<str, str>()
+    gold_roles.insert("barks", "Artist")
+    let gold = Event { role_overrides: gold_roles, ..sample_event("gold", 1942, "golden", "gold") }
+    let bear = sample_event("bear", 1947, "golden", "bear")
+    let america_roles = Map.new<str, str>()
+    america_roles.insert("otto", "Writer (attributed)")
+    let america = Event { role_overrides: america_roles, ..sample_event("america", 1943, "golden", "america") }
+    assert credit_role(gold, barks) == "Artist"
+    assert credit_role(bear, barks) == "Writer & artist"
+    assert credit_role(america, otto) == "Writer (attributed)"
 }
 
-test "cover_slug maps shared covers" {
-    assert cover_slug("namor") == "torch"
-    assert cover_slug("arrow") == "aquaman"
-    assert cover_slug("catwoman") == "joker"
-    assert cover_slug("superman") == "superman"
+test "event_cover_slug maps shared covers and defaults to id" {
+    let namor = Event { cover: "torch", ..sample_event("namor", 1939, "golden", "namor") }
+    let superman = sample_event("superman", 1938, "golden", "superman")
+    assert event_cover_slug(namor) == "torch"
+    assert event_cover_slug(superman) == "superman"
 }
 
 test "era_label and Era methods handle all four eras" {
@@ -131,6 +138,38 @@ test "validate_assets checks portrait and issue files in MemFs" {
     }
 }
 
+test "creator metadata and story chains span eras and stop at cycles" {
+    let atlas = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [
+            Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "" }
+            Person { id: "joe", name: "Joe", role: "Artist", bio: "" }
+        ]
+        events: [
+            Event { credits: ["siegel", "joe"], tags: ["A & B"], ..sample_event("a", 1938, "golden", "b") }
+            sample_event("b", 1960, "silver", "c")
+            sample_event("c", 1975, "bronze", "a")
+        ]
+    }
+    let idx = AtlasIndex.build(atlas)
+    let cards = render_creators_page(atlas, idx)
+    assert cards.contains("data-eras=\"golden silver bronze\" data-pubs=\"DC\"")
+    assert cards.contains("data-count=\"3\" data-first-year=\"1938\" data-name=\"Jerry Siegel\"")
+    assert cards.contains("<label class=\"sort\" hidden><select id=\"creator-sort\"")
+    assert cards.contains("All eras")
+    assert cards.contains("data-filter=\"DC\"")
+    assert cards.contains("data-credits=\"golden:DC silver:DC bronze:DC\"")
+    assert cards.contains("era-tabs era-filters")
+    let creator = render_creator_detail(atlas, idx, atlas.people[0])
+    assert creator.0.contains("class=\"detail-splash\" aria-hidden=\"true\"><img alt=\"\" src=\"/portraits/${atlas.people[0].id}.webp\"")
+    assert creator.0.contains("1938–1975")
+    assert creator.0.contains("class=\"collaborators\"")
+    assert creator.0.contains("/portraits/joe.webp")
+    let story = render_story_detail(atlas, idx, atlas.events[0])
+    assert story.0.contains("class=\"story-tags\"><span class=\"tag\">A &amp; B")
+    assert story.0.contains("<ol class=\"chain\"><li><a href=\"/stories/b/\">Story</a></li><li><a href=\"/stories/c/\">Story</a></li></ol>")
+}
+
 test "build_site renders pages into MemFs" {
     provide { std.sys.MemFs } {
         std.sys.Fs.make_dir_all("src")?
@@ -217,6 +256,7 @@ test "build_site renders pages into MemFs" {
         assert story_page.contains("https://www.comicstories.org/issues/superman.webp")
         assert story_page.contains("/portraits/siegel.webp")
         assert story_page.contains("<a href=\"/stories/\" aria-current=\"page\"><svg")
+        assert !story_page.contains("Connection chain")
         assert story_page.contains("Stories that lead here")
         assert story_page.contains("/stories/oldcastle/")
         assert story_page.contains("class=\"story-nav\"")
@@ -226,6 +266,7 @@ test "build_site renders pages into MemFs" {
         assert oldcastle_page.contains("Previous · 1938")
 
         let stories_index = std.sys.Fs.read_text("dist/stories/index.html")?
+        assert stories_index.contains("All eras")
         assert stories_index.contains("class=\"find\"")
         assert stories_index.contains("id=\"empty\"")
 
@@ -255,4 +296,41 @@ test "build_site renders pages into MemFs" {
         assert sitemap.contains("https://www.comicstories.org/support/")
         assert !sitemap.contains("404.html")
     }
+}
+
+test "story runs show dates, format controls and home highlights" {
+    let run = Event { kind: "run", span: "1992–1993", ..sample_event("deathofsuperman", 1992, "modern", "superman") }
+    let atlas = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+        events: [
+            sample_event("superman", 1938, "golden", "deathofsuperman")
+            run
+            Event { kind: "run", ..sample_event("knightfall", 1993, "modern", "superman") }
+        ]
+    }
+    assert !validation_fails(atlas)
+    let bad = Event { kind: "book", ..sample_event("bad", 1938, "golden", "bad") }
+    assert validation_fails(Atlas { events: [bad], ..atlas.clone() })
+    let idx = AtlasIndex.build(atlas)
+    let stories = render_stories_page(atlas, idx)
+    let timeline = render_timeline_page(atlas, idx, .None)
+    assert stories.contains("DC Comics · 1993 <span class=\"run-badge\">Story run</span>")
+    for page in [stories, timeline] {
+        assert page.contains("data-format=\"run\"")
+        assert page.contains("data-format=\"issue\"")
+        assert page.contains("1992–1993 <span class=\"run-badge\">Story run</span>")
+        assert page.contains("data-kind=\"run\">Story runs <span class=\"count\">2</span>")
+        assert page.contains("data-kind=\"issue\">Single issues")
+    }
+    assert !render_timeline_page(atlas, idx, .Some(.Golden)).contains("kind-filters")
+    let detail = render_story_detail(atlas, idx, atlas.events[1])
+    assert detail.0.contains("class=\"detail-splash\" aria-hidden=\"true\"")
+    assert detail.0.contains("1992–1993 <span class=\"run-badge\">Story run</span>")
+    assert detail.1.contains("1992–1993")
+    let home = render_home_page(atlas, idx)
+    assert home.contains("Key turning points")
+    assert home.contains("Iconic story runs")
+    assert home.contains("/stories/?kind=run\">All 2 story runs →")
+    assert home.contains("/stories/deathofsuperman/")
 }

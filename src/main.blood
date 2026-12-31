@@ -40,7 +40,7 @@ pub fn validate_assets(atlas: Atlas) needs { std.sys.Fs } fails { std.sys.IoErro
         }
     }
     for e in atlas.events {
-        let path = "assets/issues/${cover_slug(e.id)}.webp"
+        let path = "assets/issues/${event_cover_slug(e)}.webp"
         if !std.sys.Fs.exists(path)? {
             fail ValidationError { message: "missing issue cover asset: ${path}" }
         }
@@ -119,15 +119,15 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         let slug = "creators/${person.id}/"
         let img = creator_cover_image(atlas, idx, person.id)
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden, Silver, Bronze and Modern Age comic stories and collaborators.", image: img, body: detail.0 })?)
-        search.push("<a href=\"/${slug}\">${escape_html(person.name)} <small>${detail.1}</small></a>")
+        search.push("<a href=\"/${slug}\" data-kind=\"creator\" data-img=\"/portraits/${person.id}.webp\">${escape_html(person.name)} <small>${detail.1}</small></a>")
     }
 
     for e in atlas.events {
         let detail = render_story_detail(atlas, idx, e)
         let slug = "stories/${e.id}/"
-        let img = "issues/${cover_slug(e.id)}.webp"
-        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img, body: detail.0 })?)
-        search.push("<a href=\"/${slug}\">${escape_html(e.name)} <small>${detail.1}</small></a>")
+        let img = "issues/${event_cover_slug(e)}.webp"
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img.clone(), body: detail.0 })?)
+        search.push("<a href=\"/${slug}\" data-kind=\"story\" data-format=\"${e.kind}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-img=\"/${img}\">${escape_html(e.name)} <small>${detail.1}</small></a>")
     }
 
     let about = std.sys.Fs.read_text("content/about.html")?

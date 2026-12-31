@@ -403,6 +403,186 @@
       "name": "Fiona Staples",
       "role": "Artist",
       "bio": "Staples pairs painterly color with expressive, character-first acting on every page of Saga. Her imaginative alien designs and warm lighting make an impossible galaxy feel lived-in and immediate."
+    },
+    {
+      "id": "byrne",
+      "name": "John Byrne",
+      "role": "Artist & writer",
+      "bio": "British-born Canadian-American penciler and writer whose kinetic staging with Chris Claremont turned The Uncanny X-Men into Marvel’s flagship title before he reshaped the Fantastic Four and Superman."
+    },
+    {
+      "id": "wolfman",
+      "name": "Marv Wolfman",
+      "role": "Writer",
+      "bio": "Writer and editor who co-created Blade and Nova at Marvel before teaming with George Pérez to relaunch The New Teen Titans and orchestrate Crisis on Infinite Earths."
+    },
+    {
+      "id": "gibbons",
+      "name": "Dave Gibbons",
+      "role": "Artist & co-creator",
+      "bio": "British artist and letterer whose disciplined nine-panel grids and dense visual detail with Alan Moore made Watchmen and For the Man Who Has Everything landmarks of superhero storytelling."
+    },
+    {
+      "id": "mazzucchelli",
+      "name": "David Mazzucchelli",
+      "role": "Artist",
+      "bio": "Cartoonist and illustrator whose stark brushwork and noir pacing with Frank Miller defined Daredevil: Born Again and Batman: Year One before his acclaimed independent graphic novels."
+    },
+    {
+      "id": "bolland",
+      "name": "Brian Bolland",
+      "role": "Artist",
+      "bio": "British illustrator renowned for razor-sharp ink lines and iconic cover art, best known for Judge Dredd and his chilling visual rendering of Batman: The Killing Joke."
+    },
+    {
+      "id": "starlin",
+      "name": "Jim Starlin",
+      "role": "Writer & artist",
+      "bio": "Cosmic architect of the Marvel Universe who created Thanos, Gamora, and Drax, wrote The Death of Captain Marvel, and scripted The Infinity Gauntlet."
+    },
+    {
+      "id": "ross",
+      "name": "Alex Ross",
+      "role": "Artist & co-creator",
+      "bio": "Painter whose photorealistic gouache art brought myth and weight to Marvels, Kingdom Come, and the covers and character designs of Kurt Busiek’s Astro City."
+    },
+    {
+      "id": "quitely",
+      "name": "Frank Quitely",
+      "role": "Artist",
+      "bio": "Scottish artist celebrated for expressive anatomy, inventive page layouts, and frequent collaborations with Grant Morrison on New X-Men, All-Star Superman, and Batman and Robin."
+    },
+    {
+      "id": "capullo",
+      "name": "Greg Capullo",
+      "role": "Artist",
+      "bio": "Dynamic penciler whose long run on Spawn preceded his defining decade-long collaboration with Scott Snyder on Batman, The Court of Owls, and Dark Nights: Metal."
+    },
+    {
+      "id": "pichelli",
+      "name": "Sara Pichelli",
+      "role": "Artist & co-creator",
+      "bio": "Italian comic artist whose expressive character acting and clean storytelling with Brian Michael Bendis introduced Miles Morales in Ultimate Fallout and Ultimate Comics: Spider-Man."
+    },
+    {
+      "id": "dragotta",
+      "name": "Nick Dragotta",
+      "role": "Artist & co-creator",
+      "bio": "Artist and co-creator known for manga-inflected action and bold silhouette design on Jonathan Hickman’s East of West and Scott Snyder’s Absolute Batman."
+    },
+    {
+      "id": "adlard",
+      "name": "Charlie Adlard",
+      "role": "Artist",
+      "bio": "British artist whose stark black-and-white brushwork defined The Walking Dead from issue #7 through its conclusion, anchoring Robert Kirkman’s survival epic for fifteen years."
+    },
+    {
+      "id": "larraz",
+      "name": "Pepe Larraz",
+      "role": "Artist",
+      "bio": "Spanish penciler whose crisp, high-energy storytelling with Jonathan Hickman launched the Krakoan era of X-Men in House of X."
+    },
+    {
+      "id": "spiegelman",
+      "name": "Art Spiegelman",
+      "role": "Writer & artist",
+      "bio": "Cartoonist and co-editor of Raw whose Holocaust memoir Maus became the first graphic novel to win a Pulitzer Prize and transformed literary recognition for comics."
+    },
+    {
+      "id": "brubaker",
+      "name": "Ed Brubaker",
+      "role": "Writer",
+      "bio": "Crime-fiction specialist who revived Bucky Barnes as the Winter Soldier in Captain America and built a modern noir canon alongside Sean Phillips in Criminal and Reckless."
+    },
+    {
+      "id": "phillips",
+      "name": "Sean Phillips",
+      "role": "Artist",
+      "bio": "British artist whose moody shadows and lived-in character work with Ed Brubaker on Sleeper, Criminal, Fatale, and Kill or Be Killed set the gold standard for comic book noir."
+    },
+    {
+      "id": "jurgens",
+      "name": "Dan Jurgens",
+      "role": "Writer & artist",
+      "bio": "Writer-artist who created Booster Gold and Doomsday and anchored DC’s landmark 1992 event The Death of Superman with Superman #75."
+    },
+    {
+      "id": "dixon",
+      "name": "Chuck Dixon",
+      "role": "Writer",
+      "bio": "Prolific Batman-family writer who co-created Bane and steered Gotham’s 1990s crossovers including Knightfall, Nightwing, Robin, and No Man’s Land."
+    },
+    {
+      "id": "moench",
+      "name": "Doug Moench",
+      "role": "Writer",
+      "bio": "Genre-spanning writer who co-created Moon Knight at Marvel and scripted pivotal chapters of Batman: Knightfall, including Bane breaking the Bat."
+    },
+    {
+      "id": "thomas",
+      "name": "Roy Thomas",
+      "role": "Writer",
+      "bio": "Stan Lee’s successor as Marvel Editor-in-Chief who wrote The Kree–Skrull War, brought Conan to comics, and co-created Vision, Ultron, and Luke Cage."
+    },
+    {
+      "id": "simonson",
+      "name": "Walt Simonson",
+      "role": "Writer & artist",
+      "bio": "Mythic draftsman and writer whose 1980s run on Thor introduced Beta Ray Bill and Malekith and culminated in the operatic Surtur Saga."
+    },
+    {
+      "id": "dematteis",
+      "name": "J. M. DeMatteis",
+      "role": "Writer",
+      "bio": "Psychologically driven writer celebrated for Justice League International and the haunting Spider-Man classic Kraven’s Last Hunt."
+    },
+    {
+      "id": "zeck",
+      "name": "Mike Zeck",
+      "role": "Artist",
+      "bio": "Master of taut action staging and moody shadows whose penciling defined Captain America, The Punisher, Secret Wars, and Kraven’s Last Hunt."
+    },
+    {
+      "id": "gaiman",
+      "name": "Neil Gaiman",
+      "role": "Writer",
+      "bio": "British novelist and comics writer whose 75-issue Vertigo series The Sandman blended mythology, horror, and literary fantasy to draw a new audience to comics."
+    },
+    {
+      "id": "loeb",
+      "name": "Jeph Loeb",
+      "role": "Writer",
+      "bio": "Screenwriter and comics writer whose collaborations with Tim Sale—including Batman: The Long Halloween and Superman for All Seasons—became modern classics."
+    },
+    {
+      "id": "sale",
+      "name": "Tim Sale",
+      "role": "Artist",
+      "bio": "Stylized noir illustrator whose dramatic ink washes and expressive silhouettes with Jeph Loeb gave Batman: The Long Halloween its timeless gothic atmosphere."
+    },
+    {
+      "id": "rucka",
+      "name": "Greg Rucka",
+      "role": "Writer",
+      "bio": "Crime and espionage writer whose grounded character work shaped Batman: No Man’s Land, Gotham Central, Batwoman, Wonder Woman, and Lazarus."
+    },
+    {
+      "id": "millar",
+      "name": "Mark Millar",
+      "role": "Writer",
+      "bio": "Scottish writer of high-concept widescreen superhero epics including The Ultimates, Marvel’s Civil War, Old Man Logan, and creator-owned hit Kick-Ass."
+    },
+    {
+      "id": "johns",
+      "name": "Geoff Johns",
+      "role": "Writer",
+      "bio": "Architect of 2000s DC continuity whose decade-long Green Lantern run—spanning The Sinestro Corps War and Blackest Night—and Flashpoint reshaped the DC Universe."
+    },
+    {
+      "id": "ewing",
+      "name": "Al Ewing",
+      "role": "Writer",
+      "bio": "British writer who fused classic Marvel continuity with body horror and cosmic philosophy in the acclaimed 50-issue run The Immortal Hulk."
     }
   ],
   "events": [
@@ -421,7 +601,14 @@
       "source": "https://www.loc.gov/exhibitions/comic-art/mid-twentieth-century-1930s-to-1960s/superman/",
       "next": "batman",
       "connection": "Compare two secret identities. Superman lets readers in on the secret early. Batman saves it for the last panel.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "batman",
@@ -438,7 +625,14 @@
       "source": "https://www.dc.com/blog/2024/02/22/the-folio-society-to-publish-dc-batman-hardcover-collection",
       "next": "robin",
       "connection": "Watch a solitary detective learn to work in a pair.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "torch",
@@ -454,7 +648,14 @@
       "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
       "next": "clash",
       "connection": "The Torch’s struggle to contain a fire becomes a fight to protect an entire city.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "namor",
@@ -470,7 +671,14 @@
       "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
       "next": "clash",
       "connection": "Namor and the Torch share an anthology before they share a battle.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "torch",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ultrahumanite",
@@ -487,7 +695,14 @@
       "story": "Someone is making it dangerous to drive an independent cab. Superman can stop a speeding car, but following the money takes him to a man who has arranged for other people to take the risks. The Ultra-Humanite will be back.",
       "source": "https://dcuguide.com/Action_Comics_13",
       "next": "luthor",
-      "connection": "Compare the scientist behind the cab racket with the one Superman finds behind a war."
+      "connection": "Compare the scientist behind the cab racket with the one Superman finds behind a war.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "batmanorigin",
@@ -505,7 +720,14 @@
       "story": "Readers had watched Batman at work for six months before they saw the boy in the alley. The story moves from a street robbery to an oath and finally to a bat flying through a window. The main adventure has barely begun when the mystery of the costume is solved.",
       "source": "https://dcuguide.com/Detective_Comics_33",
       "next": "yearone",
-      "connection": "Frank Miller and David Mazzucchelli slow that moment at the window down to the last desperate seconds of a failed patrol."
+      "connection": "Frank Miller and David Mazzucchelli slow that moment at the window down to the last desperate seconds of a failed patrol.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "flash",
@@ -522,7 +744,14 @@
       "source": "https://www.dc.com/blog/2014/10/02/catching-up-with-the-flashes",
       "next": "torch",
       "connection": "Two laboratory accidents give their heroes very different problems of control.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "robin",
@@ -540,7 +769,14 @@
       "source": "https://www.dc.com/characters/robin",
       "next": "cap",
       "connection": "Compare Robin with Bucky, another young partner who learns a hero’s secret.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "joker",
@@ -558,7 +794,14 @@
       "source": "https://en.wikipedia.org/wiki/Batman_(comic_book)",
       "next": "batman",
       "connection": "Go back to Batman’s first case to see how quickly his rogues’ gallery shifted from ordinary gangsters to flamboyant rivals.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "clash",
@@ -575,7 +818,14 @@
       "source": "https://share.marvel.com/comics/discover/1105/namor-the-golden-age-hero",
       "next": "namor",
       "connection": "Return to the underwater point of view that sets the conflict in motion.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "lantern",
@@ -592,7 +842,14 @@
       "source": "https://www.comics.org/issue/66633/",
       "next": "society",
       "connection": "Look for Alan at the table when heroes from separate features meet over dinner.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Green Lantern"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "society",
@@ -609,7 +866,14 @@
       "source": "https://www.comics.org/issue/1205/",
       "next": "squad",
       "connection": "Six years later Timely tried a different way of fitting several heroes into one issue. One mystery would require the entire team.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "luthor",
@@ -626,7 +890,15 @@
       "story": "In a Europe-spanning plot to profit from war, Superman meets a red-haired scientist named Luthor who fights with intellect and super-weapons rather than fists. The issue also introduces the Daily Planet name, giving Clark Kent’s newsroom its lasting identity.",
       "source": "https://en.wikipedia.org/wiki/Lex_Luthor",
       "next": "superman",
-      "connection": "Compare Superman’s street-level debut in Action Comics #1 with his first clash against a recurring scientific rival."
+      "connection": "Compare Superman’s street-level debut in Action Comics #1 with his first clash against a recurring scientific rival.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "catwoman",
@@ -643,7 +915,14 @@
       "story": "Sharing Batman’s first solo issue with the Joker, the Cat slips past guards in disguise to steal an emerald necklace. When Batman lets her leap overboard to escape, the series finds a foil defined by charm and ambiguity rather than pure menace.",
       "source": "https://en.wikipedia.org/wiki/Catwoman",
       "next": "joker",
-      "connection": "Two of Batman’s most enduring rivals debuted in the same issue—one built for chaos, the other for wit and temptation."
+      "connection": "Two of Batman’s most enduring rivals debuted in the same issue—one built for chaos, the other for wit and temptation.",
+      "cover": "joker",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "clayface",
@@ -661,7 +940,14 @@
       "story": "Basil Karlo made his reputation playing monsters. Now the studio wants to remake one of his pictures with a new cast. Batman and Robin have to pick out a real murderer in a place where a scream is usually a sign that filming is going well.",
       "source": "https://dcuguide.com/Detective_Comics_40",
       "next": "scarecrow",
-      "connection": "A performer and a psychology teacher find very different uses for the same emotion."
+      "connection": "A performer and a psychology teacher find very different uses for the same emotion.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "cap",
@@ -678,7 +964,14 @@
       "source": "https://share.marvel.com/comics/discover/2481/irish-heroes-and-villains",
       "next": "wonder",
       "connection": "Follow two very different routes into the war, one through an experiment and one through a tournament.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "wonder",
@@ -695,7 +988,14 @@
       "source": "https://guides.loc.gov/american-women-serials/popular-culture/comic-books",
       "next": "superman",
       "connection": "Diana hides her identity to show her strength. Clark hides his strength to protect his identity.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Wonder Woman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "destroyer",
@@ -712,7 +1012,14 @@
       "source": "https://www.comics.org/issue/1711/",
       "next": "cap",
       "connection": "Compare two wartime serum stories. Steve Rogers volunteers for a military experiment, while Marlow gets his chance in a prison cell.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "aquaman",
@@ -729,7 +1036,14 @@
       "source": "https://dcuguide.com/More_Fun_Comics_73",
       "next": "arrow",
       "connection": "Turn to another feature in the very same issue to see what Mort Weisinger did with a pair of archers.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "arrow",
@@ -746,7 +1060,14 @@
       "source": "https://dcuguide.com/More_Fun_Comics_73",
       "next": "robin",
       "connection": "Speedy begins at his mentor’s side. Compare the space devoted to explaining how Robin became Batman’s partner.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "aquaman",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "penguin",
@@ -763,7 +1084,14 @@
       "story": "A little man in formal clothes walks into a gang’s headquarters with stolen art. His hosts laugh at him. By the time they see what he keeps inside his umbrella, he has the upper hand.",
       "source": "https://en.wikipedia.org/wiki/Penguin_(character)",
       "next": "joker",
-      "connection": "Compare the way two Gotham criminals turn a signature prop into a warning."
+      "connection": "Compare the way two Gotham criminals turn a signature prop into a warning.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "scarecrow",
@@ -780,7 +1108,15 @@
       "story": "Crane has books to buy and a teaching salary that will never cover them. He offers to frighten people for money. Look at how the long, loose limbs that made Crane a target for ridicule become his greatest asset in costume.",
       "source": "https://dcuguide.com/World%27s_Finest_Comics_3",
       "next": "arkham",
-      "connection": "Follow Batman into a building where the residents know exactly what frightens him."
+      "connection": "Follow Batman into a building where the residents know exactly what frightens him.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "gold",
@@ -798,7 +1134,16 @@
       "source": "https://www.comics.org/issue/1890/",
       "next": "mummy",
       "connection": "A year later Barks took over both script and art for his first solo long-form Donald Duck adventure.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {
+        "barks": "Artist"
+      },
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "commandos",
@@ -815,7 +1160,14 @@
       "source": "https://en.wikipedia.org/wiki/Boy_Commandos",
       "next": "cap",
       "connection": "Compare Simon and Kirby’s DC wartime squad with the super-soldier they launched at Timely a year earlier.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "batsignal",
@@ -833,7 +1185,14 @@
       "story": "A searchlight puts the silhouette of a bat above the rooftops. That simple device solves a problem for Commissioner Gordon. He can summon a detective whose address he does not know, and everyone he wants to catch gets the message too.",
       "source": "https://dcuguide.com/Detective_Comics_60",
       "next": "batman",
-      "connection": "Go back to the days when Gordon could discuss Batman with Bruce Wayne without knowing whom he was talking to."
+      "connection": "Go back to the days when Gordon could discuss Batman with Bruce Wayne without knowing whom he was talking to.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "twoface",
@@ -851,7 +1210,14 @@
       "story": "Handsome district attorney Harvey Kent (later Dent) is disfigured by acid during a mob trial and turns to a two-headed coin to decide between good and evil. Finger, Kane and Robinson craft a tragedy that mirrors Batman’s own split identity.",
       "source": "https://en.wikipedia.org/wiki/Two-Face",
       "next": "joker",
-      "connection": "Contrast Two-Face’s tragic fall from ally to villain with the Joker’s theatrical debut two years earlier."
+      "connection": "Contrast Two-Face’s tragic fall from ally to villain with the Joker’s theatrical debut two years earlier.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "america",
@@ -868,7 +1234,18 @@
       "source": "https://www.comics.org/issue/3252/",
       "next": "squad",
       "connection": "Find Madeline again as one of the heroes working together in Timely’s postwar team.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {
+        "otto": "Writer (attributed)",
+        "jackbinder": "Artist (attributed)",
+        "gabriele": "Artist (attributed)"
+      },
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "mummy",
@@ -884,7 +1261,14 @@
       "source": "https://en.wikipedia.org/wiki/Donald_Duck_and_the_Mummy%27s_Ring",
       "next": "bear",
       "connection": "Follow Barks’s expanding cast from an overseas mystery to the debut of Uncle Scrooge.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "alfred",
@@ -901,7 +1285,14 @@
       "story": "Bruce and Dick would rather run the house themselves. Their new butler’s habit of investigating things soon leads him straight to the secret his employers have the most reason to hide.",
       "source": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
       "next": "robin",
-      "connection": "Go back to the day Bruce first made room for a partner at home."
+      "connection": "Go back to the day Bruce first made room for a partner at home.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "cheetah",
@@ -918,7 +1309,14 @@
       "story": "In a mirror, Priscilla sees a woman dressed in spots who encourages her jealousy. Harry G. Peter gives the reflection a personality of its own before Priscilla puts on the costume and sets out to ruin Wonder Woman.",
       "source": "https://dcuguide.com/Wonder_Woman_6",
       "next": "wonder",
-      "connection": "Compare Diana’s public triumph with the contest she entered in disguise on Paradise Island."
+      "connection": "Compare Diana’s public triumph with the contest she entered in disguise on Paradise Island.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Wonder Woman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "giganta",
@@ -935,7 +1333,14 @@
       "source": "https://en.wikipedia.org/wiki/Giganta",
       "next": "wonder",
       "connection": "Return to Diana’s first story to see how Marston and Peter carried her blend of myth and invention into her solo title.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Wonder Woman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "mxyz",
@@ -951,7 +1356,14 @@
       "story": "An imp takes a sightseeing trip to Metropolis and makes the city his playground. His name doubles as the solution to the problem, provided Superman can get him to say it backwards.",
       "source": "https://en.wikipedia.org/wiki/Mister_Mxyzptlk",
       "next": "kryptonite",
-      "connection": "Compare a trick that can send the imp home with a piece of home that can hurt Superman."
+      "connection": "Compare a trick that can send the imp home with a piece of home that can hurt Superman.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "superboy",
@@ -968,7 +1380,14 @@
       "source": "https://en.wikipedia.org/wiki/Superboy_(Kal-El)",
       "next": "superman",
       "connection": "Compare the young Clark learning to hide his strength with the adult reporter in Action Comics #1.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "phantom",
@@ -985,7 +1404,14 @@
       "source": "https://www.comics.org/issue/5394/",
       "next": "canary",
       "connection": "Compare Louise with another masked woman whose motives are hard for the man beside her to read.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "squad",
@@ -1001,7 +1427,14 @@
       "source": "https://en.wikipedia.org/wiki/All-Winners_Squad",
       "next": "clash",
       "connection": "Go back to the battle in New York to see just how uneasy that partnership once was.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "canary",
@@ -1018,7 +1451,14 @@
       "source": "https://dcuguide.com/Flash_Comics_86",
       "next": "flash",
       "connection": "The title on the cover belongs to Jay Garrick. Go back to issue one to see where the anthology began.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "bear",
@@ -1034,7 +1474,14 @@
       "source": "https://www.comics.org/issue/5672/",
       "next": "scrooge",
       "connection": "The wealthy uncle who watches Donald from a distance takes center stage in his own adventure.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "twogun",
@@ -1050,7 +1497,14 @@
       "source": "https://en.wikipedia.org/wiki/Two-Gun_Kid",
       "next": "phantom",
       "connection": "Compare Syd Shores’s dust-kicking Western action with the masked noir thriller he drew for Timely two years earlier.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "oldcastle",
@@ -1066,7 +1520,14 @@
       "story": "A missing treasure is reason enough to explore Castle McDuck. A ghost that can walk through the walls makes it harder to concentrate. Watch which details the nephews notice while their elders are busy being terrified.",
       "source": "https://en.wikipedia.org/wiki/The_Old_Castle%27s_Secret",
       "next": "bear",
-      "connection": "Compare Scrooge on a family expedition with the formidable uncle who sent Donald to Bear Mountain."
+      "connection": "Compare Scrooge on a family expedition with the formidable uncle who sent Donald to Bear Mountain.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "andes",
@@ -1082,7 +1543,14 @@
       "source": "https://www.comics.org/issue/7367/",
       "next": "persia",
       "connection": "Follow Barks a year later to another hidden civilization built around a single uncanny idea.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "kryptonite",
@@ -1098,7 +1566,14 @@
       "story": "Superman follows a meteor’s path back through time. He watches a doomed planet’s last hours and sees a baby escape in a rocket. The investigation gives him both a family history and a reason to fear the rocks that followed him.",
       "source": "https://en.wikipedia.org/wiki/Kryptonite",
       "next": "krypto",
-      "connection": "Another rocket carries an unexpected survivor of Krypton."
+      "connection": "Another rocket carries an unexpected survivor of Krypton.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "persia",
@@ -1114,7 +1589,14 @@
       "source": "https://en.wikipedia.org/wiki/Donald_Duck_in_Ancient_Persia",
       "next": "beagles",
       "connection": "Return from the desert ruins to Duckburg, where Scrooge’s fortune attracts a gang of its own.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "financialfable",
@@ -1130,7 +1612,14 @@
       "story": "Donald and Gladstone suddenly have enough cash to buy anything. Finding somebody willing to raise chickens or grow vegetables is another matter. Scrooge keeps working on the farm and waits for his neighbors to get hungry.",
       "source": "https://en.wikipedia.org/wiki/A_Financial_Fable",
       "next": "scrooge",
-      "connection": "Compare Scrooge’s patience on the farm with the extraordinary trouble he takes to protect his money bin."
+      "connection": "Compare Scrooge’s patience on the farm with the extraordinary trouble he takes to protect his money bin.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "hood",
@@ -1146,7 +1635,14 @@
       "story": "The students have a name, a shiny helmet and an escape through a chemical plant. They also have an advantage over their teacher. They can start the investigation without assuming that the man beneath the hood still looks the way he did that night.",
       "source": "https://dcuguide.com/Detective_Comics_168",
       "next": "joke",
-      "connection": "The Killing Joke returns to the chemical plant and lets the man under the helmet remember it several ways."
+      "connection": "The Killing Joke returns to the chemical plant and lets the man under the helmet remember it several ways.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "beagles",
@@ -1162,7 +1658,14 @@
       "source": "https://en.wikipedia.org/wiki/Beagle_Boys",
       "next": "scrooge",
       "connection": "See the Beagle Boys return in force a year later when Scrooge tries to hide his fortune in a reservoir.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "scrooge",
@@ -1178,7 +1681,14 @@
       "source": "https://www.comics.org/issue/9530/",
       "next": "andes",
       "connection": "Barks builds one adventure around a mountain of coins and another around the shape of a single egg.",
-      "era": "golden"
+      "era": "golden",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "goldenhelmet",
@@ -1194,7 +1704,14 @@
       "story": "A museum guard, a lawyer and a would-be ruler all have reasons to find a Viking helmet. Carl Barks lets the reader see what happens to each new owner’s ambitions the moment the helmet changes hands.",
       "source": "https://en.wikipedia.org/wiki/The_Golden_Helmet",
       "next": "andes",
-      "connection": "Head south with Donald for another expedition that begins with a museum exhibit."
+      "connection": "Head south with Donald for another expedition that begins with a museum exhibit.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "klondike",
@@ -1210,7 +1727,14 @@
       "story": "Memory pills send Uncle Scrooge back to White Agony Creek to recover a buried cache—and settle an old debt with saloon singer Glittering Goldie. Barks gives the miser a bittersweet past, showing that Scrooge’s toughest memories aren’t about money at all.",
       "source": "https://en.wikipedia.org/wiki/Back_to_the_Klondike",
       "next": "scrooge",
-      "connection": "See how Barks deepens Scrooge’s history just a year after establishing his solo title."
+      "connection": "See how Barks deepens Scrooge’s history just a year after establishing his solo title.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "youngmen",
@@ -1228,7 +1752,14 @@
       "story": "During Timely’s Atlas era, editor Stan Lee reunited original creators Carl Burgos and Bill Everett alongside Captain America to test whether wartime superheroes could find a Cold War audience. The revival lasted barely a year, marking a quiet pause before the Silver Age.",
       "source": "https://en.wikipedia.org/wiki/Young_Men_(comics)",
       "next": "squad",
-      "connection": "Look back at the All-Winners Squad to see Timely’s heroes at the height of their postwar run."
+      "connection": "Look back at the All-Winners Squad to see Timely’s heroes at the height of their postwar run.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "cibola",
@@ -1244,7 +1775,14 @@
       "story": "Following ancient arrowheads into the Southwest, Scrooge, Donald and the nephews trigger an idol pedestal that unleashes a giant rolling boulder. Barks’s suspenseful staging later inspired filmmakers George Lucas and Steven Spielberg.",
       "source": "https://en.wikipedia.org/wiki/The_Seven_Cities_of_Cibola_(comics)",
       "next": "andes",
-      "connection": "Compare the desert traps of Cibola with the hidden valley Barks imagined in Lost in the Andes."
+      "connection": "Compare the desert traps of Cibola with the hidden valley Barks imagined in Lost in the Andes.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "krypto",
@@ -1260,7 +1798,14 @@
       "story": "Jor-El once tested a rocket with the family dog aboard. Years later, the passenger catches up with Superboy. Otto Binder gets a whole comedy out of the difference between training a puppy and training one that can fly.",
       "source": "https://en.wikipedia.org/wiki/Krypto",
       "next": "ace",
-      "connection": "See how Batman handles a dog with a much more recognizable face."
+      "connection": "See how Batman handles a dog with a much more recognizable face.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ace",
@@ -1276,7 +1821,14 @@
       "story": "Bruce Wayne has advertised for the owner of a rescued dog. When the dog follows Batman and Robin on a case, the same marking that might help find his owner could give away Bruce’s identity.",
       "source": "https://www.comics.org/issue/12089/",
       "next": "alfred",
-      "connection": "Meet another member of the Wayne household who insists on helping."
+      "connection": "Meet another member of the Wayne household who insists on helping.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "barry",
@@ -1294,7 +1846,14 @@
       "story": "Forensic scientist Barry Allen is doused in electrified chemicals and discovers he can outrun bullets. Remembering the Golden Age Flash comic he read as a boy, he adopts the name in a sleek red suit drawn by Carmine Infantino—reigniting the superhero genre.",
       "source": "https://en.wikipedia.org/wiki/Showcase_(comics)#The_Flash",
       "next": "flash",
-      "connection": "Jump back to Jay Garrick’s 1940 debut—the very comic Barry Allen is reading when his story begins."
+      "connection": "Jump back to Jay Garrick’s 1940 debut—the very comic Barry Allen is reading when his story begins.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "landbeneath",
@@ -1310,7 +1869,14 @@
       "story": "Down below Duckburg, making earthquakes is a competitive sport. Scrooge has to learn the rules of two rival teams before he can protect the fortune sitting directly over their playing field.",
       "source": "https://en.wikipedia.org/wiki/Land_Beneath_the_Ground!",
       "next": "financialfable",
-      "connection": "Compare two natural disasters that put Scrooge’s savings into circulation."
+      "connection": "Compare two natural disasters that put Scrooge’s savings into circulation.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "challengers",
@@ -1326,7 +1892,14 @@
       "story": "The men walk away from wreckage that should have killed them. Their first great gamble as a team involves a mysterious box and a series of tests. Watch how Jack Kirby gives each specialist something different to do.",
       "source": "https://en.wikipedia.org/wiki/Challengers_of_the_Unknown",
       "next": "ff",
-      "connection": "Kirby returns to four adventurers on a dangerous flight, with very different consequences."
+      "connection": "Kirby returns to four adventurers on a dangerous flight, with very different consequences.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "legion",
@@ -1342,7 +1915,14 @@
       "story": "Cosmic Boy, Saturn Girl and Lightning Boy know Clark’s biggest secret before he knows their names. A trip to the future turns the hero everyone admires into the anxious new kid taking an entrance exam.",
       "source": "https://en.wikipedia.org/wiki/Legion_of_Super-Heroes",
       "next": "supergirl",
-      "connection": "Another young visitor has to work out where she belongs in Superman’s world."
+      "connection": "Another young visitor has to work out where she belongs in Superman’s world.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "bizarro",
@@ -1359,7 +1939,14 @@
       "story": "The copy can lift heavy objects just as easily as Superboy can. Making a friend proves much harder. George Papp draws the same familiar costume beneath a face that sends almost everyone running away.",
       "source": "https://dcuguide.com/Superboy_68",
       "next": "supergirl",
-      "connection": "Compare the welcome another young visitor receives when she arrives wearing the same emblem."
+      "connection": "Compare the welcome another young visitor receives when she arrives wearing the same emblem.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "hal",
@@ -1376,7 +1963,14 @@
       "story": "Summoned to a crashed starship in the desert, pilot Hal Jordan inherits Abin Sur’s ring and joins an intergalactic police corps. Broome and Gil Kane replace Alan Scott’s mystic flame with space-age science fiction.",
       "source": "https://en.wikipedia.org/wiki/Hal_Jordan",
       "next": "lantern",
-      "connection": "Compare Hal Jordan’s cosmic recruitment with the magical railway lantern Alan Scott discovered in 1940."
+      "connection": "Compare Hal Jordan’s cosmic recruitment with the magical railway lantern Alan Scott discovered in 1940.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Green Lantern"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "supergirl",
@@ -1392,7 +1986,14 @@
       "story": "Kara’s memories of Argo City give Superman something a history lesson could never supply. Here is a relative who actually grew up among Kryptonians. On Earth she has to learn how to live as Linda Lee.",
       "source": "https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El)",
       "next": "kryptonite",
-      "connection": "See how Superman first reconstructed the loss of his home planet."
+      "connection": "See how Superman first reconstructed the loss of his home planet.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "jla",
@@ -1409,7 +2010,14 @@
       "story": "Twenty years after scripting the Justice Society’s first meeting, Gardner Fox teamed with artist Mike Sekowsky to gather Wonder Woman, Flash, Green Lantern, Aquaman and Martian Manhunter against a giant alien starfish. Its runaway sales caught the eye of rival publishers.",
       "source": "https://en.wikipedia.org/wiki/Justice_League",
       "next": "society",
-      "connection": "Compare the Justice League’s alien invasion with the Golden Age Justice Society’s dinner-table debut."
+      "connection": "Compare the Justice League’s alien invasion with the Golden Age Justice Society’s dinner-table debut.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "two_worlds",
@@ -1426,7 +2034,14 @@
       "story": "Performing a charity trick, Barry Allen accidentally crosses into a parallel Earth where his childhood comic-book hero Jay Garrick is real. Gardner Fox and Carmine Infantino invent the comic-book multiverse and literally bridge the Golden and Silver Ages.",
       "source": "https://en.wikipedia.org/wiki/Flash_of_Two_Worlds",
       "next": "barry",
-      "connection": "Return to Showcase #4, where Jay Garrick first appeared inside Barry’s world as a fictional comic."
+      "connection": "Return to Showcase #4, where Jay Garrick first appeared inside Barry’s world as a fictional comic.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ff",
@@ -1443,7 +2058,14 @@
       "story": "Prompted by the success of DC’s Justice League, Stan Lee and Jack Kirby created heroes with no secret identities, real tempers and visible scars. Ben Grimm’s grief over becoming the Thing announced a new, more human kind of superhero story.",
       "source": "https://en.wikipedia.org/wiki/Fantastic_Four",
       "next": "torch",
-      "connection": "See how Johnny Storm revives the Human Torch name Carl Burgos introduced in Marvel Comics #1."
+      "connection": "See how Johnny Storm revives the Human Torch name Carl Burgos introduced in Marvel Comics #1.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "magica",
@@ -1459,7 +2081,14 @@
       "story": "Believing that a coin touched by the world’s richest duck can be melted into a Midas amulet, Magica De Spell launches a magical siege on Duckburg. Even in the Silver Age, Carl Barks kept inventing rivals who tested Scrooge’s wits.",
       "source": "https://en.wikipedia.org/wiki/Magica_De_Spell",
       "next": "beagles",
-      "connection": "Compare Magica’s obsession with a single lucky dime to the Beagle Boys’ schemes for the whole money bin."
+      "connection": "Compare Magica’s obsession with a single lucky dime to the Beagle Boys’ schemes for the whole money bin.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Duckburg"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "hawkman",
@@ -1475,7 +2104,14 @@
       "story": "Katar and Shayera Hol have wings, advanced equipment and a problem familiar to any detective. Their suspect can change his appearance. A natural history museum offers the visiting officers both a base and a collection of weapons.",
       "source": "https://dcuguide.com/Brave_and_the_Bold_34",
       "next": "zatanna",
-      "connection": "A woman in two places at once gives the winged detectives another puzzle."
+      "connection": "A woman in two places at once gives the winged detectives another puzzle.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "atom",
@@ -1492,7 +2128,14 @@
       "story": "The lens shrinks things beautifully. Keeping them intact afterward is the problem. When a group of students is trapped in a cave, Ray finds a reason to make himself the next test subject.",
       "source": "https://dcuguide.com/Showcase_34",
       "next": "antman",
-      "connection": "See another scientist discover how far away the laboratory bench looks from the floor."
+      "connection": "See another scientist discover how far away the laboratory bench looks from the floor.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "hulk",
@@ -1509,7 +2152,14 @@
       "story": "Rushing onto a test range to save teenager Rick Jones, Bruce Banner absorbs a blast of gamma radiation and begins transforming into a gray-skinned brute at nightfall. Lee and Kirby fuse Cold War science anxiety with classic monster movies.",
       "source": "https://en.wikipedia.org/wiki/Hulk",
       "next": "ff",
-      "connection": "Compare Bruce Banner’s tragic transformation with Ben Grimm’s debut in Fantastic Four #1."
+      "connection": "Compare Bruce Banner’s tragic transformation with Ben Grimm’s debut in Fantastic Four #1.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "spiderman",
@@ -1526,7 +2176,14 @@
       "story": "Shy high-schooler Peter Parker uses his newfound powers for television fame until his refusal to stop a fleeing burglar costs Uncle Ben’s life. In eleven brisk pages, Stan Lee and Steve Ditko turn a teenage sidekick archetype into a reluctant solo star.",
       "source": "https://en.wikipedia.org/wiki/Amazing_Fantasy",
       "next": "ff",
-      "connection": "See how Spider-Man carries the grounded, everyday flaws of the Fantastic Four into high school."
+      "connection": "See how Spider-Man carries the grounded, everyday flaws of the Fantastic Four into high school.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "thor",
@@ -1543,7 +2200,14 @@
       "story": "Trapped in a cave by alien Stone Men from Saturn, Dr. Donald Blake strikes a wooden cane against a boulder and transforms into Norse thunder god Thor, wielding the enchanted hammer Mjolnir. Kirby’s mythic scale expands the Marvel Universe overnight.",
       "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
       "next": "avengers",
-      "connection": "Follow Thor as his rivalry with Loki pulls Marvel’s solo heroes together into the Avengers."
+      "connection": "Follow Thor as his rivalry with Loki pulls Marvel’s solo heroes together into the Avengers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "doom",
@@ -1560,7 +2224,14 @@
       "story": "Doom wants Blackbeard’s treasure. His time platform puts the Thing in a pirate costume, and Ben finds that the crew likes him rather well. For once, he has a good reason to stay exactly as he is.",
       "source": "https://en.wikipedia.org/wiki/Doctor_Doom",
       "next": "inhumans",
-      "connection": "Meet a whole community whose unusual appearances are ordinary at home."
+      "connection": "Meet a whole community whose unusual appearances are ordinary at home.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "antman",
@@ -1577,7 +2248,14 @@
       "story": "Before he ever puts on a helmet, Hank runs from a crowd of ordinary ants. Jack Kirby draws tunnels like the corridors of a prison and a single match like a heavy timber. One ant remembers a kindness that Hank barely noticed at the time.",
       "source": "https://www.comics.org/issue/16733/",
       "next": "avengers",
-      "connection": "Meet the same scientist after he learns to communicate with his former pursuers."
+      "connection": "Meet the same scientist after he learns to communicate with his former pursuers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "avengers",
@@ -1594,7 +2272,14 @@
       "story": "When Loki manipulates the Hulk to lure Thor into battle, Rick Jones’s radio call reaches Marvel’s other heroes instead. Unlike DC’s smooth Justice League, the Avengers spend half their debut arguing—and soon lose the Hulk altogether.",
       "source": "https://en.wikipedia.org/wiki/The_Avengers_(comic_book)",
       "next": "jla",
-      "connection": "Compare Marvel’s combustible team assembly with DC’s Justice League debut three years earlier."
+      "connection": "Compare Marvel’s combustible team assembly with DC’s Justice League debut three years earlier.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "xmen",
@@ -1611,7 +2296,14 @@
       "story": "Instead of another lab accident or cosmic ray, Stan Lee and Jack Kirby introduce heroes born with their abilities—and feared by the world they protect. Cyclops, Marvel Girl, Angel, Beast and Iceman clash with Magneto over humanity’s future.",
       "source": "https://en.wikipedia.org/wiki/X-Men",
       "next": "avengers",
-      "connection": "Compare the young, untested X-Men with the veteran solo stars who formed the Avengers the same month."
+      "connection": "Compare the young, untested X-Men with the veteran solo stars who formed the Avengers the same month.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "strange",
@@ -1628,7 +2320,14 @@
       "story": "In a five-page backup tale, Steve Ditko and Stan Lee trade Manhattan rooftops for floating staircases, spectral hands and surreal dreamscapes. Doctor Strange opens a cosmic, psychedelic corridor inside the Marvel Universe.",
       "source": "https://en.wikipedia.org/wiki/Doctor_Strange",
       "next": "spiderman",
-      "connection": "Compare Steve Ditko’s surreal dreamscapes in Doctor Strange with his grounded high-school alleys in Spider-Man."
+      "connection": "Compare Steve Ditko’s surreal dreamscapes in Doctor Strange with his grounded high-school alleys in Spider-Man.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ironman",
@@ -1644,7 +2343,14 @@
       "story": "In Don Heck’s drawings, a piece of shrapnel is moving toward Stark’s heart. With fellow prisoner Yinsen, he turns a workshop meant to produce weapons into a place to build a machine that will keep him alive. The first great obstacle is waiting for the batteries to charge.",
       "source": "https://en.wikipedia.org/wiki/Tales_of_Suspense",
       "next": "invasion",
-      "connection": "Visit a world in which Tony grows up watching his father wear the armor."
+      "connection": "Visit a world in which Tony grows up watching his father wear the armor.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "watcher",
@@ -1661,7 +2367,14 @@
       "story": "Reed Richards and the Red Ghost have brought their rivalry into the ruins of a lunar city. Its observer has spent ages watching other civilizations. Now the visitors are fighting practically on his doorstep.",
       "source": "https://en.wikipedia.org/wiki/Uatu",
       "next": "galactus",
-      "connection": "Find out what finally persuades the Watcher to intervene on Earth."
+      "connection": "Find out what finally persuades the Watcher to intervene on Earth.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "daredevil",
@@ -1678,7 +2391,14 @@
       "story": "Blinded by radioactive waste while saving a pedestrian, Matt Murdock trains his remaining senses to acrobatic perfection—and puts on a costume after mobsters kill his boxer father. Golden Age veteran Bill Everett returned to co-create him with Stan Lee.",
       "source": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
       "next": "namor",
-      "connection": "Jump back twenty-five years to Bill Everett’s first Marvel milestone, the Sub-Mariner in 1939."
+      "connection": "Jump back twenty-five years to Bill Everett’s first Marvel milestone, the Sub-Mariner in 1939.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Daredevil"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "return",
@@ -1695,7 +2415,14 @@
       "story": "Steve Rogers wakes up with the memory of losing Bucky still fresh. For his rescuers the war ended years ago. The gap between those two experiences gives the Avengers a veteran who also needs their help.",
       "source": "https://en.wikipedia.org/wiki/Captain_America",
       "next": "cap",
-      "connection": "Return to the wartime cover that introduced Steve Rogers."
+      "connection": "Return to the wartime cover that introduced Steve Rogers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "zatanna",
@@ -1711,7 +2438,14 @@
       "story": "The two detectives have been working in different parts of the world. When they put their discoveries together they meet Zatanna, a stage magician with a real command of magic and a missing father to find.",
       "source": "https://dcuguide.com/Hawkman_4",
       "next": "hawkman",
-      "connection": "See how two officers from Thanagar came to investigate strange events on Earth."
+      "connection": "See how two officers from Thanagar came to investigate strange events on Earth.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "goblin",
@@ -1728,7 +2462,14 @@
       "story": "The Green Goblin has found a way to get Spider-Man out of New York. A film producer supplies the invitation and the Enforcers supply the muscle. Nobody on the production has made arrangements for the Hulk.",
       "source": "https://en.wikipedia.org/wiki/Green_Goblin",
       "next": "drug",
-      "connection": "See what happens when the Goblin’s schemes reach Peter’s circle of friends."
+      "connection": "See what happens when the Goblin’s schemes reach Peter’s circle of friends.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "fury",
@@ -1745,7 +2486,14 @@
       "story": "Nick Fury finds himself surrounded by doubles, hidden machinery and the threat of Hydra. Kirby saves one of the biggest surprises for the moment Fury learns just where his new headquarters is floating.",
       "source": "https://en.wikipedia.org/wiki/Nick_Fury",
       "next": "omac",
-      "connection": "Compare Fury’s flying command center with a satellite that commands its own soldier."
+      "connection": "Compare Fury’s flying command center with a satellite that commands its own soldier.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "inhumans",
@@ -1762,7 +2510,15 @@
       "story": "Crystal mistakes Johnny for one of her own people. His flames seem perfectly ordinary to her. That small misunderstanding lets readers meet the Inhumans through a teenager’s crush before the two families come to blows.",
       "source": "https://en.wikipedia.org/wiki/Inhumans",
       "next": "panther",
-      "connection": "Another invitation leads the Four into a society they know little about."
+      "connection": "Another invitation leads the Four into a society they know little about.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men",
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "titans",
@@ -1779,7 +2535,15 @@
       "story": "After teaming up in The Brave and the Bold, DC’s teenage sidekicks step out of their mentors’ shadows with Nick Cardy’s sleek art and Bob Haney’s youth-culture scripts—testing whether a superhero book could speak directly to 1960s teenagers.",
       "source": "https://en.wikipedia.org/wiki/Teen_Titans",
       "next": "robin",
-      "connection": "Look back at Robin’s 1940 debut to see how the original sidekick grew into a team leader."
+      "connection": "Look back at Robin’s 1940 debut to see how the original sidekick grew into a team leader.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman",
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "galactus",
@@ -1796,7 +2560,14 @@
       "story": "When the skies over Manhattan catch fire, the Watcher breaks his oath to warn the Fantastic Four of Galactus—an entity beyond ordinary villainy. Jack Kirby and Stan Lee push Silver Age comics to operatic, mythic scale.",
       "source": "https://en.wikipedia.org/wiki/The_Galactus_Trilogy",
       "next": "ff",
-      "connection": "Compare the cosmic sweep of Galactus with the Fantastic Four’s modest, bickering debut five years earlier."
+      "connection": "Compare the cosmic sweep of Galactus with the Fantastic Four’s modest, bickering debut five years earlier.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "thisman",
@@ -1813,7 +2584,14 @@
       "story": "Ben Grimm wakes up human. The man wearing his rocky hide gets the welcome Ben expected for himself. Then Reed Richards asks his trusted friend to hold the one line that can bring him home from an experiment.",
       "source": "https://en.wikipedia.org/wiki/This_Man..._This_Monster!",
       "next": "ff",
-      "connection": "Return to the flight that first made Ben wish he could look human again."
+      "connection": "Return to the flight that first made Ben wish he could look human again.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "master",
@@ -1830,7 +2608,14 @@
       "story": "Aunt May needs the serum just beyond Peter’s reach. Steve Ditko stretches a single effort across several pages. Follow the widening panels as Peter inches his shoulders upward and finally has room to stand.",
       "source": "https://en.wikipedia.org/wiki/If_This_Be_My_Destiny...",
       "next": "spiderman",
-      "connection": "Go back to the loss Peter remembers as he struggles to lift the weight."
+      "connection": "Go back to the loss Peter remembers as he struggles to lift the weight.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ivy",
@@ -1846,7 +2631,15 @@
       "story": "A display honoring three notorious women leaves Poison Ivy out of the picture. She sets out to eliminate the competition, and Batman finds that knowing he is being manipulated does surprisingly little to help him resist.",
       "source": "https://dcuguide.com/Batman_181",
       "next": "catwoman",
-      "connection": "Compare two early encounters in which Batman lets his feelings complicate an arrest."
+      "connection": "Compare two early encounters in which Batman lets his feelings complicate an arrest.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman",
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "panther",
@@ -1863,7 +2656,14 @@
       "story": "Months after Galactus, Stan Lee and Jack Kirby introduce T’Challa, ruler and scientist-warrior of a hidden, technologically advanced African nation. As mainstream American comics’ first Black superhero, he defeats the Fantastic Four one by one to test his readiness.",
       "source": "https://en.wikipedia.org/wiki/Black_Panther_(character)",
       "next": "galactus",
-      "connection": "See how Lee and Kirby’s landmark 1966 run jumped straight from cosmic spectacle to Wakanda."
+      "connection": "See how Lee and Kirby’s landmark 1966 run jumped straight from cosmic spectacle to Wakanda.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "batgirl",
@@ -1880,7 +2680,14 @@
       "story": "Commissioned in tandem with the 1960s Batman television series, Gardner Fox and Carmine Infantino created a sharp, self-reliant hero who earned her place alongside Batman and Robin without waiting for an invitation.",
       "source": "https://en.wikipedia.org/wiki/Barbara_Gordon",
       "next": "batman",
-      "connection": "Compare Barbara Gordon’s bright, resourceful debut with Batman’s shadowy 1939 mystery."
+      "connection": "Compare Barbara Gordon’s bright, resourceful debut with Batman’s shadowy 1939 mystery.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "surfer",
@@ -1896,7 +2703,14 @@
       "story": "From Earth the Surfer looks like a herald of destruction. From Zenn-La he looks like the young man who saved everyone. Stan Lee and John Buscema tell the story from the planet he had to leave behind.",
       "source": "https://en.wikipedia.org/wiki/Silver_Surfer",
       "next": "galactus",
-      "connection": "Read the arrival of Galactus again from the perspective of the planet in his path."
+      "connection": "Read the arrival of Galactus again from the perspective of the planet in his path.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "sauron",
@@ -1912,7 +2726,14 @@
       "story": "Karl Lykos lives by draining energy from others. A dose of mutant energy transforms him into a winged predator. Neal Adams gives the creature an enormous wingspan to unfold in the streets of New York.",
       "source": "https://en.wikipedia.org/wiki/Sauron_(comics)",
       "next": "savage",
-      "connection": "Follow Lykos to a landscape where a flying reptile fits right in."
+      "connection": "Follow Lykos to a landscape where a flying reptile fits right in.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "glga",
@@ -1929,7 +2750,14 @@
       "story": "In “No Evil Shall Escape My Sight,” Denny O’Neil and Neal Adams confront space-faring Green Lantern with an elderly Black tenant who asks what he has done for people on Earth. The issue marks the twilight of the Silver Age and the dawn of the Bronze Age.",
       "source": "https://en.wikipedia.org/wiki/Green_Lantern/Green_Arrow",
       "next": "hal",
-      "connection": "Jump back to Hal Jordan’s 1959 debut to see how far DC’s sci-fi optimism had evolved by 1970."
+      "connection": "Jump back to Hal Jordan’s 1959 debut to see how far DC’s sci-fi optimism had evolved by 1970.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Green Lantern"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ra",
@@ -1946,7 +2774,14 @@
       "story": "Robin has disappeared. Ra’s al Ghul claims his daughter Talia has vanished too. The trail takes Batman far from Gotham, where the apparent rescue mission begins to look suspiciously like a test of his qualifications.",
       "source": "https://en.wikipedia.org/wiki/Ra%27s_al_Ghul",
       "next": "jokerback",
-      "connection": "Watch the same creative team bring Batman back to a very different enemy in Gotham."
+      "connection": "Watch the same creative team bring Batman back to a very different enemy in Gotham.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "drug",
@@ -1963,7 +2798,14 @@
       "story": "Peter can catch a young man who steps off a roof under the influence of drugs. Helping a friend with a similar problem proves much harder. Marvel ran the three-part story despite the Code’s restrictions on depicting drug use.",
       "source": "https://en.wikipedia.org/wiki/Green_Goblin_Reborn!",
       "next": "glga",
-      "connection": "Compare two early attempts to draw superhero readers into contemporary social problems."
+      "connection": "Compare two early attempts to draw superhero readers into contemporary social problems.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "newgods",
@@ -1979,7 +2821,14 @@
       "story": "Jack Kirby opens with the death of an old world. Within a few pages two new ones have grown out of the wreckage. The names of four kidnapped people give Orion a trail that leads from this enormous landscape to Earth.",
       "source": "https://dcuguide.com/New_Gods_1",
       "next": "pact",
-      "connection": "Discover why the warrior from New Genesis feels so much at home on enemy soil."
+      "connection": "Discover why the warrior from New Genesis feels so much at home on enemy soil.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fourth World"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "miracle",
@@ -1995,7 +2844,14 @@
       "story": "Thaddeus Brown has a stage name, a loyal assistant and an enemy who wants him dead. Scott inherits all three. Each new trap gives the reader a chance to work out how Scott got loose before he explains the trick.",
       "source": "https://dcuguide.com/Mister_Miracle_1",
       "next": "barda",
-      "connection": "Meet someone who knows what Scott had to escape before he reached Earth."
+      "connection": "Meet someone who knows what Scott had to escape before he reached Earth.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fourth World"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "barda",
@@ -2011,7 +2867,14 @@
       "story": "Scott has been making a living out of getting into trouble on purpose. Barda has crossed worlds to find him. Watch how quickly the balance of power changes when she walks into the middle of his carefully arranged act.",
       "source": "https://dcuguide.com/Mister_Miracle_4",
       "next": "pact",
-      "connection": "Look back at the bargain that sent Scott to Apokolips as a child."
+      "connection": "Look back at the bargain that sent Scott to Apokolips as a child.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fourth World"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "speedy",
@@ -2028,7 +2891,14 @@
       "story": "Oliver Queen recognizes his own handiwork. Following the weapon takes him into a drug investigation and eventually back to his partner Roy Harper. The cover gives readers time to absorb a discovery that Oliver makes only at the end.",
       "source": "https://dcuguide.com/Green_Lantern_Vol._2_85",
       "next": "drug",
-      "connection": "Compare the different ways DC and Marvel brought drug use into their heroes’ homes in 1971."
+      "connection": "Compare the different ways DC and Marvel brought drug use into their heroes’ homes in 1971.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Green Lantern"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "sixarms",
@@ -2045,7 +2915,15 @@
       "story": "Exhausted by a double life, Peter dreams his way through a parade of old enemies. The trip through a hundred issues of trouble ends with a sight gag that turns his plan for an ordinary life upside down.",
       "source": "https://en.wikipedia.org/wiki/The_Six_Arms_Saga",
       "next": "morbius",
-      "connection": "Follow Peter to the laboratory where he hopes to undo the damage."
+      "connection": "Follow Peter to the laboratory where he hopes to undo the damage.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man",
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "morbius",
@@ -2061,7 +2939,39 @@
       "story": "Peter has taken refuge in a seaside laboratory. Michael Morbius comes ashore nearby with an equally alarming medical problem. Gil Kane brings the two experiments together in a fight that gets even stranger when the lab’s owner arrives.",
       "source": "https://en.wikipedia.org/wiki/Morbius,_the_Living_Vampire",
       "next": "sixarms",
-      "connection": "Go back one issue to see why Peter suddenly needs extra sleeves."
+      "connection": "Go back one issue to see why Peter suddenly needs extra sleeves.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "kreeskrull",
+      "year": 1971,
+      "span": "1971–1972",
+      "kind": "run",
+      "era": "bronze",
+      "pub": "Marvel",
+      "name": "The Kree–Skrull War",
+      "issue": "Avengers #89–97",
+      "credits": [
+        "thomas",
+        "adams"
+      ],
+      "summary": "Earth’s Mightiest Heroes are caught in an interstellar war between the Kree and Skrull empires while paranoia erupts at home.",
+      "story": "Roy Thomas, Sal Buscema, John Buscema, and Neal Adams elevated the Avengers into widescreen cosmic sci-fi, weaving Golden Age nostalgia, McCarthy-era witch hunts, and the Vision–Scarlet Witch romance into Marvel’s first mega-arc.",
+      "source": "https://en.wikipedia.org/wiki/Kree%E2%80%93Skrull_War",
+      "next": "gauntlet",
+      "connection": "The Kree–Skrull War established the template for Marvel’s sprawling cosmic epics, paving the way for The Infinity Gauntlet and Infinity.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Cosmic"
+      ]
     },
     {
       "id": "demon",
@@ -2077,7 +2987,14 @@
       "story": "Jason Blood collects the past for a living, but a visit to an old tomb brings back far more than he expects. Kirby cuts between medieval siege and modern mystery until Jason and Etrigan share the same space.",
       "source": "https://en.wikipedia.org/wiki/Etrigan_the_Demon",
       "next": "kamandi",
-      "connection": "Kirby’s other 1972 launch opens among the ruins of a much more familiar civilization."
+      "connection": "Kirby’s other 1972 launch opens among the ruins of a much more familiar civilization.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "kamandi",
@@ -2093,7 +3010,14 @@
       "story": "The Statue of Liberty is still recognizable. Almost everything else has changed. Intelligent animals hold power, and Kamandi has to persuade the creatures he meets that a human being can think and speak.",
       "source": "https://en.wikipedia.org/wiki/Kamandi",
       "next": "omac",
-      "connection": "Compare two futures Kirby imagined for DC, one after catastrophe and one trying to prevent it."
+      "connection": "Compare two futures Kirby imagined for DC, one after catastrophe and one trying to prevent it.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "pact",
@@ -2109,7 +3033,14 @@
       "story": "Highfather and Darkseid agree to raise each other’s children. The treaty looks very different from the nursery than it does from the negotiating table. Kirby lets readers recognize the boys by the men they will become.",
       "source": "https://dcuguide.com/New_Gods_7",
       "next": "miracle",
-      "connection": "See what the child raised on Apokolips makes of a new life on Earth."
+      "connection": "See what the child raised on Apokolips makes of a new life on Earth.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fourth World"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "demonlives",
@@ -2126,7 +3057,14 @@
       "story": "The chase has taken Batman halfway around the world. Now Neal Adams clears nearly everything out of the frame except two men, a pair of blades and a stretch of sand. The smallest creature on the battlefield changes the outcome.",
       "source": "https://dcuguide.com/Batman_244",
       "next": "ra",
-      "connection": "Return to the stranger who entered the Batcave and proposed a rescue mission."
+      "connection": "Return to the stranger who entered the Batcave and proposed a rescue mission.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "gwen",
@@ -2142,7 +3080,14 @@
       "story": "Gerry Conway and Gil Kane leave a tiny sound effect beside Gwen’s head as the web catches her. Peter is still congratulating himself on the rescue. The reader has a few panels to understand what he has missed.",
       "source": "https://en.wikipedia.org/wiki/The_Night_Gwen_Stacy_Died",
       "next": "master",
-      "connection": "Compare the moment Peter’s strength fails him with the day it saved Aunt May."
+      "connection": "Compare the moment Peter’s strength fails him with the day it saved Aunt May.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "jokerback",
@@ -2159,7 +3104,14 @@
       "story": "The Joker knows a former accomplice betrayed him. He has no idea which one. Batman’s best chance of catching him lies in protecting the very people he once put behind bars.",
       "source": "https://dcuguide.com/Batman_251",
       "next": "joker",
-      "connection": "Compare the countdown of threatened victims with the Joker’s first public challenges."
+      "connection": "Compare the countdown of threatened victims with the Joker’s first public challenges.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "omac",
@@ -2175,7 +3127,14 @@
       "story": "Buddy works at a factory where even companionship comes off an assembly line. Brother Eye can rebuild his body from orbit. That makes the question of who controls the machinery uncomfortably personal.",
       "source": "https://dcuguide.com/OMAC_1",
       "next": "mad",
-      "connection": "Kirby brings another weapon that changes human behavior to Captain America."
+      "connection": "Kirby brings another weapon that changes human behavior to Captain America.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "sandman",
@@ -2192,7 +3151,14 @@
       "story": "Joe Simon and Jack Kirby reunite for a story in which nightmares have names and jobs. Brute and Glob can terrify a sleeper, but the Sandman can also send them to help. A whistle is all Jed needs to call for reinforcements.",
       "source": "https://dcuguide.com/Sandman_1",
       "next": "cap",
-      "connection": "Compare this pair’s dream guardian with the soldier they sent into action in 1941."
+      "connection": "Compare this pair’s dream guardian with the soldier they sent into action in 1941.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "mutants",
@@ -2208,7 +3174,14 @@
       "story": "Cyclops stays behind to train a group whose members barely know one another. A threat at a military installation cuts their practice short. Chris Claremont makes the question of who will stay as important as the mission.",
       "source": "https://en.wikipedia.org/wiki/Uncanny_X-Men",
       "next": "phoenix",
-      "connection": "Jean Grey’s return to the team leads to a desperate flight home."
+      "connection": "Jean Grey’s return to the team leads to a desperate flight home.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "joker75",
@@ -2224,7 +3197,14 @@
       "story": "Denny O’Neil and Irv Novick put the Joker at the center of a caper against Two-Face, letting Gotham’s villains scheme without Batman in the room. Even under the Comics Code’s rule that crime could never pay, the Joker steals every scene he enters.",
       "source": "https://dcuguide.com/Joker_1",
       "next": "twoface",
-      "connection": "Look back to Two-Face’s Golden Age debut, long before he and the Joker traded double-crosses in their own spotlight."
+      "connection": "Look back to Two-Face’s Golden Age debut, long before he and the Joker traded double-crosses in their own spotlight.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "mad",
@@ -2240,7 +3220,14 @@
       "story": "A small device can set an entire street fighting. Somewhere there is a much larger model. Jack Kirby opens his Bicentennial adventure by asking what happens when the people Captain America protects become the immediate danger.",
       "source": "https://wellcomecollection.org/works/zwmbhjc9",
       "next": "return",
-      "connection": "Look back at the world Steve Rogers woke up in after the war."
+      "connection": "Look back at the world Steve Rogers woke up in after the war.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "phoenix",
@@ -2256,7 +3243,14 @@
       "story": "Jean pilots a damaged shuttle through a solar storm while her friends shelter behind shielding. When the craft crashes, the others reach the surface first. Dave Cockrum gives Jean’s return the space of a great bird unfolding its wings.",
       "source": "https://en.wikipedia.org/wiki/Jean_Grey",
       "next": "dark",
-      "connection": "Follow the Phoenix story to the moment Cyclops holds Jean in his arms."
+      "connection": "Follow the Phoenix story to the moment Cyclops holds Jean in his arms.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "madbombfinale",
@@ -2272,7 +3266,14 @@
       "story": "The conspiracy has been gathering force for eight issues. Kirby brings it to a head as the country celebrates its two hundredth birthday. A machine designed to make crowds turn on one another is waiting for just such a gathering.",
       "source": "https://en.wikipedia.org/wiki/Captain_America_(comic_book)",
       "next": "mad",
-      "connection": "Return to the first small explosion that gave the Falcon and Captain America a clue."
+      "connection": "Return to the first small explosion that gave the Falcon and Captain America a clue.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "starjammers",
@@ -2288,7 +3289,14 @@
       "story": "A rescue mission brings the team to the far side of a galactic conflict. Among the strangers who come to their aid is Corsair, a pirate whose connection to Cyclops reaches all the way back to a childhood plane crash.",
       "source": "https://en.wikipedia.org/wiki/Starjammers",
       "next": "dark",
-      "connection": "The Shi’ar will have a much more personal reason to seek out the X-Men."
+      "connection": "The Shi’ar will have a much more personal reason to seek out the X-Men.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "cerebus",
@@ -2304,7 +3312,14 @@
       "story": "Dave Sim launched Cerebus under his own Aardvark-Vanaheim imprint as a tongue-in-cheek answer to Conan the Barbarian. What began as a sharp black-and-white spoof soon grew into a 6,000-page saga of politics, religion and ambition. Its direct-market success helped prove that independent creators could survive without Big Two backing.",
       "source": "https://en.wikipedia.org/wiki/Cerebus_the_Aardvark",
       "next": "tmnt",
-      "connection": "See how another black-and-white self-published comic turned parody into an independent phenomenon."
+      "connection": "See how another black-and-white self-published comic turned parody into an independent phenomenon.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "savage",
@@ -2314,13 +3329,23 @@
       "name": "Visions of Death!",
       "issue": "X-Men #115",
       "credits": [
-        "claremont"
+        "claremont",
+        "byrne"
       ],
       "summary": "The X-Men encounter a familiar predator in the Savage Land.",
       "story": "The team has barely survived Magneto’s Antarctic base. Now Sauron can turn the heroes’ own senses against them. Watch how John Byrne draws the difference between what Wolverine sees and what his teammates see.",
       "source": "https://en.wikipedia.org/wiki/Sauron_(comics)",
       "next": "sauron",
-      "connection": "Meet the doctor behind the wings in his first encounter with the X-Men."
+      "connection": "Meet the doctor behind the wings in his first encounter with the X-Men.",
+      "cover": "",
+      "role_overrides": {
+        "byrne": "Artist & co-plotter"
+      },
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ali",
@@ -2337,7 +3362,14 @@
       "story": "The two contenders settle the question under a red sun that takes away Superman’s powers. Ali has already spent time teaching him how to box. Look at the crowd Neal Adams packs around the ring before the first punch lands.",
       "source": "https://dcuguide.com/All-New_Collectors%27_Edition_C-56",
       "next": "superman",
-      "connection": "Compare the man learning to fight without his powers with the one lifting a car in 1938."
+      "connection": "Compare the man learning to fight without his powers with the one lifting a car in 1938.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "eye",
@@ -2347,13 +3379,23 @@
       "name": "The Submergence of Japan!",
       "issue": "X-Men #118",
       "credits": [
-        "claremont"
+        "claremont",
+        "byrne"
       ],
       "summary": "The journey home takes the X-Men to a city under attack in Japan.",
       "story": "In the midst of a national emergency, Wolverine meets Mariko Yashida. His teammates learn he speaks Japanese. A few quiet exchanges suggest that the man they know as a brawler has lived a life they know almost nothing about.",
       "source": "https://uncannyxmen.net/comics/issue/x-men-1st-series-118",
       "next": "wedding",
-      "connection": "Return to Japan when Logan and Mariko plan to marry."
+      "connection": "Return to Japan when Logan and Mariko plan to marry.",
+      "cover": "",
+      "role_overrides": {
+        "byrne": "Artist & co-plotter"
+      },
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "kitty",
@@ -2363,13 +3405,23 @@
       "name": "Kitty Pryde",
       "issue": "X-Men #129",
       "credits": [
-        "claremont"
+        "claremont",
+        "byrne"
       ],
       "summary": "Two very different schools send recruiters to a teenager’s home in Illinois.",
       "story": "Kitty has headaches and a habit of waking up on the wrong floor of her house. Emma Frost arrives with an offer of private schooling. The other visitors come with a particularly persuasive introduction to the possibilities of mutant life.",
       "source": "https://uncannyxmen.net/comics/issue/x-men-1st-series-129",
       "next": "demonchristmas",
-      "connection": "See how much Kitty has learned when she has to defend the school by herself."
+      "connection": "See how much Kitty has learned when she has to defend the school by herself.",
+      "cover": "",
+      "role_overrides": {
+        "byrne": "Artist & co-plotter"
+      },
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "dark",
@@ -2379,13 +3431,23 @@
       "name": "Child of Light and Darkness!",
       "issue": "X-Men #136",
       "credits": [
-        "claremont"
+        "claremont",
+        "byrne"
       ],
       "summary": "The X-Men try to bring Jean Grey home before the universe calls her to account.",
       "story": "The battle moves to the street outside Jean’s family home. Professor Xavier fights for control of her mind. For a moment the team seems to have won, until the consequences of what happened among the stars catch up with them.",
       "source": "https://en.wikipedia.org/wiki/The_Dark_Phoenix_Saga",
       "next": "future",
-      "connection": "A few issues later, the team faces consequences that have yet to happen."
+      "connection": "A few issues later, the team faces consequences that have yet to happen.",
+      "cover": "",
+      "role_overrides": {
+        "byrne": "Artist & co-plotter"
+      },
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "newtitans",
@@ -2395,13 +3457,21 @@
       "name": "The New Teen Titans",
       "issue": "The New Teen Titans #1",
       "credits": [
+        "wolfman",
         "perez"
       ],
       "summary": "Robin and the former sidekicks unite with Raven, Starfire and Cyborg to face an alien invasion.",
       "story": "Marv Wolfman and George Pérez rebuild DC’s teen team into a character-driven powerhouse. Every panel of the Gordanians’ arrival is packed with personality—from Starfire’s fiery escape to Cyborg’s reluctance to join a team at all.",
       "source": "https://dcuguide.com/New_Teen_Titans_1",
       "next": "titans",
-      "connection": "Compare this 1980 reinvention with the original 1966 Teen Titans debut."
+      "connection": "Compare this 1980 reinvention with the original 1966 Teen Titans debut.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "future",
@@ -2411,13 +3481,23 @@
       "name": "Days of Future Past",
       "issue": "The Uncanny X-Men #141",
       "credits": [
-        "claremont"
+        "claremont",
+        "byrne"
       ],
       "summary": "An older Kate Pryde sends her mind back to her teenage body.",
       "story": "In 2013 the Sentinels rule and most of the X-Men are dead. In 1980 Kitty Pryde is still finding her way around the mansion. Chris Claremont and John Byrne switch between those two lives as Kate tries to stop an assassination.",
       "source": "https://en.wikipedia.org/wiki/Days_of_Future_Past",
       "next": "crisis",
-      "connection": "Compare a fight to erase one future with a fight to preserve whole universes."
+      "connection": "Compare a fight to erase one future with a fight to preserve whole universes.",
+      "cover": "",
+      "role_overrides": {
+        "byrne": "Artist & co-plotter"
+      },
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "elektra",
@@ -2433,7 +3513,14 @@
       "story": "A pursuit keeps slipping back into memories of the young woman Matt once loved. Frank Miller takes over the writing as well as the drawing, letting a shared gesture connect the students they were with the fighters they have become.",
       "source": "https://en.wikipedia.org/wiki/Elektra_(character)",
       "next": "bullseye",
-      "connection": "Elektra’s place in the Kingpin’s organization makes her a target."
+      "connection": "Elektra’s place in the Kingpin’s organization makes her a target.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Daredevil"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "demonchristmas",
@@ -2443,13 +3530,23 @@
       "name": "Demon",
       "issue": "The Uncanny X-Men #143",
       "credits": [
-        "claremont"
+        "claremont",
+        "byrne"
       ],
       "summary": "Kitty Pryde has the mansion to herself for Christmas Eve. Almost.",
       "story": "A creature loose in the school can follow Kitty almost anywhere. She knows the building better than it does. Chris Claremont and John Byrne turn rooms usually reserved for training and transportation into the pieces of a very large trap.",
       "source": "https://uncannyxmen.net/node/23629",
       "next": "future",
-      "connection": "Compare the teenager improvising a defense with the veteran who returns from the future."
+      "connection": "Compare the teenager improvising a defense with the veteran who returns from the future.",
+      "cover": "",
+      "role_overrides": {
+        "byrne": "Artist & co-plotter"
+      },
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "bullseye",
@@ -2465,7 +3562,14 @@
       "story": "The killer tells much of the story himself. He treats Elektra as a professional obstacle. When the action reaches Matt’s doorstep, the distance between that cold calculation and what Matt has lost becomes unbearable.",
       "source": "https://en.wikipedia.org/wiki/Bullseye_(character)",
       "next": "roulette",
-      "connection": "Matt gets another chance to decide what Bullseye deserves."
+      "connection": "Matt gets another chance to decide what Bullseye deserves.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Daredevil"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "brood",
@@ -2481,7 +3585,14 @@
       "story": "The other X-Men remember a welcome from the Shi’ar. Logan smells something wrong. Alone in an alien jungle, he discovers that his healing ability is fighting an enemy already inside him.",
       "source": "https://uncannyxmen.net/comics/issue/uncanny-x-men-1st-series-162",
       "next": "starjammers",
-      "connection": "Revisit the team’s first adventure among the rival forces of the Shi’ar Empire."
+      "connection": "Revisit the team’s first adventure among the rival forces of the Shi’ar Empire.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "roulette",
@@ -2497,7 +3608,14 @@
       "story": "Matt tells his silent enemy about a boy who tried to imitate his hero. Each turn of the cylinder interrupts the story with the same question. What exactly has the boy learned from watching Daredevil solve problems with his fists?",
       "source": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
       "next": "returns",
-      "connection": "Follow Frank Miller from Matt’s hospital visit to an older Bruce Wayne facing the example he sets for Gotham’s children."
+      "connection": "Follow Frank Miller from Matt’s hospital visit to an older Bruce Wayne facing the example he sets for Gotham’s children.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Daredevil"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "wedding",
@@ -2513,7 +3631,38 @@
       "story": "The guests include Rogue, whose past attacks make her an unwelcome teammate. When poison puts most of the X-Men out of action, Wolverine has to depend on the very person he wanted to send away.",
       "source": "https://en.wikipedia.org/wiki/Mariko_Yashida",
       "next": "eye",
-      "connection": "Revisit the quiet meeting that first brought Logan and Mariko together."
+      "connection": "Revisit the quiet meeting that first brought Logan and Mariko together.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "simonsonthor",
+      "year": 1983,
+      "span": "1983–1987",
+      "kind": "run",
+      "era": "bronze",
+      "pub": "Marvel",
+      "name": "The Surtur Saga",
+      "issue": "Thor #337–353",
+      "credits": [
+        "simonson"
+      ],
+      "summary": "An alien warrior named Beta Ray Bill proves worthy of Mjolnir as the fire demon Surtur forges a blade to burn the Nine Realms.",
+      "story": "Walt Simonson’s writer-artist run reinvigorated Thor with Norse grandeur, explosive sound-effect lettering, and relentless momentum—from Beta Ray Bill’s shock debut to Odin’s final stand against Surtur.",
+      "source": "https://en.wikipedia.org/wiki/Beta_Ray_Bill",
+      "next": "thor",
+      "connection": "Simonson’s mythic run honored Jack Kirby’s Silver Age Asgard while redefining how a single creator could transform a legacy Marvel title.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Milestone"
+      ]
     },
     {
       "id": "forge",
@@ -2529,7 +3678,14 @@
       "story": "A government agent fires a device designed to take away mutant powers. Storm falls from the sky. Forge can pull her from the water, but his part in building the weapon makes the rescue only the start of their story.",
       "source": "https://en.wikipedia.org/wiki/Forge_(character)",
       "next": "storm",
-      "connection": "Follow Ororo home as she learns to live without command of the weather."
+      "connection": "Follow Ororo home as she learns to live without command of the weather.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "anatomy",
@@ -2545,7 +3701,14 @@
       "story": "Alan Moore, Stephen Bissette and John Totleben turn a routine monster book into literary horror. As the Floronic Man studies the creature’s organs, he realizes Swamp Thing is not a man turned into a plant, but a plant that only thought it was a man.",
       "source": "https://dcuguide.com/Saga_of_the_Swamp_Thing_21",
       "next": "animal",
-      "connection": "Follow the wave of British writers reshaping DC’s horror and surreal titles into Grant Morrison’s Animal Man."
+      "connection": "Follow the wave of British writers reshaping DC’s horror and surreal titles into Grant Morrison’s Animal Man.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "tmnt",
@@ -2562,7 +3725,15 @@
       "story": "Funded with a tax refund and a family loan, Kevin Eastman and Peter Laird printed 3,000 oversized black-and-white copies of Mirage Studios’ debut issue. Packed with moody shadows and playful nods to Frank Miller’s Daredevil, the book sold out almost overnight. It ignited the mid-1980s black-and-white indie boom and created four pop-culture icons.",
       "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)",
       "next": "elektra",
-      "connection": "Look back at Frank Miller’s Daredevil, whose ninjas and gritty rooftops inspired Eastman and Laird’s spoof."
+      "connection": "Look back at Frank Miller’s Daredevil, whose ninjas and gritty rooftops inspired Eastman and Laird’s spoof.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men",
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "usagi",
@@ -2578,7 +3749,14 @@
       "story": "Stan Sakai introduced Miyamoto Usagi in an eight-page black-and-white backup for Thoughts & Images’ Albedo Anthropomorphics. Inspired by classic samurai cinema and the historical swordsman Miyamoto Musashi, the story balances lighthearted visual charm with strict bushido honor. Readers immediately took to the wandering bodyguard’s calm resolve.",
       "source": "https://en.wikipedia.org/wiki/Usagi_Yojimbo",
       "next": "usagi87",
-      "connection": "Follow Miyamoto Usagi from his anthology debut into his own ongoing series."
+      "connection": "Follow Miyamoto Usagi from his anthology debut into his own ongoing series.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "crisis",
@@ -2588,13 +3766,21 @@
       "name": "Crisis on Infinite Earths",
       "issue": "Crisis on Infinite Earths #1",
       "credits": [
+        "wolfman",
         "perez"
       ],
       "summary": "A wall of white sweeps across parallel Earths.",
       "story": "Marv Wolfman and George Pérez open their twelve-part series with the destruction of worlds. Pérez fills the panels with people trying to escape, then lets blank space swallow the detail. The Monitor assembles an unlikely group of survivors and defenders.",
       "source": "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
       "next": "two_worlds",
-      "connection": "Go back to the meeting of two Flashes that helped put DC’s parallel Earths on the map."
+      "connection": "Go back to the meeting of two Flashes that helped put DC’s parallel Earths on the map.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "storm",
@@ -2610,7 +3796,14 @@
       "story": "Storm meets a pregnant woman on the way to her village. Once Ororo could have called down rain. Chris Claremont and Barry Windsor-Smith ask what she can still give, one exhausting step at a time.",
       "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
       "next": "gambit",
-      "connection": "When Ororo loses much of her memory, another survivor recognizes her talent for getting out of trouble."
+      "connection": "When Ororo loses much of her memory, another survivor recognizes her talent for getting out of trouble.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "fortheman",
@@ -2620,13 +3813,23 @@
       "name": "For the Man Who Has Everything",
       "issue": "Superman Annual #11",
       "credits": [
-        "moore"
+        "moore",
+        "gibbons"
       ],
       "summary": "Batman, Robin and Wonder Woman visit the Fortress of Solitude on Superman’s birthday and find him trapped in a dream of Krypton.",
       "story": "Alan Moore and Dave Gibbons trap Clark Kent inside a Black Mercy plant that grants his deepest wish: an ordinary life on a Krypton that never exploded. While his friends fight Mongul in the snow, Superman has to give up a son who never existed.",
       "source": "https://en.wikipedia.org/wiki/For_the_Man_Who_Has_Everything",
       "next": "watch",
-      "connection": "See Alan Moore and Dave Gibbons reunite the very next year to deconstruct superheroes in Watchmen."
+      "connection": "See Alan Moore and Dave Gibbons reunite the very next year to deconstruct superheroes in Watchmen.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Batman",
+        "Wonder Woman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "miracleman",
@@ -2642,7 +3845,14 @@
       "story": "Published in America by Eclipse Comics after its British debut in Warrior, Alan Moore’s revival strips away decades of cheerful superhero nostalgia. Michael Moran’s forgotten past returns in a burst of lightning, forcing an ordinary man to confront the terrifying reality of superhuman power. Alongside Swamp Thing, it signaled the arrival of a darker, literary era.",
       "source": "https://en.wikipedia.org/wiki/Miracleman_(comic_book)",
       "next": "olympus",
-      "connection": "See where Alan Moore takes the idea of a superhuman loose in the real world three years later."
+      "connection": "See where Alan Moore takes the idea of a superhuman loose in the real world three years later.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "returns",
@@ -2658,7 +3868,14 @@
       "story": "A heat wave settles over Gotham. Frank Miller cuts from Bruce’s restless nights to television reports and back again. By the time the storm breaks, people on the street are trying to describe something they thought they would never see again.",
       "source": "https://en.wikipedia.org/wiki/The_Dark_Knight_Returns",
       "next": "yearone",
-      "connection": "Turn from the veteran’s return to the mistakes he made on his first patrols."
+      "connection": "Turn from the veteran’s return to the mistakes he made on his first patrols.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "watch",
@@ -2668,13 +3885,21 @@
       "name": "Watchmen",
       "issue": "Watchmen #1",
       "credits": [
-        "moore"
+        "moore",
+        "gibbons"
       ],
       "summary": "A smiley badge lies in the gutter beneath a broken window.",
       "story": "Dave Gibbons pulls back from the yellow badge until the detectives above it come into view. Rorschach follows the same trail in reverse. What looks like a murder investigation soon becomes a tour of the uneasy lives of retired heroes.",
       "source": "https://en.wikipedia.org/wiki/Watchmen",
       "next": "returns",
-      "connection": "Compare the two books’ retired crimefighters and the television news playing behind them."
+      "connection": "Compare the two books’ retired crimefighters and the television news playing behind them.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "bornagain",
@@ -2684,13 +3909,44 @@
       "name": "Born Again",
       "issue": "Daredevil #227",
       "credits": [
-        "miller"
+        "miller",
+        "mazzucchelli"
       ],
       "summary": "A secret travels from Mexico to the Kingpin’s desk.",
       "story": "Karen Page sells the name behind Daredevil’s mask. David Mazzucchelli draws the damage in the paperwork of Matt Murdock’s daily life. A frozen account and a notice in the mail do more than a roomful of hired muscle could.",
       "source": "https://en.wikipedia.org/wiki/Born_Again_(comics)",
       "next": "yearone",
-      "connection": "Watch Miller and Mazzucchelli put another man through a city’s corrupt institutions a year later."
+      "connection": "Watch Miller and Mazzucchelli put another man through a city’s corrupt institutions a year later.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Daredevil"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "maus",
+      "year": 1986,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Maus: A Survivor’s Tale",
+      "issue": "Maus I",
+      "credits": [
+        "spiegelman"
+      ],
+      "summary": "Art Spiegelman interviews his father Vladek about surviving the Holocaust, casting Jews as mice and Nazis as cats.",
+      "story": "Serialized in Raw before Pantheon collected the first volume in 1986, Maus proved comics could carry memoir, history, and generational trauma with stark literary force, ultimately earning a special Pulitzer Prize.",
+      "source": "https://en.wikipedia.org/wiki/Maus",
+      "next": "watch",
+      "connection": "Published the same year as Watchmen and The Dark Knight Returns, Maus completed the 1986 turning point that brought comics into bookstores and serious criticism.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "yearone",
@@ -2700,13 +3956,21 @@
       "name": "Batman: Year One",
       "issue": "Batman #404",
       "credits": [
-        "miller"
+        "miller",
+        "mazzucchelli"
       ],
       "summary": "James Gordon arrives by train on the day Bruce Wayne flies home.",
       "story": "Frank Miller and David Mazzucchelli let two newcomers keep separate accounts of Gotham. Gordon meets the men who run its police department. Bruce goes out in disguise and discovers how little his years of training prepared him for one crowded street.",
       "source": "https://en.wikipedia.org/wiki/Batman:_Year_One",
       "next": "batman",
-      "connection": "Compare Gordon’s private doubts here with his first appearance as Bruce Wayne’s dinner companion."
+      "connection": "Compare Gordon’s private doubts here with his first appearance as Bruce Wayne’s dinner companion.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "usagi87",
@@ -2722,7 +3986,38 @@
       "story": "Fantagraphics Books gave Stan Sakai’s ronin a solo title where every village holds a new moral test or hidden ambush. Sakai’s crisp, uncluttered ink work makes sword duels easy to read while weaving real Edo customs into the background. The series went on to become one of the longest-running single-creator comics in history.",
       "source": "https://en.wikipedia.org/wiki/Usagi_Yojimbo",
       "next": "tmnt",
-      "connection": "Meet the fellow black-and-white indie heroes who became frequent crossover allies of the wandering samurai."
+      "connection": "Meet the fellow black-and-white indie heroes who became frequent crossover allies of the wandering samurai.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "kravenslasthunt",
+      "year": 1987,
+      "span": "1987",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Kraven’s Last Hunt",
+      "issue": "Web of Spider-Man #31–32 · ASM #293–294 · Spec #131–132",
+      "credits": [
+        "dematteis",
+        "zeck"
+      ],
+      "summary": "Kraven the Hunter buries Spider-Man alive and dons the black costume to prove himself superior to the spider.",
+      "story": "Unfolding across all three Spider-Man titles, J. M. DeMatteis and Mike Zeck turned a B-list Silver Age foe into a tragic psychological study, delivering one of the darkest and most acclaimed runs in Spider-Man history.",
+      "source": "https://en.wikipedia.org/wiki/Kraven%27s_Last_Hunt",
+      "next": "venom",
+      "connection": "Kraven’s Last Hunt proved Spider-Man could carry gothic Modern Age intensity right before Todd McFarlane’s Venom era reshaped the book.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ]
     },
     {
       "id": "joke",
@@ -2732,13 +4027,21 @@
       "name": "The Killing Joke",
       "issue": "Batman: The Killing Joke",
       "credits": [
-        "moore"
+        "moore",
+        "bolland"
       ],
       "summary": "Batman goes to Arkham hoping to talk. The man across the table is an impostor.",
       "story": "The Joker sets out to prove that a single terrible day can break anyone. Brian Bolland links scenes in the present to fragments of a possible past through matching shapes and gestures. Commissioner Gordon gets to answer the Joker’s argument in his own words.",
       "source": "https://en.wikipedia.org/wiki/Batman:_The_Killing_Joke",
       "next": "batgirl",
-      "connection": "Meet Barbara Gordon on the night she chose to enter Gotham’s fight against crime."
+      "connection": "Meet Barbara Gordon on the night she chose to enter Gotham’s fight against crime.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "animal",
@@ -2754,7 +4057,14 @@
       "story": "Buddy can borrow the abilities of nearby animals. At home, he still needs to explain to Ellen how a career in costume will support their family. Grant Morrison and Chas Truog give the conversation in the kitchen as much room as the adventure.",
       "source": "https://en.wikipedia.org/wiki/Animal_Man_(comic_book)",
       "next": "adult",
-      "connection": "Another parent tries to fit a new life in costume around family obligations."
+      "connection": "Another parent tries to fit a new life in costume around family obligations.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "venom",
@@ -2770,7 +4080,14 @@
       "story": "Written by David Michelinie and drawn by Todd McFarlane, the 300th anniversary issue gives Peter Parker a terrifying dark mirror. Eddie Brock knows Spider-Man’s secret identity, cancels out his spider-sense and wears a grinning, monstrous version of his old black suit. McFarlane’s wild anatomy and contorted poses made Venom an instant fan favorite.",
       "source": "https://www.marvel.com/comics/issue/6701/the_amazing_spider-man_1963_300",
       "next": "torment",
-      "connection": "Follow Todd McFarlane from defining Spider-Man’s most famous modern villain to launching his own solo title."
+      "connection": "Follow Todd McFarlane from defining Spider-Man’s most famous modern villain to launching his own solo title.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "olympus",
@@ -2786,7 +4103,14 @@
       "story": "In the climax of Alan Moore and John Totleben’s Eclipse run, Kid Miracleman’s return turns a superhero brawl into an unflinching catastrophe. Rather than resetting the status quo, Miracleman steps out of the rubble to remake human civilization from above. Few comics have pushed the consequences of absolute power further.",
       "source": "https://en.wikipedia.org/wiki/Miracleman_(comic_book)",
       "next": "watch",
-      "connection": "Compare two Alan Moore stories that ask what happens when godlike heroes stop playing by human rules."
+      "connection": "Compare two Alan Moore stories that ask what happens when godlike heroes stop playing by human rules.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "arkham",
@@ -2802,7 +4126,38 @@
       "story": "Batman walks the same corridors that haunted the asylum’s founder. Dave McKean mixes paint, photographs and collage until it becomes difficult to tell where the building ends and a memory begins. Even the Joker’s lettering seems to escape the page.",
       "source": "https://en.wikipedia.org/wiki/Arkham_Asylum:_A_Serious_House_on_Serious_Earth",
       "next": "joke",
-      "connection": "Revisit a quieter confrontation across a table inside Arkham."
+      "connection": "Revisit a quieter confrontation across a table inside Arkham.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "sandmanrun",
+      "year": 1989,
+      "span": "1989–1996",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Sandman",
+      "issue": "The Sandman #1–75",
+      "credits": [
+        "gaiman"
+      ],
+      "summary": "Escaping seventy years of captivity, Dream of the Endless rebuilds his realm across myth, history, and modern nightmares.",
+      "story": "Neil Gaiman’s 75-issue Vertigo flagship fused Shakespeare, folklore, and horror with rotating star illustrators, becoming a World Fantasy Award winner and a gateway for literary readers worldwide.",
+      "source": "https://en.wikipedia.org/wiki/The_Sandman_(comic_book)",
+      "next": "ylastman",
+      "connection": "The Sandman’s critical and bookstore triumph defined DC’s Vertigo imprint, paving the way for creator-driven sagas like Y: The Last Man.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Vertigo",
+        "Milestone"
+      ]
     },
     {
       "id": "gambit",
@@ -2818,7 +4173,14 @@
       "story": "Ororo has the body of a child and only pieces of her memory. What she still knows is how to steal. A stranger with a deck of explosive playing cards makes a useful ally when the job goes wrong.",
       "source": "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)",
       "next": "storm",
-      "connection": "See how Ororo survived an earlier loss of the powers she once took for granted."
+      "connection": "See how Ororo survived an earlier loss of the powers she once took for granted.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "torment",
@@ -2834,7 +4196,15 @@
       "story": "Marvel gave superstar artist Todd McFarlane both writing and art duties on a brand-new Spider-Man series. Sending Peter Parker into the sewers after a crazed Lizard, McFarlane filled every page with dense spaghetti webbing and moody shadows. Selling more than two million copies, it proved fans followed star creators as much as famous characters.",
       "source": "https://www.marvel.com/comics/issue/10801/spider-man_1990_1",
       "next": "spawn",
-      "connection": "See what happened when McFarlane took his dark, hyper-detailed style out of Marvel to co-found Image Comics."
+      "connection": "See what happened when McFarlane took his dark, hyper-detailed style out of Marvel to co-found Image Comics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man",
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "gauntlet",
@@ -2844,13 +4214,23 @@
       "name": "The Infinity Gauntlet",
       "issue": "The Infinity Gauntlet #1",
       "credits": [
+        "starlin",
         "perez"
       ],
       "summary": "Thanos closes his fingers and half the universe disappears.",
       "story": "Jim Starlin and George Pérez move between a cosmic shrine and ordinary rooms on Earth. One moment someone is standing beside a friend. The next there is an empty space. The survivors have to work out what those small absences add up to.",
       "source": "https://en.wikipedia.org/wiki/The_Infinity_Gauntlet",
       "next": "crisis",
-      "connection": "Compare how Pérez draws the disappearance of a person and the destruction of an entire world."
+      "connection": "Compare how Pérez draws the disappearance of a person and the destruction of an entire world.",
+      "cover": "",
+      "role_overrides": {
+        "starlin": "Writer"
+      },
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "deadpool",
@@ -2866,7 +4246,14 @@
       "story": "Co-created by Rob Liefeld and Fabian Nicieza, Wade Wilson arrives as a hired assassin sent to take down Cable and the New Mutants. Even in his brief first appearance, Deadpool’s motor-mouthed banter and acrobatic swordplay stood out from the grim tone of early-1990s action books. Within a few issues, the series transformed into the blockbuster X-Force.",
       "source": "https://www.marvel.com/comics/issue/10455/new_mutants_1983_98",
       "next": "youngblood",
-      "connection": "Follow Rob Liefeld from his breakout mutant antihero to the very first comic released by Image."
+      "connection": "Follow Rob Liefeld from his breakout mutant antihero to the very first comic released by Image.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "xmen91",
@@ -2883,7 +4270,14 @@
       "story": "Chris Claremont and Jim Lee relaunched Marvel’s mutants with four interlocking covers and a massive cast led by Cyclops, Wolverine and Storm. Lee’s dynamic character designs defined how a generation pictured the X-Men, even as creative tensions soon sent both creators down different paths. Over eight million copies made it the peak of the 1990s comics boom.",
       "source": "https://www.marvel.com/comics/issue/14281/x-men_1991_1",
       "next": "wildcats",
-      "connection": "See where Jim Lee went after setting the single-issue sales record on X-Men."
+      "connection": "See where Jim Lee went after setting the single-issue sales record on X-Men.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "bone",
@@ -2899,7 +4293,14 @@
       "story": "Jeff Smith launched Bone through his own Cartoon Books imprint, dropping three expressive white cartoon figures into a richly drawn wilderness of dragons and rat creatures. Fone Bone’s earnestness and Phoney Bone’s schemes keep the opening light, yet hints of a deeper fantasy quickly gather. Its collected editions later helped introduce a whole generation to graphic novels.",
       "source": "https://en.wikipedia.org/wiki/Bone_(comics)",
       "next": "scrooge",
-      "connection": "Trace Jeff Smith’s expressive cartoon adventure back to Carl Barks’s Duckburg epics."
+      "connection": "Trace Jeff Smith’s expressive cartoon adventure back to Carl Barks’s Duckburg epics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "borntorun",
@@ -2915,7 +4316,14 @@
       "story": "For Wally, a visit to his aunt Iris means a chance to see the Flash. Mark Waid gives the grown man the job of narrating his own childhood. Listen for the difference between the things the boy wanted and the things the adult misses.",
       "source": "https://dcuguide.com/Flash_Vol._2_62",
       "next": "barry",
-      "connection": "See the accident that made Wally’s hero the fastest man alive."
+      "connection": "See the accident that made Wally’s hero the fastest man alive.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "youngblood",
@@ -2931,7 +4339,14 @@
       "story": "When seven top Marvel artists walked away to keep ownership of their creations, Rob Liefeld’s Youngblood #1 was the first book to hit stands. Framing superheroes as media stars with press agents and rival squads, it delivered wall-to-wall splash pages and kinetic 1990s spectacle. Its debut proved a creator-owned startup could immediately rival the Big Two.",
       "source": "https://en.wikipedia.org/wiki/Youngblood_(comics)",
       "next": "spawn",
-      "connection": "Compare Image’s opening salvo with the supernatural antihero that became the studio’s longest-running flagship."
+      "connection": "Compare Image’s opening salvo with the supernatural antihero that became the studio’s longest-running flagship.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "spawn",
@@ -2947,7 +4362,14 @@
       "story": "Todd McFarlane introduced Al Simmons as a haunted antihero wrapped in living chains and a billowing crimson cape. Trading bright superhero rooftops for shadowed alleys, supernatural horror and tabloid newscasts, Spawn #1 sold 1.7 million copies. It became Image Comics’ signature title and one of the longest-running independent series in history.",
       "source": "https://imagecomics.com/comics/releases/spawn-1",
       "next": "invincible",
-      "connection": "Jump forward a decade to see how a new generation of creators used Image’s creator-owned model."
+      "connection": "Jump forward a decade to see how a new generation of creators used Image’s creator-owned model.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "dragon",
@@ -2963,7 +4385,14 @@
       "story": "Erik Larsen’s Image launch drops an amnesiac giant into a city overrun by super-powered gangs, where the Chicago police recruit him onto the force. Blending Jack Kirby’s bold kineticism with wry humor, Larsen’s story unfolds in real time as characters grow older and lives change permanently. He has written and drawn the series almost single-handedly ever since.",
       "source": "https://imagecomics.com/comics/series/savage-dragon",
       "next": "ff",
-      "connection": "Compare Erik Larsen’s solo, decades-long superhero soap opera with the Silver Age family that inspired it."
+      "connection": "Compare Erik Larsen’s solo, decades-long superhero soap opera with the Silver Age family that inspired it.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "wildcats",
@@ -2979,7 +4408,14 @@
       "story": "Jim Lee launched his WildStorm studio at Image with a high-gloss blend of espionage, cybernetics and cosmic rivalry. Characters like Grifter, Zealot and Spartan brought X-Men-scale team drama to a sleek new universe of creators. WildStorm would go on to become a major incubator for 1990s and 2000s superhero talent.",
       "source": "https://en.wikipedia.org/wiki/Wildcats_(comics)",
       "next": "xmen91",
-      "connection": "Look back at the blockbuster mutant relaunch that made Jim Lee a household name."
+      "connection": "Look back at the blockbuster mutant relaunch that made Jim Lee a household name.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "cyberforce",
@@ -2995,7 +4431,14 @@
       "story": "Marc Silvestri anchored his Top Cow Productions studio with a band of cybernetic outcasts fighting free of the ruthless Cyberdata conglomerate. Silvestri’s razor-sharp crosshatching and moody lighting gave the book an unmistakable cyberpunk edge. Together with its sister titles, Cyberforce helped cement Image’s first-year dominance.",
       "source": "https://en.wikipedia.org/wiki/Cyberforce",
       "next": "brood",
-      "connection": "Compare Marc Silvestri’s cybernetic action team with the cosmic X-Men era that shaped his early career."
+      "connection": "Compare Marc Silvestri’s cybernetic action team with the cosmic X-Men era that shaped his early career.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "spidey2099",
@@ -3012,7 +4455,14 @@
       "story": "Peter David and Rick Leonardi headlined Marvel’s futuristic 2099 imprint with a hero who is no mere copy of Peter Parker. Brilliant, sharp-tongued and trapped by the megacorporation Alchemax, Miguel gains talons, fangs and organic webbing after a sabotaged experiment. His neon-lit world became the breakout hit of 1990s Marvel sci-fi.",
       "source": "https://www.marvel.com/comics/issue/20185/spider-man_2099_1992_1",
       "next": "spiderman",
-      "connection": "Compare Miguel O’Hara’s corporate cyberpunk future with Peter Parker’s original bite thirty years earlier."
+      "connection": "Compare Miguel O’Hara’s corporate cyberpunk future with Peter Parker’s original bite thirty years earlier.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ravage2099",
@@ -3028,7 +4478,38 @@
       "story": "To help launch the Marvel 2099 imprint alongside Spider-Man 2099, Stan Lee created Paul-Phillip Ravage, an executive who turns against the corrupt Eco-Corporation he once served. Drawn by Paul Ryan, the issue mixes classic Lee melodrama with 1990s cyberpunk dystopia. It marked one of Lee’s rare returns to writing a brand-new ongoing Marvel hero.",
       "source": "https://www.marvel.com/comics/issue/19766/ravage_2099_1992_1",
       "next": "spidey2099",
-      "connection": "Visit the most enduring corner of Marvel’s 2099 line, launched the very same year."
+      "connection": "Visit the most enduring corner of Marvel’s 2099 line, launched the very same year.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "deathofsuperman",
+      "year": 1992,
+      "span": "1992–1993",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Death of Superman",
+      "issue": "Superman #75 · Funeral for a Friend · Reign of the Supermen",
+      "credits": [
+        "jurgens"
+      ],
+      "summary": "An unstoppable monster called Doomsday tears through the Justice League until Superman gives his life to stop him in Metropolis.",
+      "story": "Spearheaded by Dan Jurgens and the Superman editorial team, the three-part saga—Death, Funeral for a Friend, and Reign of the Supermen—made global front-page news, sold millions of polybagged copies, and reshaped 1990s event storytelling.",
+      "source": "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+      "next": "knightfall",
+      "connection": "The Death of Superman’s blockbuster shockwaves prompted DC’s Bat-office to answer the very next year with Bane breaking Batman in Knightfall.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Justice League"
+      ]
     },
     {
       "id": "barryreturn",
@@ -3044,7 +4525,14 @@
       "story": "Wally wants to believe that Barry Allen has come home. The more time they spend together, the harder it gets to fit the man in front of him to the uncle he remembers. Even a friendly race has something at stake.",
       "source": "https://dcuguide.com/Flash_Vol._2_74",
       "next": "borntorun",
-      "connection": "Revisit Wally’s memory of the first summer he spent with Barry."
+      "connection": "Revisit Wally’s memory of the first summer he spent with Barry.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "doom2099",
@@ -3060,7 +4548,14 @@
       "story": "John Francis Moore and Pat Broderick drop Marvel’s greatest monarch into a future where Latveria lies in ruins and megacorporations rule the globe. Stripped of his throne and haunted by gaps in his memory, Doom sets out to reclaim his country—and eventually challenge America itself. The series turned a classic villain into 2099’s sharpest political thriller.",
       "source": "https://www.marvel.com/comics/issue/15994/doom_2099_1993_1",
       "next": "doom",
-      "connection": "Compare the futuristic, amnesiac conqueror with Doctor Doom’s first appearance against the Fantastic Four."
+      "connection": "Compare the futuristic, amnesiac conqueror with Doctor Doom’s first appearance against the Fantastic Four.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "xmen2099",
@@ -3076,7 +4571,38 @@
       "story": "Written by John Francis Moore and drawn by Ron Lim, X-Men 2099 imagines a century where Charles Xavier’s original team has faded into rumor. Leader Xi’an Chi Xan gathers young mutants like Meanstreak, Skullfire and Cerebra to survive in a hostile desert metropolis. Rather than nostalgia, the book built a brand-new mutant mythos from scratch.",
       "source": "https://www.marvel.com/comics/issue/20798/x-men_2099_1993_1",
       "next": "future",
-      "connection": "Compare a 2099 world without Xavier’s dream to the dystopian timeline of Days of Future Past."
+      "connection": "Compare a 2099 world without Xavier’s dream to the dystopian timeline of Days of Future Past.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "knightfall",
+      "year": 1993,
+      "span": "1993–1994",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: Knightfall",
+      "issue": "Batman #491–500 · Detective Comics #659–666",
+      "credits": [
+        "moench",
+        "dixon"
+      ],
+      "summary": "Bane frees Arkham Asylum to exhaust Batman before breaking his back, forcing Bruce Wayne to hand the cowl to unstable vigilante Jean-Paul Valley.",
+      "story": "Written by Doug Moench, Chuck Dixon, and Alan Grant across the Bat-titles, Knightfall deconstructed 1990s antihero excess by contrasting Bruce Wayne’s discipline with Azrael’s armored brutality before Batman reclaimed Gotham.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_Knightfall",
+      "next": "nomansland",
+      "connection": "Knightfall proved year-long Bat-family crossovers could sustain high-stakes character drama, setting the stage for Batman: No Man’s Land.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ]
     },
     {
       "id": "impulse",
@@ -3092,7 +4618,14 @@
       "story": "Bart Allen has grown up at tremendous speed in a simulated world. In the real one, a mistake can hurt somebody. Wally has to work out how to get through to a child for whom waiting a second feels like an eternity.",
       "source": "https://dcuguide.com/Flash_Vol._2_92",
       "next": "legion",
-      "connection": "Compare Bart’s trip into the past with the invitation three future teenagers bring to Superboy."
+      "connection": "Compare Bart’s trip into the past with the invitation three future teenagers bring to Superboy.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "marvels",
@@ -3102,13 +4635,21 @@
       "name": "Marvels",
       "issue": "Marvels #1",
       "credits": [
-        "busiek"
+        "busiek",
+        "ross"
       ],
       "summary": "News photographer Phil Sheldon witnesses the dawn of the Marvel Universe from the streets of 1939 New York.",
       "story": "Kurt Busiek and painter Alex Ross retell the arrival of the Human Torch and Namor through the eyes of an ordinary New Yorker. Seen from the sidewalk instead of the rooftops, a superhero battle feels awe-inspiring and terrifying at once.",
       "source": "https://en.wikipedia.org/wiki/Marvels",
       "next": "torch",
-      "connection": "Return to Marvel Comics #1 to see the 1939 Human Torch debut that Phil Sheldon watches unfold."
+      "connection": "Return to Marvel Comics #1 to see the 1939 Human Torch debut that Phil Sheldon watches unfold.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "hellboy",
@@ -3124,7 +4665,14 @@
       "story": "Published by Dark Horse Comics, Mike Mignola’s creator-owned debut pairs gothic horror with dry, working-class wit. Raised by human scholars and armed with a giant stone right hand, Hellboy investigates frog monsters and Rasputin’s return alongside Abe Sapien and Liz Sherman. Mignola’s heavy shadows and stark shapes made it an instant modern classic.",
       "source": "https://www.darkhorse.com/Comics/93-199/Hellboy-Seed-of-Destruction-1",
       "next": "newgods",
-      "connection": "Trace Mike Mignola’s bold silhouettes and cosmic mythology back to Jack Kirby’s Fourth World."
+      "connection": "Trace Mike Mignola’s bold silhouettes and cosmic mythology back to Jack Kirby’s Fourth World.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "underworld",
@@ -3140,7 +4688,63 @@
       "story": "Five familiar enemies of the Flash set a much larger plan in motion. Neron knows how to sell a bargain. He starts with what each customer wants most and leaves the cost for them to discover afterward.",
       "source": "https://dcuguide.com/Underworld_Unleashed_1",
       "next": "allstarbatman",
-      "connection": "See what happens when Two-Face makes an offer to an entire state."
+      "connection": "See what happens when Two-Face makes an offer to an entire state.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "astrocity",
+      "year": 1995,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Astro City",
+      "issue": "Kurt Busiek’s Astro City #1",
+      "credits": [
+        "busiek",
+        "ross"
+      ],
+      "summary": "Samaritan dreams of flying without responsibility as Kurt Busiek and Alex Ross open a city full of working heroes.",
+      "story": "Following their ground-level triumph in Marvels, Busiek and Ross (with interior artist Brent Anderson) launched a creator-owned anthology exploring the daily hopes and burdens of living in a superhero metropolis.",
+      "source": "https://en.wikipedia.org/wiki/Astro_City",
+      "next": "kingdom",
+      "connection": "Astro City’s humanist lens on superhero archetypes carried straight into Alex Ross’s next landmark collaboration, Kingdom Come.",
+      "cover": "",
+      "role_overrides": {
+        "ross": "Cover artist & co-creator"
+      },
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "ageofapocalypse",
+      "year": 1995,
+      "span": "1995",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Age of Apocalypse",
+      "issue": "X-Men: Alpha · 8 Relaunched Titles · X-Men: Omega",
+      "credits": [
+        "waid"
+      ],
+      "summary": "When Legion accidentally kills a young Charles Xavier in the past, Magneto leads the X-Men in a dystopian North America ruled by Apocalypse.",
+      "story": "Marvel paused its entire X-Men line for four months to replace every title with an alternate-reality counterpart—co-plotted by Scott Lobdell, Fabian Nicieza, and Mark Waid—creating the boldest line-wide event of the 1990s.",
+      "source": "https://en.wikipedia.org/wiki/Age_of_Apocalypse",
+      "next": "house",
+      "connection": "Age of Apocalypse’s radical alternate-reality takeover became the blueprint for later Marvel line-wide shifts like House of M and Secret Wars.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ]
     },
     {
       "id": "kingdom",
@@ -3150,13 +4754,45 @@
       "name": "Kingdom Come",
       "issue": "Kingdom Come #1",
       "credits": [
-        "waid"
+        "waid",
+        "ross"
       ],
       "summary": "A minister witnesses the damage left behind by a younger generation of heroes.",
       "story": "Norman McCay sees the future in visions he inherited from a dying friend. Alex Ross paints the flying figures from the ground, where a bystander would be standing. From that angle, even a rescue can look terrifying.",
       "source": "https://en.wikipedia.org/wiki/Kingdom_Come_(comics)",
       "next": "returns",
-      "connection": "Compare the disasters that bring an older Superman and an older Batman out of retirement."
+      "connection": "Compare the disasters that bring an older Superman and an older Batman out of retirement.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "longhalloween",
+      "year": 1996,
+      "span": "1996–1997",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: The Long Halloween",
+      "issue": "Batman: The Long Halloween #1–13",
+      "credits": [
+        "loeb",
+        "sale"
+      ],
+      "summary": "Over one bloody year of holidays, Batman, Jim Gordon, and Harvey Dent hunt a mob-killing mystery assassin as Gotham shifts from gangsters to supervillains.",
+      "story": "Jeph Loeb and Tim Sale crafted a thirteen-issue crime noir sequel to Year One that chronicles Harvey Dent’s tragic fall into Two-Face and directly inspired Christopher Nolan’s Dark Knight trilogy.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_The_Long_Halloween",
+      "next": "yearone",
+      "connection": "The Long Halloween picked up the grounded mob-war threads of Batman: Year One and bridged them to Gotham’s colorful rogues gallery.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ]
     },
     {
       "id": "jla97",
@@ -3172,7 +4808,14 @@
       "story": "The newcomers turn a desert green and win over a crowd. Grant Morrison and Howard Porter give the League an awkward problem. How do you investigate the most popular heroes on the planet without looking jealous?",
       "source": "https://dcuguide.com/JLA_1",
       "next": "tower",
-      "connection": "The League’s next problem with trust comes from one of its own members."
+      "connection": "The League’s next problem with trust comes from one of its own members.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "thunderbolts",
@@ -3188,7 +4831,14 @@
       "story": "Kurt Busiek and Mark Bagley introduce Citizen V and his earnest new recruits as New York’s latest saviors. Everything reads like a classic Silver Age debut until the last page pulls off the masks and reveals the Masters of Evil.",
       "source": "https://en.wikipedia.org/wiki/Thunderbolts_(comics)",
       "next": "avengers",
-      "connection": "Jump back to the original Avengers #1 debut whose legacy the Thunderbolts step in to claim."
+      "connection": "Jump back to the original Avengers #1 debut whose legacy the Thunderbolts step in to claim.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "prometheus",
@@ -3204,7 +4854,14 @@
       "story": "The League invites reporters into the Watchtower to meet its new lineup. One guest has prepared for the occasion by studying how to defeat the hosts. Grant Morrison turns a publicity event into a security breach.",
       "source": "https://dcuguide.com/JLA_16",
       "next": "tower",
-      "connection": "Compare an intruder’s preparations with the precautions Batman takes against his own team."
+      "connection": "Compare an intruder’s preparations with the precautions Batman takes against his own team.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "avalanche",
@@ -3220,7 +4877,38 @@
       "story": "Green Lantern loses his ring at Belle Reve. On the Watchtower, Steel and Huntress brace for an intruder. The visitor turns out to be an escape artist carrying a warning about something far worse than a break-in.",
       "source": "https://dcuguide.com/JLA_34",
       "next": "miracle",
-      "connection": "Meet the man who can get through the League’s defenses as easily as he gets out of a trap."
+      "connection": "Meet the man who can get through the League’s defenses as easily as he gets out of a trap.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "nomansland",
+      "year": 1999,
+      "span": "1999",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: No Man’s Land",
+      "issue": "No Man’s Land #1 · Year-Long Bat-Family Crossover",
+      "credits": [
+        "dixon",
+        "rucka"
+      ],
+      "summary": "After a catastrophic earthquake, the U.S. government severs Gotham City from the mainland, leaving Batman and his allies to reclaim turf from warring villains.",
+      "story": "Orchestrated across nearly a hundred issues by writers including Chuck Dixon, Greg Rucka, and Devin Grayson, No Man’s Land introduced Cassandra Cain as Batgirl, brought Harley Quinn into main continuity, and turned Gotham into a character of its own.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_No_Man%27s_Land",
+      "next": "court",
+      "connection": "No Man’s Land’s vision of Gotham as a living, fractured metropolis echoed a decade later in Scott Snyder and Greg Capullo’s Court of Owls.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ]
     },
     {
       "id": "tower",
@@ -3236,7 +4924,14 @@
       "story": "The attacks feel personal because the plans behind them are. Mark Waid turns Batman’s talent for preparation into a question his teammates will have to settle for themselves. How much should a friend know about your weaknesses?",
       "source": "https://en.wikipedia.org/wiki/JLA:_Tower_of_Babel",
       "next": "ra",
-      "connection": "Meet the man who first put Batman’s detective skills to an international test."
+      "connection": "Meet the man who first put Batman’s detective skills to an international test.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "ultimate",
@@ -3252,7 +4947,14 @@
       "story": "Brian Michael Bendis and Mark Bagley give Peter Parker time to be a teenager before he has to be a hero. The talk at school, a visit to a lab and a frightening illness fill space that the original story covered in a few panels.",
       "source": "https://en.wikipedia.org/wiki/Ultimate_Spider-Man",
       "next": "spiderman",
-      "connection": "Count how quickly Peter gets from the spider bite to his first paying gig in 1962."
+      "connection": "Count how quickly Peter gets from the spider bite to his first paying gig in 1962.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "newx",
@@ -3262,13 +4964,21 @@
       "name": "E Is for Extinction",
       "issue": "New X-Men #114",
       "credits": [
-        "morrison"
+        "morrison",
+        "quitely"
       ],
       "summary": "Cassandra Nova goes looking for an abandoned factory that builds Sentinels.",
       "story": "Cyclops and Wolverine are on a rescue mission. Elsewhere, Cassandra has found a relative of the man who designed the mutant hunters. Frank Quitely lets the machines take on the shapes of the things they have scavenged.",
       "source": "https://uncannyxmen.net/comics/issue/new-x-men-1st-series-114",
       "next": "future",
-      "connection": "See the future the X-Men once fought to prevent the Sentinels from building."
+      "connection": "See the future the X-Men once fought to prevent the Sentinels from building.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "alias",
@@ -3284,7 +4994,37 @@
       "story": "Jessica Jones used to wear a costume. Now she earns a living watching other people. Brian Michael Bendis and Michael Gaydos make the reader wait through long pauses in an interview before a routine surveillance job takes a dangerous turn.",
       "source": "https://en.wikipedia.org/wiki/Alias_(comics)",
       "next": "cap",
-      "connection": "Go back to the public image behind the private life Jessica stumbles into."
+      "connection": "Go back to the public image behind the private life Jessica stumbles into.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "conquerorworm",
+      "year": 2001,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Conqueror Worm",
+      "issue": "Hellboy: Conqueror Worm #1",
+      "credits": [
+        "mignola"
+      ],
+      "summary": "Hellboy and Roger the homunculus confront a Nazi space capsule housing an eldritch cosmic destroyer.",
+      "story": "Mike Mignola’s Eisner-winning miniseries blended pulp adventure with cosmic dread and ended with Hellboy resigning from the B.P.R.D., opening the door for the wider Mignolaverse.",
+      "source": "https://en.wikipedia.org/wiki/Hellboy:_Conqueror_Worm",
+      "next": "bonecrown",
+      "connection": "Alongside Jeff Smith’s Bone, Hellboy showed how creator-owned Dark Horse and indie sagas could sustain decade-spanning mythology.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "psychicrescue",
@@ -3294,13 +5034,44 @@
       "name": "Silence: Psychic Rescue",
       "issue": "New X-Men #121",
       "credits": [
-        "morrison"
+        "morrison",
+        "quitely"
       ],
       "summary": "Jean Grey and Emma Frost enter a mind together without a word of dialogue.",
       "story": "Somewhere in Cassandra Nova’s consciousness is the mind of Charles Xavier. Frank Quitely has to show two telepaths planning, disagreeing and solving a puzzle without letting us read a single thought balloon. Watch what they do with their hands.",
       "source": "https://uncannyxmen.net/node/24147",
       "next": "newx",
-      "connection": "Return to the first glimpse of the mind Jean and Emma have entered."
+      "connection": "Return to the first glimpse of the mind Jean and Emma have entered.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "ylastman",
+      "year": 2002,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Y: The Last Man",
+      "issue": "Y: The Last Man #1",
+      "credits": [
+        "vaughan"
+      ],
+      "summary": "A mysterious plague wipes out every mammal with a Y chromosome except escape artist Yorick Brown and his monkey Ampersand.",
+      "story": "Brian K. Vaughan and Pia Guerra’s 60-issue Vertigo series combined brisk cliffhanger pacing with sharp social world-building, establishing Vaughan as a defining voice of modern serialized comics.",
+      "source": "https://en.wikipedia.org/wiki/Y:_The_Last_Man",
+      "next": "saga",
+      "connection": "Vaughan’s long-form Vertigo discipline paved the way for his later Image space-opera phenomenon, Saga.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "planet",
@@ -3316,7 +5087,15 @@
       "story": "The team is scattered and the professor needs help. Inside the mansion, the teacher who has been looking after a class of outsiders removes a mask. The revelation changes the meaning of lessons those students have already learned.",
       "source": "https://uncannyxmen.net/comics/issue/new-x-men-1st-series-146",
       "next": "xmen",
-      "connection": "Compare the threat inside the classroom with the man Xavier’s first students faced on their first mission."
+      "connection": "Compare the threat inside the classroom with the man Xavier’s first students faced on their first mission.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men",
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "birthright",
@@ -3332,7 +5111,14 @@
       "story": "Mark Waid and Leinil Francis Yu open Superman’s origin in West Africa rather than Smallville. Watching Clark report on a local activist before he ever flies gives his later decision to wear the S-shield a personal urgency.",
       "source": "https://en.wikipedia.org/wiki/Superman:_Birthright",
       "next": "allstar",
-      "connection": "Compare this modern retelling of Superman’s beginning with Grant Morrison’s celebration of his legend in All-Star Superman."
+      "connection": "Compare this modern retelling of Superman’s beginning with Grant Morrison’s celebration of his legend in All-Star Superman.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "invincible",
@@ -3348,7 +5134,14 @@
       "story": "Co-created by Robert Kirkman and Cory Walker, Mark Grayson begins like a classic teenage superhero eager to live up to his father, Omni-Man. Beneath the bright costumes and high-school jokes, however, Kirkman lays the fuse for shocking twists and lasting emotional fallout. Over 144 issues, Invincible delivered a complete, start-to-finish superhero epic.",
       "source": "https://imagecomics.com/comics/releases/invincible-1",
       "next": "superman",
-      "connection": "Compare Mark Grayson’s coming-of-age twist on heritage and power with the original alien hero."
+      "connection": "Compare Mark Grayson’s coming-of-age twist on heritage and power with the original alien hero.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "walkingdead",
@@ -3364,7 +5157,14 @@
       "story": "Robert Kirkman and Tony Moore opened their black-and-white survival drama with a deceptively simple question: what happens after a zombie movie would normally end? Following Rick Grimes as he searches for his family, the comic treats the undead as a constant backdrop while focusing on what people do to survive. It became one of the defining independent comics of the twenty-first century.",
       "source": "https://imagecomics.com/comics/releases/the-walking-dead-1",
       "next": "negan",
-      "connection": "Jump ahead to issue #100, when Rick Grimes’s fragile community meets its most ruthless rival."
+      "connection": "Jump ahead to issue #100, when Rick Grimes’s fragile community meets its most ruthless rival.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "disassembled",
@@ -3380,7 +5180,38 @@
       "story": "The Avengers have lost friends and much of their headquarters. The explanation takes them to a house where Wanda Maximoff has made a different life for herself. A family tragedy has become a crisis for the entire team.",
       "source": "https://en.wikipedia.org/wiki/Avengers_Disassembled",
       "next": "house",
-      "connection": "Follow the argument over Wanda’s future into the meeting that opens House of M."
+      "connection": "Follow the argument over Wanda’s future into the meeting that opens House of M.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "bonecrown",
+      "year": 2004,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Crown of Horns",
+      "issue": "Bone #55",
+      "credits": [
+        "jsmith"
+      ],
+      "summary": "Fone Bone and Thorn reach Atheia for a final stand against the Lord of the Locusts.",
+      "story": "Thirteen years after self-publishing issue #1, Jeff Smith brought his 1,300-page fantasy comedy to a sweeping close, cementing Bone as a cornerstone of all-ages graphic novels in schools and libraries.",
+      "source": "https://en.wikipedia.org/wiki/Crown_of_Horns_(comic)",
+      "next": "maus",
+      "connection": "Like Maus before it, Bone’s collected one-volume edition proved independent cartoonists could command mainstream bookstore shelves.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "house",
@@ -3396,7 +5227,15 @@
       "story": "Wanda’s friends are debating her future in one room while her family tries to protect her elsewhere. Olivier Coipel draws a domestic scene so convincing that it takes a visitor at the bedside to show how fragile it is.",
       "source": "https://en.wikipedia.org/wiki/House_of_M",
       "next": "krakoa",
-      "connection": "Compare a world remade by one mutant with a nation built by many."
+      "connection": "Compare a world remade by one mutant with a nation built by many.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men",
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "allstar",
@@ -3406,13 +5245,21 @@
       "name": "All-Star Superman",
       "issue": "All-Star Superman #1",
       "credits": [
-        "morrison"
+        "morrison",
+        "quitely"
       ],
       "summary": "A rescue near the Sun gives Superman more power than his cells can bear.",
       "story": "Grant Morrison and Frank Quitely fit the flight from Krypton into four small panels. They spend much longer on Clark Kent fumbling his way through a crowd. Look closely at the people his apparent clumsiness saves.",
       "source": "https://www.dc.com/comics/all-star-superman-2005/all-star-superman-1",
       "next": "superman",
-      "connection": "Watch Clark use the same gap between what others see and what he can do in 1938."
+      "connection": "Watch Clark use the same gap between what others see and what he can do in 1938.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "damian",
@@ -3428,7 +5275,85 @@
       "story": "Damian arrives in a household that already has a Robin. Grant Morrison and Andy Kubert give Bruce a difficult first lesson in fatherhood. The child has learned how to defeat a rival long before learning how to share a home.",
       "source": "https://en.wikipedia.org/wiki/Batman_and_Son",
       "next": "robin",
-      "connection": "Return to the night Bruce first took a young acrobat under his wing."
+      "connection": "Return to the night Bruce first took a young acrobat under his wing.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "wintersoldier",
+      "year": 2006,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The Winter Soldier",
+      "issue": "Captain America #14",
+      "credits": [
+        "brubaker"
+      ],
+      "summary": "Steve Rogers confronts the truth that the Soviet assassin called the Winter Soldier is his long-lost wartime partner Bucky Barnes.",
+      "story": "Ed Brubaker and Steve Epting broke one of comics’ oldest taboos—resurrecting Bucky—by grounding the twist in Cold War espionage thriller craft that reshaped Captain America for both comics and film.",
+      "source": "https://en.wikipedia.org/wiki/The_Winter_Soldier_(story_arc)",
+      "next": "criminal",
+      "connection": "Fresh off his noir-inflected Captain America revival, Brubaker partnered with Sean Phillips to launch their signature creator-owned crime series, Criminal.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "criminal",
+      "year": 2006,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Coward",
+      "issue": "Criminal #1",
+      "credits": [
+        "brubaker",
+        "phillips"
+      ],
+      "summary": "Pickpocket and getaway planner Leo lives by strict rules—until a rigged heist drags him into the darkest corners of Center City.",
+      "story": "Ed Brubaker and Sean Phillips launched an interconnected anthology of hardboiled crime stories that revived classic noir comics and won multiple Eisner Awards across Icon and Image editions.",
+      "source": "https://en.wikipedia.org/wiki/Criminal_(comics)",
+      "next": "eastofwest",
+      "connection": "Criminal’s creator-owned craft helped fuel the 2010s wave of prestige genre series from Image and independent imprints.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "civilwar",
+      "year": 2006,
+      "span": "2006–2007",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Civil War",
+      "issue": "Civil War #1–7",
+      "credits": [
+        "millar"
+      ],
+      "summary": "A tragic battle in Stamford sparks the Superhuman Registration Act, splitting Iron Man and Captain America into opposing factions.",
+      "story": "Mark Millar and Steve McNiven turned superhero ideology into a gripping political thriller whose fallout—from Spider-Man’s public unmasking to Captain America’s surrender—drove Marvel publishing for years and inspired the MCU.",
+      "source": "https://en.wikipedia.org/wiki/Civil_War_(comics)",
+      "next": "wintersoldier",
+      "connection": "Civil War’s bitter clash between Steve Rogers and Tony Stark led straight into the shocking aftermath of Ed Brubaker’s Captain America run.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Spider-Man"
+      ]
     },
     {
       "id": "bethlehem",
@@ -3444,7 +5369,38 @@
       "story": "Damian knows he lacks his father’s gifts as a detective. He has compensated by turning the city itself into a weapon. Andy Kubert gives this possible future a skyline lit by fire and a Batman in a long, heavy coat.",
       "source": "https://dcuguide.com/Batman_666",
       "next": "reborn",
-      "connection": "See Damian learn the other half of the partnership under a very different Batman."
+      "connection": "See Damian learn the other half of the partnership under a very different Batman.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "sinestrocorps",
+      "year": 2007,
+      "span": "2007–2008",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Sinestro Corps War",
+      "issue": "Green Lantern #21–25 · Green Lantern Corps #14–19",
+      "credits": [
+        "johns"
+      ],
+      "summary": "Sinestro unleashes a yellow-ringed army powered by fear, allied with the Anti-Monitor and Superboy-Prime, in an all-out assault on Oa and Earth.",
+      "story": "Geoff Johns, Peter Tomasi, Ivan Reis, and Ethan Van Sciver transformed Green Lantern into DC’s premier cosmic franchise, expanding the emotional spectrum and setting up the prophecy of the Blackest Night.",
+      "source": "https://en.wikipedia.org/wiki/Sinestro_Corps_War",
+      "next": "blackestnight",
+      "connection": "The Sinestro Corps War introduced the wider Emotional Spectrum and ended with the ominous prophecy that launched Blackest Night.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Green Lantern",
+        "Justice League"
+      ]
     },
     {
       "id": "final",
@@ -3460,7 +5416,14 @@
       "story": "Dan Turpin works the death of Orion like a street crime. The Green Lanterns approach it as a case for interstellar law enforcement. Each investigation catches only part of what has gone wrong with the world.",
       "source": "https://www.dc.com/comics/final-crisis-2008/final-crisis-1",
       "next": "crisis",
-      "connection": "Compare the slow spread of this disaster with the wall of white that opened DC’s earlier Crisis."
+      "connection": "Compare the slow spread of this disaster with the wall of white that opened DC’s earlier Crisis.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "reborn",
@@ -3470,13 +5433,45 @@
       "name": "Batman Reborn",
       "issue": "Batman and Robin #1",
       "credits": [
-        "morrison"
+        "morrison",
+        "quitely"
       ],
       "summary": "Dick Grayson wears the cowl while Damian Wayne takes the passenger seat.",
       "story": "The new Batman likes to smile. His Robin would rather give the orders. Frank Quitely introduces the partnership with a flying car chase, then gives the two enough time back at base to argue about how the job should be done.",
       "source": "https://dcuguide.com/Batman_and_Robin_1",
       "next": "robin",
-      "connection": "Go back to Dick Grayson’s first night on the other side of the partnership."
+      "connection": "Go back to Dick Grayson’s first night on the other side of the partnership.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "blackestnight",
+      "year": 2009,
+      "span": "2009–2010",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "Blackest Night",
+      "issue": "Blackest Night #0–8",
+      "credits": [
+        "johns"
+      ],
+      "summary": "Black power rings reanimate fallen DC heroes and villains as undead Black Lanterns, forcing every Lantern Corps to unite against Nekron.",
+      "story": "Geoff Johns and Ivan Reis paid off five years of Green Lantern mythology in a line-wide zombie-cosmic epic that spotlighted Hal Jordan, Barry Allen, and Mera while celebrating decades of DC history.",
+      "source": "https://en.wikipedia.org/wiki/Blackest_Night",
+      "next": "flashpoint",
+      "connection": "After uniting the DC Universe in Blackest Night, Geoff Johns turned to Barry Allen’s past to trigger the reality-shattering Flashpoint.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Green Lantern",
+        "Justice League"
+      ]
     },
     {
       "id": "brucereturns",
@@ -3492,7 +5487,37 @@
       "story": "Bruce has lost his equipment, his city and even the language of the people around him. Chris Sprouse builds the familiar outline of Batman out of objects a prehistoric hunter might find. Recognition comes to the reader before it comes to Bruce.",
       "source": "https://en.wikipedia.org/wiki/Batman:_The_Return_of_Bruce_Wayne",
       "next": "batmanorigin",
-      "connection": "Compare the two very different caves and the same choice of emblem."
+      "connection": "Compare the two very different caves and the same choice of emblem.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "viltrumite",
+      "year": 2010,
+      "era": "modern",
+      "pub": "Image",
+      "name": "The Viltrumite War",
+      "issue": "Invincible #75",
+      "credits": [
+        "kirkman"
+      ],
+      "summary": "Mark Grayson, Omni-Man, and their allies clash with the Viltrumite Empire in a planet-shattering cosmic war.",
+      "story": "Robert Kirkman and Ryan Ottley escalated Invincible from teen superhero drama into brutal widescreen space opera, proving a creator-owned superhero universe could rival the Big Two in sheer scale.",
+      "source": "https://en.wikipedia.org/wiki/Invincible_(comics)",
+      "next": "negan",
+      "connection": "Kirkman’s willingness to upend his status quo in Invincible carried straight into the shocking centennial milestone of The Walking Dead #100.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "miles",
@@ -3502,13 +5527,21 @@
       "name": "Miles Morales",
       "issue": "Ultimate Fallout #1–4",
       "credits": [
-        "bendis"
+        "bendis",
+        "pichelli"
       ],
       "summary": "As New York mourns Peter Parker, another teenager tries on the mask.",
       "story": "The fourth issue follows a young Spider-Man into a fight with the Kangaroo. Onlookers have strong opinions about the costume. Brian Michael Bendis and Sara Pichelli wait until the mask comes off to introduce Miles to the reader.",
       "source": "https://en.wikipedia.org/wiki/Ultimate_Fallout",
       "next": "ultimate",
-      "connection": "Meet the Peter Parker whose example Miles is trying to follow."
+      "connection": "Meet the Peter Parker whose example Miles is trying to follow.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "court",
@@ -3518,13 +5551,46 @@
       "name": "The Court of Owls",
       "issue": "Batman #1",
       "credits": [
-        "snyder"
+        "snyder",
+        "capullo"
       ],
       "summary": "A murder scene challenges Bruce Wayne’s claim to know Gotham better than anyone.",
       "story": "Bruce has a plan for the city’s future. A body in a room full of hidden clues suggests he has missed something about its past. Scott Snyder and Greg Capullo begin with a question that sounds simple enough. Who knows Gotham best?",
       "source": "https://dcuguide.com/Batman_Vol._2_1",
       "next": "absolute",
-      "connection": "Compare the billionaire’s view of Gotham with the city an engineer knows from the ground up."
+      "connection": "Compare the billionaire’s view of Gotham with the city an engineer knows from the ground up.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "flashpoint",
+      "year": 2011,
+      "span": "2011",
+      "kind": "run",
+      "era": "modern",
+      "pub": "DC",
+      "name": "Flashpoint",
+      "issue": "Flashpoint #1–5",
+      "credits": [
+        "johns"
+      ],
+      "summary": "Barry Allen wakes in a fractured timeline where Thomas Wayne is Batman, Atlantis and Themyscira are at war, and Superman never became a hero.",
+      "story": "Written by Geoff Johns with art by Andy Kubert, Flashpoint revealed how Barry’s attempt to save his mother shattered history—and closed by rebooting the DC Universe into the New 52 era.",
+      "source": "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+      "next": "court",
+      "connection": "Flashpoint’s reality reset launched DC’s New 52 relaunch, opening the door for Scott Snyder and Greg Capullo’s Batman #1.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash",
+        "Justice League",
+        "Batman"
+      ]
     },
     {
       "id": "avx",
@@ -3541,7 +5607,15 @@
       "story": "A cosmic force is on its way to Earth. The Avengers remember what the Phoenix can destroy. Cyclops sees a chance for a dwindling population of mutants to have a future. Both sides have decided what Hope needs before asking her.",
       "source": "https://uncannyxmen.net/comics/issue/avengers-vs-x-men-1",
       "next": "phoenix",
-      "connection": "Return to the shuttle crash that first brought the Phoenix into the X-Men’s lives."
+      "connection": "Return to the shuttle crash that first brought the Phoenix into the X-Men’s lives.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men",
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "saga",
@@ -3558,7 +5632,14 @@
       "story": "Brian K. Vaughan and Fiona Staples launched their Image space opera with a breathless birth scene and a galaxy full of bounty hunters, television-headed royals and spectral babysitters. Narrated by the infant Hazel looking back on her family’s flight, Saga pairs wild invention with frank, tender humor. It quickly became the flagship of 2010s creator-owned comics.",
       "source": "https://imagecomics.com/comics/releases/saga-1",
       "next": "walkingdead",
-      "connection": "Compare two defining 21st-century Image series that proved creator-owned comics could top the charts without capes."
+      "connection": "Compare two defining 21st-century Image series that proved creator-owned comics could top the charts without capes.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "negan",
@@ -3568,13 +5649,21 @@
       "name": "Something to Fear",
       "issue": "The Walking Dead #100",
       "credits": [
-        "kirkman"
+        "kirkman",
+        "adlard"
       ],
       "summary": "Rick Grimes’s survivors are ambushed by Negan and his barbed-wire bat.",
       "story": "For the landmark 100th issue with artist Charlie Adlard, Robert Kirkman shattered the hard-won security Rick’s group had built. Surrounded in the dark by the Saviors, the survivors face Negan’s chilling showmanship and a brutal loss that reshapes the rest of the series. The issue proved an independent black-and-white comic could command event-level attention.",
       "source": "https://imagecomics.com/comics/releases/the-walking-dead-100",
       "next": "walkingdead",
-      "connection": "Return to the quiet hospital corridor where Rick Grimes first woke up to a changed world."
+      "connection": "Return to the quiet hospital corridor where Rick Grimes first woke up to a changed world.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "infinity",
@@ -3590,7 +5679,38 @@
       "story": "An enemy moving across space draws Earth’s strongest defenders away from home. Thanos notices the opening. Jonathan Hickman moves between the two threats so the reader can see the cost of a decision before the Avengers can.",
       "source": "https://en.wikipedia.org/wiki/Infinity_(comic_book)",
       "next": "gauntlet",
-      "connection": "Revisit the gesture that once made Thanos a threat to every living world."
+      "connection": "Revisit the gesture that once made Thanos a threat to every living world.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "eastofwest",
+      "year": 2013,
+      "era": "modern",
+      "pub": "Image",
+      "name": "The Promise",
+      "issue": "East of West #1",
+      "credits": [
+        "hickman",
+        "dragotta"
+      ],
+      "summary": "In an alternate-history America fractured into seven nations, Death rides out to defy the other Three Horsemen of the Apocalypse.",
+      "story": "Jonathan Hickman and Nick Dragotta fused sci-fi western spectacle with intricate political world-building, creating one of Image Comics’ most distinctive 2010s epics.",
+      "source": "https://en.wikipedia.org/wiki/East_of_West",
+      "next": "absolute",
+      "connection": "Nick Dragotta’s kinetic silhouette design in East of West later powered DC’s reinvention of the Dark Knight in Absolute Batman.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "multiversity",
@@ -3606,7 +5726,14 @@
       "story": "Heroes from different Earths gather in a building between worlds. The reader has an advantage over the people on the page. We can turn the pages of the very object they are beginning to suspect is dangerous.",
       "source": "https://en.wikipedia.org/wiki/The_Multiversity",
       "next": "two_worlds",
-      "connection": "Meet the Flash who discovered that his favorite childhood comics described a real place."
+      "connection": "Meet the Flash who discovered that his favorite childhood comics described a real place.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "wars",
@@ -3622,7 +5749,37 @@
       "story": "The familiar Marvel Universe and its Ultimate counterpart meet over Manhattan. While the heroes fight, Reed Richards tries to get a handful of passengers aboard a life raft. Esad Ribić brings the end of two universes down to a family trying to stay together.",
       "source": "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
       "next": "ff",
-      "connection": "Compare Reed’s evacuation plan with the first flight he persuaded his family to take."
+      "connection": "Compare Reed’s evacuation plan with the first flight he persuaded his family to take.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "papergirls",
+      "year": 2015,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Paper Girls",
+      "issue": "Paper Girls #1",
+      "credits": [
+        "vaughan"
+      ],
+      "summary": "Four twelve-year-old newspaper delivery girls in 1988 Ohio stumble into a war between time travelers on the morning after Halloween.",
+      "story": "Written by Brian K. Vaughan with art by Cliff Chiang, Paper Girls paired nostalgic coming-of-age warmth with surreal sci-fi mystery, becoming an Eisner-winning staple of Image’s modern golden era.",
+      "source": "https://en.wikipedia.org/wiki/Paper_Girls",
+      "next": "saga",
+      "connection": "Running alongside Saga, Paper Girls cemented Vaughan’s status as a flagship architect of Image Comics’ 2010s renaissance.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "allstarbatman",
@@ -3638,7 +5795,14 @@
       "story": "Harvey Dent wants to reach a possible cure. Two-Face wants the trip stopped and has secrets to use against anyone who lets Batman through. Even the customers at a roadside diner have a reason to take a side.",
       "source": "https://dcuguide.com/All-Star_Batman_1",
       "next": "twoface",
-      "connection": "Compare the man in the passenger seat with the district attorney who first put his fate in a coin toss."
+      "connection": "Compare the man in the passenger seat with the district attorney who first put his fate in a coin toss.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "metal",
@@ -3648,13 +5812,22 @@
       "name": "Dark Nights: Metal",
       "issue": "Dark Nights: Metal #1",
       "credits": [
-        "snyder"
+        "snyder",
+        "capullo"
       ],
       "summary": "A mountain appears in Gotham, carrying a mystery buried in the city’s past.",
       "story": "The Justice League returns from a gladiatorial arena to find the landscape of Gotham changed. Scott Snyder and Greg Capullo use the metals threaded through DC history as clues to a dark counterpart of the multiverse.",
       "source": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
       "next": "two_worlds",
-      "connection": "Compare the first crossing between two Earths with the worlds hidden beneath them."
+      "connection": "Compare the first crossing between two Earths with the worlds hidden beneath them.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman",
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "manofsteel",
@@ -3670,7 +5843,38 @@
       "story": "A fire gives Superman a chance to work alongside deputy fire chief Melody Moore. Far from the city, a figure named Rogol Zaar has his own account of what happened to Krypton. The two mysteries pull Clark toward two different homes.",
       "source": "https://dcuguide.com/Man_of_Steel_Vol._2_1",
       "next": "kryptonite",
-      "connection": "See what Clark learned the first time he traced the destruction of his birthplace."
+      "connection": "See what Clark learned the first time he traced the destruction of his birthplace.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "issue",
+      "span": ""
+    },
+    {
+      "id": "immortalhulk",
+      "year": 2018,
+      "span": "2018–2021",
+      "kind": "run",
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The Immortal Hulk",
+      "issue": "The Immortal Hulk #1–50",
+      "credits": [
+        "ewing"
+      ],
+      "summary": "When Bruce Banner dies by day, the Devil Hulk walks out of the Green Door at night in a gothic body-horror reinvention of Marvel’s classic monster.",
+      "story": "Al Ewing and Joe Bennett returned the Hulk to his Stan Lee and Jack Kirby horror roots across fifty tightly plotted issues, weaving psychological trauma, ecological dread, and cosmic theology into one of modern Marvel’s signature runs.",
+      "source": "https://en.wikipedia.org/wiki/The_Immortal_Hulk",
+      "next": "hulk",
+      "connection": "The Immortal Hulk explicitly circled back to the nocturnal Jekyll-and-Hyde horror of The Incredible Hulk #1 while reinventing it for a new generation.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Milestone"
+      ]
     },
     {
       "id": "krakoa",
@@ -3680,13 +5884,21 @@
       "name": "House of X",
       "issue": "House of X #1",
       "credits": [
-        "hickman"
+        "hickman",
+        "larraz"
       ],
       "summary": "Mutants offer the world a trade in exchange for recognition of their new nation.",
       "story": "Visitors to Krakoa learn that a flower can be a door and a living island can be a country. Pepe Larraz shows the journey through the gates. Between scenes, maps and dossiers invite readers to study who can pass through them.",
       "source": "https://en.wikipedia.org/wiki/House_of_X_and_Powers_of_X",
       "next": "xmen",
-      "connection": "Compare Xavier’s invitation to an entire people with the first class he assembled at his school."
+      "connection": "Compare Xavier’s invitation to an entire people with the first class he assembled at his school.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "deathmetal",
@@ -3696,13 +5908,23 @@
       "name": "Death Metal",
       "issue": "Dark Nights: Death Metal #1",
       "credits": [
-        "snyder"
+        "snyder",
+        "capullo"
       ],
       "summary": "Wonder Woman guards a prison on an Earth remade by the Batman Who Laughs.",
       "story": "The villains have already divided the world among themselves. In the depths of Themyscira, Diana meets a prisoner whose account of the wider universe gives her a reason to challenge the new order.",
       "source": "https://en.wikipedia.org/wiki/Dark_Nights:_Death_Metal",
       "next": "metal",
-      "connection": "Trace the invaders back to the mystery of the mountain in Gotham."
+      "connection": "Trace the invaders back to the mystery of the mountain in Gotham.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman",
+        "Wonder Woman",
+        "Justice League"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "inferno",
@@ -3718,7 +5940,14 @@
       "story": "On an island where the dead can return, Destiny is conspicuously absent. Mystique has carried out dangerous missions in the expectation of a reunion. Now she is ready to use the rules of the new nation against the people who wrote them.",
       "source": "https://uncannyxmen.net/comics/issue/inferno-2nd-series-1",
       "next": "krakoa",
-      "connection": "Revisit the invitation to Krakoa and look for the conditions hidden in the promise."
+      "connection": "Revisit the invitation to Krakoa and look for the conditions hidden in the promise.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "finest",
@@ -3734,7 +5963,15 @@
       "story": "Metallo has put a dangerous dose of red kryptonite into Superman’s bloodstream. Mark Waid and Dan Mora bring in the Doom Patrol for a medical emergency that calls for some very unusual specialists.",
       "source": "https://dcuguide.com/Batman/Superman%3A_World%27s_Finest_1",
       "next": "kryptonite",
-      "connection": "Compare the strange effects of red kryptonite with the first green stone Superman encountered in comics."
+      "connection": "Compare the strange effects of red kryptonite with the first green stone Superman encountered in comics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "invasion",
@@ -3750,7 +5987,14 @@
       "story": "At a gathering of the world’s most powerful people, Howard gets a closer look at the order he has helped maintain. The most striking clues are the people missing from the room. Someone has been making sure that certain heroes never get started.",
       "source": "https://en.wikipedia.org/wiki/Ultimate_Invasion",
       "next": "adult",
-      "connection": "Meet the Peter Parker who missed his appointment with a radioactive spider."
+      "connection": "Meet the Peter Parker who missed his appointment with a radioactive spider.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "voidrivals",
@@ -3766,7 +6010,14 @@
       "story": "Robert Kirkman and Lorenzo De Felici opened a vibrant sci-fi rivalry around the Sacred Ring, where two feuding peoples fight over dwindling resources. Midway through the premiere, a surprise cameo quietly launches Skybound’s shared Energon Universe alongside Transformers and G.I. Joe. It showcased how modern Image titles can build original worlds and shared franchises alike.",
       "source": "https://imagecomics.com/comics/releases/void-rivals-1",
       "next": "invincible",
-      "connection": "Compare Robert Kirkman’s shared Energon Universe launch with the superhero epic that made his name."
+      "connection": "Compare Robert Kirkman’s shared Energon Universe launch with the superhero epic that made his name.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "adult",
@@ -3782,7 +6033,14 @@
       "story": "Peter is still learning how to stop the Shocker when his daughter May gets a look at his new suit. Her reaction gives him a practical reason to rethink the way Spider-Man looks to the people he wants to help.",
       "source": "https://en.wikipedia.org/wiki/Ultimate_Spider-Man_(2024)",
       "next": "ultimate",
-      "connection": "Compare this father’s first weeks on the job with a teenage Peter’s start in the original Ultimate line."
+      "connection": "Compare this father’s first weeks on the job with a teenage Peter’s start in the original Ultimate line.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Spider-Man"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "absolute",
@@ -3792,13 +6050,21 @@
       "name": "Absolute Batman",
       "issue": "Absolute Batman #1",
       "credits": [
-        "snyder"
+        "snyder",
+        "dragotta"
       ],
       "summary": "A young engineer takes on Gotham’s gangs without a family fortune.",
       "story": "Alfred Pennyworth arrives in Gotham to observe a masked man. From the outside, Bruce Wayne’s equipment looks almost impossible to explain. Scott Snyder and Nick Dragotta show how much a city worker can do with the right tools and a knowledge of the streets.",
       "source": "https://www.dc.com/comics/absolute-batman-2024/absolute-batman-1",
       "next": "yearone",
-      "connection": "Compare two young men testing what it takes to become Batman in Gotham."
+      "connection": "Compare two young men testing what it takes to become Batman in Gotham.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "bane",
@@ -3808,13 +6074,21 @@
       "name": "Bane Arrives",
       "issue": "Absolute Batman #9",
       "credits": [
-        "snyder"
+        "snyder",
+        "dragotta"
       ],
       "summary": "A new adversary comes to Gotham with ties to the Ark M facility.",
       "story": "Bruce has been trying to understand what happened to his friend Waylon. The arrival of Bane gives that investigation a frightening physical scale. Watch how much of the panel Nick Dragotta leaves for anyone standing beside him.",
       "source": "https://comicbookclublive.com/2025/06/05/dc-comics-preview-absolute-batman-9/",
       "next": "waylon",
-      "connection": "Follow Bruce underground as he looks for a way to save his friend."
+      "connection": "Follow Bruce underground as he looks for a way to save his friend.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "issue",
+      "span": ""
     },
     {
       "id": "waylon",
@@ -3824,13 +6098,22 @@
       "name": "A Cure for Waylon",
       "issue": "Absolute Batman #16",
       "credits": [
-        "snyder"
+        "snyder",
+        "dragotta"
       ],
       "summary": "Batman turns to Wonder Woman for help saving a childhood friend.",
       "story": "The creature stalking the sewers is still Waylon Jones to Bruce. Finding a cure takes the investigation beyond the limits of his tools and into Diana’s world of gods. The two heroes have very different ideas about what a bargain might cost.",
       "source": "https://www.dc.com/comics/absolute-batman-2024/absolute-batman-2024-16",
       "next": "wonder",
-      "connection": "Return to Diana’s first trip away from home to help a stranger in trouble."
+      "connection": "Return to Diana’s first trip away from home to help a stranger in trouble.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman",
+        "Wonder Woman"
+      ],
+      "kind": "issue",
+      "span": ""
     }
   ]
 }

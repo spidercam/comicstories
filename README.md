@@ -1,6 +1,6 @@
 # Comic Stories
 
-An interactive Golden, Silver, Bronze and Modern Age timeline of DC, Timely (Marvel), and Dell’s Disney comics, 1938 to the present, at [www.comicstories.org](https://www.comicstories.org). Explore connected stories and creators. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
+An interactive Golden, Silver, Bronze and Modern Age timeline of DC, Marvel, Timely, Dell’s Disney, Image, and independent comics, 1938 to the present, at [www.comicstories.org](https://www.comicstories.org). Explore connected stories and creators. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
 
 ## Local development
 
@@ -14,11 +14,11 @@ mise run check
 mise run dev
 ```
 
-Open http://127.0.0.1:8080/ (requires Python 3). Run `mise run build` in another terminal after editing and refresh. The build replaces dist/.
+Open http://127.0.0.1:4306/ (served directly by Blood; set `PORT` to override). Run `mise run build` in another terminal after editing and refresh. The build replaces dist/.
 
 ## Extending the timeline
 
-Edit `content/atlas.json` to add creators and milestones. Include a cover year, selected collaborators, a source, a related story ID and a note explaining the connection. For each new creator, add a square portrait at `assets/portraits/<creator-id>.webp` with room for a circular crop. Add the matching issue thumbnail in `assets/issues` and credit its source on the About page. These are trusted repository inputs.
+Edit `content/atlas.json` to add creators and milestones. Include a cover year, selected collaborators, tags, a source, a related story ID and a note explaining the connection (plus optional `cover` and `role_overrides` fields when an issue shares a cover or needs per-issue role labels). For each new creator, add a square portrait at `assets/portraits/<creator-id>.webp` with room for a circular crop. Add the matching issue thumbnail in `assets/issues` and credit its source on the About page. These are trusted repository inputs.
 
 Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story and creator pages, support and about pages, 404 page, search index, `connections.json`, and `sitemap.xml`). Run `mise run check` to run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
 
