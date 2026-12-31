@@ -751,12 +751,6 @@
       "bio": "O’Malley fused manga pacing, indie-rock sensibility, and video-game logic into the generational touchstone Scott Pilgrim."
     },
     {
-      "id": "bechdel",
-      "name": "Alison Bechdel",
-      "role": "Writer & artist",
-      "bio": "From Dykes to Watch Out For to Fun Home, Bechdel paired literary allusion with meticulous, empathetic graphic memoir."
-    },
-    {
       "id": "yang",
       "name": "Gene Luen Yang",
       "role": "Writer & artist",
@@ -11640,31 +11634,6 @@
       ],
       "kind": "run",
       "span": "2006–2007",
-      "characters": []
-    },
-    {
-      "id": "funhome",
-      "year": 2006,
-      "era": "modern",
-      "pub": "Indie",
-      "name": "Fun Home: A Family Tragicomic",
-      "issue": "Fun Home (Graphic Memoir)",
-      "credits": [
-        "bechdel"
-      ],
-      "summary": "Alison Bechdel unpacks her own coming out alongside the hidden life and death of her perfectionist funeral-director father.",
-      "story": "Weaving James Joyce, Proust, and meticulous visual cross-references into teal-washed linework, Fun Home won the Eisner Award, inspired a Tony-winning musical, and became a modern literary classic.",
-      "source": "https://en.wikipedia.org/wiki/Fun_Home",
-      "next": "persepolis",
-      "connection": "Alongside Persepolis, Fun Home cemented the literary graphic memoir at the center of 21st-century book culture.",
-      "cover": "",
-      "role_overrides": {},
-      "tags": [
-        "Creator-Owned",
-        "Milestone"
-      ],
-      "kind": "issue",
-      "span": "",
       "characters": []
     },
     {
