@@ -334,3 +334,43 @@ test "story runs show dates, format controls and home highlights" {
     assert home.contains("/stories/?kind=run\">All 2 story runs →")
     assert home.contains("/stories/deathofsuperman/")
 }
+
+test "characters render directory, history timeline, and story journey links" {
+    let supes = Character {
+        id: "superman"
+        name: "Superman"
+        alias: "Clark Kent"
+        pub: "DC"
+        debut: 1938
+        cover: "superman"
+        bio: "The Man of Steel."
+    }
+    let e1 = Event { characters: ["superman"], ..sample_event("superman", 1938, "golden", "deathofsuperman") }
+    let e2 = Event { characters: ["superman"], ..sample_event("deathofsuperman", 1992, "modern", "superman") }
+    let atlas = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+        characters: [supes]
+        events: [e1, e2]
+    }
+    assert !validation_fails(atlas)
+    let bad_event = Event { characters: ["unknown"], ..sample_event("bad", 1938, "golden", "bad") }
+    assert validation_fails(Atlas { events: [bad_event], ..atlas.clone() })
+    let idx = AtlasIndex.build(atlas)
+    let dir = render_characters_page(atlas, idx)
+    assert dir.contains("/characters/superman/")
+    assert dir.contains("character-sort")
+    let detail = render_character_detail(atlas, idx, atlas.characters[0])
+    assert detail.0.contains("History timeline")
+    assert detail.0.contains("Golden Age")
+    assert detail.0.contains("Modern Age")
+    assert detail.0.contains("/stories/superman/")
+    assert detail.0.contains("/stories/deathofsuperman/")
+    let story1 = render_story_detail(atlas, idx, atlas.events[0])
+    assert story1.0.contains("Follow character histories")
+    assert story1.0.contains("Chapter 1 of 2")
+    assert story1.0.contains("char-step-next")
+    let home = render_home_page(atlas, idx)
+    assert home.contains("Follow iconic characters")
+    assert home.contains("/characters/superman/")
+}

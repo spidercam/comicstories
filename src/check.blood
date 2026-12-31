@@ -187,10 +187,16 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
         check(creator_page.contains("/portraits/${person.id}.webp"), "${person.id} missing portrait")?
     }
 
+    for ch in atlas.characters {
+        let char_page = std.sys.Fs.read_text("dist/characters/${ch.id}/index.html")?
+        check(char_page.contains(comicstories.escape_html(ch.name)), "character ${ch.id} page missing name")?
+    }
+
     // Verify connections.json decodes cleanly back to Atlas with matching counts.
     let conn = std.json.decode<comicstories.Atlas>(std.sys.Fs.read_text("dist/connections.json")?)?
     check(conn.events.len() == atlas.events.len(), "connections.json events count mismatch")?
     check(conn.people.len() == atlas.people.len(), "connections.json people count mismatch")?
+    check(conn.characters.len() == atlas.characters.len(), "connections.json characters count mismatch")?
     check(conn.publishers.len() == atlas.publishers.len(), "connections.json publishers count mismatch")?
 
     // Verify era timelines have era tabs, active tab, and matching story counts.

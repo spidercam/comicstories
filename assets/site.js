@@ -6,122 +6,244 @@ let activeIndex = -1
 
 const eraLabel = era => era[0].toUpperCase() + era.slice(1) + ' Age'
 
-function groupResults() {
-  const links = [...results.querySelectorAll('a')]
-  results.replaceChildren()
-  results.setAttribute('role', 'region')
-  for (const [kind, title] of [['creator', 'Creators'], ['story', 'Stories']]) {
-    const heading = document.createElement('h2')
-    heading.textContent = title
-    results.append(heading)
-    for (const link of links) {
-      if (link.dataset.kind !== kind) continue
-      const {img, pub, era} = link.dataset
-      const copy = document.createElement('div')
-      copy.append(...link.childNodes)
-      if (pub && era) {
-        const badges = document.createElement('div')
-        badges.className = 'badges'
-        for (const label of [pub, eraLabel(era)]) {
-          const badge = document.createElement('span')
-          badge.textContent = label
-          badges.append(badge)
-        }
-        if (link.dataset.format === 'run') {
-          const badge = document.createElement('span')
-          badge.className = 'run-badge'
-          badge.textContent = 'Story run'
-          badges.append(badge)
-        }
-        copy.append(badges)
-      }
-      const image = document.createElement('img')
-      image.alt = ''
-      image.loading = 'lazy'
-      image.src = img
-      link.append(image, copy)
-      results.append(link)
-    }
-  }
+const tabs = [...modal.querySelectorAll('.search-tabs button')]
+const clearSearch = modal.querySelector('#clear-search')
+const quick = ['Superman', 'Batman', 'Spider-Man', 'Hulk', 'Wolverine', 'Scrooge McDuck', 'Invincible', '1986', 'Image']
+const recentKey = 'comicstories.recent'
+let entries, loading = false, category = 'all', items = []
+let recent = []
+try {
+  recent = JSON.parse(localStorage.getItem(recentKey)).filter(q => typeof q === 'string').slice(0, 5)
+} catch {}
+
+function element(tag, text, className) {
+  const node = document.createElement(tag)
+  node.textContent = text
+  if (className) node.className = className
+  return node
 }
 
-function visibleResults() {
-  return [...results.querySelectorAll('a:not([hidden])')]
+function saveRecent(values) {
+  recent = values
+  try { localStorage.setItem(recentKey, JSON.stringify(values)) } catch {}
+}
+results.addEventListener('click', event => {
+  if (!event.target.closest('a')) return
+  const q = input.value.trim()
+  saveRecent([q, ...recent.filter(value => value.toLowerCase() !== q.toLowerCase())].slice(0, 5))
+})
+
+function suggestions(label, values) {
+  const title = element('h2', label)
+  const chips = element('div', '', 'suggestions')
+  if (values === recent) {
+    const clear = element('button', 'Clear history')
+    clear.onclick = () => {
+      saveRecent([])
+      input.focus()
+      renderSearch()
+    }
+    title.append(clear)
+  }
+  for (const value of values) {
+    const chip = element('button', value)
+    chip.onclick = () => {
+      input.value = value
+      input.focus()
+      renderSearch()
+    }
+    chips.append(chip)
+  }
+  results.append(title, chips)
+}
+
+// Keep punctuation as spaces so match offsets also work in the original copy.
+const fold = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]/gu, ' ')
+const compounds = new Map()
+function indexEntry(link) {
+  const {kind, img, pub, era, format} = link.dataset
+  const title = link.firstChild.textContent.trim()
+  const details = link.querySelector('small').textContent.split(' · ')
+  const badges = [pub === 'Dell' ? 'Disney' : pub, era && eraLabel(era), format === 'run' && 'Story run'].filter(Boolean)
+  const name = fold(title)
+  for (const part of title.match(/[\p{L}]+(?:-[\p{L}]+)+/gu) || []) {
+    const phrase = fold(part)
+    compounds.set(phrase.replaceAll(' ', ''), phrase)
+  }
+  return {link, kind, img, title, name, details, badges, words: name.split(/ +/),
+    metadata: fold([...details, ...badges].join(' '))}
+}
+
+// Allow a single missing, extra, substituted or transposed letter in a title word.
+function similar(word, token) {
+  if (Math.abs(word.length - token.length) > 1) return false
+  let i = 0
+  while (i < word.length && word[i] === token[i]) i++
+  if (word.length > token.length) return word.slice(i+1) === token.slice(i)
+  if (word.length < token.length) return word.slice(i) === token.slice(i+1)
+  return word.slice(i+1) === token.slice(i+1) ||
+    (word[i] === token[i+1] && word[i+1] === token[i] && word.slice(i+2) === token.slice(i+2))
+}
+
+function rank(entry, tokens) {
+  const {name, words, metadata} = entry
+  const terms = [...tokens]
+  let score = 0
+  for (const token of tokens) {
+    if (words.includes(token)) score += 4
+    else if (words.some(w => w.startsWith(token))) score += 3
+    else if (name.includes(token)) score += 2
+    else if (metadata.includes(token)) score += 1
+    else {
+      if (token.length < 4 || /\d/.test(token)) return
+      const typo = words.find(w => similar(w, token))
+      if (!typo) return
+      terms.push(typo)
+    }
+  }
+  const phrase = tokens.join(' ')
+  if (name.trim() === phrase) score += 20
+  else if (name.startsWith(phrase)) score += 10
+  return {entry, score, terms}
+}
+
+function highlight(node, text, terms) {
+  const normalized = fold(text)
+  let end = 0
+  for (const match of normalized.matchAll(new RegExp(terms.join('|'), 'gu'))) {
+    node.append(text.slice(end, match.index), element('mark', text.slice(match.index, match.index + match[0].length)))
+    end = match.index + match[0].length
+  }
+  node.append(text.slice(end))
+}
+
+function resultLink({entry, terms}) {
+  const {link, img, title, details, badges} = entry
+  const image = link.querySelector('img') || new Image()
+  image.alt = ''
+  image.loading = 'lazy'
+  if (!image.src) image.src = img
+  const copy = document.createElement('div')
+  const heading = document.createElement('strong')
+  highlight(heading, title, terms)
+  copy.append(heading)
+  const sub = document.createElement('small')
+  const matches = details.filter(d => {
+    const normalized = fold(d)
+    return terms.some(t => normalized.includes(t))
+  })
+  highlight(sub, [...new Set([details[0], ...matches, ...details])].slice(0, 4).join(' · '), terms)
+  copy.append(sub)
+  if (badges.length) {
+    const row = element('div', '', 'badges')
+    for (const label of badges) row.append(element('span', label, label === 'Story run' ? 'run-badge' : ''))
+    copy.append(row)
+  }
+  link.replaceChildren(image, copy)
+  link.classList.remove('active')
+  return link
 }
 
 function setActive(index) {
-  const items = visibleResults()
-  for (const el of items) el.classList.remove('active')
-  if (!items.length) {
-    activeIndex = -1
-    return
-  }
-  activeIndex = ((index % items.length) + items.length) % items.length
+  items[activeIndex]?.classList.remove('active')
+  activeIndex = (index + items.length) % items.length
   const current = items[activeIndex]
   current.classList.add('active')
-  current.scrollIntoView({block:'nearest'})
+  current.scrollIntoView({block:'nearest', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'})
+  count.textContent = `${activeIndex + 1} of ${items.length} · ${current.querySelector('strong').textContent}`
+}
+
+function renderSearch() {
+  clearSearch.hidden = !input.value
+  // Accept unhyphenated names such as “Spiderman” alongside “Spider-Man”.
+  const tokens = fold(input.value).trim().split(/ +/).filter(Boolean)
+    .flatMap(token => compounds.get(token)?.split(' ') || token)
+  const matches = []
+  const totals = {all:0, character:0, creator:0, story:0}
+  for (const entry of entries || []) {
+    const match = tokens.length ? rank(entry, tokens) : {entry}
+    if (!match) continue
+    totals.all++
+    totals[entry.kind]++
+    if (tokens.length && (category === 'all' || category === entry.kind)) matches.push(match)
+  }
+  for (const tab of tabs) {
+    tab.setAttribute('aria-pressed', tab.dataset.kind === category)
+    tab.querySelector('span').textContent = entries ? totals[tab.dataset.kind] : '…'
+  }
+  results.replaceChildren()
+  results.scrollTop = 0
+  items = []
+  activeIndex = -1
+  count.textContent = loading ? 'Loading…' : ''
+  if (!entries && !loading) {
+    results.append(element('p', 'Search unavailable. Close and reopen to retry.'))
+  } else if (!tokens.length) {
+    if (recent.length) suggestions('Recent searches', recent)
+    suggestions('Quick searches', quick)
+  } else if (entries) {
+    matches.sort((a,b) => b.score - a.score || a.entry.title.length - b.entry.title.length)
+    for (const tab of tabs.slice(1)) {
+      const group = matches.filter(m => m.entry.kind === tab.dataset.kind)
+      if (!group.length) continue
+      results.append(element('h2', tab.firstChild.textContent))
+      const links = group.map(resultLink)
+      results.append(...links)
+      items.push(...links)
+    }
+    if (!items.length) results.append(element('p', 'No matches. Try another name, year or category.'))
+    else {
+      activeIndex = 0
+      items[0].classList.add('active')
+    }
+    count.textContent = `${items.length} ${items.length === 1 ? 'result' : 'results'}`
+  }
 }
 
 document.querySelector('#search').onclick = async () => {
   modal.showModal()
   input.select()
-  if (results.childElementCount) {
-    input.oninput()
-    return
-  }
+  if (entries || loading) return renderSearch()
+  loading = true
+  renderSearch()
   try {
     const response = await fetch('/search/')
     if (!response.ok) throw Error()
-    results.innerHTML = await response.text()
-    groupResults()
-    input.oninput()
+    const template = document.createElement('template')
+    template.innerHTML = await response.text()
+    entries = [...template.content.querySelectorAll('a[data-kind]')].map(indexEntry)
   } catch {
-    results.textContent = 'Search unavailable. Close and reopen to retry.'
+    entries = null
   }
+  loading = false
+  renderSearch()
 }
 
-input.oninput = () => {
-  const query = input.value.trim().toLowerCase()
-  let shown = 0
-  let heading
-  for (const link of results.children) {
-    if (link.matches('h2')) {
-      heading = link
-      heading.hidden = true
-      continue
-    }
-    const match = link.textContent.toLowerCase().includes(query)
-    link.hidden = !match
-    link.classList.remove('active')
-    if (match) {
-      heading.hidden = false
-      shown++
-    }
-  }
-  modal.querySelector('p').hidden = shown > 0
-  if (count) count.textContent = `${shown} ${shown === 1 ? 'result' : 'results'}`
-  activeIndex = -1
-  if (query && shown > 0) setActive(0)
+for (const tab of tabs) tab.onclick = () => {
+  category = tab.dataset.kind
+  renderSearch()
+  input.focus()
 }
-
-input.addEventListener('keydown', event => {
-  const items = visibleResults()
-  if (!items.length) return
-  if (event.key === 'ArrowDown') {
+clearSearch.onclick = () => {
+  input.value = ''
+  input.focus()
+  renderSearch()
+}
+input.oninput = renderSearch
+input.onkeydown = event => {
+  if (event.isComposing) return
+  if (event.key === 'Enter') {
     event.preventDefault()
-    setActive(activeIndex + 1)
-  } else if (event.key === 'ArrowUp') {
+    items[activeIndex]?.click()
+  } else if (items.length && ['ArrowDown','ArrowUp'].includes(event.key)) {
     event.preventDefault()
-    setActive(activeIndex <= 0 ? items.length - 1 : activeIndex - 1)
-  } else if (event.key === 'Enter' && activeIndex >= 0) {
-    event.preventDefault()
-    items[activeIndex].click()
+    setActive(activeIndex + (event.key === 'ArrowDown' ? 1 : -1))
   }
-})
+}
 
 document.addEventListener('keydown', event => {
   const isSlash = event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey &&
-    !event.target.matches('input,textarea,select')
+    !event.target.isContentEditable && !event.target.matches('input,textarea,select')
   const isCmdK = event.key.toLowerCase() === 'k' && (event.metaKey || event.ctrlKey) && !event.altKey
   if ((isSlash || isCmdK) && !modal.open) {
     event.preventDefault()
@@ -214,11 +336,11 @@ if (eraFilters) {
   }
 }
 
-const sort = document.querySelector('#creator-sort')
+const sort = document.querySelector('#creator-sort, #character-sort')
 if (sort) {
   sort.parentElement.hidden = false
   const grid = document.querySelector('.grid')
-  const cards = [...grid.querySelectorAll('.profile')]
+  const cards = [...grid.querySelectorAll('.profile, .character-card')]
   sort.onchange = () => {
     cards.sort(({dataset: a}, {dataset: b}) => {
       const names = a.name.localeCompare(b.name, 'en')
@@ -308,12 +430,19 @@ if (explorer) {
     explorer.querySelector('aside').hidden = true
   })
 
-  function inspect({people,events,publishers}) {
+  function inspect({people,events,publishers,characters = []}) {
     const aside = explorer.querySelector('aside')
     const info = aside.querySelector('.inspector')
     const mobile = matchMedia('(max-width: 900px)')
     const byId = Object.fromEntries(events.map(e=>[e.id,e]))
     const byPerson = Object.fromEntries(people.map(p=>[p.id,p]))
+    const byCharacter = new Map(characters.map(c => [c.id, c]))
+    function characterLinks(event) {
+      const cast = (event.characters || []).map(id => byCharacter.get(id)).filter(Boolean)
+      if (!cast.length) return ''
+      const chips = cast.map(c => `<a href="/characters/${c.id}/">${c.name}</a>`)
+      return `<h3>Characters</h3><div class="character-links">${chips.join('')}</div>`
+    }
     const byPub = Object.fromEntries(publishers.map(p=>[p.id,p.label]))
     const coverSlug = e => e.cover || e.id
     function storyChain(event) {
@@ -395,6 +524,7 @@ if (explorer) {
       info.innerHTML = `<div class="panel-title">${backBtn}<svg aria-hidden="true"><use href="/icons.svg#${e?'book':'people'}"/></svg>${e?'Story details':'Creator details'}</div>` + trailHtml + (e ?
         `<small>${byPub[e.pub]} · ${eraLabel(e.era)} · ${storyMeta(e)}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
         <p>${e.story}</p><a class="full" href="/stories/${id}/">Open story ↗</a>
+        ${characterLinks(e)}
         <h3>Creators</h3>${connected.map(personLink).join('')}
         <h3>Story connection</h3><p>${e.connection}</p>${next ? storyLink(next) : ''}${storyChain(e)}
         ${incoming.length ? '<h3>Leads here</h3>'+incoming.map(storyLink).join('') : ''}` :
@@ -479,7 +609,7 @@ if (explorer) {
 
     explorer.addEventListener('click',ev=>{
       const a=ev.target.closest('a')
-      if (!a || a.matches('.full') || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return
+      if (!a || a.matches('.full, [href^="/characters/"]') || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return
       const id=a.pathname.split('/')[2]
       if (!byPerson[id] && !byId[id]) return
       const matches=branches.filter(b=>b.dataset.story===id || byId[b.dataset.story].credits.includes(id))

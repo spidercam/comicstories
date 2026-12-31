@@ -26,6 +26,7 @@
 <a class="logo" aria-label="Comic Stories" href="/"><img src="/favicon.svg" alt="" width="40" height="40"><span>Comic <span>Stories</span></span></a>
 <nav aria-label="Main">
 <a href="/timeline/"><svg aria-hidden="true"><use href="/icons.svg#timeline"/></svg>Timeline</a>
+<a href="/characters/"><svg aria-hidden="true"><use href="/icons.svg#character"/></svg>Characters</a>
 <a href="/creators/"><svg aria-hidden="true"><use href="/icons.svg#people"/></svg>Creators</a>
 <a href="/stories/"><svg aria-hidden="true"><use href="/icons.svg#book"/></svg>Stories</a>
 <a href="/support/"><svg aria-hidden="true"><use href="/icons.svg#heart"/></svg>Support</a>
@@ -36,5 +37,20 @@
 </div></div></header>
 <main id="content" class="wrap">@body</main>
 <footer class="wrap"><a class="logo" href="/" aria-label="Comic Stories"><img src="/favicon.svg" alt="" width="40" height="40"><span>Comic <span>Stories</span></span></a><a href="/about/">About &amp; sources</a><a href="/support/">Support</a><a href="https://github.com/spidercam/comicstories">GitHub ↗</a></footer>
-<dialog id="lookup" aria-label="Search the collection"><form method="dialog"><svg aria-hidden="true"><use href="/icons.svg#search"/></svg><input type="search" placeholder="Find a creator, story or year…" aria-label="Search" autofocus><button aria-label="Close search"><svg aria-hidden="true"><use href="/icons.svg#close"/></svg></button></form><div id="results" role="listbox" aria-label="Search results"></div><p hidden>No matches. Try a different name or year.</p><div class="search-foot"><span id="search-count" aria-live="polite"></span><span class="hints"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>↵</kbd> open · <kbd>esc</kbd> close</span></div></dialog>
+<dialog id="lookup" aria-label="Search the collection">
+  <form method="dialog">
+    <svg aria-hidden="true"><use href="/icons.svg#search"/></svg>
+    <input type="search" placeholder="Character, creator, story or year…" aria-label="Search" aria-controls="results" autocomplete="off" maxlength="100" autofocus>
+    <button type="button" id="clear-search" aria-label="Clear search" hidden>×</button>
+    <button type="submit" aria-label="Close search"><svg aria-hidden="true"><use href="/icons.svg#close"/></svg></button>
+  </form>
+  <div class="search-tabs" role="group" aria-label="Filter search results">
+    <button data-kind="all" aria-pressed="true">All <span></span></button>
+    <button data-kind="character" aria-pressed="false">Characters <span></span></button>
+    <button data-kind="creator" aria-pressed="false">Creators <span></span></button>
+    <button data-kind="story" aria-pressed="false">Stories <span></span></button>
+  </div>
+  <div id="results" role="region" aria-label="Search results"></div>
+  <div class="search-foot"><span id="search-count" role="status"></span><span class="hints"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>↵</kbd> open · <kbd>esc</kbd> close</span></div>
+</dialog>
 </body></html>
