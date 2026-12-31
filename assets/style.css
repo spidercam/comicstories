@@ -316,6 +316,7 @@ main>h1+p{margin-top:8px;color:var(--muted)}
 .chain li+li:before{content:'→';color:var(--muted)}
 .chain a,.inspector .chain a{padding:5px 9px;margin:0;border-radius:8px;background:var(--soft);overflow-wrap:anywhere}
 .inspector .chain a{font-size:13px}
+.chain a:is(:hover,:focus-visible),.inspector .chain a:is(:hover,:focus-visible){background:var(--tint);box-shadow:0 0 0 1px var(--edge),var(--lift)}
 article{max-width:720px;margin:auto;font-size:18px;line-height:1.8;color:var(--secondary);overflow-wrap:anywhere}
 article h1,article h2,article h3{color:var(--ink)}
 article h1{margin:12px 0 22px;letter-spacing:-.05em}
@@ -325,7 +326,7 @@ article p{margin:16px 0}
 .flow > * + *{margin-block-start:var(--flow-space,1em)}
 article>a:first-child{display:block;margin-bottom:32px;font-size:14px;color:var(--muted)}
 article a:not(.node,.person,.story-prev,.story-next){color:var(--accent);font-weight:530}
-article a:not(.node,.person,.story-prev,.story-next):hover{text-decoration:underline;text-underline-offset:3px}
+article a:not(.node,.person,.story-prev,.story-next,.chain a):hover{text-decoration:underline;text-underline-offset:3px}
 .collaborators a:is(:hover,:focus-visible),article .collaborators a:is(:hover,:focus-visible){text-decoration:none;background:var(--tint);border-color:var(--edge);box-shadow:var(--lift)}
 article .node{margin:14px 0;color:var(--ink)}
 article .person{color:var(--ink)}
