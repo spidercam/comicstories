@@ -21,6 +21,10 @@
       "label": "Image"
     },
     {
+      "id": "DarkHorse",
+      "label": "Dark Horse"
+    },
+    {
       "id": "Indie",
       "label": "Indie"
     },
@@ -995,6 +999,282 @@
       "name": "Koyoharu Gotouge",
       "role": "Writer & artist",
       "bio": "Gotouge lets Tanjiro pick up traces of emotion by scent. Even in the rush of a fight, a moment of grief can reach him from the demon on the other side of his sword."
+    },
+    {
+      "id": "dstevens",
+      "name": "Dave Stevens",
+      "role": "Writer & artist",
+      "bio": "Stevens blended 1930s aviation pulp, classic pin-up draftsmanship, and painstaking brushwork in The Rocketeer, proving creator-owned adventure comics could rival golden-age illustration."
+    },
+    {
+      "id": "aragones",
+      "name": "Sergio Aragonés",
+      "role": "Writer & artist",
+      "bio": "Known for his wordless margin gags in MAD and decades of Groo the Wanderer, Aragonés turned slapstick visual timing into one of comics’ longest-running creator-owned comedies."
+    },
+    {
+      "id": "edlund",
+      "name": "Ben Edlund",
+      "role": "Writer & artist",
+      "bio": "Drawing The Tick as a teenage mascot before launching his own comic, Edlund created an earnest, absurd superhero parody that jumped from indie black-and-white sheets to animation and live action."
+    },
+    {
+      "id": "obarr",
+      "name": "James O’Barr",
+      "role": "Writer & artist",
+      "bio": "O’Barr poured raw grief and stark black-and-white expressionism into The Crow, crafting an underground gothic revenge classic that became one of the best-selling independent comics of the 1990s."
+    },
+    {
+      "id": "allred",
+      "name": "Mike Allred",
+      "role": "Writer & artist",
+      "bio": "With bold pop-art silhouettes and irrepressible joy, Allred created Madman and brought kinetic retro-modern energy to creator-owned sci-fi and superhero comics alike."
+    },
+    {
+      "id": "epowell",
+      "name": "Eric Powell",
+      "role": "Writer & artist",
+      "bio": "Powell’s expressive brushwork and dark pulp humor made The Goon a standout mix of Depression-era gangster noir, slapstick monster brawls, and genuine heartbreak."
+    },
+    {
+      "id": "petersen",
+      "name": "David Petersen",
+      "role": "Writer & artist",
+      "bio": "Working in square-format pages rich with medieval detail, Petersen built Mouse Guard into an earnest heroic fantasy about small creatures defending their territories against a vast wilderness."
+    },
+    {
+      "id": "gway",
+      "name": "Gerard Way",
+      "role": "Writer",
+      "bio": "Drawing on Silver Age weirdness and punk theatricality, Way co-created The Umbrella Academy and steered modern surreal superhero storytelling with equal parts melancholy and spectacle."
+    },
+    {
+      "id": "gba",
+      "name": "Gabriel Bá",
+      "role": "Artist",
+      "bio": "Bá’s crisp, angular ink work and expressive character acting gave The Umbrella Academy its iconic visual identity, balancing whimsical design with emotional weight."
+    },
+    {
+      "id": "mora",
+      "name": "Dan Mora",
+      "role": "Artist",
+      "bio": "Mora’s razor-sharp storytelling, luminous action choreography, and classic heroic design made him one of the defining artists of modern fantasy and superhero comics, from Klaus to World’s Finest."
+    },
+    {
+      "id": "englehart",
+      "name": "Steve Englehart",
+      "role": "Writer",
+      "bio": "Englehart brought serialized character drama and sharp suspense to both Marvel and DC, crafting the definitive Bronze Age Detective Comics run alongside Marshall Rogers."
+    },
+    {
+      "id": "mrogers",
+      "name": "Marshall Rogers",
+      "role": "Artist",
+      "bio": "With architectural precision and moody noir shadows, Rogers redesigned Gotham City and gave Batman a sleek, dramatic silhouette that shaped comics and animation for decades."
+    },
+    {
+      "id": "levitz",
+      "name": "Paul Levitz",
+      "role": "Writer",
+      "bio": "As writer and later DC president, Levitz mastered multi-threaded superhero soap opera on Legion of Super-Heroes, culminating in the sweeping cosmic stakes of The Great Darkness Saga."
+    },
+    {
+      "id": "winick",
+      "name": "Judd Winick",
+      "role": "Writer",
+      "bio": "Winick brought taut thriller pacing and moral tension to Batman’s world, resurrecting Jason Todd as the Red Hood to challenge Bruce Wayne’s core code."
+    },
+    {
+      "id": "stern",
+      "name": "Roger Stern",
+      "role": "Writer",
+      "bio": "A master of classic Marvel continuity and character-driven plotting, Stern delivered landmark runs on The Amazing Spider-Man, Doctor Strange, and The Avengers."
+    },
+    {
+      "id": "mackay",
+      "name": "Jed MacKay",
+      "role": "Writer",
+      "bio": "MacKay revitalized Moon Knight and Marvel’s supernatural corner with brisk procedural plotting, dry wit, and a deep affection for long-running comic history."
+    },
+    {
+      "id": "rnorth",
+      "name": "Ryan North",
+      "role": "Writer",
+      "bio": "Combining clever scientific puzzles with warm family banter, North turned Fantastic Four into an inventive showcase of done-in-one sci-fi adventures."
+    },
+    {
+      "id": "madureira",
+      "name": "Joe Madureira",
+      "role": "Writer & artist",
+      "bio": "Fusing American superhero dynamism with Japanese manga and video-game fantasy design, Madureira launched Battle Chasers as one of the most influential art showcases of the late 1990s."
+    },
+    {
+      "id": "stokoe",
+      "name": "James Stokoe",
+      "role": "Writer & artist",
+      "bio": "Stokoe packs every panel of Orc Stain with intricate hand-drawn linework, grotesque invention, and kinetic martial-arts energy."
+    },
+    {
+      "id": "seeley",
+      "name": "Tim Seeley",
+      "role": "Writer",
+      "bio": "Blending Midwestern noir with creeping supernatural mystery, Seeley co-created Revival and brought genre-savvy pacing to creator-owned horror and superhero comics."
+    },
+    {
+      "id": "syoung",
+      "name": "Skottie Young",
+      "role": "Writer & artist",
+      "bio": "Known for his manic, elastic cartooning, Young turned twisted fairy-tale satire into a kinetic showcase in I Hate Fairyland."
+    },
+    {
+      "id": "wmprince",
+      "name": "W. Maxwell Prince",
+      "role": "Writer",
+      "bio": "Prince uses formal experimentation and anthology structure in Ice Cream Man to explore quiet dread, grief, and surreal dark humor."
+    },
+    {
+      "id": "higgins",
+      "name": "Kyle Higgins",
+      "role": "Writer",
+      "bio": "Higgins launched the Massive-Verse with Radiant Black, combining tokusatsu superhero spectacle with grounded stories about thirty-somethings figuring out their lives."
+    },
+    {
+      "id": "soule",
+      "name": "Charles Soule",
+      "role": "Writer",
+      "bio": "Soule pairs high-concept hooks with brisk, human-scale drama across both Marvel mainstays and creator-owned hits like Eight Billion Genies."
+    },
+    {
+      "id": "koike",
+      "name": "Kazuo Koike",
+      "role": "Writer",
+      "bio": "A titan of gekiga manga writing and mentor to a generation of creators, Koike built Lone Wolf and Cub around austere samurai ethics and relentless dramatic tension."
+    },
+    {
+      "id": "kojima",
+      "name": "Goseki Kojima",
+      "role": "Artist",
+      "bio": "Kojima’s sumi-ink brushwork, cinematic framing, and weathered period detail on Lone Wolf and Cub influenced samurai cinema and Western comics alike."
+    },
+    {
+      "id": "ikeda",
+      "name": "Riyoko Ikeda",
+      "role": "Writer & artist",
+      "bio": "Ikeda elevated shōjo manga to sweeping historical tragedy with The Rose of Versailles, fusing ornate page design with passionate political and personal drama."
+    },
+    {
+      "id": "miyazaki",
+      "name": "Hayao Miyazaki",
+      "role": "Writer & artist",
+      "bio": "Before and alongside founding Studio Ghibli, Miyazaki spent twelve years drawing Nausicaä of the Valley of the Wind—a dense, hand-inked ecological epic far larger than its film adaptation."
+    },
+    {
+      "id": "buronson",
+      "name": "Buronson",
+      "role": "Writer",
+      "bio": "Writing under a pen name inspired by Charles Bronson, Buronson scripted Fist of the North Star, turning post-apocalyptic martial-arts melodrama into a 1980s Weekly Shōnen Jump juggernaut."
+    },
+    {
+      "id": "hara",
+      "name": "Tetsuo Hara",
+      "role": "Artist",
+      "bio": "Hara’s hyper-detailed musculature, explosive impact frames, and operatic close-ups on Fist of the North Star set a new standard for action manga draftsmanship."
+    },
+    {
+      "id": "araki",
+      "name": "Hirohiko Araki",
+      "role": "Writer & artist",
+      "bio": "Combining high-fashion poses, tactical puzzle battles, and multi-generational storytelling, Araki has reinvented JoJo’s Bizarre Adventure across four decades."
+    },
+    {
+      "id": "shirow",
+      "name": "Masamune Shirow",
+      "role": "Writer & artist",
+      "bio": "Shirow’s dense technical annotations, kinetic cybernetic action, and speculative philosophy in Ghost in the Shell helped define cyberpunk manga worldwide."
+    },
+    {
+      "id": "morikawa",
+      "name": "George Morikawa",
+      "role": "Writer & artist",
+      "bio": "A real-world boxing gym owner as well as a manga veteran, Morikawa has chronicled Ippo Makunouchi’s grit, footwork, and rivalries for over three decades."
+    },
+    {
+      "id": "kishiro",
+      "name": "Yukito Kishiro",
+      "role": "Writer & artist",
+      "bio": "Kishiro merged gritty industrial sci-fi, biomechanical horror, and ferocious martial arts in Battle Angel Alita."
+    },
+    {
+      "id": "clamp",
+      "name": "CLAMP",
+      "role": "Creators",
+      "bio": "The four-woman manga studio—Nanase Ohkawa, Mokona, Tsubaki Nekoi, and Satsuki Igarashi—crafted Cardcaptor Sakura with delicate Art Nouveau linework and heartfelt warmth."
+    },
+    {
+      "id": "ohba",
+      "name": "Tsugumi Ohba",
+      "role": "Writer",
+      "bio": "Working under a closely guarded pseudonym, Ohba engineered Death Note’s intricate mind-games, turning a supernatural premise into a razor-sharp battle of wits."
+    },
+    {
+      "id": "obata",
+      "name": "Takeshi Obata",
+      "role": "Artist",
+      "bio": "Obata’s crisp, gothic elegance and expressive staging made Death Note’s quiet psychological duels feel as gripping as any action battle."
+    },
+    {
+      "id": "yukimura",
+      "name": "Makoto Yukimura",
+      "role": "Writer & artist",
+      "bio": "Yukimura transformed a ferocious Viking revenge tale in Vinland Saga into a deeply humane meditation on mercy, labor, and breaking cycles of violence."
+    },
+    {
+      "id": "yhara",
+      "name": "Yasuhisa Hara",
+      "role": "Writer & artist",
+      "bio": "Hara’s thundering cavalry charges and grand battlefield tactics turned Kingdom into one of modern Japan’s best-selling historical epics."
+    },
+    {
+      "id": "isayama",
+      "name": "Hajime Isayama",
+      "role": "Writer & artist",
+      "bio": "With relentless mystery-box plotting and raw, visceral horror, Isayama made Attack on Titan a global phenomenon that reshaped 2010s shōnen manga."
+    },
+    {
+      "id": "one",
+      "name": "ONE",
+      "role": "Writer",
+      "bio": "Starting as a rough webcomic, ONE’s deadpan superhero satire One-Punch Man paired hilariously anticlimactic fights with genuine heart."
+    },
+    {
+      "id": "murata",
+      "name": "Yusuke Murata",
+      "role": "Artist",
+      "bio": "Murata’s breathtaking, animation-grade layouts and dazzling scale transformed ONE’s One-Punch Man into a masterclass in modern action illustration."
+    },
+    {
+      "id": "furudate",
+      "name": "Haruichi Furudate",
+      "role": "Writer & artist",
+      "bio": "Furudate’s kinetic court-level perspective and generous character writing made Haikyu!! the defining sports manga of its generation."
+    },
+    {
+      "id": "akutami",
+      "name": "Gege Akutami",
+      "role": "Writer & artist",
+      "bio": "Blending breakneck supernatural choreography with intricate power systems, Akutami propelled Jujutsu Kaisen into Weekly Shōnen Jump’s modern vanguard."
+    },
+    {
+      "id": "fujimoto",
+      "name": "Tatsuki Fujimoto",
+      "role": "Writer & artist",
+      "bio": "Driven by B-movie chaos, cinematic page turns, and sudden emotional gut-punches, Fujimoto made Chainsaw Man one of the wildest hits of the 2020s."
+    },
+    {
+      "id": "endo",
+      "name": "Tatsuya Endo",
+      "role": "Writer & artist",
+      "bio": "Endo’s crisp comedy timing and endearing character acting turned Spy × Family’s Cold War farce into a breakout hit for Shōnen Jump+."
     }
   ],
   "characters": [
@@ -1263,7 +1543,7 @@
       "id": "hellboy",
       "name": "Hellboy",
       "alias": "Anung Un Rama",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "debut": 1994,
       "cover": "hellboy",
       "bio": "Mike Mignola’s blue-collar demon detective blended folklore, pulp adventure, and stark chiaroscuro shadows into an indie universe all its own."
@@ -4131,6 +4411,32 @@
       "characters": []
     },
     {
+      "id": "submariner62",
+      "year": 1962,
+      "era": "silver",
+      "pub": "Marvel",
+      "name": "The Coming of the Sub-Mariner!",
+      "issue": "Fantastic Four #4",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Johnny Storm shaves a bearded Bowery drifter and recognizes Namor, whose memories return once he is plunged back into the sea.",
+      "story": "Stan Lee and Jack Kirby bridged Marvel’s 1940s roots with its new shared universe when Namor discovered Atlantis in ruins and summoned a giant sea monster against New York.",
+      "source": "https://en.wikipedia.org/wiki/Namor",
+      "next": "ff",
+      "connection": "Three issues after Fantastic Four #1 launched the Marvel Universe, Stan Lee and Jack Kirby revived Golden Age star Namor to tie Timely’s past into the present.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four",
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
       "id": "avengers",
       "year": 1963,
       "era": "silver",
@@ -4314,6 +4620,40 @@
       "characters": [
         "scrooge-mcduck",
         "donald-duck"
+      ]
+    },
+    {
+      "id": "crisisearthone",
+      "year": 1963,
+      "era": "silver",
+      "pub": "DC",
+      "name": "Crisis on Earth-One!",
+      "issue": "Justice League of America #21–22",
+      "credits": [
+        "fox",
+        "sekowsky"
+      ],
+      "summary": "The Silver Age Justice League crosses dimensions to join forces with the Golden Age Justice Society against the Crime Champions.",
+      "story": "Gardner Fox and Mike Sekowsky built on Flash of Two Worlds to stage DC’s first annual multiverse team-up, coining the ‘Crisis’ tradition that would define DC’s cosmic events for the next six decades.",
+      "source": "https://en.wikipedia.org/wiki/Justice_League",
+      "next": "two_worlds",
+      "connection": "Two years after Flash of Two Worlds introduced Earth-Two, Gardner Fox united the entire Justice League and Justice Society for the first time.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "1963",
+      "characters": [
+        "superman",
+        "batman",
+        "wonder-woman",
+        "flash",
+        "green-lantern",
+        "green-arrow",
+        "aquaman"
       ]
     },
     {
@@ -4527,6 +4867,36 @@
       "characters": [
         "doctor-doom",
         "spider-man"
+      ]
+    },
+    {
+      "id": "avengers16",
+      "year": 1965,
+      "era": "silver",
+      "pub": "Marvel",
+      "name": "The Old Order Changeth!",
+      "issue": "The Avengers #16",
+      "credits": [
+        "lee",
+        "kirby"
+      ],
+      "summary": "Iron Man, Thor, Giant-Man, and the Wasp take a leave of absence, leaving Captain America to lead reformed villains Hawkeye, Quicksilver, and the Scarlet Witch.",
+      "story": "Nicknamed ‘Cap’s Kooky Quartet,’ Stan Lee, Jack Kirby (on layouts), and Dick Ayers’s bold roster overhaul proved the Avengers could survive without its founders—establishing the rotating-lineup tradition that defines the team.",
+      "source": "https://en.wikipedia.org/wiki/Avengers_(comics)",
+      "next": "avengers",
+      "connection": "Fifteen issues after the founders assembled, The Avengers #16 reinvented the team around Captain America and three second-chance recruits.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": [
+        "captain-america",
+        "iron-man",
+        "thor"
       ]
     },
     {
@@ -5005,6 +5375,32 @@
       ]
     },
     {
+      "id": "lonewolf",
+      "year": 1970,
+      "era": "silver",
+      "pub": "Manga",
+      "name": "Lone Wolf and Cub",
+      "issue": "Weekly Manga Action",
+      "credits": [
+        "koike",
+        "kojima"
+      ],
+      "summary": "Framed by a rival clan, disgraced shogunate executioner Ogami Ittō pushes his infant son Daigorō across Edo Japan on a sword-for-hire path of vengeance.",
+      "story": "Kazuo Koike and Goseki Kojima’s 28-volume gekiga masterpiece combined austere historical research with cinematic brushwork, profoundly shaping Western creators like Frank Miller and Stan Sakai.",
+      "source": "https://en.wikipedia.org/wiki/Lone_Wolf_and_Cub",
+      "next": "usagi87",
+      "connection": "Lone Wolf and Cub’s wandering samurai ethos directly inspired Frank Miller’s Ronin and Daredevil as well as Stan Sakai’s Usagi Yojimbo.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "1970–1976",
+      "characters": []
+    },
+    {
       "id": "ra",
       "year": 1971,
       "era": "bronze",
@@ -5423,6 +5819,31 @@
       ]
     },
     {
+      "id": "roseofversailles",
+      "year": 1972,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "The Rose of Versailles",
+      "issue": "Margaret",
+      "credits": [
+        "ikeda"
+      ],
+      "summary": "Raised as a son to command Marie Antoinette’s Royal Guard, Oscar François de Jarjayes is swept into court intrigue and the storming of the Bastille.",
+      "story": "Riyoko Ikeda’s landmark historical epic revolutionized shōjo manga with sweeping page layouts, starry-eyed emotion, and tragic grandeur, sparking a cultural craze across Japan.",
+      "source": "https://en.wikipedia.org/wiki/The_Rose_of_Versailles",
+      "next": "heartthomas",
+      "connection": "Alongside Moto Hagio’s The Heart of Thomas, The Rose of Versailles transformed 1970s shōjo manga into a showcase for ambitious European drama.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "1972–1973",
+      "characters": []
+    },
+    {
       "id": "gwen",
       "year": 1973,
       "era": "bronze",
@@ -5786,6 +6207,30 @@
       "characters": []
     },
     {
+      "id": "magussaga",
+      "year": 1975,
+      "era": "bronze",
+      "pub": "Marvel",
+      "name": "The Magus Saga",
+      "issue": "Strange Tales #178–181 · Warlock #9–11",
+      "credits": [
+        "starlin"
+      ],
+      "summary": "Adam Warlock battles the galactic Universal Church of Truth only to learn its tyrannical god, the Magus, is his own mad future self.",
+      "story": "Jim Starlin introduced Gamora, Pip the Troll, and expanded the Soul Gem’s mythology in this psychedelic space opera—forging the themes and cast that would culminate in The Infinity Gauntlet.",
+      "source": "https://en.wikipedia.org/wiki/Adam_Warlock",
+      "next": "gauntlet",
+      "connection": "Jim Starlin’s Warlock saga laid the cosmic groundwork—and cast of allies—that later drove The Infinity Gauntlet.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Cosmic"
+      ],
+      "kind": "run",
+      "span": "1975",
+      "characters": []
+    },
+    {
       "id": "mad",
       "year": 1976,
       "era": "bronze",
@@ -5962,6 +6407,34 @@
       "span": "",
       "characters": [
         "black-panther"
+      ]
+    },
+    {
+      "id": "strangeapparitions",
+      "year": 1977,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Batman: Strange Apparitions",
+      "issue": "Detective Comics #469–476",
+      "credits": [
+        "englehart",
+        "mrogers"
+      ],
+      "summary": "Batman battles Doctor Phosphorus, Hugo Strange, Rupert Thorne, and the Joker’s laughing-fish scheme while Bruce Wayne’s romance with Silver St. Cloud unravels.",
+      "story": "Steve Englehart—joined by Walt Simonson on #469–470 and Marshall Rogers from #471 onward—delivered a razor-sharp serialized run that synthesized Golden Age noir, Silver Age ingenuity, and Bronze Age emotion, directly inspiring Batman: The Animated Series.",
+      "source": "https://en.wikipedia.org/wiki/Steve_Englehart",
+      "next": "jokerback",
+      "connection": "Englehart and Rogers’s iconic ‘The Laughing Fish’ built directly on Denny O’Neil and Neal Adams’s return to a deadly, theatrical Joker.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "run",
+      "span": "1977–1978",
+      "characters": [
+        "batman",
+        "joker"
       ]
     },
     {
@@ -6677,6 +7150,134 @@
       "characters": []
     },
     {
+      "id": "rocketeer",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "Indie",
+      "name": "The Rocketeer",
+      "issue": "Starslayer #2–3 · Pacific Presents #1–2 · The Rocketeer Special Edition #1",
+      "credits": [
+        "dstevens"
+      ],
+      "summary": "A 1938 stunt pilot stumbles onto a stolen rocket pack and races gangsters and spies across Los Angeles.",
+      "story": "Dave Stevens debuted Cliff Secord as a backup feature in Pacific Comics’ Starslayer before finishing the original arc in Pacific Presents and Eclipse’s 1984 special. Every page gleams with lovingly researched 1930s aircraft, vintage glamour, and breathless cliffhanger pacing.",
+      "source": "https://en.wikipedia.org/wiki/The_Rocketeer",
+      "next": "thespirit",
+      "connection": "Like Will Eisner’s The Spirit, Dave Stevens’s Rocketeer distilled classic pulp adventure and crisp brushwork into timeless visual storytelling.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "1982–1984",
+      "characters": []
+    },
+    {
+      "id": "groo",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "Indie",
+      "name": "Groo the Wanderer",
+      "issue": "Groo the Wanderer #1",
+      "credits": [
+        "aragones"
+      ],
+      "summary": "A well-meaning, dim-witted barbarian with unmatched swordsmanship leaves chaos and cheese dip in his wake.",
+      "story": "Created by Sergio Aragonés with collaborator Mark Evanier, Groo launched at Pacific Comics before marching through Eclipse, Epic, Image, and Dark Horse. Its dense crowd gags and affectionate parody of sword-and-sorcery tropes never lost their charm.",
+      "source": "https://en.wikipedia.org/wiki/Groo_the_Wanderer",
+      "next": "usagi87",
+      "connection": "Stan Sakai lettered Groo the Wanderer for decades, and both series proved creator-owned adventure comics could thrive across multiple publishers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Comedy",
+        "Fantasy"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
+      "id": "greatdarkness",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "The Great Darkness Saga",
+      "issue": "Legion of Super-Heroes #290–294",
+      "credits": [
+        "levitz",
+        "giffen"
+      ],
+      "summary": "A hooded figure mentally enslaves the Daxamites across the 30th century before revealing himself as an awakened Darkseid.",
+      "story": "Paul Levitz and Keith Giffen turned the Legion of Super-Heroes into one of DC’s top sellers with this five-part cosmic thriller, proving Jack Kirby’s Fourth World villain could menace an entire future galaxy.",
+      "source": "https://en.wikipedia.org/wiki/The_Great_Darkness_Saga",
+      "next": "legion",
+      "connection": "Twenty-four years after the Legion’s debut, Paul Levitz and Keith Giffen gave the 30th-century heroes their signature cosmic epic.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Cosmic",
+        "Fourth World"
+      ],
+      "kind": "run",
+      "span": "1982",
+      "characters": []
+    },
+    {
+      "id": "camelot3000",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "DC",
+      "name": "Camelot 3000",
+      "issue": "Camelot 3000 #1–12",
+      "credits": [
+        "bolland"
+      ],
+      "summary": "Awakened beneath Glastonbury Tor in the year 3000, King Arthur gathers his reincarnated knights to repel Morgan le Fay’s alien armada.",
+      "story": "Written by Mike W. Barr and illustrated by Brian Bolland, DC’s first 12-issue maxi-series printed on Baxter paper pioneered the direct-market prestige format that paved the way for Watchmen.",
+      "source": "https://en.wikipedia.org/wiki/Camelot_3000",
+      "next": "joke",
+      "connection": "Six years before drawing The Killing Joke, Brian Bolland showcased his crisp, intricate realism across twelve deluxe issues of Camelot 3000.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Milestone",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "1982–1985",
+      "characters": []
+    },
+    {
+      "id": "nausicaa",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Nausicaä of the Valley of the Wind",
+      "issue": "Animage",
+      "credits": [
+        "miyazaki"
+      ],
+      "summary": "Princess Nausicaä glides above a toxic fungal forest trying to broker peace between warring empires and the giant insects of the Sea of Decay.",
+      "story": "Serialized in Animage over twelve years, Hayao Miyazaki’s intricately cross-hatched manga stretches far beyond the 1984 film into a vast, morally complex ecological fantasy.",
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(manga)",
+      "next": "akira",
+      "connection": "Launching in the same year as Akira, Miyazaki’s Nausicaä offered a hand-inked ecological counterpoint to Katsuhiro Otomo’s cyberpunk epic.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Fantasy",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "1982–1994",
+      "characters": []
+    },
+    {
       "id": "roulette",
       "year": 1983,
       "era": "bronze",
@@ -6827,6 +7428,32 @@
       ],
       "kind": "run",
       "span": "1983–1985",
+      "characters": []
+    },
+    {
+      "id": "fistofthenorthstar",
+      "year": 1983,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Fist of the North Star",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "buronson",
+        "hara"
+      ],
+      "summary": "In a nuclear wasteland ruled by ruthless warlords, martial artist Kenshiro wanders the desert using the deadly Hokuto Shinken art to protect the innocent.",
+      "story": "Buronson and Tetsuo Hara fused Bruce Lee heroism with Mad Max wastelands, creating one of Weekly Shōnen Jump’s signature 1980s action juggernauts and inspiring generations of battle manga.",
+      "source": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star",
+      "next": "dragonball",
+      "connection": "Debuting a year before Dragon Ball in Weekly Shōnen Jump, Fist of the North Star defined the intense martial-arts spectacle of 1980s shōnen.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "1983–1988",
       "characters": []
     },
     {
@@ -7046,6 +7673,31 @@
       "characters": [
         "goku"
       ]
+    },
+    {
+      "id": "grimjack",
+      "year": 1984,
+      "era": "bronze",
+      "pub": "Indie",
+      "name": "GrimJack",
+      "issue": "GrimJack #1–81",
+      "credits": [
+        "ostrander"
+      ],
+      "summary": "Hardboiled mercenary John Gaunt takes dangerous jobs in Cynosure, a pan-dimensional city where every reality collides.",
+      "story": "Co-created by John Ostrander and Timothy Truman for First Comics, GrimJack fused gritty detective noir with sword-and-sorcery and cyberpunk in a shifting metropolis where magic works on one block and laser pistols on the next.",
+      "source": "https://en.wikipedia.org/wiki/Grimjack",
+      "next": "suicidesquad",
+      "connection": "John Ostrander carried the same morally knotted ensemble plotting from First Comics’ GrimJack straight into DC’s Suicide Squad.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "1984–1991",
+      "characters": []
     },
     {
       "id": "crisis",
@@ -7363,6 +8015,86 @@
       ],
       "kind": "run",
       "span": "1986–1993",
+      "characters": []
+    },
+    {
+      "id": "undersiege",
+      "year": 1986,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Avengers: Under Siege",
+      "issue": "The Avengers #270–277",
+      "credits": [
+        "stern"
+      ],
+      "summary": "Baron Zemo’s Masters of Evil storm Avengers Mansion, beating Hercules into a coma and shattering Captain America’s priceless keepsakes.",
+      "story": "Roger Stern and John Buscema turned a classic villain team-up into an unforgettable home-invasion thriller, stripping the Avengers of their headquarters and forcing the Wasp to rally a counterattack.",
+      "source": "https://en.wikipedia.org/wiki/Masters_of_Evil",
+      "next": "disassembled",
+      "connection": "Nearly two decades before Avengers Disassembled destroyed the mansion for good, Roger Stern’s Under Siege showed how devastating an attack on the Avengers’ home could be.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "run",
+      "span": "1986–1987",
+      "characters": [
+        "captain-america",
+        "thor"
+      ]
+    },
+    {
+      "id": "mutantmassacre",
+      "year": 1986,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Mutant Massacre",
+      "issue": "Uncanny X-Men #210–213 · X-Factor #9–11",
+      "credits": [
+        "claremont"
+      ],
+      "summary": "Mister Sinister’s Marauders descend into the tunnels beneath Manhattan to slaughter the Morlocks, leaving the X-Men broken and Angel crippled.",
+      "story": "Marvel’s first major line-wide X-Men crossover raised the stakes of mutant survival permanently, pitting Wolverine against Sabretooth and driving Colossus, Shadowcat, and Nightcrawler off the roster.",
+      "source": "https://en.wikipedia.org/wiki/Mutant_Massacre",
+      "next": "future",
+      "connection": "Chris Claremont’s first multi-title X-Men crossover escalated the dark urgency of Days of Future Past into a brutal turning point for the 1980s.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "1986–1987",
+      "characters": [
+        "wolverine"
+      ]
+    },
+    {
+      "id": "jojo",
+      "year": 1986,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "JoJo’s Bizarre Adventure",
+      "issue": "Weekly Shōnen Jump / Ultra Jump",
+      "credits": [
+        "araki"
+      ],
+      "summary": "Across generations and continents, the Joestar bloodline battles ancient vampires, pillar men, and eccentric Stand users in flamboyant tactical duels.",
+      "story": "Hirohiko Araki’s ever-evolving saga moved from Victorian gothic horror to globe-trotting Stand battles—reinventing shōnen combat around clever rules, high-fashion poses, and unforgettable style.",
+      "source": "https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure",
+      "next": "fistofthenorthstar",
+      "connection": "Starting out with Fist of the North Star’s muscular bravado, Hirohiko Araki quickly forged an eccentric, tactical battle style all his own.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "1986–present",
       "characters": []
     },
     {
@@ -7893,6 +8625,31 @@
       "characters": []
     },
     {
+      "id": "thetick",
+      "year": 1988,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "The Tick",
+      "issue": "The Tick #1",
+      "credits": [
+        "edlund"
+      ],
+      "summary": "A nigh-invulnerable blue titan with a booming battle cry breaks out of an asylum and appoints himself protector of The City.",
+      "story": "Ben Edlund turned a comic-shop newsletter mascot for New England Comics into a joyful black-and-white parody of superhero tropes—launching in 1988 before sidekick Arthur and absurd villains like Chairface Chippendale joined the cast.",
+      "source": "https://en.wikipedia.org/wiki/Tick_(character)",
+      "next": "tmnt",
+      "connection": "Like Teenage Mutant Ninja Turtles four years earlier, The Tick proved a self-published black-and-white parody could become a pop-culture phenomenon.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Comedy"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
       "id": "arkham",
       "year": 1989,
       "era": "modern",
@@ -8049,6 +8806,82 @@
       ]
     },
     {
+      "id": "thecrow",
+      "year": 1989,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "The Crow",
+      "issue": "The Crow #1–4",
+      "credits": [
+        "obarr"
+      ],
+      "summary": "Guided by a mysterious crow, murdered young man Eric returns from the grave to hunt down the gang that killed him and his fiancée.",
+      "story": "Originally published by Caliber Press, James O’Barr’s stark black-and-white miniseries channelled personal grief into gothic poetry and raw ink shadows, becoming one of the most iconic independent comics of the era.",
+      "source": "https://en.wikipedia.org/wiki/The_Crow_(comics)",
+      "next": "sincity",
+      "connection": "Both The Crow and Frank Miller’s Sin City used high-contrast black-and-white ink to turn pulp revenge stories into stark indie landmarks.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "1989",
+      "characters": []
+    },
+    {
+      "id": "ghostintheshell",
+      "year": 1989,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Ghost in the Shell",
+      "issue": "Young Magazine Pirate Edition",
+      "credits": [
+        "shirow"
+      ],
+      "summary": "Cyborg commander Major Motoko Kusanagi leads Public Security Section 9 against elite hackers while questioning what separates a human soul from code.",
+      "story": "Masamune Shirow packed every chapter with razor-sharp mecha detail, witty banter, and dense philosophical footnotes—launching one of science fiction’s most influential cyberpunk franchises.",
+      "source": "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(manga)",
+      "next": "akira",
+      "connection": "Following Akira in Young Magazine’s family of titles, Ghost in the Shell carried Japanese cyberpunk into the networked information age.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Robots"
+      ],
+      "kind": "run",
+      "span": "1989–1990",
+      "characters": []
+    },
+    {
+      "id": "hajimenoippo",
+      "year": 1989,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Hajime no Ippo",
+      "issue": "Weekly Shōnen Magazine",
+      "credits": [
+        "morikawa"
+      ],
+      "summary": "Bullied high-schooler Ippo Makunouchi steps into Kamogawa Boxing Gym, discovering natural punching power and an unbreakable love for the ring.",
+      "story": "George Morikawa’s marathon sports classic pairs laugh-out-loud locker-room camaraderie with thunderous, technically authentic boxing matches that have gripped Weekly Shōnen Magazine readers since 1989.",
+      "source": "https://en.wikipedia.org/wiki/Hajime_no_Ippo",
+      "next": "slamdunk",
+      "connection": "Launching a year before Slam Dunk, Hajime no Ippo helped usher in the golden era of character-driven Japanese sports manga.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Sports"
+      ],
+      "kind": "run",
+      "span": "1989–present",
+      "characters": []
+    },
+    {
       "id": "gambit",
       "year": 1990,
       "era": "modern",
@@ -8147,6 +8980,31 @@
       ],
       "kind": "run",
       "span": "1990–1994",
+      "characters": []
+    },
+    {
+      "id": "alita",
+      "year": 1990,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Battle Angel Alita",
+      "issue": "Business Jump",
+      "credits": [
+        "kishiro"
+      ],
+      "summary": "Salvaged from the Scrapyard beneath floating sky-city Tiphares, an amnesiac cyborg girl awakens a forgotten Martian martial art to survive.",
+      "story": "Yukito Kishiro’s cyberpunk saga balances gritty biomechanical action—from bounty hunting to high-speed Motorball—with Alita’s fierce search for identity and humanity.",
+      "source": "https://en.wikipedia.org/wiki/Battle_Angel_Alita",
+      "next": "ghostintheshell",
+      "connection": "Arriving right after Ghost in the Shell, Battle Angel Alita brought gritty street-level cyborg combat and emotional grit to 1990s cyberpunk manga.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Robots"
+      ],
+      "kind": "run",
+      "span": "1990–1995",
       "characters": []
     },
     {
@@ -8313,7 +9171,7 @@
       "id": "sincity",
       "year": 1991,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "Sin City: The Hard Goodbye",
       "issue": "Dark Horse Presents #51–62",
       "credits": [
@@ -8409,6 +9267,32 @@
       "span": "1991–1997",
       "characters": [
         "sailor-moon"
+      ]
+    },
+    {
+      "id": "batmanvenom",
+      "year": 1991,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: Venom",
+      "issue": "Legends of the Dark Knight #16–20",
+      "credits": [
+        "oneil"
+      ],
+      "summary": "Haunted by a child he wasn’t strong enough to save, Batman experiments with a designer steroid that pushes him into dangerous addiction.",
+      "story": "Denny O’Neil’s gripping five-part arc introduced the strength-enhancing drug Venom to DC continuity—two years before Bane would harness the same compound to break Batman’s back.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_Legends_of_the_Dark_Knight",
+      "next": "knightfall",
+      "connection": "The super-steroid Venom introduced in Denny O’Neil’s story became the fuel behind Bane’s assault in Batman: Knightfall.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "run",
+      "span": "1991",
+      "characters": [
+        "batman"
       ]
     },
     {
@@ -8717,6 +9601,31 @@
       "characters": []
     },
     {
+      "id": "madman",
+      "year": 1992,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Madman",
+      "issue": "Madman #1–3",
+      "credits": [
+        "allred"
+      ],
+      "summary": "Resurrected as Frank Einstein, a mild-mannered oddball in a lightning-bolt suit explores Snap City’s mad science and cosmic wonders.",
+      "story": "Mike Allred’s Tundra miniseries—later expanded at Dark Horse and Image—combined Silver Age Jack Kirby exuberance, pop-art style, and heartfelt existential curiosity into one of indie comics’ happiest creations.",
+      "source": "https://en.wikipedia.org/wiki/Madman_(comics)",
+      "next": "hellboy",
+      "connection": "Both Madman and Hellboy anchored Dark Horse’s 1990s creator-owned golden age with unmistakable personal art styles.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "1992",
+      "characters": []
+    },
+    {
       "id": "barryreturn",
       "year": 1993,
       "era": "modern",
@@ -8970,6 +9879,34 @@
       "characters": []
     },
     {
+      "id": "reignofsupermen",
+      "year": 1993,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Reign of the Supermen!",
+      "issue": "Adventures of Superman #500 · Action Comics #687 · Superman #78 · Superman: The Man of Steel #22",
+      "credits": [
+        "jurgens"
+      ],
+      "summary": "With Superman’s tomb empty, four contenders—Steel, Superboy, the Eradicator, and the Cyborg Superman—emerge to claim the shield.",
+      "story": "Following The Death of Superman, DC’s Superman titles unfolded a months-long mystery across four new heroes, introducing John Henry Irons and Conner Kent before the real Man of Steel returned to stop Cyborg Superman.",
+      "source": "https://en.wikipedia.org/wiki/Reign_of_the_Supermen",
+      "next": "deathofsuperman",
+      "connection": "Reign of the Supermen turned the aftermath of Superman’s death into a mystery that introduced lasting DC heroes Steel and Superboy.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "1993",
+      "characters": [
+        "superman",
+        "lex-luthor"
+      ]
+    },
+    {
       "id": "impulse",
       "year": 1994,
       "era": "modern",
@@ -9024,7 +9961,7 @@
       "id": "hellboy",
       "year": 1994,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "Seed of Destruction",
       "issue": "Hellboy: Seed of Destruction #1",
       "credits": [
@@ -9145,6 +10082,32 @@
       "kind": "run",
       "span": "1994–2001",
       "characters": []
+    },
+    {
+      "id": "terminalvelocity",
+      "year": 1994,
+      "era": "modern",
+      "pub": "DC",
+      "name": "The Flash: Terminal Velocity",
+      "issue": "The Flash #95–100",
+      "credits": [
+        "waid"
+      ],
+      "summary": "Wally West uncovers the Speed Force and races a ticking clock after glimpsing a future where he vanishes into pure energy.",
+      "story": "Mark Waid’s landmark storyline formally named and defined the Speed Force, transforming Flash mythology while centering Wally’s love for Linda Park as the lightning rod that brings him home.",
+      "source": "https://en.wikipedia.org/wiki/Wally_West",
+      "next": "barryreturn",
+      "connection": "Building on The Return of Barry Allen, Mark Waid gave Wally West the Speed Force—the defining concept of modern Flash lore.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Flash"
+      ],
+      "kind": "run",
+      "span": "1994–1995",
+      "characters": [
+        "flash"
+      ]
     },
     {
       "id": "underworld",
@@ -9455,6 +10418,31 @@
       "characters": []
     },
     {
+      "id": "cardcaptorsakura",
+      "year": 1996,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Cardcaptor Sakura",
+      "issue": "Nakayoshi",
+      "credits": [
+        "clamp"
+      ],
+      "summary": "Ten-year-old Sakura Kinomoto accidentally releases a deck of magical Clow Cards from her father’s library and must recapture every spirit loose in town.",
+      "story": "CLAMP’s Nakayoshi classic paired luminous Art Nouveau illustrations and inventive costumes with gentle kindness, winning the Seiun Award and becoming a cornerstone of magical-girl manga.",
+      "source": "https://en.wikipedia.org/wiki/Cardcaptor_Sakura",
+      "next": "sailormoon",
+      "connection": "Serialized in the same Nakayoshi magazine as Sailor Moon, Cardcaptor Sakura carried the magical-girl genre into a gentler, intricately illustrated new chapter.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "1996–2000",
+      "characters": []
+    },
+    {
       "id": "jla97",
       "year": 1997,
       "era": "modern",
@@ -9745,7 +10733,7 @@
       "id": "threehundred",
       "year": 1998,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "300",
       "issue": "300 #1–5",
       "credits": [
@@ -9769,7 +10757,7 @@
       "id": "grasscutter",
       "year": 1998,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "Usagi Yojimbo: Grasscutter",
       "issue": "Usagi Yojimbo Vol. 3 #13–22",
       "credits": [
@@ -9839,6 +10827,56 @@
       ],
       "kind": "run",
       "span": "1998–present",
+      "characters": []
+    },
+    {
+      "id": "battlechasers",
+      "year": 1998,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Battle Chasers",
+      "issue": "Battle Chasers #1–9",
+      "credits": [
+        "madureira"
+      ],
+      "summary": "Nine-year-old Gully inherits her missing father’s magical gauntlets and joins gruff swordsman Garrison, wizard Knolan, and gentle war golem Calibretto.",
+      "story": "Launched under Image’s Cliffhanger imprint, Joe Madureira’s lush steampunk-fantasy series blended American comic energy with Japanese RPG adventure, inspiring a generation of illustrators.",
+      "source": "https://en.wikipedia.org/wiki/Battle_Chasers",
+      "next": "gen13",
+      "connection": "Like Gen¹³ at WildStorm, Joe Madureira’s Battle Chasers showcased the kinetic late-1990s art wave that fused superhero comics with manga and game design.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "1998–2001",
+      "characters": []
+    },
+    {
+      "id": "vagabond",
+      "year": 1998,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Vagabond",
+      "issue": "Weekly Morning",
+      "credits": [
+        "inoue"
+      ],
+      "summary": "Wild youth Shinmen Takezō leaves his village after the Battle of Sekigahara, walking a bloodied path toward enlightenment as swordsman Miyamoto Musashi.",
+      "story": "Following Slam Dunk, Takehiko Inoue adapted Eiji Yoshikawa’s novel Musashi with breathtaking sumi-ink brushwork—turning sword fights into quiet meditations on ego and nature before going on indefinite hiatus in 2015.",
+      "source": "https://en.wikipedia.org/wiki/Vagabond_(manga)",
+      "next": "slamdunk",
+      "connection": "After conquering sports manga with Slam Dunk, Takehiko Inoue pivoted to breathtaking historical brush-ink storytelling in Vagabond.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "1998–2015",
       "characters": []
     },
     {
@@ -10071,6 +11109,89 @@
       "span": "1999–2014",
       "characters": [
         "naruto-uzumaki"
+      ]
+    },
+    {
+      "id": "thegoon",
+      "year": 1999,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "The Goon",
+      "issue": "The Goon #1",
+      "credits": [
+        "epowell"
+      ],
+      "summary": "A square-jawed mob enforcer and his knife-happy sidekick Franky defend Lonely Street from a zombie-raising priest.",
+      "story": "Debuting in 1999 through Avatar Press before Eric Powell continued it under Albatross Exploding Funny Books and Dark Horse, The Goon mixes raucous monster-punching comedy with deeply felt Depression-era tragedy.",
+      "source": "https://en.wikipedia.org/wiki/The_Goon",
+      "next": "hellboy",
+      "connection": "Like Mike Mignola’s Hellboy, Eric Powell’s The Goon pairs hard-hitting pulp brawlers with folklore monsters and dark humor.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Horror",
+        "Comedy"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
+      "id": "darkvictory",
+      "year": 1999,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: Dark Victory",
+      "issue": "Batman: Dark Victory #0–13",
+      "credits": [
+        "loeb",
+        "sale"
+      ],
+      "summary": "While the Hangman killer targets Gotham’s police force, an isolated Batman takes in orphaned acrobat Dick Grayson.",
+      "story": "Jeph Loeb and Tim Sale’s direct sequel to The Long Halloween completes Gotham’s transition from mobsters to costumed freaks—and recasts Robin’s arrival as the moment Batman steps back from total solitude.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_Dark_Victory",
+      "next": "longhalloween",
+      "connection": "Picking up where The Long Halloween left off, Loeb and Sale paired a new holiday murder mystery with Dick Grayson’s origin as Robin.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "1999–2000",
+      "characters": [
+        "batman",
+        "robin",
+        "joker"
+      ]
+    },
+    {
+      "id": "samandtwitch",
+      "year": 1999,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Sam and Twitch",
+      "issue": "Sam and Twitch #1–19",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "Spawn’s homicide detectives step into the spotlight to investigate a brutal string of Mafia executions and corrupt New York precincts.",
+      "story": "Before transforming Marvel with Ultimate Spider-Man and Daredevil, Brian Michael Bendis honed his overlapping dialogue and gritty police-procedural craft on Todd McFarlane’s spin-off crime series.",
+      "source": "https://en.wikipedia.org/wiki/Sam_and_Twitch",
+      "next": "powers",
+      "connection": "Brian Michael Bendis carried the sharp detective voice of Sam and Twitch straight into Powers and Marvel’s Alias.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "1999–2001",
+      "characters": [
+        "spawn"
       ]
     },
     {
@@ -10335,7 +11456,7 @@
       "id": "conquerorworm",
       "year": 2001,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "Conqueror Worm",
       "issue": "Hellboy: Conqueror Worm #1",
       "credits": [
@@ -10461,6 +11582,33 @@
       "span": "2001–2010",
       "characters": [
         "edward-elric"
+      ]
+    },
+    {
+      "id": "ddyellow",
+      "year": 2001,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Daredevil: Yellow",
+      "issue": "Daredevil: Yellow #1–6",
+      "credits": [
+        "loeb",
+        "sale"
+      ],
+      "summary": "Grieving the loss of Karen Page, Matt Murdock writes her a letter remembering his hopeful early days in his father’s yellow-and-black suit.",
+      "story": "Kicking off Jeph Loeb and Tim Sale’s beloved Marvel ‘color’ trilogy, Daredevil: Yellow retells Stan Lee and Bill Everett’s origin through watercolor nostalgia and bittersweet romance.",
+      "source": "https://en.wikipedia.org/wiki/Daredevil:_Yellow",
+      "next": "spidermanblue",
+      "connection": "Daredevil: Yellow launched the same nostalgic Loeb-and-Sale ‘color’ series that continued with Spider-Man: Blue and Hulk: Gray.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Daredevil"
+      ],
+      "kind": "run",
+      "span": "2001–2002",
+      "characters": [
+        "daredevil"
       ]
     },
     {
@@ -10941,6 +12089,91 @@
       ]
     },
     {
+      "id": "marvel1602",
+      "year": 2003,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Marvel 1602",
+      "issue": "Marvel 1602 #1–8",
+      "credits": [
+        "gaiman"
+      ],
+      "summary": "In Elizabethan England, spymaster Sir Nicholas Fury investigates unnatural storms as Marvel’s heroes and villains emerge four hundred years too early.",
+      "story": "Neil Gaiman and Andy Kubert reimagined the X-Men, Spider-Man, Doctor Strange, and Doctor Doom in a rich historical fantasy—while hiding a clever time-travel mystery at the heart of the anomaly.",
+      "source": "https://en.wikipedia.org/wiki/Marvel_1602",
+      "next": "sandmanrun",
+      "connection": "Bringing the lush historical imagination of The Sandman to Marvel, Neil Gaiman recast the entire Silver Age pantheon in Elizabethan England.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantasy",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "2003–2004",
+      "characters": [
+        "spider-man",
+        "doctor-strange",
+        "doctor-doom",
+        "daredevil"
+      ]
+    },
+    {
+      "id": "hulkgray",
+      "year": 2003,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Hulk: Gray",
+      "issue": "Hulk: Gray #1–6",
+      "credits": [
+        "loeb",
+        "sale"
+      ],
+      "summary": "Bruce Banner looks back on the Hulk’s chaotic first forty-eight hours—when his skin was still gray and Betty Ross glimpsed the frightened man inside.",
+      "story": "Completing the original Loeb-and-Sale color trilogy alongside Daredevil: Yellow and Spider-Man: Blue, Hulk: Gray turns Jack Kirby’s monster debut into a tender gothic tragedy.",
+      "source": "https://en.wikipedia.org/wiki/Hulk:_Gray",
+      "next": "hulk",
+      "connection": "Hulk: Gray revisits the iconic 1962 debut issue with watercolor shadows and a poignant focus on Bruce Banner and Betty Ross.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2003–2004",
+      "characters": [
+        "hulk",
+        "iron-man"
+      ]
+    },
+    {
+      "id": "deathnote",
+      "year": 2003,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Death Note",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "ohba",
+        "obata"
+      ],
+      "summary": "Honor student Light Yagami picks up a Shinigami’s notebook that kills anyone whose name is written inside, sparking a high-stakes duel of intellect with eccentric detective L.",
+      "story": "Tsugumi Ohba and Takeshi Obata proved a Weekly Shōnen Jump thriller needed no fistfights—just locked rooms, surveillance cameras, and two brilliant minds trying to outthink each other.",
+      "source": "https://en.wikipedia.org/wiki/Death_Note",
+      "next": "monster",
+      "connection": "Like Naoki Urasawa’s Monster, Death Note turned a cat-and-mouse hunt between a charismatic killer and a relentless investigator into page-turning suspense.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "2003–2006",
+      "characters": []
+    },
+    {
       "id": "disassembled",
       "year": 2004,
       "era": "modern",
@@ -11138,7 +12371,7 @@
       "id": "bprd",
       "year": 2004,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "B.P.R.D.: Plague of Frogs",
       "issue": "B.P.R.D.: Plague of Frogs #1–5",
       "credits": [
@@ -11208,6 +12441,57 @@
       ],
       "kind": "run",
       "span": "2004–2005",
+      "characters": []
+    },
+    {
+      "id": "secretidentity",
+      "year": 2004,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Superman: Secret Identity",
+      "issue": "Superman: Secret Identity #1–4",
+      "credits": [
+        "busiek"
+      ],
+      "summary": "A Kansas teenager named Clark Kent—endlessly teased over his comic-book name—wakes up in the real world with Superman’s powers.",
+      "story": "Kurt Busiek and painter Stuart Immonen follow an ordinary Clark from awkward high-schooler to husband, father, and grandfather, crafting one of the warmest, most grounded Superman stories ever told.",
+      "source": "https://en.wikipedia.org/wiki/Superman:_Secret_Identity",
+      "next": "forallseasons",
+      "connection": "Like Superman for All Seasons, Kurt Busiek’s Secret Identity focuses on Clark Kent’s quiet humanity across the seasons of a life.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2004",
+      "characters": [
+        "superman"
+      ]
+    },
+    {
+      "id": "punishermax",
+      "year": 2004,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "The Punisher MAX: In the Beginning",
+      "issue": "The Punisher #1–6",
+      "credits": [
+        "ennis"
+      ],
+      "summary": "An aging Frank Castle wages an unvarnished war on organized crime while an old ally from his past returns working for the CIA.",
+      "story": "Freed from superhero crossovers under Marvel’s MAX imprint, Garth Ennis and Lewis Larosa stripped away the black comedy of Welcome Back, Frank to launch one of the grittiest crime runs in modern comics.",
+      "source": "https://en.wikipedia.org/wiki/The_Punisher_(2004_series)",
+      "next": "welcomebackfrank",
+      "connection": "After reviving Frank Castle with dark satire in Welcome Back, Frank, Garth Ennis took the character into stark crime-fiction territory in Punisher MAX.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2004",
       "characters": []
     },
     {
@@ -11318,6 +12602,115 @@
       ],
       "kind": "run",
       "span": "2005–2008",
+      "characters": []
+    },
+    {
+      "id": "undertheredhood",
+      "year": 2005,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: Under the Red Hood",
+      "issue": "Batman #635–641 · #645–650 · Annual #25",
+      "credits": [
+        "winick"
+      ],
+      "summary": "A ruthless new crime lord wearing the Red Hood seizes Gotham’s underworld and forces Batman to confront Jason Todd’s return from the grave.",
+      "story": "Judd Winick’s taut thriller reversed one of comics’ most famous deaths, turning the second Robin into a lethal foil who challenges Bruce Wayne’s refusal to cross the line against the Joker.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_Under_the_Hood",
+      "next": "deathinthefamily",
+      "connection": "Seventeen years after readers voted to kill Jason Todd in A Death in the Family, Under the Red Hood brought him back to test Batman’s moral code.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "run",
+      "span": "2005–2006",
+      "characters": [
+        "batman",
+        "joker",
+        "robin"
+      ]
+    },
+    {
+      "id": "newavengers05",
+      "year": 2005,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "New Avengers: Breakout",
+      "issue": "The New Avengers #1–6",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "A massive supervillain breakout at the Raft throws Captain America, Iron Man, Spider-Man, Wolverine, and Luke Cage together as a brand-new Avengers team.",
+      "story": "Brian Michael Bendis and David Finch rebuilt the Avengers around Marvel’s biggest solo stars, launching an eight-year flagship era that anchored House of M, Civil War, Secret Invasion, and Siege.",
+      "source": "https://en.wikipedia.org/wiki/The_New_Avengers_(comics)",
+      "next": "disassembled",
+      "connection": "Rising directly from the ashes of Avengers Disassembled, New Avengers put Spider-Man and Wolverine on Earth’s Mightiest Heroes for the first time.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "2005",
+      "characters": [
+        "captain-america",
+        "iron-man",
+        "spider-man",
+        "wolverine"
+      ]
+    },
+    {
+      "id": "fearagent",
+      "year": 2005,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Fear Agent",
+      "issue": "Fear Agent #1–32",
+      "credits": [
+        "remender"
+      ],
+      "summary": "Hard-drinking Texas alien exterminator Heath Huston stumbles from pulp raygun shootouts into a devastating time-travel war to save humanity.",
+      "story": "Co-created by Rick Remender with Tony Moore and Jerome Opeña, Fear Agent debuted at Image before concluding at Dark Horse—disguising an aching tragedy about guilt and redemption inside EC-style sci-fi.",
+      "source": "https://en.wikipedia.org/wiki/Fear_Agent",
+      "next": "blackscience",
+      "connection": "Fear Agent established the pulp sci-fi heartbreak that Rick Remender later pushed across dimensions in Black Science.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2005–2011",
+      "characters": []
+    },
+    {
+      "id": "vinlandsaga",
+      "year": 2005,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Vinland Saga",
+      "issue": "Weekly Shōnen Magazine / Monthly Afternoon",
+      "credits": [
+        "yukimura"
+      ],
+      "summary": "Consumed by hatred after his father’s murder, young Viking Thorfinn joins the mercenary band of his father’s killer Askeladd—only to discover a harder path than revenge.",
+      "story": "Makoto Yukimura’s sweeping historical saga evolves from ferocious 11th-century Viking warfare into a deeply moving tale of redemption, forgiveness, and the dream of a peaceful land across the sea.",
+      "source": "https://en.wikipedia.org/wiki/Vinland_Saga_(manga)",
+      "next": "berserk",
+      "connection": "Often hailed alongside Berserk and Vagabond as a pillar of modern seinen manga, Vinland Saga follows a rage-filled young warrior toward hard-won grace.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Drama",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2005–2025",
       "characters": []
     },
     {
@@ -11686,6 +13079,57 @@
       "characters": []
     },
     {
+      "id": "mouseguard",
+      "year": 2006,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Mouse Guard: Fall 1152",
+      "issue": "Mouse Guard: Fall 1152 #1–6",
+      "credits": [
+        "petersen"
+      ],
+      "summary": "Three sworn protectors of the Mouse Guard brave predators, harsh weather, and a hidden rebellion to keep the roads between mouse cities open.",
+      "story": "Published by Archaia in distinctive square issues, David Petersen’s richly illustrated medieval saga treats its tiny heroes with complete earnestness, capturing the wonder and danger of an untamed woodland world.",
+      "source": "https://en.wikipedia.org/wiki/Mouse_Guard",
+      "next": "bone",
+      "connection": "Like Jeff Smith’s Bone, Mouse Guard uses expressive animal protagonists to deliver an all-ages epic with real stakes and classic fantasy craft.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2006–2007",
+      "characters": []
+    },
+    {
+      "id": "kingdommanga",
+      "year": 2006,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Kingdom",
+      "issue": "Weekly Young Jump",
+      "credits": [
+        "yhara"
+      ],
+      "summary": "War orphan Xin dreams of becoming a Great General Under the Heavens as he fights beside young King Ying Zheng to unify Warring States China.",
+      "story": "Yasuhisa Hara’s colossal historical epic blends blistering battlefield tactics, political court intrigue, and larger-than-life generals into one of the highest-selling manga series of all time.",
+      "source": "https://en.wikipedia.org/wiki/Kingdom_(manga)",
+      "next": "vinlandsaga",
+      "connection": "Debuting a year after Vinland Saga, Yasuhisa Hara’s Kingdom brought thunderous large-scale military strategy to historical seinen manga.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2006–present",
+      "characters": []
+    },
+    {
       "id": "bethlehem",
       "year": 2007,
       "era": "modern",
@@ -11841,6 +13285,85 @@
       "kind": "run",
       "span": "2007–2008",
       "characters": []
+    },
+    {
+      "id": "umbrellaacademy",
+      "year": 2007,
+      "era": "modern",
+      "pub": "DarkHorse",
+      "name": "The Umbrella Academy: Apocalypse Suite",
+      "issue": "The Umbrella Academy: Apocalypse Suite #1–6",
+      "credits": [
+        "gway",
+        "gba"
+      ],
+      "summary": "Six surviving superpowered siblings reunite after their adoptive father’s death just as one of their own threatens to end the world in a symphony.",
+      "story": "Gerard Way and Gabriel Bá won the Eisner Award for this Dark Horse miniseries, fusing Grant Morrison-style surrealism, gothic whimsy, and sharp family dysfunction into a wildly original superhero adventure.",
+      "source": "https://en.wikipedia.org/wiki/The_Umbrella_Academy:_Apocalypse_Suite",
+      "next": "doompatrol89",
+      "connection": "Gerard Way wore his love of Grant Morrison’s Doom Patrol on his sleeve, turning eccentric outsiders into an unforgettable dysfunctional family.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2007–2008",
+      "characters": []
+    },
+    {
+      "id": "thor07",
+      "year": 2007,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Thor: Reborn",
+      "issue": "Thor Vol. 3 #1–6",
+      "credits": [
+        "straczynski"
+      ],
+      "summary": "Returning from Ragnarok, Thor rebuilds Asgard floating above Broxton, Oklahoma, and travels the Earth to awaken his fellow gods from human hosts.",
+      "story": "J. Michael Straczynski and Olivier Coipel revitalized the God of Thunder with mythic grandeur and small-town warmth—including an unforgettable confrontation with Iron Man over Civil War.",
+      "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+      "next": "siege",
+      "connection": "Moving Asgard above Broxton, Oklahoma set the stage for Norman Osborn’s climactic assault in Siege.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "run",
+      "span": "2007–2008",
+      "characters": [
+        "thor",
+        "iron-man"
+      ]
+    },
+    {
+      "id": "messiahcomplex",
+      "year": 2007,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "X-Men: Messiah Complex",
+      "issue": "X-Men: Messiah Complex #1 · Uncanny X-Men #492–494",
+      "credits": [
+        "brubaker"
+      ],
+      "summary": "The first mutant baby born since House of M triggers a desperate race between the X-Men, Mister Sinister’s Marauders, and the Purifiers.",
+      "story": "Kicked off by Ed Brubaker and Marc Silvestri, this tightly plotted crossover reshaped the X-Men for the next decade—pushing Cyclops into wartime leadership and launching Cable’s mission to protect Hope.",
+      "source": "https://en.wikipedia.org/wiki/X-Men:_Messiah_Complex",
+      "next": "house",
+      "connection": "Messiah Complex directly answered the ‘No More Mutants’ crisis from House of M with the birth of mutantkind’s first new child.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "X-Men"
+      ],
+      "kind": "run",
+      "span": "2007–2008",
+      "characters": [
+        "wolverine"
+      ]
     },
     {
       "id": "final",
@@ -12073,6 +13596,62 @@
       "kind": "run",
       "span": "2008–2016",
       "characters": []
+    },
+    {
+      "id": "batmanrip",
+      "year": 2008,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman R.I.P.",
+      "issue": "Batman #676–681",
+      "credits": [
+        "morrison"
+      ],
+      "summary": "The enigmatic Black Glove dismantles Bruce Wayne’s psyche, leaving only a garish backup personality—the Batman of Zur-En-Arrh—to fight back.",
+      "story": "Grant Morrison and Tony S. Daniel synthesized decades of Silver Age oddities into a relentless psychological siege, proving that Batman had planned even for the destruction of his own mind.",
+      "source": "https://en.wikipedia.org/wiki/Batman_R.I.P.",
+      "next": "damian",
+      "connection": "The clues planted in Batman and Son detonate in Batman R.I.P., leading straight into Final Crisis and Batman Reborn.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "run",
+      "span": "2008",
+      "characters": [
+        "batman",
+        "joker",
+        "robin"
+      ]
+    },
+    {
+      "id": "supermanbrainiac",
+      "year": 2008,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Superman: Brainiac",
+      "issue": "Action Comics #866–870",
+      "credits": [
+        "johns",
+        "frank"
+      ],
+      "summary": "Superman learns that every Brainiac he ever fought was only a probe—and the true collector of worlds is coming for Earth.",
+      "story": "Geoff Johns and Gary Frank restored Brainiac as a terrifying cosmic menace, bringing the bottled city of Kandor back to Earth while delivering a devastating personal loss in Smallville.",
+      "source": "https://en.wikipedia.org/wiki/Brainiac_(story_arc)",
+      "next": "brainiac",
+      "connection": "Fifty years after Brainiac’s 1958 debut, Geoff Johns and Gary Frank reinvented the collector of worlds for modern readers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Cosmic"
+      ],
+      "kind": "run",
+      "span": "2008",
+      "characters": [
+        "superman"
+      ]
     },
     {
       "id": "reborn",
@@ -12308,6 +13887,86 @@
       "characters": []
     },
     {
+      "id": "asteriospolyp",
+      "year": 2009,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Asterios Polyp",
+      "issue": "Asterios Polyp (Graphic Novel)",
+      "credits": [
+        "mazzucchelli"
+      ],
+      "summary": "After lightning destroys his Manhattan apartment, a rigid architecture professor boards a bus to nowhere and starts over as a small-town mechanic.",
+      "story": "David Mazzucchelli spent a decade crafting this Pantheon graphic novel, assigning every character their own typeface, color palette, and geometric line style so the medium itself tells the story of a man learning to see others.",
+      "source": "https://en.wikipedia.org/wiki/Asterios_Polyp",
+      "next": "yearone",
+      "connection": "Two decades after drawing Batman: Year One, David Mazzucchelli pushed comic-book form to its limits in a solo graphic novel masterpiece.",
+      "cover": "",
+      "role_overrides": {
+        "mazzucchelli": "Writer & artist"
+      },
+      "tags": [
+        "Creator-Owned",
+        "Drama"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
+      "id": "darkavengers",
+      "year": 2009,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Dark Avengers: Assemble",
+      "issue": "Dark Avengers #1–6",
+      "credits": [
+        "bendis"
+      ],
+      "summary": "After Secret Invasion, Norman Osborn takes over national security, dons Iron Patriot armor, and disguises supervillains as Marvel’s premier heroes.",
+      "story": "Brian Michael Bendis and Mike Deodato turned Dark Reign’s premise into black-humored superhero suspense, pairing Bullseye as Hawkeye and Venom as Spider-Man under Osborn’s increasingly unstable command.",
+      "source": "https://en.wikipedia.org/wiki/Dark_Avengers",
+      "next": "secretinvasion",
+      "connection": "Norman Osborn’s lethal shot at the end of Secret Invasion handed him the keys to the Marvel Universe and birthed the Dark Avengers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers"
+      ],
+      "kind": "run",
+      "span": "2009",
+      "characters": [
+        "venom",
+        "doctor-doom"
+      ]
+    },
+    {
+      "id": "attackontitan",
+      "year": 2009,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Attack on Titan",
+      "issue": "Bessatsu Shōnen Magazine",
+      "credits": [
+        "isayama"
+      ],
+      "summary": "When a colossal Titan smashes through humanity’s outermost wall, Eren Yeager joins the Scout Regiment to fight back and unlock the secret locked in his father’s basement.",
+      "story": "Hajime Isayama’s dark survival thriller captivated the world with relentless twists, soaring vertical-maneuver action, and an expanding mystery that inverted everything readers thought they knew.",
+      "source": "https://en.wikipedia.org/wiki/Attack_on_Titan",
+      "next": "fullmetal",
+      "connection": "Like Fullmetal Alchemist, Attack on Titan builds an intricate military-fantasy world where every early clue pays off in a massive overarching conspiracy.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2009–2021",
+      "characters": []
+    },
+    {
       "id": "brucereturns",
       "year": 2010,
       "era": "modern",
@@ -12461,6 +14120,31 @@
       ],
       "kind": "issue",
       "span": "",
+      "characters": []
+    },
+    {
+      "id": "orcstain",
+      "year": 2010,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Orc Stain",
+      "issue": "Orc Stain #1–7",
+      "credits": [
+        "stokoe"
+      ],
+      "summary": "In a wild, hand-drawn fantasy wasteland where prized gronch are currency, a one-eyed orc safecracker draws the wrath of a towering warlord.",
+      "story": "Written, drawn, and colored by James Stokoe, Orc Stain burst with hallucinatory detail, inventive ecology, and kinetic martial-arts choreography unlike anything else on the stands.",
+      "source": "https://en.wikipedia.org/wiki/Orc_Stain",
+      "next": "headlopper",
+      "connection": "Both Orc Stain and Head Lopper celebrate idiosyncratic, artist-driven sword-and-sorcery at Image Comics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "2010–2012",
       "characters": []
     },
     {
@@ -12676,6 +14360,35 @@
       "kind": "run",
       "span": "2011–2019",
       "characters": []
+    },
+    {
+      "id": "blackmirror",
+      "year": 2011,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: The Black Mirror",
+      "issue": "Detective Comics #871–881",
+      "credits": [
+        "snyder"
+      ],
+      "summary": "Dick Grayson’s turn as Batman collides with Commissioner Gordon’s chilling suspicion that his estranged son James Jr. is a psychopath.",
+      "story": "Scott Snyder’s breakout DC run, illustrated by Jock and Francesco Francavilla, cast Gotham City itself as a haunted predator and set the gothic tone for Snyder’s decade on Batman.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_The_Black_Mirror",
+      "next": "court",
+      "connection": "Right after The Black Mirror’s acclaim on Detective Comics, Scott Snyder launched Batman’s New 52 era with The Court of Owls.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman",
+        "Mystery",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2011",
+      "characters": [
+        "batman",
+        "robin"
+      ]
     },
     {
       "id": "avx",
@@ -12936,7 +14649,7 @@
       "id": "hellboyinhell",
       "year": 2012,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "Hellboy in Hell",
       "issue": "Hellboy in Hell #1–10",
       "credits": [
@@ -12956,6 +14669,116 @@
       "span": "2012–2016",
       "characters": [
         "hellboy"
+      ]
+    },
+    {
+      "id": "revival12",
+      "year": 2012,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Revival",
+      "issue": "Revival #1–47",
+      "credits": [
+        "seeley"
+      ],
+      "summary": "In snowbound Wausau, Wisconsin, the recently deceased walk out of the morgue—not as mindless zombies, but as unsettling versions of their old selves.",
+      "story": "Tim Seeley and Mike Norton pitched Revival as ‘rural noir,’ weaving a tense small-town police mystery around Officer Dana Cypress as quarantine walls close around her family.",
+      "source": "https://en.wikipedia.org/wiki/Revival_(comics)",
+      "next": "walkingdead",
+      "connection": "Where The Walking Dead turned the undead into a global apocalypse, Revival quarantined them inside a snowbound Wisconsin murder mystery.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Horror",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "2012–2017",
+      "characters": []
+    },
+    {
+      "id": "onepunchman",
+      "year": 2012,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "One-Punch Man",
+      "issue": "Tonari no Young Jump",
+      "credits": [
+        "one",
+        "murata"
+      ],
+      "summary": "Bald ‘hero for fun’ Saitama trained so hard he defeats every monster in a single punch—leaving him hilariously bored amid a world of flashy S-Class heroes.",
+      "story": "Launching in 2012 as Yusuke Murata’s full-scale manga remake of ONE’s deadpan webcomic satire, One-Punch Man pairs razor-sharp superhero comedy with some of the most kinetic action spreads in modern manga.",
+      "source": "https://en.wikipedia.org/wiki/One-Punch_Man",
+      "next": "heroacademia",
+      "connection": "Both One-Punch Man and My Hero Academia play with ranked professional hero associations, approaching superhero tropes from opposite comic angles.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Comedy"
+      ],
+      "kind": "run",
+      "span": "2012–present",
+      "characters": []
+    },
+    {
+      "id": "haikyu",
+      "year": 2012,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Haikyu!!",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "furudate"
+      ],
+      "summary": "Undersized volleyball dynamo Shōyō Hinata teams up with intense setter Tobio Kageyama to lift Karasuno High’s ‘flightless crows’ back to nationals.",
+      "story": "Haruichi Furudate’s electrifying pacing, soaring mid-air layouts, and heartfelt respect for every rival team made Haikyu!! the defining sports manga of the 2010s.",
+      "source": "https://en.wikipedia.org/wiki/Haikyu!!",
+      "next": "slamdunk",
+      "connection": "Two decades after Slam Dunk ruled Weekly Shōnen Jump, Haikyu!! recaptured that same electric blend of underdog humor and breathless match tension.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Sports"
+      ],
+      "kind": "run",
+      "span": "2012–2020",
+      "characters": []
+    },
+    {
+      "id": "avengersworld",
+      "year": 2013,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Avengers: Avengers World",
+      "issue": "Avengers Vol. 5 #1–6",
+      "credits": [
+        "hickman"
+      ],
+      "summary": "Captain America and Iron Man expand the Avengers into an eighteen-member ‘Avengers Machine’ to answer a terrifying cosmic transformation on Mars.",
+      "story": "Jonathan Hickman and Jerome Opeña opened a sprawling three-year sci-fi saga running in tandem with New Avengers—building brick by brick toward Infinity and the collapse of the multiverse in Secret Wars.",
+      "source": "https://en.wikipedia.org/wiki/Avengers_(comics)",
+      "next": "infinity",
+      "connection": "The Builders and Mars mysteries introduced in Avengers World escalated directly into Jonathan Hickman’s Infinity and Secret Wars.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Avengers",
+        "Cosmic"
+      ],
+      "kind": "run",
+      "span": "2013",
+      "characters": [
+        "captain-america",
+        "iron-man",
+        "thor",
+        "hulk",
+        "spider-man",
+        "wolverine"
       ]
     },
     {
@@ -13234,6 +15057,33 @@
       "kind": "issue",
       "span": "",
       "characters": []
+    },
+    {
+      "id": "zeroyear",
+      "year": 2013,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Batman: Zero Year",
+      "issue": "Batman #21–27 · #29–33",
+      "credits": [
+        "snyder",
+        "capullo"
+      ],
+      "summary": "In his earliest days as a vigilante, Bruce Wayne battles the Red Hood Gang before the Riddler plunges a flooded, overgrown Gotham into darkness.",
+      "story": "Scott Snyder and Greg Capullo traded Year One’s muted rain for neon-lit pulp spectacle, turning Batman’s origin into a survival epic that proves Gotham needs a hero who inspires hope, not just fear.",
+      "source": "https://en.wikipedia.org/wiki/Batman:_Zero_Year",
+      "next": "yearone",
+      "connection": "Zero Year offered a bold, colorful New 52 counterpart to Frank Miller and David Mazzucchelli’s noir origin in Batman: Year One.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Batman"
+      ],
+      "kind": "run",
+      "span": "2013–2014",
+      "characters": [
+        "batman"
+      ]
     },
     {
       "id": "multiversity",
@@ -13681,6 +15531,56 @@
       ]
     },
     {
+      "id": "outcast14",
+      "year": 2014,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Outcast",
+      "issue": "Outcast #1–48",
+      "credits": [
+        "kirkman"
+      ],
+      "summary": "Haunted by demonic possessions since childhood, Kyle Barnes teams up with tough-minded Reverend Anderson to uncover why darkness follows his family.",
+      "story": "Robert Kirkman and Paul Azaceta traded The Walking Dead’s survival action for slow-burn Southern Gothic dread, turning exorcism into a chilling town-wide conspiracy.",
+      "source": "https://en.wikipedia.org/wiki/Outcast_by_Kirkman_and_Azaceta",
+      "next": "walkingdead",
+      "connection": "After conquering zombie horror with The Walking Dead, Robert Kirkman explored intimate demonic suspense in Outcast.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2014–2021",
+      "characters": []
+    },
+    {
+      "id": "autumnlands",
+      "year": 2014,
+      "era": "modern",
+      "pub": "Image",
+      "name": "The Autumnlands: Tooth & Claw",
+      "issue": "The Autumnlands #1–14",
+      "credits": [
+        "busiek"
+      ],
+      "summary": "When magic begins to fail in a floating city of animal-folk wizards, their desperate spell summons a bewildered human soldier from our world.",
+      "story": "Kurt Busiek and Benjamin Dewey crafted a richly textured sword-and-sorcery epic where a young dog-folk scholar and a modern veteran must survive a brutal fall from the sky.",
+      "source": "https://imagecomics.com/comics/series/the-autumnlands",
+      "next": "astrocity",
+      "connection": "Nearly two decades after launching Astro City at Image, Kurt Busiek returned to the publisher for lush creator-owned high fantasy.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "2014–2017",
+      "characters": []
+    },
+    {
       "id": "wars",
       "year": 2015,
       "era": "modern",
@@ -13950,6 +15850,117 @@
       "characters": []
     },
     {
+      "id": "darkseidwar",
+      "year": 2015,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Justice League: The Darkseid War",
+      "issue": "Justice League #40–50",
+      "credits": [
+        "johns"
+      ],
+      "summary": "Caught between Darkseid and the Anti-Monitor, the Justice League absorbs cosmic power—turning Batman into the God of Knowledge and Lex Luthor into Apokolips’s ruler.",
+      "story": "Geoff Johns and Jason Fabok capped the New 52 Justice League run with a widescreen clash of DC’s two greatest cosmic villains, planting the mystery of the Three Jokers and setting up DC Rebirth.",
+      "source": "https://en.wikipedia.org/wiki/Darkseid_War",
+      "next": "crisis",
+      "connection": "Thirty years after Crisis on Infinite Earths, Geoff Johns pitted the Anti-Monitor directly against Jack Kirby’s Darkseid.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Justice League",
+        "Fourth World",
+        "Cosmic"
+      ],
+      "kind": "run",
+      "span": "2015–2016",
+      "characters": [
+        "batman",
+        "superman",
+        "wonder-woman",
+        "lex-luthor",
+        "flash",
+        "green-lantern"
+      ]
+    },
+    {
+      "id": "ihatefairyland",
+      "year": 2015,
+      "era": "modern",
+      "pub": "Image",
+      "name": "I Hate Fairyland",
+      "issue": "I Hate Fairyland #1–20",
+      "credits": [
+        "syoung"
+      ],
+      "summary": "Trapped in a candy-colored storybook kingdom for twenty-seven years without aging, a perpetually six-year-old Gertrude hacks her way toward the exit.",
+      "story": "Skottie Young’s wild cartoon mayhem turned classic portal-fantasy tropes upside down, contrasting pastel fairy-tale art with gleefully outrageous slapstick.",
+      "source": "https://en.wikipedia.org/wiki/I_Hate_Fairyland",
+      "next": "chew",
+      "connection": "Like Chew, Skottie Young’s I Hate Fairyland proved expressive, high-energy cartooning could fuel a smash-hit Image ongoing.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Comedy",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "2015–2018",
+      "characters": []
+    },
+    {
+      "id": "huck",
+      "year": 2015,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Huck",
+      "issue": "Huck #1–6",
+      "credits": [
+        "millar"
+      ],
+      "summary": "A gentle gas-station attendant in a sleepy coastal town secretly uses his superpowers to do one good deed every day—until the outside world discovers him.",
+      "story": "Mark Millar and Rafael Albuquerque stepped away from cynicism to tell a heartfelt modern fable about kindness, small-town loyalty, and what a hero looks like without a costume.",
+      "source": "https://en.wikipedia.org/wiki/Mark_Millar",
+      "next": "jupiterslegacy",
+      "connection": "In sharp contrast to the generational tragedy of Jupiter’s Legacy, Mark Millar’s Huck celebrates pure, unironic superhero goodness.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2015–2016",
+      "characters": []
+    },
+    {
+      "id": "klaus",
+      "year": 2015,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Klaus",
+      "issue": "Klaus #1–7",
+      "credits": [
+        "morrison",
+        "mora"
+      ],
+      "summary": "A lone woodsman and his white wolf ride into the oppressed town of Grimsvig, sparking a mythic heroic-fantasy origin for Santa Claus.",
+      "story": "Published by BOOM! Studios, Grant Morrison and Dan Mora reimagined Father Christmas as a Conan-meets-Batman frontier hero battling a tyrant baron and an ancient winter demon across seven snow-swept issues.",
+      "source": "https://en.wikipedia.org/wiki/Klaus_(comics)",
+      "next": "mouseguard",
+      "connection": "Like Mouse Guard, Grant Morrison and Dan Mora’s Klaus brings earnest, lavishly illustrated folklore adventure to modern indie fantasy.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2015–2016",
+      "characters": []
+    },
+    {
       "id": "allstarbatman",
       "year": 2016,
       "era": "modern",
@@ -14127,7 +16138,7 @@
       "id": "blackhammer",
       "year": 2016,
       "era": "modern",
-      "pub": "Indie",
+      "pub": "DarkHorse",
       "name": "Black Hammer",
       "issue": "Black Hammer #1–13",
       "credits": [
@@ -14375,6 +16386,62 @@
       "kind": "run",
       "span": "2017–2018",
       "characters": []
+    },
+    {
+      "id": "doomsdayclock",
+      "year": 2018,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Doomsday Clock",
+      "issue": "Doomsday Clock #1–12",
+      "credits": [
+        "johns",
+        "frank"
+      ],
+      "summary": "Ozymandias crosses into the DC Universe hunting Doctor Manhattan, whose cold detachment collides with Superman’s enduring optimism.",
+      "story": "Geoff Johns and Gary Frank used Watchmen’s nine-panel grid to stage a philosophical reckoning between cynicism and hope, restoring the Justice Society and Legion of Super-Heroes to DC continuity.",
+      "source": "https://en.wikipedia.org/wiki/Doomsday_Clock_(comics)",
+      "next": "watch",
+      "connection": "More than thirty years after Watchmen reshaped comics, Doomsday Clock brought Doctor Manhattan face to face with Superman.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "2018–2020",
+      "characters": [
+        "superman",
+        "batman"
+      ]
+    },
+    {
+      "id": "thanoswins",
+      "year": 2018,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Thanos Wins",
+      "issue": "Thanos #13–18",
+      "credits": [
+        "cates"
+      ],
+      "summary": "Dragged millions of years into the future by a maniacal Cosmic Ghost Rider, Thanos meets the older King Thanos who has slaughtered the entire universe.",
+      "story": "Donny Cates and Geoff Shaw delivered heavy-metal cosmic carnage with a wicked twist—introducing Cosmic Ghost Rider and propelling Cates straight onto Venom and Silver Surfer: Black.",
+      "source": "https://en.wikipedia.org/wiki/Cosmic_Ghost_Rider",
+      "next": "surferblack",
+      "connection": "Thanos Wins introduced Donny Cates’s cosmic voice at Marvel, leading directly to Silver Surfer: Black and Venom.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Cosmic"
+      ],
+      "kind": "run",
+      "span": "2018",
+      "characters": [
+        "silver-surfer",
+        "hulk"
+      ]
     },
     {
       "id": "manofsteel",
@@ -14629,6 +16696,108 @@
       "characters": []
     },
     {
+      "id": "icecreamman",
+      "year": 2018,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Ice Cream Man",
+      "issue": "Ice Cream Man #1",
+      "credits": [
+        "wmprince"
+      ],
+      "summary": "A sinister ice cream vendor cruises quiet suburban streets, serving up surreal nightmares and standalone tales of creeping dread.",
+      "story": "W. Maxwell Prince and Martín Morazzo turned Ice Cream Man into modern comics’ premier horror anthology—experimenting with palindromic issues, picture-book parodies, and Twilight Zone unease.",
+      "source": "https://en.wikipedia.org/wiki/Ice_Cream_Man_(comics)",
+      "next": "gideonfalls",
+      "connection": "Debuting in the same year as Gideon Falls, Ice Cream Man helped make Image Comics the modern home of literary psychological horror.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Horror"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
+      "id": "magicorder",
+      "year": 2018,
+      "era": "modern",
+      "pub": "Image",
+      "name": "The Magic Order",
+      "issue": "The Magic Order #1–6",
+      "credits": [
+        "millar"
+      ],
+      "summary": "Five families of magicians who live ordinary lives by day and guard the world from monsters by night find themselves hunted by a ruthless assassin.",
+      "story": "Mark Millar and Olivier Coipel combined Sopranos-style family intrigue with dazzling urban fantasy, inaugurating Netflix’s first original Millarworld comic series.",
+      "source": "https://en.wikipedia.org/wiki/The_Magic_Order",
+      "next": "chrononauts",
+      "connection": "Following Chrononauts and Huck, The Magic Order kicked off Mark Millar’s high-concept fantasy slate at Image.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "2018–2019",
+      "characters": []
+    },
+    {
+      "id": "jujutsukaisen",
+      "year": 2018,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Jujutsu Kaisen",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "akutami"
+      ],
+      "summary": "After swallowing a cursed talisman to save his friends, athletic teen Yuji Itadori becomes the vessel of ancient curse king Ryomen Sukuna and joins Tokyo Jujutsu High.",
+      "story": "Gege Akutami merged razor-sharp supernatural martial arts, eerie folklore horror, and charismatic mentor Satoru Gojo into one of Weekly Shōnen Jump’s biggest global hits.",
+      "source": "https://en.wikipedia.org/wiki/Jujutsu_Kaisen",
+      "next": "bleach",
+      "connection": "Inspired openly by Bleach and Hunter × Hunter, Jujutsu Kaisen updated stylish supernatural sword-and-sorcery combat for a new generation.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2018–2024",
+      "characters": []
+    },
+    {
+      "id": "chainsawman",
+      "year": 2018,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Chainsaw Man",
+      "issue": "Weekly Shōnen Jump / Shōnen Jump+",
+      "credits": [
+        "fujimoto"
+      ],
+      "summary": "Impoverished devil hunter Denji fuses with his tiny chainsaw dog Pochita and is drafted into Public Safety’s chaotic war against devils born of human fear.",
+      "story": "Tatsuki Fujimoto’s breakneck pace, dark B-movie humor, and startling bursts of tenderness turned Denji’s simple dreams of toast with jam into one of the most talked-about manga of the 2020s, concluding Part 2 in March 2026.",
+      "source": "https://en.wikipedia.org/wiki/Chainsaw_Man",
+      "next": "jujutsukaisen",
+      "connection": "Launching the same year in Weekly Shōnen Jump, Chainsaw Man and Jujutsu Kaisen spearheaded a darker, faster new wave of monster-hunting shōnen.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2018–2026",
+      "characters": []
+    },
+    {
       "id": "krakoa",
       "year": 2019,
       "era": "modern",
@@ -14834,6 +17003,85 @@
       ],
       "kind": "issue",
       "span": "",
+      "characters": []
+    },
+    {
+      "id": "upinthesky",
+      "year": 2019,
+      "era": "modern",
+      "pub": "DC",
+      "name": "Superman: Up in the Sky",
+      "issue": "Superman: Up in the Sky #1–6",
+      "credits": [
+        "king"
+      ],
+      "summary": "Leaving Metropolis behind, Superman crosses the galaxy—facing alien gladiators, impossible riddles, and a race against the Flash—to rescue one kidnapped little girl.",
+      "story": "Tom King and Andy Kubert structured twelve punchy chapters around a single question: how far will Superman go for one life? The answer is a timeless distillation of why Clark Kent never gives up.",
+      "source": "https://en.wikipedia.org/wiki/Superman:_Up_in_the_Sky",
+      "next": "allstar",
+      "connection": "Like All-Star Superman, Up in the Sky uses episodic cosmic trials to show that Superman’s greatest power is his compassion.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Superman"
+      ],
+      "kind": "run",
+      "span": "2019–2020",
+      "characters": [
+        "superman",
+        "flash"
+      ]
+    },
+    {
+      "id": "ascender",
+      "year": 2019,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Ascender",
+      "issue": "Ascender #1–18",
+      "credits": [
+        "lemire"
+      ],
+      "summary": "Ten years after the fall of technology, magic rules the galaxy—until young Mila stumbles upon Bandit, a fugitive robot dog from the old world.",
+      "story": "Jeff Lemire and watercolorist Dustin Nguyen transformed their sci-fi hit Descender into a sweeping space-fantasy sequel, pitting a grieving father and daughter against a vampire witch.",
+      "source": "https://en.wikipedia.org/wiki/Descender_(comics)",
+      "next": "descender",
+      "connection": "Ascender jumps a decade forward from Descender, trading sleek space opera for hand-painted dark fantasy while continuing TIM-21’s legacy.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy",
+        "Robots"
+      ],
+      "kind": "run",
+      "span": "2019–2021",
+      "characters": []
+    },
+    {
+      "id": "spyxfamily",
+      "year": 2019,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Spy × Family",
+      "issue": "Shōnen Jump+",
+      "credits": [
+        "endo"
+      ],
+      "summary": "Master spy Twilight builds a fake family to infiltrate an elite academy—unaware that his new wife is a deadly assassin and his adopted daughter can read minds.",
+      "story": "Tatsuya Endo’s sparkling Shōnen Jump+ breakout blends Cold War espionage farce with warm found-family comedy, powered by six-year-old Anya’s priceless reactions.",
+      "source": "https://en.wikipedia.org/wiki/Spy_%C3%97_Family",
+      "next": "mashle",
+      "connection": "Alongside Mashle, Spy × Family showed how sharp comedic timing and lovable oddball casts could dominate modern Shōnen Jump.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Comedy"
+      ],
+      "kind": "run",
+      "span": "2019–present",
       "characters": []
     },
     {
@@ -15070,6 +17318,32 @@
       ]
     },
     {
+      "id": "pulp20",
+      "year": 2020,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Pulp",
+      "issue": "Pulp (Graphic Novel)",
+      "credits": [
+        "brubaker",
+        "phillips"
+      ],
+      "summary": "In 1939 New York, an aging pulp-Western writer with a secret outlaw past plots one last heist to secure his wife’s future.",
+      "story": "Ed Brubaker and Sean Phillips delivered a lean, sun-baked hardcover novella that bridges the dying frontier and the shadow of World War II, earning wide acclaim as one of their finest collaborations.",
+      "source": "https://en.wikipedia.org/wiki/Ed_Brubaker",
+      "next": "reckless",
+      "connection": "Pulp ushered in Brubaker and Phillips’s acclaimed run of original hardcover graphic novels at Image, right alongside Reckless.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Drama"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
       "id": "inferno",
       "year": 2021,
       "era": "modern",
@@ -15188,6 +17462,56 @@
       "role_overrides": {},
       "tags": [
         "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
+      "id": "moonknight21",
+      "year": 2021,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Moon Knight: The Midnight Mission",
+      "issue": "Moon Knight #1–6",
+      "credits": [
+        "mackay"
+      ],
+      "summary": "Estranged from Khonshu, Marc Spector opens a neighborhood storefront as the Midnight Mission, sworn to protect all who travel by night.",
+      "story": "Jed MacKay and Alessandro Cappuccio gave Moon Knight a sleek, glowing visual identity and a sharp street-level mission statement—blending vampire hunters, rival fists, and hard-won self-reflection.",
+      "source": "https://en.wikipedia.org/wiki/Moon_Knight",
+      "next": "moonknight16",
+      "connection": "Building on Jeff Lemire’s psychological deep dive, Jed MacKay gave Marc Spector a grounded new purpose at the Midnight Mission.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Horror",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "2021–2022",
+      "characters": []
+    },
+    {
+      "id": "radiantblack",
+      "year": 2021,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Radiant Black",
+      "issue": "Radiant Black #1",
+      "credits": [
+        "higgins"
+      ],
+      "summary": "Broke and moving back in with his parents in Illinois, struggling writer Nathan Burnett discovers a miniature black hole that grants him cosmic armor.",
+      "story": "Kyle Higgins and Marcelo Costa launched Image’s shared Massive-Verse by fusing Power Rangers-inspired tokusatsu action with sharp, relatable drama about creative burnout and second chances.",
+      "source": "https://en.wikipedia.org/wiki/Radiant_Black",
+      "next": "invincible",
+      "connection": "Like Invincible before it, Radiant Black brought fresh creator-owned superhero energy and a thriving shared universe to Image Comics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Adventure"
       ],
       "kind": "issue",
       "span": "",
@@ -15318,6 +17642,83 @@
       "role_overrides": {},
       "tags": [
         "Creator-Owned"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
+      "id": "eightbilliongenies",
+      "year": 2022,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Eight Billion Genies",
+      "issue": "Eight Billion Genies #1–8",
+      "credits": [
+        "soule"
+      ],
+      "summary": "At the exact same instant, every human on Earth receives one personal genie and one wish—turning a Michigan dive bar into a sanctuary amid global pandemonium.",
+      "story": "Charles Soule and Ryan Browne chart the fallout across eight seconds, eight minutes, eight hours, and eight centuries, balancing wild visual imagination with a surprisingly moving meditation on what people truly want.",
+      "source": "https://imagecomics.com/comics/series/eight-billion-genies",
+      "next": "doapowerbomb",
+      "connection": "Both Eight Billion Genies and Do a Powerbomb! stood out in 2022 as self-contained Image miniseries bursting with big-hearted invention.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2022–2023",
+      "characters": []
+    },
+    {
+      "id": "junkyardjoe",
+      "year": 2022,
+      "era": "modern",
+      "pub": "Image",
+      "name": "Junkyard Joe",
+      "issue": "Junkyard Joe #1–6",
+      "credits": [
+        "johns",
+        "frank"
+      ],
+      "summary": "Decades after a silent experimental combat robot saved his squad in Vietnam, a retired comic-strip artist finds his old mechanical friend standing on his porch.",
+      "story": "Geoff Johns and Gary Frank expanded their Ghost Machine universe with a tender, Spielbergian thriller about memory, brotherhood, and a machine built for war searching for peace.",
+      "source": "https://en.wikipedia.org/wiki/Geiger_(comics)",
+      "next": "geiger",
+      "connection": "Spinning out of Geiger’s Unnamed timeline, Junkyard Joe paired Geoff Johns and Gary Frank on a poignant sci-fi companion piece.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Robots",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2022–2023",
+      "characters": []
+    },
+    {
+      "id": "fantasticfour22",
+      "year": 2023,
+      "era": "modern",
+      "pub": "Marvel",
+      "name": "Fantastic Four: Whatever Happened to the Fantastic Four?",
+      "issue": "Fantastic Four #1",
+      "credits": [
+        "rnorth"
+      ],
+      "summary": "Scattered across small-town America after a mysterious catastrophe in Manhattan, Ben and Alicia stumble into a town trapped in a time loop.",
+      "story": "Ryan North and Iban Coello revitalized Marvel’s First Family with clever science-fiction puzzles, laugh-out-loud family banter, and the classic spirit of Lee and Kirby’s greatest stand-alone adventures.",
+      "source": "https://en.wikipedia.org/wiki/Fantastic_Four",
+      "next": "ffhickman",
+      "connection": "Where Jonathan Hickman built a grand multi-year epic, Ryan North celebrated the Fantastic Four through inventive, heartwarming road-trip sci-fi.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Fantastic Four"
       ],
       "kind": "issue",
       "span": "",

@@ -4,7 +4,7 @@
   color-scheme:light;
   --bg:#fcfcfd;--surface:#fff;--soft:#f4f5f7;--hover:#eff1f5;
   --ink:#17181b;--secondary:#41454d;--muted:#656973;--line:#e4e5e9;
-  --accent:#2459bb;--blue:#225fb8;--red:#b61630;--amber:#a85208;--green:#087058;--indigo:#6041b6;--plum:#a22770;
+  --accent:#2459bb;--blue:#225fb8;--red:#b61630;--amber:#a85208;--green:#087058;--indigo:#6041b6;--teal:#0e6d7e;--plum:#a22770;
   --tint:#eef5ff;--edge:#9cbcf9;--shadow:0 1px 2px #1018200a,0 2px 6px #10182003;
   --lift:0 3px 12px #1217210c,0 1px 2px #12172109;
   --sky:#dfeaff;--rose:#ffe2db;--violet:#ece6ff;
@@ -13,7 +13,7 @@
   color-scheme:dark;
   --bg:#111214;--surface:#1b1c20;--soft:#23252a;--hover:#2b2e35;
   --ink:#f6f6f8;--secondary:#d2d4dc;--muted:#a4a9b5;--line:#34363d;
-  --accent:#93b8ff;--blue:#8abaff;--red:#ff999f;--amber:#f6b368;--green:#72dfbc;--indigo:#beaaff;--plum:#ff9dd0;
+  --accent:#93b8ff;--blue:#8abaff;--red:#ff999f;--amber:#f6b368;--green:#72dfbc;--indigo:#beaaff;--teal:#6cd4e6;--plum:#ff9dd0;
   --tint:#1b2940;--edge:#466eaf;--shadow:0 1px 3px #0003;
   --lift:0 4px 14px #0003;--sky:#1a304d;--rose:#45232a;--violet:#282141;
 }
@@ -226,6 +226,7 @@ option{background:var(--surface)}
 .Timely{--pub:var(--amber)}
 .Dell{--pub:var(--green)}
 .Image{--pub:var(--indigo)}
+.DarkHorse{--pub:var(--teal)}
 .Indie{--pub:var(--plum)}
 .Manga{--pub:var(--accent)}
 .explorer{display:grid;align-items:start;grid-template-columns:minmax(0,1.95fr) minmax(310px,1fr);gap:32px}
@@ -692,7 +693,7 @@ small .run-badge,.badges .run-badge{
   .sort::before{display:none}
   .sort select{padding-left:6px}
   .directory .kind-filters{width:100%}
-  .directory .publishers{display:grid;grid-template-columns:repeat(4,1fr)}
+  .directory .publishers{display:grid;grid-template-columns:repeat(3,1fr)}
   .directory .publishers button{padding-inline:3px}
   .era-name,.publisher-suffix{display:none}
   .filters.publishers{gap:4px}
