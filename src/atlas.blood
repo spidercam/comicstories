@@ -956,7 +956,7 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
     if e.tags.len() > 0 || e.kind == "run" {
         tag_html.push("<div class=\"story-tags\">")
         if e.kind == "run" {
-            tag_html.push("<span class=\"tag\">Story run</span>")
+            tag_html.push("<span class=\"tag run-badge\"><svg aria-hidden=\"true\"><use href=\"/icons.svg#book\"/></svg>Story run</span>")
         }
         for tag in e.tags {
             tag_html.push("<span class=\"tag\">${escape_html(tag)}</span>")
@@ -964,7 +964,7 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
         tag_html.push("</div>")
     }
     let splash = render_splash("issues/${event_cover_slug(e)}")
-    let out = "${splash}<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub} story-detail\">${render_art(e, true)}<div><div class=\"story-heading\"><h1>${escape_html(e.name)}</h1><strong>${escape_html(e.issue)}</strong><small class=\"story-meta\">${escape_html(pub_label)}<span class=\"story-era\"> · ${era_name}</span> · <span>${escape_html(story_date(e))}</span></small></div><p>${escape_html(e.summary)}</p>${tag_html}<a href=\"/discover/?pick=story:${e.id}\">Find more like this →</a></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<a href=\"${escape_html(e.source)}\">Further reading ↗</a>"
+    let out = "${splash}<article><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub} story-detail\">${render_art(e, true)}<div class=\"story-copy flow\"><div class=\"story-heading\"><h1>${escape_html(e.name)}</h1><strong>${escape_html(e.issue)}</strong><small class=\"story-meta\">${escape_html(pub_label)}<span class=\"story-era\"> · ${era_name}</span> · <span>${escape_html(story_date(e))}</span></small></div><p>${escape_html(e.summary)}</p>${tag_html}<a class=\"story-discover\" href=\"/discover/?pick=story:${e.id}\">Find more like this →</a></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<a href=\"${escape_html(e.source)}\">Further reading ↗</a>"
     if e.characters.len() > 0 {
         out.push("\n<h2>Follow character histories</h2><div class=\"story-characters\">")
         for chid in e.characters {

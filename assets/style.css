@@ -34,7 +34,7 @@ h1,h2,h3{line-height:1.2;letter-spacing:-.04em;font-weight:640;text-wrap:balance
 h1{font-size:clamp(32px,4vw,48px)}
 h2{font-size:24px}
 h3{font-size:19px}
-small,.tag,.era{font-size:12px;font-weight:550;color:var(--muted);letter-spacing:0}
+small,.era{font-size:12px;font-weight:550;color:var(--muted);letter-spacing:0}
 .wrap{width:min(92%,1160px);margin-inline:auto}
 main{padding-block:44px 84px;min-height:76vh}
 .skip{position:absolute;left:12px;top:-100px;padding:8px;background:var(--surface);z-index:10}
@@ -306,8 +306,8 @@ input::placeholder{color:var(--muted)}
 .profile h2{font-size:18px;margin:3px 0}
 main>h1+p{margin-top:8px;color:var(--muted)}
 .career,.story-tags,.badges,.collaborators,.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.career,.story-tags{margin-top:12px}
-.career span,.badges span,.story-tags .tag{background:var(--soft);color:var(--secondary);font-size:12px;line-height:1.5;border-radius:20px;padding:4px 10px}
+.career{margin-top:12px}
+.career span,.badges span{background:var(--soft);color:var(--secondary);font-size:12px;line-height:1.5;border-radius:20px;padding:4px 10px}
 .career span{background:color-mix(in srgb,var(--ink) 8%,transparent)}
 .collaborators{gap:10px}
 .collaborators a{display:flex;align-items:center;gap:9px;font-size:15px;border:1px solid var(--line);border-radius:24px;padding:4px 14px 4px 4px;background:var(--surface);box-shadow:var(--shadow)}
@@ -321,6 +321,8 @@ article h1,article h2,article h3{color:var(--ink)}
 article h1{margin:12px 0 22px;letter-spacing:-.05em}
 article h2{margin:36px 0 14px}
 article p{margin:16px 0}
+/* https://piccalil.li/blog/my-favourite-3-lines-of-css/ */
+.flow > * + *{margin-block-start:var(--flow-space,1em)}
 article>a:first-child{display:block;margin-bottom:32px;font-size:14px;color:var(--muted)}
 article a:not(.node,.person,.story-prev,.story-next){color:var(--accent);font-weight:530}
 article a:not(.node,.person,.story-prev,.story-next):hover{text-decoration:underline;text-underline-offset:3px}
@@ -328,7 +330,7 @@ article a:not(.node,.person,.story-prev,.story-next):hover{text-decoration:under
 article .node{margin:14px 0;color:var(--ink)}
 article .person{color:var(--ink)}
 article>img{border-radius:16px;width:100%;margin-bottom:32px}
-article>small,.tag,.creator-head small{background:var(--soft);color:var(--secondary);border-radius:8px;padding:5px 10px;font-size:13px}
+article>small,.creator-head small{background:var(--soft);color:var(--secondary);border-radius:8px;padding:5px 10px;font-size:13px}
 .creator-head{display:flex;align-items:center;gap:24px;margin-bottom:22px}
 .creator-head .portrait{width:108px;height:108px;box-shadow:0 4px 12px #1112}
 .creator-head small{display:inline-block}
@@ -346,11 +348,31 @@ main:has(>.detail-splash){position:relative;isolation:isolate;width:100%;padding
 .detail{display:flex;align-items:center;gap:36px;padding-bottom:30px;border-bottom:1px solid var(--line)}
 .detail img{width:29%;border-radius:9px;box-shadow:0 6px 16px #1112}
 .detail small{background:var(--soft);border-radius:8px;padding:5px 10px;font-size:13px}
-.story-heading{display:flex;flex-direction:column;gap:6px}
+.story-copy{--flow-space:1rem;min-width:0}
+.story-heading{display:flex;flex-direction:column;gap:5px;line-height:1.4}
+.story-heading h1{text-wrap:balance}
+.story-copy p{text-wrap:pretty}
+.story-tags{--flow-space:.875rem}
+.story-tags .tag{
+  display:inline-flex;align-items:center;gap:5px;padding:3px 8px;
+  border:1px solid var(--line);border-radius:6px;background:var(--soft);
+  color:var(--secondary);font-size:12px;font-weight:580;line-height:1.5;letter-spacing:0
+}
+.story-tags .run-badge{
+  color:var(--pub);background:color-mix(in srgb,var(--pub) 8%,var(--surface));
+  border-color:color-mix(in srgb,var(--pub) 22%,var(--surface))
+}
+.story-tags svg{width:14px;height:14px;stroke-width:2}
+.story-copy a.story-discover{
+  --flow-space:1.25rem;display:flex;width:fit-content;align-items:center;
+  padding:9px 16px;border-radius:24px;background:var(--tint);border:1px solid var(--edge);
+  font-size:14px;font-weight:650;line-height:1.45;box-shadow:var(--shadow)
+}
+.story-copy a.story-discover:is(:hover,:focus-visible){background:var(--surface);border-color:var(--accent);box-shadow:var(--lift);text-decoration:none}
 .story-heading .story-meta{display:block;background:none;padding:0;line-height:1.4}
 .story-meta>span{white-space:nowrap}
 .detail h1{margin:10px 0 8px;line-height:1.08}
-.story-heading h1{margin:0}
+.story-heading h1{margin:0 0 3px}
 .detail strong{font-size:15px;font-weight:550;color:var(--muted)}
 .detail p{margin-bottom:0;font-size:17px;line-height:1.55}
 .story-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:14px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
@@ -592,13 +614,12 @@ header nav a{white-space:nowrap}
   .detail{gap:18px;align-items:start;flex-wrap:wrap}
   .detail img{width:26%}
   .detail div{flex:1}
-  .story-detail{display:grid;grid-template-columns:28% minmax(0,1fr);gap:16px;align-items:center}
+  .story-detail{display:grid;grid-template-columns:28% minmax(0,1fr);column-gap:16px;align-items:center}
   .story-detail img{width:100%}
-  .story-detail>div{display:contents}
-  .story-detail>div>:not(.story-heading){grid-column:1/-1;margin:0}
+  .story-copy{display:contents}
+  .story-copy>:not(.story-heading){grid-column:1/-1}
   .story-heading strong{font-size:14px;line-height:1.35}
   .story-meta .story-era{display:none}
-  .story-detail>div>a{justify-self:start}
   .detail h1{font-size:clamp(24px,6vw,32px)}
   .detail p{font-size:15px}
   .creator-head{gap:16px;margin-bottom:18px}
