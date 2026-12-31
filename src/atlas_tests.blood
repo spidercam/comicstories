@@ -229,7 +229,7 @@ test "build_site renders pages into MemFs" {
         assert home.contains("/golden-age/")
         assert home.contains("/silver-age/")
         assert home.contains("/timeline/")
-        assert home.contains("https://www.comicstories.org/cover.webp")
+        assert home.contains("https://www.comicstories.org/comic-stories.png")
 
         let timeline = std.sys.Fs.read_text("dist/timeline/index.html")?
         assert timeline.contains("Superman")

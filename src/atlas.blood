@@ -1066,7 +1066,7 @@ pub fn creator_cover_image(atlas: Atlas, idx: AtlasIndex, person_id: str) -> str
     if idx.works_by_person.lookup(person_id) is .Some(works) && works.len() > 0 {
         return "issues/${event_cover_slug(atlas.events[works[0]])}.webp"
     }
-    "cover.webp"
+    "comic-stories.png"
 }
 
 pub fn character_cover_image(atlas: Atlas, idx: AtlasIndex, ch: Character) -> str {
@@ -1079,7 +1079,7 @@ pub fn character_cover_image(atlas: Atlas, idx: AtlasIndex, ch: Character) -> st
     if idx.works_by_character.lookup(ch.id) is .Some(works) && works.len() > 0 {
         return "issues/${event_cover_slug(atlas.events[works[0]])}.webp"
     }
-    "cover.webp"
+    "comic-stories.png"
 }
 
 priv fn sorted_character_indices(atlas: Atlas) -> Vec<u64> {

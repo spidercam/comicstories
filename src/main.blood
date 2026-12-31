@@ -51,7 +51,7 @@ priv struct Page {
     slug: str
     title: str
     desc: str
-    image: str = "cover.webp"
+    image: str = "comic-stories.png"
     body: str
 }
 
