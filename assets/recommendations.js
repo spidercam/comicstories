@@ -1,4 +1,4 @@
-export const normalize = value => value.toLowerCase().normalize('NFD')
+export const normalize = value => value.toLowerCase().replaceAll('×', 'x').normalize('NFD')
   .replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '')
 
 export function catalog({ events, people, characters, publishers }) {

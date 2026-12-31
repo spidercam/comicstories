@@ -58,7 +58,8 @@ function suggestions(label, values) {
 }
 
 // Keep punctuation as spaces so match offsets also work in the original copy.
-const fold = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]/gu, ' ')
+const foldTitle = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('×', 'x')
+const fold = text => foldTitle(text).replace(/[^\p{L}\p{N}]/gu, ' ')
 const compounds = new Map()
 function indexEntry(link) {
   const {kind, img, pub, era, format} = link.dataset
@@ -281,7 +282,7 @@ const filters = document.querySelector('.publishers')
 const formats = document.querySelector('.kind-filters')
 const gridCards = [...document.querySelectorAll('.directory ~ .grid > a')].map(card => ({
   card,
-  text: card.textContent.toLowerCase(),
+  text: foldTitle(card.textContent),
   credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
 }))
 
@@ -298,7 +299,7 @@ function updateCounts(group, key, countMatches) {
 
 function filterGrid() {
   if (!gridCards.length) return
-  const query = find.value.trim().toLowerCase()
+  const query = foldTitle(find.value.trim())
   const results = []
   function matches({card, credits}, era, pub, kind) {
     return (!kind || card.dataset.format === kind) &&

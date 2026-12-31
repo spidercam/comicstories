@@ -935,6 +935,60 @@
       "name": "Takashi Nagasaki",
       "role": "Writer & editor",
       "bio": "Nagasaki worked with Naoki Urasawa as an editor and story collaborator. For Pluto the pair took a robot battle that Astro Boy fans knew by heart and turned it into a murder case told from the detective’s side."
+    },
+    {
+      "id": "oda",
+      "name": "Eiichiro Oda",
+      "role": "Writer & artist",
+      "bio": "Oda gives each new island in One Piece its own rules, architecture and local grievances. He also gives the crew a reason to care about the place, often over a meal with a stranger."
+    },
+    {
+      "id": "horikoshi",
+      "name": "Kōhei Horikoshi",
+      "role": "Writer & artist",
+      "bio": "Horikoshi puts a superhero fan in charge of explaining how powers work. Izuku fills notebooks with observations about his idols long before he can try any of their moves himself."
+    },
+    {
+      "id": "komoto",
+      "name": "Hajime Komoto",
+      "role": "Writer & artist",
+      "bio": "Komoto builds a joke like a magic trick. He shows us the impossible feat, lets the witnesses marvel, then cuts to the absurd bit of muscle work Mash used to pull it off."
+    },
+    {
+      "id": "miura",
+      "name": "Kentaro Miura",
+      "role": "Writer & artist",
+      "bio": "Miura draws armies down to the rivets on their armor. In Berserk he can make the whole battlefield fall away by cutting to the look that passes between two friends."
+    },
+    {
+      "id": "kishimoto",
+      "name": "Masashi Kishimoto",
+      "role": "Writer & artist",
+      "bio": "Kishimoto makes the ninja headband a measure of belonging. Naruto spends his first adventure trying to earn one, and a single scratch across the metal can declare a break with home."
+    },
+    {
+      "id": "kubo",
+      "name": "Tite Kubo",
+      "role": "Writer & artist",
+      "bio": "Kubo gives each Soul Reaper a sword with a name and a personality. Learning what a blade can do often means facing a part of its owner that even the owner would rather ignore."
+    },
+    {
+      "id": "arakawa",
+      "name": "Hiromu Arakawa",
+      "role": "Writer & artist",
+      "bio": "Arakawa grew up on a dairy farm in Hokkaido. Her eye for the work behind an ordinary meal comes through in Silver Spoon, where a school breakfast can start hours before sunrise."
+    },
+    {
+      "id": "togashi",
+      "name": "Yoshihiro Togashi",
+      "role": "Writer & artist",
+      "bio": "Togashi likes to change the rules in the middle of an adventure. A tournament fighter can win by thinking like a detective, and a Hunter exam can hinge on knowing how to cook."
+    },
+    {
+      "id": "gotouge",
+      "name": "Koyoharu Gotouge",
+      "role": "Writer & artist",
+      "bio": "Gotouge lets Tanjiro pick up traces of emotion by scent. Even in the rush of a fight, a moment of grief can reach him from the demon on the other side of his sword."
     }
   ],
   "characters": [
@@ -1270,6 +1324,87 @@
       "debut": 1973,
       "cover": "blackjack",
       "bio": "A childhood operation left Black Jack with a patchwork face and a lifelong debt to the doctor who saved him. He practices medicine on his own terms, without a license."
+    },
+    {
+      "id": "tomie-kawakami",
+      "name": "Tomie Kawakami",
+      "alias": "",
+      "pub": "Manga",
+      "debut": 1987,
+      "cover": "tomie",
+      "bio": "Tomie returns from death with a talent for turning admiration into obsession. The one rival she can never tolerate is another version of herself."
+    },
+    {
+      "id": "luffy",
+      "name": "Monkey D. Luffy",
+      "alias": "Straw Hat Luffy",
+      "pub": "Manga",
+      "debut": 1997,
+      "cover": "onepiece",
+      "bio": "Luffy builds a pirate crew by asking people what they want most in the world. His own ambition is to find the One Piece, but he will happily take a detour to keep a promise to a friend."
+    },
+    {
+      "id": "deku",
+      "name": "Izuku Midoriya",
+      "alias": "Deku",
+      "pub": "Manga",
+      "debut": 2014,
+      "cover": "heroacademia",
+      "bio": "Izuku takes a childhood insult as his hero name. Learning to use One For All means working out how to rescue someone without needing a rescue himself."
+    },
+    {
+      "id": "mash",
+      "name": "Mash Burnedead",
+      "alias": "",
+      "pub": "Manga",
+      "debut": 2020,
+      "cover": "mashle",
+      "bio": "Mash would happily spend his days lifting weights and baking cream puffs. At Easton Magic Academy, every class gives him a new use for all that training."
+    },
+    {
+      "id": "guts",
+      "name": "Guts",
+      "alias": "The Black Swordsman",
+      "pub": "Manga",
+      "debut": 1989,
+      "cover": "berserk",
+      "bio": "Guts earns a living on the battlefield long before he finds a company he wants to fight for. Even his enormous sword offers little protection against the cost of Griffith’s ambitions."
+    },
+    {
+      "id": "naruto-uzumaki",
+      "name": "Naruto Uzumaki",
+      "alias": "",
+      "pub": "Manga",
+      "debut": 1999,
+      "cover": "naruto",
+      "bio": "Naruto’s loudest boasts are usually a bid to be noticed. The boy who wants the respect of an entire village starts by earning the trust of his teacher Iruka."
+    },
+    {
+      "id": "ichigo",
+      "name": "Ichigo Kurosaki",
+      "alias": "Substitute Soul Reaper",
+      "pub": "Manga",
+      "debut": 2001,
+      "cover": "bleach",
+      "bio": "Ichigo has been seeing spirits since childhood. A borrowed sword gives him the means to guide the dead onward and protect the living from Hollows."
+    },
+    {
+      "id": "edward-elric",
+      "name": "Edward Elric",
+      "alias": "Fullmetal Alchemist",
+      "pub": "Manga",
+      "debut": 2001,
+      "cover": "fullmetal",
+      "bio": "Edward wears mechanical limbs built by his friend Winry. His younger brother Alphonse is the one in the towering suit of armor, a distinction strangers often miss."
+    },
+    {
+      "id": "tanjiro",
+      "name": "Tanjiro Kamado",
+      "alias": "",
+      "pub": "Manga",
+      "debut": 2016,
+      "cover": "demonslayer",
+      "bio": "A charcoal seller’s keen sense of smell becomes a swordsman’s guide in battle. Tanjiro carries his sister Nezuko in a wooden box to shield her from sunlight."
     }
   ],
   "events": [
@@ -7492,6 +7627,33 @@
       ]
     },
     {
+      "id": "tomie",
+      "year": 1987,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Tomie",
+      "issue": "Monthly Halloween / Nemuki",
+      "credits": [
+        "ito"
+      ],
+      "summary": "A class mourning the murder of Tomie Kawakami gets a shock when she walks back into school.",
+      "story": "The classmates know exactly what happened to Tomie. Some of them had a hand in it. Across a series of encounters, a photograph or even a scrap of flesh can betray the presence of another Tomie.",
+      "source": "https://en.wikipedia.org/wiki/Tomie",
+      "next": "uzumaki",
+      "connection": "Watch another of Ito’s horrors multiply until a whole town is caught up in it.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "1987–2000",
+      "characters": [
+        "tomie-kawakami"
+      ]
+    },
+    {
       "id": "joke",
       "year": 1988,
       "era": "modern",
@@ -7854,6 +8016,33 @@
       "characters": []
     },
     {
+      "id": "berserk",
+      "year": 1989,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Berserk: Kentaro Miura’s Run",
+      "issue": "Monthly Animal House / Young Animal",
+      "credits": [
+        "miura"
+      ],
+      "summary": "The Black Swordsman hunts monsters with a blade that looks too heavy for anyone to lift.",
+      "story": "Before he hunted alone, Guts fought beside Griffith and found a home among his mercenaries. Miura takes us back to their first duel to show how much the swordsman stands to lose. Studio Gaga continued the manga in 2022 under Kouji Mori’s supervision.",
+      "source": "https://en.wikipedia.org/wiki/Berserk_(manga)",
+      "next": "dororo",
+      "connection": "Hyakkimaru also carries weapons in place of lost limbs as he tracks down demons.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Dark fantasy"
+      ],
+      "kind": "run",
+      "span": "1989–2021",
+      "characters": [
+        "guts"
+      ]
+    },
+    {
       "id": "gambit",
       "year": 1990,
       "era": "modern",
@@ -7927,6 +8116,31 @@
       ],
       "kind": "run",
       "span": "1990–1996",
+      "characters": []
+    },
+    {
+      "id": "yuyu",
+      "year": 1990,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "YuYu Hakusho",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "togashi"
+      ],
+      "summary": "Yusuke Urameshi dies saving a child and catches the afterlife completely unprepared.",
+      "story": "Nobody expected the school troublemaker to make that sacrifice. Given a chance to earn his way back, Yusuke gets to see who turns up at his wake and how badly he misjudged them.",
+      "source": "https://en.wikipedia.org/wiki/YuYu_Hakusho",
+      "next": "dragonball",
+      "connection": "Follow another formidable fighter into a tournament where the most interesting opponents can become allies.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "1990–1994",
       "characters": []
     },
     {
@@ -9362,6 +9576,33 @@
       "characters": []
     },
     {
+      "id": "onepiece",
+      "year": 1997,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "One Piece",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "oda"
+      ],
+      "summary": "Monkey D. Luffy sets sail to become King of the Pirates with a straw hat and no crew.",
+      "story": "A Devil Fruit gives Luffy a rubber body and takes away his ability to swim. His first recruit is a swordsman tied to a post in a Marine base, waiting for a promise that the officers have no intention of keeping.",
+      "source": "https://en.wikipedia.org/wiki/One_Piece",
+      "next": "hunter",
+      "connection": "Gon also leaves an island home to follow a legend and finds his first allies on a ship.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "1997–present",
+      "characters": [
+        "luffy"
+      ]
+    },
+    {
       "id": "prometheus",
       "year": 1998,
       "era": "modern",
@@ -9570,6 +9811,31 @@
       "characters": []
     },
     {
+      "id": "hunter",
+      "year": 1998,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Hunter × Hunter",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "togashi"
+      ],
+      "summary": "Gon Freecss wants to know what could make being a Hunter worth leaving a son behind.",
+      "story": "To follow his father, Gon needs a license. The examination starts long before he reaches the test site, and a storm at sea gives him a chance to see how his fellow applicants behave when someone goes overboard.",
+      "source": "https://en.wikipedia.org/wiki/Hunter_%C3%97_Hunter",
+      "next": "naruto",
+      "connection": "The Chunin Exams put another group of young rivals through tests where the real rules are easy to miss.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "1998–present",
+      "characters": []
+    },
+    {
       "id": "avalanche",
       "year": 1999,
       "era": "modern",
@@ -9773,6 +10039,33 @@
       "kind": "run",
       "span": "1999–2006",
       "characters": []
+    },
+    {
+      "id": "naruto",
+      "year": 1999,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Naruto",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "kishimoto"
+      ],
+      "summary": "A lonely prankster wants to become the leader of the village that shuns him.",
+      "story": "Naruto can cover the faces of past Hokage in paint, but he can’t pass a simple test to make a copy of himself. A stolen scroll and a teacher willing to stand up for him change what he can do in a single night.",
+      "source": "https://en.wikipedia.org/wiki/Naruto",
+      "next": "heroacademia",
+      "connection": "Another would-be hero gets his first real chance when a teacher recognizes his potential.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "1999–2014",
+      "characters": [
+        "naruto-uzumaki"
+      ]
     },
     {
       "id": "tower",
@@ -10109,6 +10402,60 @@
       "kind": "run",
       "span": "2001–2002",
       "characters": []
+    },
+    {
+      "id": "bleach",
+      "year": 2001,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Bleach",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "kubo"
+      ],
+      "summary": "Ichigo Kurosaki can see ghosts. A visit from a Soul Reaper makes them his responsibility.",
+      "story": "When a Hollow attacks his family, Ichigo borrows Rukia’s powers and takes far more than either expected. She has to teach him the job while stranded in the human world.",
+      "source": "https://en.wikipedia.org/wiki/Bleach_(manga)",
+      "next": "yuyu",
+      "connection": "Yusuke also gets handed a job policing the boundary between the living and the dead.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "2001–2016",
+      "characters": [
+        "ichigo"
+      ]
+    },
+    {
+      "id": "fullmetal",
+      "year": 2001,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Fullmetal Alchemist",
+      "issue": "Monthly Shōnen Gangan",
+      "credits": [
+        "arakawa"
+      ],
+      "summary": "Two brothers search for a way to recover the bodies they lost trying to bring back their mother.",
+      "story": "Edward trades an arm to bind Alphonse’s soul to a suit of armor. The promise of a Philosopher’s Stone sends them looking for a way around the laws of alchemy, until they learn who pays for the miracle.",
+      "source": "https://en.wikipedia.org/wiki/Fullmetal_Alchemist",
+      "next": "demonslayer",
+      "connection": "Tanjiro also takes to the road in the hope of restoring a sibling’s humanity.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "2001–2010",
+      "characters": [
+        "edward-elric"
+      ]
     },
     {
       "id": "psychicrescue",
@@ -10833,6 +11180,31 @@
       "characters": []
     },
     {
+      "id": "remina",
+      "year": 2004,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Remina",
+      "issue": "Big Comic Spirits Zōkan Casual",
+      "credits": [
+        "ito"
+      ],
+      "summary": "An astronomer names a newly discovered planet after his daughter. Then the stars in its path start disappearing.",
+      "story": "For a few dizzying months, sharing a name with a celestial discovery makes Remina a celebrity. When the planet changes course for Earth, the same crowds that adored her come looking for someone to blame.",
+      "source": "https://en.wikipedia.org/wiki/Remina",
+      "next": "sensor",
+      "connection": "A village on a mountainside has its own reasons to fear what might come out of the night sky.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2004–2005",
+      "characters": []
+    },
+    {
       "id": "house",
       "year": 2005,
       "era": "modern",
@@ -11465,6 +11837,31 @@
       "characters": []
     },
     {
+      "id": "cats",
+      "year": 2007,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Junji Ito’s Cat Diary: Yon & Mu",
+      "issue": "Monthly Magazine Z",
+      "credits": [
+        "ito"
+      ],
+      "summary": "A horror cartoonist moves into a new house and loses control of it to two cats.",
+      "story": "J-kun sees a skull in the markings on Yon’s back. Before long the real source of anguish is how much more affection Yon and Mu seem to have for his fiancée. Ito gives a failed bid for a cuddle the full treatment of a horror close-up.",
+      "source": "https://en.wikipedia.org/wiki/Junji_Ito%27s_Cat_Diary:_Yon_%26_Mu",
+      "next": "slump",
+      "connection": "Dr. Slump’s inventor also learns how quickly a new member of the household can take over.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Comedy"
+      ],
+      "kind": "run",
+      "span": "2007–2008",
+      "characters": []
+    },
+    {
       "id": "final",
       "year": 2008,
       "era": "modern",
@@ -11666,6 +12063,34 @@
       ],
       "kind": "run",
       "span": "2008–2013",
+      "characters": []
+    },
+    {
+      "id": "billybat",
+      "year": 2008,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Billy Bat",
+      "issue": "Morning",
+      "credits": [
+        "urasawa",
+        "nagasaki"
+      ],
+      "summary": "Cartoonist Kevin Yamagata learns that someone in Japan may have drawn his bat detective first.",
+      "story": "Kevin goes looking for an artist he might owe an apology. The further he follows the trail of that little black bat, the harder it gets to tell whether artists have been recording history or giving it instructions.",
+      "source": "https://en.wikipedia.org/wiki/Billy_Bat",
+      "next": "centuryboys",
+      "connection": "A drawing from a group of boys’ secret clubhouse also turns up at the scene of a conspiracy.",
+      "cover": "",
+      "role_overrides": {
+        "nagasaki": "Co-writer"
+      },
+      "tags": [
+        "Manga",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "2008–2016",
       "characters": []
     },
     {
@@ -12244,6 +12669,31 @@
       ],
       "kind": "run",
       "span": "2011–2012",
+      "characters": []
+    },
+    {
+      "id": "silverspoon",
+      "year": 2011,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Silver Spoon",
+      "issue": "Weekly Shōnen Sunday",
+      "credits": [
+        "arakawa"
+      ],
+      "summary": "Yuugo Hachiken picks a boarding school far from home and discovers he has signed up for farm chores before dawn.",
+      "story": "His classmates already know how to handle livestock and what they’ll do after graduation. Hachiken is still figuring out where eggs come from when he makes the mistake of giving a piglet a name.",
+      "source": "https://en.wikipedia.org/wiki/Silver_Spoon_(manga)",
+      "next": "slamdunk",
+      "connection": "Another newcomer learns how much practice goes into a skill his classmates take for granted.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "2011–2019",
       "characters": []
     },
     {
@@ -13223,6 +13673,33 @@
       "characters": []
     },
     {
+      "id": "heroacademia",
+      "year": 2014,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "My Hero Academia",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "horikoshi"
+      ],
+      "summary": "Izuku Midoriya runs straight at a villain even though he has no superpower to fight back with.",
+      "story": "Izuku has spent years studying the pros. When a classmate is trapped, he moves before any of them do. His idol All Might sees enough in that reckless rescue to offer him a power his body can barely withstand.",
+      "source": "https://en.wikipedia.org/wiki/My_Hero_Academia",
+      "next": "spiderman",
+      "connection": "Peter Parker also has to work out what he owes other people once he gains extraordinary strength.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "2014–2024",
+      "characters": [
+        "deku"
+      ]
+    },
+    {
       "id": "wars",
       "year": 2015,
       "era": "modern",
@@ -13690,6 +14167,33 @@
       "characters": []
     },
     {
+      "id": "demonslayer",
+      "year": 2016,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "gotouge"
+      ],
+      "summary": "Tanjiro sets out to find a cure for his sister Nezuko after a demon kills the rest of their family.",
+      "story": "A swordsman arrives ready to kill the newly transformed Nezuko. When she turns to protect her injured brother, he gives the pair a lead instead, sending them to a trainer on a distant mountain.",
+      "source": "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba",
+      "next": "inuyasha",
+      "connection": "Kagome also stakes her life on the humanity she sees in a feared companion.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "2016–2020",
+      "characters": [
+        "tanjiro"
+      ]
+    },
+    {
       "id": "metal",
       "year": 2017,
       "era": "modern",
@@ -13864,6 +14368,31 @@
       ],
       "kind": "run",
       "span": "2017–2022",
+      "characters": []
+    },
+    {
+      "id": "nolongerhuman",
+      "year": 2017,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "No Longer Human",
+      "issue": "Big Comic Original",
+      "credits": [
+        "ito"
+      ],
+      "summary": "Yozo Oba learns to make people laugh so they won’t notice how frightened he is of them.",
+      "story": "In Ito’s adaptation of Osamu Dazai’s novel, Yozo keeps a record of the life he conceals behind his clowning. Faces from his past crowd the panels even when he ought to be alone.",
+      "source": "https://en.wikipedia.org/wiki/No_Longer_Human_(Ito_manga)",
+      "next": "heartthomas",
+      "connection": "A private letter exposes the distance between a schoolboy’s public face and the pain he carries.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2017–2018",
       "characters": []
     },
     {
@@ -14091,6 +14620,31 @@
       ],
       "kind": "issue",
       "span": "",
+      "characters": []
+    },
+    {
+      "id": "sensor",
+      "year": 2018,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Sensor",
+      "issue": "Nemuki+",
+      "credits": [
+        "ito"
+      ],
+      "summary": "Kyoko Byakuya arrives in a mountain village where golden strands drift down from a volcano.",
+      "story": "The villagers have been expecting Kyoko. They use the fine threads to reach out into the universe, and years later a reporter trying to reconstruct that night finds himself drawn into the same search.",
+      "source": "https://en.wikipedia.org/wiki/Sensor_(manga)",
+      "next": "billybat",
+      "connection": "Follow another investigator who keeps finding the same strange sign across decades.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2018–2019",
       "characters": []
     },
     {
@@ -14505,6 +15059,33 @@
       "span": "2020–2022",
       "characters": [
         "tmnt"
+      ]
+    },
+    {
+      "id": "mashle",
+      "year": 2020,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Mashle: Magic and Muscles",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "komoto"
+      ],
+      "summary": "Mash Burnedead must earn top honors at magic school without casting a single spell.",
+      "story": "A trip into town for cream puffs exposes Mash’s lack of magic. To keep his quiet life with his adoptive father, he has to fool a school full of wizards, starting with the problem of getting a broomstick to fly.",
+      "source": "https://en.wikipedia.org/wiki/Mashle",
+      "next": "heroacademia",
+      "connection": "Izuku faces another school entrance exam designed for applicants with powers he grew up without.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "kind": "run",
+      "span": "2020–2023",
+      "characters": [
+        "mash"
       ]
     },
     {

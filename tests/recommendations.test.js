@@ -20,6 +20,16 @@ test('every favorite produces distinct, explained matches and never recommends i
   }
 })
 
+test('manga searches accept keyboard spellings and preserve shared credits', () => {
+  for (const query of ['Hunter x Hunter', 'Hunter × Hunter']) {
+    assert.equal(search(query, [])[0].key, 'story:hunter')
+  }
+  assert.equal(search('Kohei Horikoshi', [])[0].key, 'creator:horikoshi')
+  for (const id of ['urasawa', 'nagasaki']) {
+    assert.ok(pick('creator:' + id).works.some(e => e.id === 'billybat'))
+  }
+})
+
 test('title and issue searches distinguish favorites and group volume variants', () => {
   assert.equal(pick('title:Marvel:avengers').works.length, 6)
   assert.ok(pick('title:Marvel:daredevil').works.some(e => e.issue.includes('Vol.')))
