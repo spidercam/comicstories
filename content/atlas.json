@@ -23,6 +23,10 @@
     {
       "id": "Indie",
       "label": "Indie"
+    },
+    {
+      "id": "Manga",
+      "label": "Manga"
     }
   ],
   "people": [
@@ -871,6 +875,66 @@
       "name": "John Romita Sr.",
       "role": "Artist",
       "bio": "Taking over The Amazing Spider-Man after Steve Ditko, Romita gave Marvel its iconic Silver Age glamour, launching Mary Jane Watson, Kingpin, and the Punisher."
+    },
+    {
+      "id": "tezuka",
+      "name": "Osamu Tezuka",
+      "role": "Writer & artist",
+      "bio": "Tezuka trained as a doctor. In Black Jack he gives a surgeon the power to do almost anything with a scalpel, then spends whole stories asking who should pay the bill."
+    },
+    {
+      "id": "urasawa",
+      "name": "Naoki Urasawa",
+      "role": "Writer & artist",
+      "bio": "Urasawa can build a mystery around a face. A child a surgeon once saw on an operating table or a friend half remembered from school can hold the key to a case decades later."
+    },
+    {
+      "id": "takahashi",
+      "name": "Rumiko Takahashi",
+      "role": "Writer & artist",
+      "bio": "Takahashi knows exactly when to open a door. In Maison Ikkoku a neighbor barges in just as two people might speak honestly. In Ranma ½ the visitor might also be a panda."
+    },
+    {
+      "id": "toriyama",
+      "name": "Akira Toriyama",
+      "role": "Writer & artist",
+      "bio": "Toriyama draws machines with the same affection he gives his cast. A capsule pops open into a motorcycle, and a battered tank becomes a home for three unlikely traveling companions."
+    },
+    {
+      "id": "otomo",
+      "name": "Katsuhiro Otomo",
+      "role": "Writer & artist",
+      "bio": "Otomo maps a housing estate or a highway in such detail that you can follow the path of an invisible force by the trail of broken concrete it leaves behind."
+    },
+    {
+      "id": "hagio",
+      "name": "Moto Hagio",
+      "role": "Writer & artist",
+      "bio": "Hagio gathers strangers in enclosed spaces, from a German boarding school to an abandoned spaceship. A new arrival can change what everyone in the room believes about themselves."
+    },
+    {
+      "id": "inoue",
+      "name": "Takehiko Inoue",
+      "role": "Writer & artist",
+      "bio": "Inoue draws basketball from the bench as well as the court. A teammate’s face can tell you how much a shot matters before the ball reaches the rim."
+    },
+    {
+      "id": "ito",
+      "name": "Junji Ito",
+      "role": "Writer & artist",
+      "bio": "Ito finds horror in repetition. Once a reader spots the spiral in Uzumaki, even a quiet panel of clouds over the town becomes a reason to look twice."
+    },
+    {
+      "id": "takeuchi",
+      "name": "Naoko Takeuchi",
+      "role": "Writer & artist",
+      "bio": "Takeuchi gave the planets a place in a schoolgirl’s social life. Each new guardian in Sailor Moon brings Usagi a different kind of friendship along with a new power."
+    },
+    {
+      "id": "nagasaki",
+      "name": "Takashi Nagasaki",
+      "role": "Writer & editor",
+      "bio": "Nagasaki worked with Naoki Urasawa as an editor and story collaborator. For Pluto the pair took a robot battle that Astro Boy fans knew by heart and turned it into a murder case told from the detective’s side."
     }
   ],
   "characters": [
@@ -1161,6 +1225,51 @@
       "debut": 1984,
       "cover": "usagi87",
       "bio": "Stan Sakai’s wandering rabbit ronin has journeyed through Edo-period Japan for over four decades with grace, humor, and historical authenticity."
+    },
+    {
+      "id": "astro-boy",
+      "name": "Astro Boy",
+      "alias": "Atom",
+      "pub": "Manga",
+      "debut": 1951,
+      "cover": "astroboy",
+      "bio": "Tezuka’s robot boy appeared in Ambassador Atom a year before his own series began. In Pluto, the young robot is one of the few people who might understand what is happening to Gesicht."
+    },
+    {
+      "id": "goku",
+      "name": "Goku",
+      "alias": "Son Goku",
+      "pub": "Manga",
+      "debut": 1984,
+      "cover": "dragonball",
+      "bio": "Raised in the mountains, Goku takes his first journey with Bulma carrying a staff that grows on command. His appetite for a good fight turns some of his toughest opponents into friends."
+    },
+    {
+      "id": "sailor-moon",
+      "name": "Sailor Moon",
+      "alias": "Usagi Tsukino",
+      "pub": "Manga",
+      "debut": 1991,
+      "cover": "sailormoon",
+      "bio": "Usagi starts out fighting monsters in a sailor suit because a cat told her to. The friends she makes along the way become her strongest reason to keep going."
+    },
+    {
+      "id": "ranma-saotome",
+      "name": "Ranma Saotome",
+      "alias": "",
+      "pub": "Manga",
+      "debut": 1987,
+      "cover": "ranma",
+      "bio": "A training trip to China leaves Ranma wary of rain, garden hoses and stray buckets. A splash of cold water can change the martial artist’s body in the middle of a match."
+    },
+    {
+      "id": "black-jack",
+      "name": "Black Jack",
+      "alias": "Kuroo Hazama",
+      "pub": "Manga",
+      "debut": 1973,
+      "cover": "blackjack",
+      "bio": "A childhood operation left Black Jack with a patchwork face and a lifelong debt to the doctor who saved him. He practices medicine on his own terms, without a license."
     }
   ],
   "events": [
@@ -2897,6 +3006,33 @@
       ]
     },
     {
+      "id": "astroboy",
+      "year": 1952,
+      "era": "golden",
+      "pub": "Manga",
+      "name": "Astro Boy",
+      "issue": "Shōnen",
+      "credits": [
+        "tezuka"
+      ],
+      "summary": "A robot built to replace a lost son has to find a place of his own among humans.",
+      "story": "Dr. Tenma gives Astro his son’s face but cannot make him grow up. The boy who disappoints his maker goes on to defend people who still argue over whether a robot deserves rights.",
+      "source": "https://tezukaosamu.net/en/manga/291.html",
+      "next": "descender",
+      "connection": "Meet TIM-21, another mechanical boy who wakes to find that the people he loves are gone.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Robots"
+      ],
+      "kind": "run",
+      "span": "1952–1968",
+      "characters": [
+        "astro-boy"
+      ]
+    },
+    {
       "id": "klondike",
       "year": 1953,
       "era": "golden",
@@ -3003,6 +3139,31 @@
         "scrooge-mcduck",
         "donald-duck"
       ]
+    },
+    {
+      "id": "princessknight",
+      "year": 1953,
+      "era": "golden",
+      "pub": "Manga",
+      "name": "Princess Knight",
+      "issue": "Shōjo Club",
+      "credits": [
+        "tezuka"
+      ],
+      "summary": "Sapphire must pass as a prince to inherit the throne of Silverland.",
+      "story": "An angel’s mistake gives Sapphire two hearts. At court, every fencing lesson and every chance to wear a dress becomes part of a dangerous game with a duke who wants his own son crowned.",
+      "source": "https://tezukaosamu.net/en/manga/559.html",
+      "next": "sailormoon",
+      "connection": "Another princess has to fit a royal destiny around a life she wants to choose for herself.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "1953–1956",
+      "characters": []
     },
     {
       "id": "cibola",
@@ -4524,6 +4685,31 @@
       ]
     },
     {
+      "id": "dororo",
+      "year": 1967,
+      "era": "silver",
+      "pub": "Manga",
+      "name": "Dororo",
+      "issue": "Weekly Shōnen Sunday / Bōken Ō",
+      "credits": [
+        "tezuka"
+      ],
+      "summary": "A young thief joins a swordsman hunting the demons who took his body apart.",
+      "story": "Hyakkimaru’s father traded away pieces of his unborn son for power. Armed with blades hidden in prosthetic limbs, Hyakkimaru sets out to reclaim his body one demon at a time.",
+      "source": "https://tezukaosamu.net/en/manga/310.html",
+      "next": "usagi87",
+      "connection": "Follow another wandering swordsman into the uneasy borderland between Japanese history and folklore.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Folklore"
+      ],
+      "kind": "run",
+      "span": "1967–1969",
+      "characters": []
+    },
+    {
       "id": "surfer",
       "year": 1968,
       "era": "silver",
@@ -5176,6 +5362,33 @@
       ]
     },
     {
+      "id": "blackjack",
+      "year": 1973,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Black Jack",
+      "issue": "Weekly Shōnen Champion",
+      "credits": [
+        "tezuka"
+      ],
+      "summary": "An unlicensed surgeon takes cases that other doctors have given up on.",
+      "story": "Black Jack’s patients often hear an impossible price before they see the operating table. The suspense lasts beyond the final stitch as families discover just what he expects them to pay.",
+      "source": "https://tezukaosamu.net/en/manga/438.html",
+      "next": "monster",
+      "connection": "Kenzo Tenma faces a surgeon’s dilemma when two patients need him at once.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Medicine"
+      ],
+      "kind": "run",
+      "span": "1973–1983",
+      "characters": [
+        "black-jack"
+      ]
+    },
+    {
       "id": "omac",
       "year": 1974,
       "era": "bronze",
@@ -5304,6 +5517,31 @@
       ]
     },
     {
+      "id": "heartthomas",
+      "year": 1974,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "The Heart of Thomas",
+      "issue": "Shūkan Shōjo Comic",
+      "credits": [
+        "hagio"
+      ],
+      "summary": "A schoolboy leaves a letter for the classmate he loves before his death.",
+      "story": "Juli tries to bury his grief in the routines of a German boarding school. Then a transfer student arrives with Thomas’s face and very little patience for the way the other boys stare at him.",
+      "source": "https://en.wikipedia.org/wiki/The_Heart_of_Thomas",
+      "next": "eleven",
+      "connection": "Hagio moves the pressures of school life into orbit for an entrance exam with an extra candidate.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "1974",
+      "characters": []
+    },
+    {
       "id": "mutants",
       "year": 1975,
       "era": "bronze",
@@ -5380,6 +5618,31 @@
       "characters": [
         "wolverine"
       ]
+    },
+    {
+      "id": "eleven",
+      "year": 1975,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "They Were Eleven",
+      "issue": "Bessatsu Shōjo Comic",
+      "credits": [
+        "hagio"
+      ],
+      "summary": "Ten applicants are assigned to a derelict spaceship for their final exam. Eleven turn up.",
+      "story": "The candidates must keep the ship running together to earn admission to a space academy. Calling for help will cost them the exam, and nobody can agree on who slipped aboard.",
+      "source": "https://en.wikipedia.org/wiki/They_Were_Eleven",
+      "next": "watcher",
+      "connection": "Two crews racing to the Moon also discover an unexpected presence at their destination.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "1975",
+      "characters": []
     },
     {
       "id": "mad",
@@ -5696,6 +5959,31 @@
       "characters": []
     },
     {
+      "id": "urusei",
+      "year": 1978,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Urusei Yatsura",
+      "issue": "Weekly Shōnen Sunday",
+      "credits": [
+        "takahashi"
+      ],
+      "summary": "Ataru must catch an alien princess in a game of tag to save Earth.",
+      "story": "Ataru has a marriage promise from his girlfriend riding on the match. When he shouts about the wedding, his opponent Lum thinks he is proposing to her.",
+      "source": "https://en.wikipedia.org/wiki/Urusei_Yatsura",
+      "next": "ranma",
+      "connection": "Takahashi tries another disastrous engagement, this time arranged by two fathers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Comedy"
+      ],
+      "kind": "run",
+      "span": "1978–1987",
+      "characters": []
+    },
+    {
       "id": "eye",
       "year": 1979,
       "era": "bronze",
@@ -5857,6 +6145,81 @@
       ],
       "kind": "issue",
       "span": "",
+      "characters": []
+    },
+    {
+      "id": "maison",
+      "year": 1980,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Maison Ikkoku",
+      "issue": "Big Comic Spirits",
+      "credits": [
+        "takahashi"
+      ],
+      "summary": "A student trying to get into college falls for the new manager of his boarding house.",
+      "story": "Godai is ready to move out until Kyoko arrives. She is grieving her husband, he is still finding his feet, and the neighbors treat every private conversation as an invitation to a party.",
+      "source": "https://en.wikipedia.org/wiki/Maison_Ikkoku",
+      "next": "urusei",
+      "connection": "For another romance conducted in front of an audience, visit Ataru and Lum.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Romance"
+      ],
+      "kind": "run",
+      "span": "1980–1987",
+      "characters": []
+    },
+    {
+      "id": "slump",
+      "year": 1980,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Dr. Slump",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "toriyama"
+      ],
+      "summary": "An inventor tries to pass off his superstrong robot as his little sister.",
+      "story": "Senbei builds Arale and promptly discovers that she needs glasses. Sending her to school gives the residents of Penguin Village a daily lesson in how badly he misjudged her strength.",
+      "source": "https://en.wikipedia.org/wiki/Dr._Slump",
+      "next": "vision15",
+      "connection": "The Vision also tries to pass off a family of artificial people as ordinary neighbors.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Robots"
+      ],
+      "kind": "run",
+      "span": "1980–1984",
+      "characters": []
+    },
+    {
+      "id": "domu",
+      "year": 1980,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Domu: A Child’s Dream",
+      "issue": "Action Deluxe / Super Fiction",
+      "credits": [
+        "otomo"
+      ],
+      "summary": "A child recognizes the power behind a string of deaths at a housing complex.",
+      "story": "The police have a growing list of victims and no obvious suspect. A little girl named Etsuko can sense what the adults miss, and the courtyards between the towers become a psychic battlefield.",
+      "source": "https://en.wikipedia.org/wiki/Domu:_A_Child%27s_Dream",
+      "next": "akira",
+      "connection": "Otomo expands a psychic struggle from a single housing estate to a whole city.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Psychic powers"
+      ],
+      "kind": "run",
+      "span": "1980–1981",
       "characters": []
     },
     {
@@ -6148,6 +6511,31 @@
       "characters": []
     },
     {
+      "id": "akira",
+      "year": 1982,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Akira",
+      "issue": "Young Magazine / Weekly Young Magazine",
+      "credits": [
+        "otomo"
+      ],
+      "summary": "A motorcycle crash puts Tetsuo in the hands of a secret military research program.",
+      "story": "Kaneda sets out to get his friend back. As Tetsuo’s psychic powers grow, the old balance between the two boys breaks down and the city rebuilt after a catastrophe faces another one.",
+      "source": "https://en.wikipedia.org/wiki/Akira_(manga)",
+      "next": "centuryboys",
+      "connection": "Another circle of childhood friends must reckon with the destruction of Tokyo.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Psychic powers"
+      ],
+      "kind": "run",
+      "span": "1982–1990",
+      "characters": []
+    },
+    {
       "id": "roulette",
       "year": 1983,
       "era": "bronze",
@@ -6273,6 +6661,31 @@
       ],
       "kind": "run",
       "span": "1983–1988",
+      "characters": []
+    },
+    {
+      "id": "adolf",
+      "year": 1983,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Message to Adolf",
+      "issue": "Shūkan Bunshun",
+      "credits": [
+        "tezuka"
+      ],
+      "summary": "Two boys named Adolf grow up together in Kobe as a third Adolf rises to power in Germany.",
+      "story": "A reporter searching for his brother’s killer gets caught in a hunt for documents about Hitler. In Japan the friendship between a Jewish boy and the son of a German diplomat begins to unravel.",
+      "source": "https://tezukaosamu.net/en/manga/14.html",
+      "next": "centuryboys",
+      "connection": "Urasawa also traces the path from a childhood friendship to a political nightmare.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "History"
+      ],
+      "kind": "run",
+      "span": "1983–1985",
       "characters": []
     },
     {
@@ -6465,6 +6878,33 @@
       "kind": "run",
       "span": "1984–1986",
       "characters": []
+    },
+    {
+      "id": "dragonball",
+      "year": 1984,
+      "era": "bronze",
+      "pub": "Manga",
+      "name": "Dragon Ball",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "toriyama"
+      ],
+      "summary": "Bulma needs the strange ball that Goku keeps as a memento of his grandfather.",
+      "story": "A radar leads Bulma to a boy with a monkey’s tail. Their hunt for seven wish-granting balls takes Goku out of the mountains and into a world where every tournament offers a new teacher.",
+      "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
+      "next": "sandland",
+      "connection": "Toriyama sends another unlikely party on the road, this time in search of water.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "1984–1995",
+      "characters": [
+        "goku"
+      ]
     },
     {
       "id": "crisis",
@@ -6760,6 +7200,31 @@
       ]
     },
     {
+      "id": "yawara",
+      "year": 1986,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Yawara!",
+      "issue": "Big Comic Spirits",
+      "credits": [
+        "urasawa"
+      ],
+      "summary": "Yawara Inokuma would love an ordinary social life. Her grandfather has Olympic plans.",
+      "story": "A street thief gives a sports reporter his first glimpse of Yawara’s judo. The effortless throw that stops the thief also makes it much harder for her to keep her talent quiet.",
+      "source": "https://en.wikipedia.org/wiki/Yawara!",
+      "next": "slamdunk",
+      "connection": "Hanamichi joins a team to impress a girl and finds his own reasons to compete.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Sports"
+      ],
+      "kind": "run",
+      "span": "1986–1993",
+      "characters": []
+    },
+    {
       "id": "yearone",
       "year": 1987,
       "era": "modern",
@@ -6997,6 +7462,33 @@
       "characters": [
         "iron-man",
         "captain-america"
+      ]
+    },
+    {
+      "id": "ranma",
+      "year": 1987,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Ranma ½",
+      "issue": "Weekly Shōnen Sunday",
+      "credits": [
+        "takahashi"
+      ],
+      "summary": "A martial artist arrives at an arranged engagement with a curse triggered by cold water.",
+      "story": "Cold water turns Ranma into a girl and hot water reverses the change. His father has the same problem with a panda, which makes explaining the family agreement to Akane particularly difficult.",
+      "source": "https://en.wikipedia.org/wiki/Ranma_%C2%BD",
+      "next": "yawara",
+      "connection": "Yawara also has a formidable relative trying to plan her future through martial arts.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Comedy"
+      ],
+      "kind": "run",
+      "span": "1987–1996",
+      "characters": [
+        "ranma-saotome"
       ]
     },
     {
@@ -7413,6 +7905,31 @@
       ]
     },
     {
+      "id": "slamdunk",
+      "year": 1990,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Slam Dunk",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "inoue"
+      ],
+      "summary": "A basketball novice with a towering jump joins Shohoku to impress a girl.",
+      "story": "Hanamichi Sakuragi wants to dunk in front of Haruko. Her older brother, the team captain, has other plans for him, starting with the unglamorous work of boxing out under the basket.",
+      "source": "https://en.wikipedia.org/wiki/Slam_Dunk_(manga)",
+      "next": "maison",
+      "connection": "Godai also sets out to impress someone and discovers how much growing up he has left to do.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Sports"
+      ],
+      "kind": "run",
+      "span": "1990–1996",
+      "characters": []
+    },
+    {
       "id": "gauntlet",
       "year": 1991,
       "era": "modern",
@@ -7646,6 +8163,33 @@
       "kind": "issue",
       "span": "",
       "characters": []
+    },
+    {
+      "id": "sailormoon",
+      "year": 1991,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Sailor Moon",
+      "issue": "Nakayoshi",
+      "credits": [
+        "takeuchi"
+      ],
+      "summary": "A talking cat gives schoolgirl Usagi Tsukino a brooch and a mission to find a princess.",
+      "story": "Usagi can barely get to school on time, but a cry for help from her best friend brings out Sailor Moon. Finding the other guardians draws her closer to the story of a lost kingdom on the Moon.",
+      "source": "https://en.wikipedia.org/wiki/Sailor_Moon",
+      "next": "princessknight",
+      "connection": "Go back to Sapphire, whose duties as a royal heir also demand a secret identity.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Magic"
+      ],
+      "kind": "run",
+      "span": "1991–1997",
+      "characters": [
+        "sailor-moon"
+      ]
     },
     {
       "id": "borntorun",
@@ -8358,6 +8902,31 @@
       "characters": []
     },
     {
+      "id": "monster",
+      "year": 1994,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Monster",
+      "issue": "Big Comic Original",
+      "credits": [
+        "urasawa"
+      ],
+      "summary": "Dr. Kenzo Tenma saves a boy’s life and years later suspects his patient of murder.",
+      "story": "Tenma defies hospital orders to operate on Johan instead of a powerful politician. When their paths cross again, the surgeon leaves his career behind to follow a trail of deaths across Germany.",
+      "source": "https://en.wikipedia.org/wiki/Monster_(manga)",
+      "next": "pluto",
+      "connection": "Urasawa hands the investigation to a detective whose own memories are suspect.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "1994–2001",
+      "characters": []
+    },
+    {
       "id": "underworld",
       "year": 1995,
       "era": "modern",
@@ -8638,6 +9207,31 @@
       ],
       "kind": "run",
       "span": "1996–1998",
+      "characters": []
+    },
+    {
+      "id": "inuyasha",
+      "year": 1996,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Inuyasha",
+      "issue": "Weekly Shōnen Sunday",
+      "credits": [
+        "takahashi"
+      ],
+      "summary": "A well carries Kagome from a Tokyo shrine to an earlier Japan full of demons.",
+      "story": "Kagome shatters the Shikon Jewel and scatters its fragments. Her best hope of finding them is Inuyasha, the half-demon she freed from a sacred tree and an eager rival for the jewel.",
+      "source": "https://en.wikipedia.org/wiki/Inuyasha",
+      "next": "dororo",
+      "connection": "Hyakkimaru and Dororo also hunt scattered treasures guarded by demons.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Folklore"
+      ],
+      "kind": "run",
+      "span": "1996–2008",
       "characters": []
     },
     {
@@ -8951,6 +9545,31 @@
       ]
     },
     {
+      "id": "uzumaki",
+      "year": 1998,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Uzumaki",
+      "issue": "Big Comic Spirits",
+      "credits": [
+        "ito"
+      ],
+      "summary": "Kirie’s seaside town develops a fatal fascination with spirals.",
+      "story": "It starts small enough, with a man studying the curl of a snail shell. Soon Kirie and her boyfriend Shuichi can see the same shape in hair, smoke and the streets they need to follow to escape.",
+      "source": "https://en.wikipedia.org/wiki/Uzumaki",
+      "next": "gyo",
+      "connection": "Ito returns to the coast with a horror that announces itself by smell.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "1998–1999",
+      "characters": []
+    },
+    {
       "id": "avalanche",
       "year": 1999,
       "era": "modern",
@@ -9128,6 +9747,31 @@
       ],
       "kind": "run",
       "span": "1999–2000",
+      "characters": []
+    },
+    {
+      "id": "centuryboys",
+      "year": 1999,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "20th Century Boys",
+      "issue": "Big Comic Spirits",
+      "credits": [
+        "urasawa"
+      ],
+      "summary": "A symbol from Kenji’s childhood turns up in the hands of a cult leader called Friend.",
+      "story": "As boys, Kenji and his friends drew up a plan for the end of the world so they could pretend to save it. Now someone is staging the disasters and the authors can barely remember what comes next.",
+      "source": "https://en.wikipedia.org/wiki/20th_Century_Boys",
+      "next": "heartthomas",
+      "connection": "A schoolboy’s writing also changes how his classmates remember their time together.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "1999–2006",
       "characters": []
     },
     {
@@ -9313,6 +9957,31 @@
       "characters": []
     },
     {
+      "id": "sandland",
+      "year": 2000,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Sand Land",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "toriyama"
+      ],
+      "summary": "A sheriff recruits a demon prince to help find a hidden spring.",
+      "story": "The king controls the water supply and his prices keep climbing. Sheriff Rao, Prince Beelzebub and a demon named Thief steal a tank to cross the desert before the army can stop them.",
+      "source": "https://en.wikipedia.org/wiki/Sand_Land",
+      "next": "akira",
+      "connection": "Trade Toriyama’s desert tank for a motorcycle on the highways of Neo-Tokyo.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2000",
+      "characters": []
+    },
+    {
       "id": "newx",
       "year": 2001,
       "era": "modern",
@@ -9415,6 +10084,31 @@
         "scrooge-mcduck",
         "donald-duck"
       ]
+    },
+    {
+      "id": "gyo",
+      "year": 2001,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Gyo",
+      "issue": "Big Comic Spirits",
+      "credits": [
+        "ito"
+      ],
+      "summary": "A foul smell follows a couple home from a diving holiday in Okinawa.",
+      "story": "Tadashi and Kaori find a dead fish scuttling across the floor on mechanical legs. As bigger creatures crawl ashore, the question becomes what is powering the machines.",
+      "source": "https://en.wikipedia.org/wiki/Gyo",
+      "next": "anatomy",
+      "connection": "A dissection in Swamp Thing raises another unsettling question about what keeps a body moving.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2001–2002",
+      "characters": []
     },
     {
       "id": "psychicrescue",
@@ -9859,6 +10553,38 @@
       "span": "2003–2004",
       "characters": [
         "batman"
+      ]
+    },
+    {
+      "id": "pluto",
+      "year": 2003,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Pluto",
+      "issue": "Big Comic Original",
+      "credits": [
+        "urasawa",
+        "nagasaki",
+        "tezuka"
+      ],
+      "summary": "Robot detective Gesicht investigates a string of murders and finds himself on the list of targets.",
+      "story": "Urasawa and co-author Takashi Nagasaki revisit Tezuka’s Astro Boy arc “The Greatest Robot on Earth” through the eyes of a Europol investigator. A robot who wants to play the piano gives the case one of its most intimate stories.",
+      "source": "https://en.wikipedia.org/wiki/Pluto:_Urasawa_x_Tezuka",
+      "next": "astroboy",
+      "connection": "Meet Atom in the series that first pitted him against Pluto.",
+      "cover": "",
+      "role_overrides": {
+        "tezuka": "Original work",
+        "nagasaki": "Co-author"
+      },
+      "tags": [
+        "Manga",
+        "Robots"
+      ],
+      "kind": "run",
+      "span": "2003–2009",
+      "characters": [
+        "astro-boy"
       ]
     },
     {

@@ -162,6 +162,7 @@ option{background:var(--surface)}
 .Dell{--pub:var(--green)}
 .Image{--pub:var(--indigo)}
 .Indie{--pub:var(--plum)}
+.Manga{--pub:var(--accent)}
 .explorer{display:grid;align-items:start;grid-template-columns:minmax(0,1.95fr) minmax(310px,1fr);gap:32px}
 .explorer:has(aside[hidden]){display:block;max-width:880px;margin:auto}
 .axis{position:relative;padding-left:87px}
