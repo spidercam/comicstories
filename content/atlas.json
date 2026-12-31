@@ -877,6 +877,18 @@
       "bio": "Taking over The Amazing Spider-Man after Steve Ditko, Romita gave Marvel its iconic Silver Age glamour, launching Mary Jane Watson, Kingpin, and the Punisher."
     },
     {
+      "id": "straczynski",
+      "name": "J. Michael Straczynski",
+      "role": "Writer & creator",
+      "bio": "Television and comics writer behind Babylon 5 who launched Joe’s Comics at Top Cow with Rising Stars and Midnight Nation before acclaimed runs on The Amazing Spider-Man, Supreme Power, and Thor."
+    },
+    {
+      "id": "frank",
+      "name": "Gary Frank",
+      "role": "Artist & co-creator",
+      "bio": "British artist known for expressive, detailed linework across Peter David’s The Incredible Hulk, J. Michael Straczynski’s Midnight Nation and Supreme Power, and major collaborations with Geoff Johns including Superman: Secret Origin, Batman: Earth One, Doomsday Clock, and Geiger."
+    },
+    {
       "id": "tezuka",
       "name": "Osamu Tezuka",
       "role": "Writer & artist",
@@ -9975,7 +9987,7 @@
       "name": "Rising Stars",
       "issue": "Rising Stars #1–24",
       "credits": [
-        "silvestri"
+        "straczynski"
       ],
       "summary": "113 children in a small Illinois town gain superpowers from a mysterious flash—and grow up under a watchful world.",
       "story": "Written by J. Michael Straczynski for Top Cow/Image, Rising Stars traces the ‘Specials’ from childhood to middle age as someone begins murdering them one by one, concentrating their power in the survivors.",
@@ -15171,7 +15183,8 @@
       "name": "Geiger",
       "issue": "Geiger #1–6",
       "credits": [
-        "johns"
+        "johns",
+        "frank"
       ],
       "summary": "In a radioactive post-apocalyptic Nevada, glowing loner Tariq Geiger protects his family’s bunker from Las Vegas warlords.",
       "story": "Geoff Johns and Gary Frank launch the Ghost Machine / Unnamed universe at Image with a slick, retro-atomic Western about a glowing father who refuses to lose his humanity.",
