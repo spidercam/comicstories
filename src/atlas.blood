@@ -64,7 +64,7 @@ pub fn Era.title(era: Era) -> str {
 
 pub fn Era.desc(era: Era) -> str {
     match era {
-        .Golden => "Explore the Golden Age of American comics (1938–1955) across DC, Timely (Marvel), and Dell’s Disney stories, alongside Astro Boy and Princess Knight."
+        .Golden => "Explore the Golden Age of American comics (1938–1955) across DC, Timely (Marvel), and Dell’s Disney stories, alongside Astro Boy, Princess Knight, and Tezuka’s Phoenix."
         .Silver => "Explore the Silver Age of American comics (1956–1970) from Showcase #4 and the Marvel Universe to Dororo and Green Lantern / Green Arrow."
         .Bronze => "Explore the Bronze Age of American comics (1971–1985), from Batman and the X-Men to Akira and Dragon Ball."
         .Modern => "Explore American comics and manga from 1986 to the present, from Watchmen and Image Comics to Marvel 2099, Invincible, and Absolute Batman."
@@ -82,7 +82,7 @@ pub fn Era.blurb(era: Era) -> str {
 
 pub fn Era.subtitle(era: Era) -> str {
     match era {
-        .Golden => "Explore the Golden Age milestones of DC, Timely (Marvel), and Carl Barks’s Disney adventures."
+        .Golden => "Explore debuts from DC and Timely (Marvel), Carl Barks’s Disney adventures, and Osamu Tezuka’s Phoenix."
         .Silver => "Follow DC’s science-fiction revivals, the rise of the Marvel Universe, and the turning points toward the Bronze Age."
         .Bronze => "Follow Batman across the globe, Daredevil through Hell’s Kitchen, and the X-Men into a possible future."
         .Modern => "Meet a retired Batman, a new Spider-Man and the mutants building a nation on Krakoa."
@@ -838,7 +838,7 @@ pub fn render_timeline_page(atlas: Atlas, idx: AtlasIndex, era_filter: Option<Er
         }
         out.push("</section>")
     }
-    out.push("</div>\n<aside hidden aria-label=\"Connection details\"><button class=\"close\" aria-label=\"Close details\">${render_icon("close")}</button><div class=\"inspector\" aria-live=\"polite\"></div></aside>\n</div>\n<p class=\"note\">Years follow issue cover dates. Manga runs start with their original Japanese serialization. DC includes its predecessor publishers. Timely was the early home of Marvel Comics. Dell and later Gladstone published the Disney stories. Dark Horse tracks Hellboy, Sin City, 300, Black Hammer and more. Top Cow highlights Witchblade, The Darkness, Cyberforce, Fathom, Rising Stars, Midnight Nation and Aphrodite IX. CrossGen gathers the core first-issue launches of the Sigilverse. Indie groups creator-owned milestones from Eclipse, Mirage, Fantagraphics, Cartoon Books, BOOM! Studios and Aardvark-Vanaheim.</p>")
+    out.push("</div>\n<aside hidden aria-label=\"Connection details\"><button class=\"close\" aria-label=\"Close details\">${render_icon("close")}</button><div class=\"inspector\" aria-live=\"polite\"></div></aside>\n</div>\n<p class=\"note\">Years follow issue cover dates. Manga runs start with their original Japanese serialization. DC includes its predecessor publishers. Timely was the early home of Marvel Comics. Dell and later Gladstone published the Disney stories. Dark Horse tracks Hellboy, Sin City, 300, Black Hammer and more. Top Cow highlights Witchblade, The Darkness, Cyberforce, Fathom, Tomb Raider, Rising Stars, Midnight Nation, The Magdalena, Aphrodite IX and Wanted. CrossGen gathers the core first-issue launches of the Sigilverse. Indie groups creator-owned milestones from Eclipse, Mirage, Fantagraphics, Cartoon Books, BOOM! Studios and Aardvark-Vanaheim.</p>")
     out
 }
 

@@ -274,7 +274,7 @@ option{background:var(--surface)}
 .branch:has(.node.linked,.selected){background:var(--tint);color:var(--accent)}
 .node:not(.branch .node):hover,.profile:hover,.credits .person:hover{box-shadow:var(--lift);border-color:var(--edge)}
 .branch:has(.node:hover),.inspector a:not(.full):hover{background:var(--hover);box-shadow:none}
-.note{margin-top:20px;max-width:76ch}
+.note{margin:20px auto 0;max-width:76ch}
 aside{position:sticky;top:20px;overflow:auto;max-height:calc(100dvh - 40px);padding:0 22px 20px;scrollbar-width:thin}
 .close{position:absolute;top:9px;right:11px}
 .panel-title{border-bottom:1px solid var(--line);margin:0 -22px 16px;gap:9px;padding:16px 46px 16px 22px;font-size:14px;font-weight:590}

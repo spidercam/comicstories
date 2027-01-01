@@ -520,7 +520,7 @@
       "id": "jurgens",
       "name": "Dan Jurgens",
       "role": "Writer & artist",
-      "bio": "Writer-artist who created Booster Gold and Doomsday and anchored DC’s landmark 1992 event The Death of Superman with Superman #75."
+      "bio": "Writer-artist who created Booster Gold and Doomsday, anchored The Death of Superman, and later launched Top Cow’s Tomb Raider comics with Lara Croft’s first monthly adventures."
     },
     {
       "id": "dixon",
@@ -586,7 +586,7 @@
       "id": "millar",
       "name": "Mark Millar",
       "role": "Writer",
-      "bio": "Scottish writer of high-concept widescreen superhero epics including The Ultimates, Marvel’s Civil War, Old Man Logan, and creator-owned hit Kick-Ass."
+      "bio": "Scottish writer of high-concept widescreen comics, from Marvel’s The Ultimates and Civil War to the Top Cow series Wanted, where a nobody inherits a career as a supervillain."
     },
     {
       "id": "johns",
@@ -898,7 +898,7 @@
       "id": "tezuka",
       "name": "Osamu Tezuka",
       "role": "Writer & artist",
-      "bio": "Tezuka trained as a doctor. In Black Jack he gives a surgeon the power to do almost anything with a scalpel, then spends whole stories asking who should pay the bill."
+      "bio": "Tezuka trained as a doctor. In Black Jack he gives a surgeon impossible skill and a bill. In Phoenix he keeps returning to the same immortal bird to ask what a human life is for."
     },
     {
       "id": "urasawa",
@@ -1565,6 +1565,48 @@
       "name": "Peach Momoko",
       "role": "Writer & artist",
       "bio": "With luminous watercolor horror rooted in Japanese folklore, Momoko created Demon Days and reimagined Marvel’s mutants in Ultimate X-Men."
+    },
+    {
+      "id": "andypark",
+      "name": "Andy Park",
+      "role": "Artist",
+      "bio": "Park’s Tomb Raider pages treat Lara Croft as a working adventurer first. The pose on the first Top Cow cover is already mid-job: braid, pistols, and a stare that does not ask permission."
+    },
+    {
+      "id": "marciachen",
+      "name": "Marcia Chen",
+      "role": "Writer",
+      "bio": "Chen wrote the Magdalena’s first solo case as a church investigation with a body count. The holy office and the crime scene occupy the same rooms."
+    },
+    {
+      "id": "joebenitez",
+      "name": "Joe Benitez",
+      "role": "Artist & co-creator",
+      "bio": "Benitez draws the Magdalena as a fighter in church cloth, not a mascot. The Spear of Destiny looks heavy enough to change the way she stands."
+    },
+    {
+      "id": "jgjones",
+      "name": "J. G. Jones",
+      "role": "Artist",
+      "bio": "Jones paints Wanted like a recruitment poster for people who have already lost. The reflections in Wesley’s glasses do more explaining than the captions."
+    },
+    {
+      "id": "watsuki",
+      "name": "Nobuhiro Watsuki",
+      "role": "Writer & artist",
+      "bio": "Watsuki gives Kenshin a reverse-blade sword and a promise not to kill. The comedy of the Tokyo dojo never quite hides the war that taught him how to move."
+    },
+    {
+      "id": "takaya",
+      "name": "Natsuki Takaya",
+      "role": "Writer & artist",
+      "bio": "Takaya lets Tohru’s kindness do the first work of the story. The Sohma house looks welcoming until a hug turns one of its residents into an animal."
+    },
+    {
+      "id": "yazawa",
+      "name": "Ai Yazawa",
+      "role": "Writer & artist",
+      "bio": "Yazawa puts two women named Nana on the same Tokyo train and lets their ambitions pull in different directions. Fashion, music, and rent sit in the same panels as the friendship."
     }
   ],
   "characters": [
@@ -4268,6 +4310,31 @@
         "scrooge-mcduck",
         "donald-duck"
       ]
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1954–1988",
+      "characters": [],
+      "tags": [
+        "Manga",
+        "Fantasy"
+      ],
+      "id": "hinotori",
+      "year": 1954,
+      "era": "golden",
+      "pub": "Manga",
+      "name": "Phoenix",
+      "issue": "Manga Shōnen",
+      "credits": [
+        "tezuka"
+      ],
+      "summary": "An immortal bird keeps crossing human lives, and every era wants something from it.",
+      "story": "Tezuka began Phoenix as a story about people chasing eternal life. The bird outlives kingdoms, laboratories, and private grief, so each new setting becomes another test of what a person will trade for one more day.",
+      "source": "https://en.wikipedia.org/wiki/Phoenix_(manga)",
+      "next": "astroboy",
+      "connection": "Two years earlier, Tezuka had already asked whether a made boy could be treated as a person."
     },
     {
       "id": "krypto",
@@ -11772,6 +11839,31 @@
       "connection": "Toriyama sends another unlikely party on the road, this time in search of water."
     },
     {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1994–1999",
+      "characters": [],
+      "tags": [
+        "Manga",
+        "Adventure"
+      ],
+      "id": "kenshin",
+      "year": 1994,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Rurouni Kenshin",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "watsuki"
+      ],
+      "summary": "A former assassin wanders Meiji Japan with a reverse-blade sword and a vow not to kill.",
+      "story": "Kenshin arrives in Tokyo carrying the name Hitokiri Battōsai and a promise to protect people without taking another life. Kaoru offers him a place at her dojo, and the old war starts sending visitors who remember a different man.",
+      "source": "https://en.wikipedia.org/wiki/Rurouni_Kenshin",
+      "next": "monster",
+      "connection": "Another quiet newcomer arrives with a past that the people around him only slowly begin to understand."
+    },
+    {
       "id": "underworld",
       "year": 1995,
       "era": "modern",
@@ -12717,6 +12809,31 @@
       "characters": []
     },
     {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1998–2006",
+      "characters": [],
+      "tags": [
+        "Manga",
+        "Fantasy"
+      ],
+      "id": "fruitsbasket",
+      "year": 1998,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Fruits Basket",
+      "issue": "Hana to Yume",
+      "credits": [
+        "takaya"
+      ],
+      "summary": "Tohru Honda loses her home and finds a family whose secret appears whenever someone hugs them.",
+      "story": "After her mother’s death, Tohru is living in a tent on Sohma land. Yuki and Shigure offer her a room, and the first accidental embrace turns a classmate into a cat. The household comedy is also a story about a curse that has taught everyone to keep their distance.",
+      "source": "https://en.wikipedia.org/wiki/Fruits_Basket",
+      "next": "cardcaptorsakura",
+      "connection": "Sakura also stumbles into a hidden magical household, though her first discovery is a book of cards rather than a family curse."
+    },
+    {
       "id": "avalanche",
       "year": 1999,
       "era": "modern",
@@ -13088,6 +13205,31 @@
         "thor",
         "hulk"
       ]
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "issue",
+      "span": "",
+      "characters": [],
+      "tags": [
+        "Adventure"
+      ],
+      "id": "tombrider",
+      "year": 1999,
+      "era": "modern",
+      "pub": "TopCow",
+      "name": "Tomb Raider",
+      "issue": "Tomb Raider #1",
+      "credits": [
+        "jurgens",
+        "andypark"
+      ],
+      "summary": "Lara Croft takes a job hunting the Medusa Mask and walks into a trap built around an old legend.",
+      "story": "Top Cow’s first monthly Tomb Raider issue sends Lara after a relic said to grant the Gaze of Death. Dan Jurgens and Andy Park treat the game heroine as a working adventurer: hired, armed, and already suspicious of the person paying her.",
+      "source": "https://en.wikipedia.org/wiki/Tomb_Raider_(comics)",
+      "next": "fathom",
+      "connection": "A year earlier, Top Cow had already launched another explorer who discovers she belongs to a hidden world."
     },
     {
       "id": "tower",
@@ -13554,6 +13696,56 @@
       "source": "https://en.wikipedia.org/wiki/One_Piece",
       "next": "openies",
       "connection": "The next time a crewmate is taken, the Straw Hats sail straight at the World Government to bring her back."
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2000–2009",
+      "characters": [],
+      "tags": [
+        "Manga"
+      ],
+      "id": "nana",
+      "year": 2000,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Nana",
+      "issue": "Cookie",
+      "credits": [
+        "yazawa"
+      ],
+      "summary": "Two women named Nana meet on the train to Tokyo and try to build a life that can hold both ambition and friendship.",
+      "story": "Nana Osaki is chasing a band and a voice of her own. Nana Komatsu is chasing love and a place to belong. Their shared apartment becomes the one room where those plans can collide without either woman having to pretend she wants less.",
+      "source": "https://en.wikipedia.org/wiki/Nana_(manga)",
+      "next": "maison",
+      "connection": "Maison Ikkoku also follows young people in Tokyo trying to make a shared household hold together."
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2000",
+      "characters": [],
+      "tags": [
+        "Creator-Owned",
+        "Horror"
+      ],
+      "id": "magdalena",
+      "year": 2000,
+      "era": "modern",
+      "pub": "TopCow",
+      "name": "The Magdalena",
+      "issue": "The Magdalena #1",
+      "credits": [
+        "marciachen",
+        "joebenitez"
+      ],
+      "summary": "The Church’s holy warrior is sent to a French abbey to investigate killings blamed on a vampire.",
+      "story": "Sister Rosalia carries the Spear of Destiny into a case the Inquisition wants solved quietly. Marcia Chen and Joe Benitez give Top Cow’s artifact universe a heroine whose faith and orders do not always point the same way.",
+      "source": "https://en.wikipedia.org/wiki/The_Magdalena",
+      "next": "darkness96",
+      "connection": "The Magdalena first crossed paths with Jackie Estacado in The Darkness, the Top Cow book that made her necessary."
     },
     {
       "id": "newx",
@@ -14514,6 +14706,31 @@
       "characters": [
         "light-yagami"
       ]
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2003–2005",
+      "characters": [],
+      "tags": [
+        "Creator-Owned"
+      ],
+      "id": "wanted03",
+      "year": 2003,
+      "era": "modern",
+      "pub": "TopCow",
+      "name": "Wanted",
+      "issue": "Wanted #1–6",
+      "credits": [
+        "millar",
+        "jgjones"
+      ],
+      "summary": "A miserable office worker learns that his missing father was a supervillain, and that the villains already won.",
+      "story": "Wesley Gibson is recruited by the Fox after a massacre in a sandwich shop. Mark Millar and J. G. Jones build a world where the heroes lost, the public forgot, and a new Killer is being trained to enjoy the work.",
+      "source": "https://en.wikipedia.org/wiki/Wanted_(comics)",
+      "next": "civilwar",
+      "connection": "Millar’s next widescreen fight is not about villains in hiding. In Civil War, the heroes themselves split over who gets to use power in public."
     },
     {
       "id": "disassembled",
