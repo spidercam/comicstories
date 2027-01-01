@@ -432,6 +432,7 @@ if (explorer) {
   })
 
   function inspect({people,events,publishers,characters = []}) {
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
     const aside = explorer.querySelector('aside')
     const info = aside.querySelector('.inspector')
     const mobile = matchMedia('(max-width: 900px)')
@@ -441,7 +442,7 @@ if (explorer) {
     function characterLinks(event) {
       const cast = (event.characters || []).map(id => byCharacter.get(id)).filter(Boolean)
       if (!cast.length) return ''
-      const chips = cast.map(c => `<a href="/characters/${c.id}/">${c.name}</a>`)
+      const chips = cast.map(c => `<a href="/characters/${esc(c.id)}/">${esc(c.name)}</a>`)
       return `<h3>Characters</h3><div class="character-links">${chips.join('')}</div>`
     }
     const byPub = Object.fromEntries(publishers.map(p=>[p.id,p.label]))
@@ -452,24 +453,22 @@ if (explorer) {
       let hop = byId[event.next]
       while (hop && hops.length < 5 && !seen.has(hop.id)) {
         seen.add(hop.id)
-        hops.push(`<li><a href="/stories/${hop.id}/">${hop.name}</a></li>`)
+        hops.push(`<li><a href="/stories/${esc(hop.id)}/">${esc(hop.name)}</a></li>`)
         hop = byId[hop.next]
       }
       return hops.length >= 2 ? `<h3>Story chain</h3><ol class="chain">${hops.join('')}</ol>` : ''
     }
     const first = () => branches.find(b=>!b.hidden)?.dataset.story
     function storyMeta(e) {
-      if (e.kind !== 'run') return e.year
-      const date = document.createElement('span')
-      date.textContent = e.span || e.year
-      return `${date.innerHTML} <span class="run-badge">Story run</span>`
+      if (e.kind !== 'run') return esc(e.year)
+      return `${esc(e.span || e.year)} <span class="run-badge">Story run</span>`
     }
     const storyLink = e => {
-      const image = document.querySelector(`[data-story="${e.id}"] img`)
-      const imgHtml = image ? image.outerHTML : `<img src="/issues/${coverSlug(e)}.webp" alt="" loading="lazy" decoding="async">`
-      return `<a class="related" href="/stories/${e.id}/">${imgHtml}<span>${e.name}<small>${e.issue} · ${storyMeta(e)}</small></span><b>›</b></a>`
+      const image = document.querySelector(`[data-story="${CSS.escape(e.id)}"] img`)
+      const imgHtml = image ? image.outerHTML : `<img src="/issues/${esc(coverSlug(e))}.webp" alt="" loading="lazy" decoding="async">`
+      return `<a class="related" href="/stories/${esc(e.id)}/">${imgHtml}<span>${esc(e.name)}<small>${esc(e.issue)} · ${storyMeta(e)}</small></span><b>›</b></a>`
     }
-    const personLink = id => `<a class="creator-link" href="/creators/${id}/"><img class="portrait" src="/portraits/${id}.webp" alt="" width="34" height="34" loading="lazy" decoding="async"><span>${byPerson[id].name}</span><b>›</b></a>`
+    const personLink = id => `<a class="creator-link" href="/creators/${esc(id)}/"><img class="portrait" src="/portraits/${esc(id)}.webp" alt="" width="34" height="34" loading="lazy" decoding="async"><span>${esc(byPerson[id].name)}</span><b>›</b></a>`
     let origin
     let activeId = null
     let trail = []
@@ -512,24 +511,25 @@ if (explorer) {
       const incoming = e ? events.filter(t => t.next === id && t.id !== id) : []
       const partners = e ? [] : [...new Set(connected.flatMap(t=>t.credits))].filter(p=>p!==id)
       const prevId = trail.length > 1 ? trail[trail.length - 2] : null
-      const backBtn = prevId ? `<button class="back" type="button" data-trail-back aria-label="Back to ${itemLabel(prevId)}" title="Back to ${itemLabel(prevId)}">←</button>` : ''
+      const prevLabel = prevId ? esc(itemLabel(prevId)) : ''
+      const backBtn = prevId ? `<button class="back" type="button" data-trail-back aria-label="Back to ${prevLabel}" title="Back to ${prevLabel}">←</button>` : ''
       const recent = trail.slice(-4)
       const trailHtml = recent.length > 1
         ? `<nav class="trail" aria-label="Exploration trail">${recent.map((tid, i) => {
-            const label = itemLabel(tid)
+            const label = esc(itemLabel(tid))
             if (i === recent.length - 1) return `<span aria-current="page">${label}</span>`
             const trailIdx = trail.length - recent.length + i
             return `<button type="button" data-trail-idx="${trailIdx}">${label}</button><b aria-hidden="true">›</b>`
           }).join('')}</nav>`
         : ''
       info.innerHTML = `<div class="panel-title">${backBtn}<svg aria-hidden="true"><use href="/icons.svg#${e?'book':'people'}"/></svg>${e?'Story details':'Creator details'}</div>` + trailHtml + (e ?
-        `<small>${byPub[e.pub]} · ${eraLabel(e.era)} · ${storyMeta(e)}</small><h2>${e.name}</h2><strong>${e.issue}</strong>
-        <p>${e.story}</p><a class="full" href="/stories/${id}/">Open story ↗</a>
+        `<small>${esc(byPub[e.pub])} · ${esc(eraLabel(e.era))} · ${storyMeta(e)}</small><h2>${esc(e.name)}</h2><strong>${esc(e.issue)}</strong>
+        <p>${esc(e.story)}</p><a class="full" href="/stories/${esc(id)}/">Open story ↗</a>
         ${characterLinks(e)}
         <h3>Creators</h3>${connected.map(personLink).join('')}
-        <h3>Story connection</h3><p>${e.connection}</p>${next ? storyLink(next) : ''}${storyChain(e)}
+        <h3>Story connection</h3><p>${esc(e.connection)}</p>${next ? storyLink(next) : ''}${storyChain(e)}
         ${incoming.length ? '<h3>Leads here</h3>'+incoming.map(storyLink).join('') : ''}` :
-        `<small>${person.role}</small><h2>${person.name}</h2><p>${person.bio}</p><a class="full" href="/creators/${id}/">View profile ↗</a>
+        `<small>${esc(person.role)}</small><h2>${esc(person.name)}</h2><p>${esc(person.bio)}</p><a class="full" href="/creators/${esc(id)}/">View profile ↗</a>
         <h3>Stories</h3>${connected.map(storyLink).join('')}
         ${partners.length ? '<h3>Collaborators</h3>'+partners.map(personLink).join('') : ''}`)
       aside.scrollTop=0
