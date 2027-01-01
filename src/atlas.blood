@@ -1234,7 +1234,7 @@ pub fn render_home_page(atlas: Atlas, idx: AtlasIndex) -> str {
     let years = unique_years_for(atlas, all_indices)
     let first_year = if years.len() > 0 { years[0] } else { 1938 }
     let last_year = if years.len() > 0 { years[years.len() - 1] } else { first_year }
-    let out = "<div class=\"home-hero\"><div class=\"home-copy\"><span>${first_year} — ${last_year}</span><h1>Explore comics<br>&amp; <em>manga</em></h1>"
+    let out = "<div class=\"home-hero\"><div class=\"home-copy\"><span>${first_year} — ${last_year}</span><h1>Explore comics <br>&amp; <em>manga</em></h1>"
     out.push("<p>Trace the stories and creators that shaped American comics and Japanese manga.</p><div class=\"home-actions\"><a href=\"/timeline/\">Explore timeline ${render_icon("arrow")}</a><a href=\"/stories/\">${render_icon("book")} Browse stories</a></div></div>")
     out.push("<div class=\"cover-stack\">")
     for id in ["spiderman", "onepiece", "returns"] {
@@ -1307,6 +1307,15 @@ pub fn render_timeline_page(atlas: Atlas, idx: AtlasIndex, era_filter: Option<Er
         .None => "Trace DC, Marvel, Timely, Disney, Image, Dark Horse, Top Cow, CrossGen, indie comics and manga from Superman’s first rescue to the streets of Absolute Batman."
     }
     let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>${heading}</h1>\n    <p>${subtitle}</p>\n  </div>\n  ${right_fan}\n</div>"
+    if era_filter is .Some(age) {
+        let history = match age {
+            .Golden => "In 1938 Action Comics put Superman on the cover, but readers bought an anthology. Turn past his adventure and you could find a magician or a cowboy. By 1939 Superman had a whole comic bearing his name. After the war, crime, romance and funny animals competed for the same newsstand space."
+            .Silver => "Showcase #4 introduced Barry Allen in 1956. Readers who remembered Jay Garrick now had two Flashes. In 1961 The Flash #123 brought them face to face on parallel Earths. The same year, Marvel’s Fantastic Four made family arguments part of the adventure."
+            .Bronze => "In 1971 Marvel published a three-part Spider-Man story about drug abuse without the Comics Code seal. The controversy showed how much authority a small mark on a cover could wield. Later in the decade, specialty comic shops gave publishers a route to readers outside the newsstand system."
+            .Modern => "In 1986 readers waited between installments of Watchmen and The Dark Knight Returns. Collected editions later put those same stories on bookstore shelves. In 1992 a group of artists founded Image Comics, giving creators a way to keep ownership of characters such as Spawn."
+        }
+        out.push("<p class=\"note\">${history}</p>")
+    }
     out.push(render_era_tabs(atlas, era_filter))
     out.push(render_bar(atlas, scoped, years, true))
     out.push("\n<div class=\"explorer\">\n<div class=\"axis\"><p id=\"empty\" role=\"status\" hidden>No matching stories.</p>")
@@ -2247,7 +2256,7 @@ pub fn render_saved_page() -> str {
 }
 
 pub fn jsonld_website() -> str {
-    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Comic Stories\",\"url\":\"https://www.comicstories.org/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.comicstories.org/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}}"
+    "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Comic Stories\",\"url\":\"https://www.comicstories.org/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.comicstories.org/search/?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}}"
 }
 
 pub fn jsonld_story(atlas: Atlas, idx: AtlasIndex, e: Event) -> str {

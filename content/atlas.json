@@ -46,13 +46,13 @@
       "id": "siegel",
       "name": "Jerry Siegel",
       "role": "Writer",
-      "bio": "Siegel gave his hero two jobs. Superman could stop a car, while reporter Clark Kent had to convince Lois that he was afraid of a bully. The reader knows why Clark backs down and gets to share his secret."
+      "bio": "Siegel gave his hero two jobs. Superman could stop a car, while reporter Clark Kent had to convince Lois that he was afraid of a bully. The reader knows why Clark backs down and gets to share his secret. Before Action Comics, Siegel and Joe Shuster tried to sell Superman as a newspaper strip. The short scenes that survived the move to comic books give the debut its headlong pace."
     },
     {
       "id": "shuster",
       "name": "Joe Shuster",
       "role": "Artist",
-      "bio": "On the first Action Comics cover, Shuster tilted the car above Superman’s shoulders. The falling wheel and the men fleeing in different directions let the reader reconstruct the crash from a single image."
+      "bio": "On the first Action Comics cover, Shuster tilted the car above Superman’s shoulders. The falling wheel and the men fleeing in different directions let the reader reconstruct the crash from a single image. Shuster and Jerry Siegel met as students in Cleveland. Their early work together included the detective Slam Bradley, who appeared in Detective Comics before Batman did."
     },
     {
       "id": "finger",
@@ -2199,7 +2199,7 @@
       "pub": "DC",
       "debut": 1938,
       "cover": "superman",
-      "bio": "The Last Son of Krypton launched the superhero genre in 1938 and evolved from a Depression-era champion of the oppressed into a Silver Age sci-fi icon and enduring symbol of hope."
+      "bio": "The Last Son of Krypton launched the superhero genre in 1938 and evolved from a Depression-era champion of the oppressed into a Silver Age sci-fi icon and enduring symbol of hope. In his debut he leaps over buildings. By the time Supergirl arrives in Action Comics #252, Krypton has given him a living relative. Read the two issues together and watch an origin story grow into a family history."
     },
     {
       "id": "batman",
@@ -2208,7 +2208,7 @@
       "pub": "DC",
       "debut": 1939,
       "cover": "batman",
-      "bio": "Gotham’s Dark Knight has continually reinvented himself across eight decades—from pulp noir detective and campy Silver Age adventurer to Frank Miller’s grim vigilante and Scott Snyder’s Absolute reinvention."
+      "bio": "Gotham’s Dark Knight has continually reinvented himself across eight decades—from pulp noir detective and campy Silver Age adventurer to Frank Miller’s grim vigilante and Scott Snyder’s Absolute reinvention. The arrival of Robin in Detective Comics #38 changed the sound of a Batman story. A detective who once worked alone could now explain a clue to a partner, and a young reader had a place beside him."
     },
     {
       "id": "joker",
@@ -5165,7 +5165,7 @@
         "shuster"
       ],
       "summary": "A reporter with a secret steps into the spotlight.",
-      "story": "Clark Kent saves a condemned woman and goes after the men who abduct Lois Lane. The famous car on the cover comes from the rescue. Look at the fleeing figures and try to guess who is in danger before you read the story.",
+      "story": "Clark Kent saves a condemned woman and goes after the men who abduct Lois Lane. The famous car on the cover comes from the rescue. Look at the fleeing figures and try to guess who is in danger before you read the story. Action Comics #1 was an anthology. Superman had just thirteen pages to establish his origin, his newspaper job and his peculiar sense of justice. Compare his first leap with the effortless flight of later decades.",
       "source": "https://www.loc.gov/exhibitions/comic-art/mid-twentieth-century-1930s-to-1960s/superman/",
       "next": "batman",
       "connection": "Compare two secret identities. Superman lets readers in on the secret early. Batman saves it for the last panel.",
@@ -5192,7 +5192,7 @@
         "kane"
       ],
       "summary": "A murder mystery introduces the Bat-Man.",
-      "story": "In “The Case of the Chemical Syndicate,” Commissioner Gordon’s apparently bored friend Bruce Wayne tags along on a murder investigation. Only at the end does the reader learn why Bruce always seems to disappear when the masked detective arrives.",
+      "story": "In “The Case of the Chemical Syndicate,” Commissioner Gordon’s apparently bored friend Bruce Wayne tags along on a murder investigation. Only at the end does the reader learn why Bruce always seems to disappear when the masked detective arrives. Detective Comics #27 appeared in 1939. The series had already spent two years printing crime stories, so a reader could reasonably expect Gordon to solve this one. The last panel turns his quiet companion into the star.",
       "source": "https://www.dc.com/blog/2024/02/22/the-folio-society-to-publish-dc-batman-hardcover-collection",
       "next": "robin",
       "connection": "Watch a solitary detective learn to work in a pair.",

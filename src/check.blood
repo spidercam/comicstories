@@ -258,7 +258,7 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
     let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
     let expected_urls = 0u64
     for file in pages {
-        if file == "404.html" || file == "search/index.html" {
+        if file == "404.html" || file == "search/index.html" || file == "saved/index.html" {
             continue
         }
         expected_urls += 1

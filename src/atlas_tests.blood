@@ -174,7 +174,7 @@ test "build_site renders pages into MemFs" {
     provide { std.sys.MemFs } {
         std.sys.Fs.make_dir_all("src")?
         std.sys.Fs.make_dir_all("content")?
-        std.sys.Fs.write_atomic("src/layout.html", "<!doctype html><title>@title</title><meta name=\"description\" content=\"@desc\"><meta property=\"og:image\" content=\"https://www.comicstories.org/@image\"><link rel=\"canonical\" href=\"/@path\"><nav><a href=\"/timeline/\"><svg></svg>Timeline</a><a href=\"/creators/\"><svg></svg>Creators</a><a href=\"/stories/\"><svg></svg>Stories</a><a href=\"/series/\"><svg></svg>Series</a><a href=\"/support/\"><svg></svg>Support</a></nav><a id=\"saved-link\" href=\"/saved/\"><svg></svg>Saved</a><main>@body</main>")?
+        std.sys.Fs.write_atomic("src/layout.html", "<!doctype html><head><title>@title</title><meta name=\"description\" content=\"@desc\"><meta property=\"og:image\" content=\"https://www.comicstories.org/@image\"><link rel=\"canonical\" href=\"/@path\"></head><nav><a href=\"/timeline/\"><svg></svg>Timeline</a><a href=\"/creators/\"><svg></svg>Creators</a><a href=\"/stories/\"><svg></svg>Stories</a><a href=\"/series/\"><svg></svg>Series</a><a href=\"/support/\"><svg></svg>Support</a></nav><a id=\"saved-link\" href=\"/saved/\"><svg></svg>Saved</a><main>@body</main>")?
         let mini = Atlas {
             publishers: [
                 Publisher { id: "DC", label: "DC Comics" }
@@ -313,6 +313,9 @@ test "build_site renders pages into MemFs" {
         assert sitemap.contains("https://www.comicstories.org/support/")
         assert sitemap.contains("https://www.comicstories.org/discover/")
         assert !sitemap.contains("404.html")
+        assert !sitemap.contains("/saved/")
+        let saved_html = std.sys.Fs.read_text("dist/saved/index.html")?
+        assert saved_html.contains("noindex")
     }
 }
 
