@@ -362,6 +362,11 @@ main>h1+p{margin-top:8px;color:var(--muted)}
 .career span,.badges span{background:var(--soft);color:var(--secondary);font-size:12px;line-height:1.5;border-radius:20px;padding:4px 10px}
 .career span{background:color-mix(in srgb,var(--ink) 8%,transparent)}
 .collaborators{gap:10px}
+.collaborators.collapsed{position:relative}
+.collaborators.collapsed::after{content:"";position:absolute;inset:auto 0 -4px;height:42px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.collaborators.collapsed:focus-within::after{display:none}
+.collaborators-more{margin:12px auto 0;padding:8px 18px;border:1px solid var(--line);border-radius:24px;background:var(--surface);box-shadow:var(--shadow);color:var(--accent)}
+.collaborators-more:hover{background:var(--tint);border-color:var(--edge)}
 .collaborators a{display:flex;align-items:center;gap:9px;font-size:15px;border:1px solid var(--line);border-radius:24px;padding:4px 14px 4px 4px;background:var(--surface);box-shadow:var(--shadow);text-decoration:none}
 .chain{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.45}
 .chain li{display:flex;align-items:center;gap:6px}

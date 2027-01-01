@@ -971,3 +971,49 @@ if (choices) {
   }
   choices.hidden = false
 }
+
+for (const list of document.querySelectorAll('.collaborators')) {
+  const links = [...list.children]
+  if (links.length <= 3) continue
+
+  let expanded = false
+  const more = element('button', 'Show More', 'collaborators-more')
+  more.type = 'button'
+  more.hidden = true
+  list.after(more)
+
+  function updateList() {
+    // Measure the natural wrapping before hiding links from layout and tab order.
+    for (const link of links) link.hidden = false
+    const start = links[0].offsetLeft
+    let rows = 0
+    const fourth = links.findIndex(link => {
+      if (link.offsetLeft === start) rows++
+      return rows === 4
+    })
+    more.hidden = fourth === -1
+    more.textContent = expanded ? 'Show Less' : 'Show More'
+    more.setAttribute('aria-expanded', expanded)
+    list.classList.toggle('collapsed', !expanded && !more.hidden)
+    if (!expanded && !more.hidden) {
+      for (const link of links.slice(fourth)) link.hidden = true
+    }
+  }
+
+  updateList()
+  let width = list.getBoundingClientRect().width
+  const observer = new ResizeObserver(([entry]) => {
+    if (entry.contentRect.width === width) return
+    width = entry.contentRect.width
+    updateList()
+  })
+  observer.observe(list)
+  document.fonts.ready.then(updateList)
+  more.addEventListener('click', () => {
+    const firstNew = list.querySelector('[hidden]')
+    expanded = !expanded
+    updateList()
+    if (expanded) firstNew?.focus({ preventScroll: true })
+    else list.scrollIntoView({ block: 'nearest' })
+  })
+}
