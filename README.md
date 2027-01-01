@@ -24,6 +24,10 @@ Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dis
 
 pnpm manages the Cloudflare CLI and self-hosted fonts. The reader needs JavaScript only for filtering, inspection, search, Discover, and the saved-story list.
 
+## Reading links
+
+Under “Where to read”, story pages show the source and Open Library, followed by any matching editions. Add each edition once to `editions` in `content/atlas.json`. List the applicable story IDs in `stories`, then supply `title`, `author`, `publisher`, `format` and `amazon_asin`. Verify the US product identifier against the publisher’s Amazon link or vendor record for that format. Leave unmatched stories out. The build generates direct product URLs using the tracking ID in `render_editions` in `src/atlas.blood`.
+
 ## Discover
 
 Readers can combine up to five favorites at `/discover/`. Story, character, creator, and series pages prefill the editable list. Selecting **Find comics like these** generates recommendations. Shared results links restore the submitted list and publisher filter. Rankings run in the browser against the generated `connections.json`.

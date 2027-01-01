@@ -440,3 +440,21 @@ test "publisher cards feature Image and Manga and long grids link to populated d
     assert !short.contains("Jump to decade")
     assert short.contains("/stories/manga/")
 }
+
+test "edition links use the product ASIN and site tracking ID" {
+    assert valid_asin("B015XEABR4")
+    assert !valid_asin("123456789")
+    assert !valid_asin("1234567890X")
+    assert !valid_asin("123456789/")
+    let book = Edition { stories: ["a", "b"], title: "A & B", author: "Writer", publisher: "DC Comics", format: "Paperback", amazon_asin: "1401207529" }
+    let books: Vec<Edition> = [book]
+    assert render_editions(books, "c").is_empty()
+    let html = render_editions(books, "a")
+    assert html == render_editions(books, "b")
+    assert html.contains("A &amp; B")
+    assert html.contains("<a class=\"edition\" href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
+    assert html.contains("rel=\"sponsored noopener noreferrer\"")
+    assert html.contains("Paid link")
+    assert html.contains("We may earn a commission from purchases made through affiliate links.")
+    assert html.contains("</a><p class=\"affiliate-note\">")
+}

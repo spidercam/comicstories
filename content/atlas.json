@@ -3228,6 +3228,1009 @@
       "bio": "Conan is a Cimmerian wanderer who moves through Hyborian kingdoms as a thief, a soldier and a king in waiting."
     }
   ],
+  "editions": [
+    {
+      "stories": [
+        "superman",
+        "ultrahumanite",
+        "luthor"
+      ],
+      "title": "Superman: The Golden Age Omnibus Vol. 1 (2025 Edition)",
+      "author": "Jerry Siegel, Joe Shuster",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799501663"
+    },
+    {
+      "stories": [
+        "batman",
+        "batmanorigin",
+        "catwoman",
+        "clayface",
+        "joker",
+        "robin"
+      ],
+      "title": "Batman: The Golden Age Omnibus Vol. 1 (2023 Edition)",
+      "author": "Bill Finger, Bob Kane",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779523416"
+    },
+    {
+      "stories": [
+        "golgo13"
+      ],
+      "title": "Golgo 13, Vol. 1",
+      "author": "Takao Saito",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421502518"
+    },
+    {
+      "stories": [
+        "urusei"
+      ],
+      "title": "Urusei Yatsura, Vol. 1",
+      "author": "Rumiko Takahashi",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974703428"
+    },
+    {
+      "stories": [
+        "darkphoenix"
+      ],
+      "title": "X-Men: Dark Phoenix Saga",
+      "author": "Chris Claremont, John Byrne",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950037"
+    },
+    {
+      "stories": [
+        "maison"
+      ],
+      "title": "Maison Ikkoku, Vol. 1",
+      "author": "Rumiko Takahashi",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1591160545"
+    },
+    {
+      "stories": [
+        "slump"
+      ],
+      "title": "Dr. Slump, Vol. 1",
+      "author": "Akira Toriyama",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "159116950X"
+    },
+    {
+      "stories": [
+        "akira"
+      ],
+      "title": "Akira 1",
+      "author": "Katsuhiro Otomo",
+      "publisher": "Kodansha Comics",
+      "format": "Paperback",
+      "amazon_asin": "1935429000"
+    },
+    {
+      "stories": [
+        "vforvendetta"
+      ],
+      "title": "V for Vendetta",
+      "author": "Alan Moore, David Lloyd",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779511191"
+    },
+    {
+      "stories": [
+        "fistofthenorthstar"
+      ],
+      "title": "Fist of the North Star, Vol. 1",
+      "author": "Buronson, Tetsuo Hara",
+      "publisher": "VIZ Media",
+      "format": "Hardcover",
+      "amazon_asin": "1974721566"
+    },
+    {
+      "stories": [
+        "dragonball"
+      ],
+      "title": "Dragon Ball, Vol. 1",
+      "author": "Akira Toriyama",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1569319200"
+    },
+    {
+      "stories": [
+        "bananafish"
+      ],
+      "title": "Banana Fish, Vol. 1",
+      "author": "Akimi Yoshida",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1569319723"
+    },
+    {
+      "stories": [
+        "crisis"
+      ],
+      "title": "Crisis On Infinite Earths",
+      "author": "Marv Wolfman, George Pérez",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563897504"
+    },
+    {
+      "stories": [
+        "bornagain"
+      ],
+      "title": "Daredevil: Born Again [Marvel Premier Collection]",
+      "author": "Frank Miller, David Mazzucchelli",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302965980"
+    },
+    {
+      "stories": [
+        "jojo"
+      ],
+      "title": "JoJo’s Bizarre Adventure: Part 1--Phantom Blood, Vol. 1",
+      "author": "Hirohiko Araki",
+      "publisher": "VIZ Media",
+      "format": "Hardcover",
+      "amazon_asin": "1421578794"
+    },
+    {
+      "stories": [
+        "maus",
+        "maus2"
+      ],
+      "title": "The Complete Maus",
+      "author": "Art Spiegelman",
+      "publisher": "Pantheon",
+      "format": "Hardcover",
+      "amazon_asin": "0679406417"
+    },
+    {
+      "stories": [
+        "returns"
+      ],
+      "title": "Batman: The Dark Knight Returns: DC Compact Comics Edition",
+      "author": "Frank Miller",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799507866"
+    },
+    {
+      "stories": [
+        "watch"
+      ],
+      "title": "Watchmen (2019 Edition)",
+      "author": "Alan Moore, Dave Gibbons",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779501129"
+    },
+    {
+      "stories": [
+        "ranma"
+      ],
+      "title": "Ranma 1/2 (2-in-1 Edition), Vol. 1",
+      "author": "Rumiko Takahashi",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421565943"
+    },
+    {
+      "stories": [
+        "yearone"
+      ],
+      "title": "Batman: Year One",
+      "author": "Frank Miller, David Mazzucchelli",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401207529"
+    },
+    {
+      "stories": [
+        "joke"
+      ],
+      "title": "Batman: The Killing Joke Deluxe (New Edition)",
+      "author": "Alan Moore, Brian Bolland",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401294057"
+    },
+    {
+      "stories": [
+        "arkham"
+      ],
+      "title": "Batman: Arkham Asylum New Edition",
+      "author": "Grant Morrison",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779504330"
+    },
+    {
+      "stories": [
+        "berserk"
+      ],
+      "title": "Berserk Volume 1",
+      "author": "Kentaro Miura",
+      "publisher": "Dark Horse Manga",
+      "format": "Paperback",
+      "amazon_asin": "1593070209"
+    },
+    {
+      "stories": [
+        "sandman",
+        "sandmanrun"
+      ],
+      "title": "The Sandman Book One",
+      "author": "Neil Gaiman",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779515170"
+    },
+    {
+      "stories": [
+        "slamdunk"
+      ],
+      "title": "Slam Dunk, Vol. 1",
+      "author": "Takehiko Inoue",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421506793"
+    },
+    {
+      "stories": [
+        "yuyu"
+      ],
+      "title": "YuYu Hakusho, Vol. 1",
+      "author": "Yoshihiro Togashi",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1569319049"
+    },
+    {
+      "stories": [
+        "dbsupersaiyan"
+      ],
+      "title": "Dragon Ball Z, Vol. 11",
+      "author": "Akira Toriyama",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1569318077"
+    },
+    {
+      "stories": [
+        "gauntlet"
+      ],
+      "title": "Infinity Gauntlet",
+      "author": "Jim Starlin, George Pérez",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785156593"
+    },
+    {
+      "stories": [
+        "sailormoon"
+      ],
+      "title": "Sailor Moon Eternal Edition 1",
+      "author": "Naoko Takeuchi",
+      "publisher": "Kodansha Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632361523"
+    },
+    {
+      "stories": [
+        "deathofsuperman"
+      ],
+      "title": "The Death of Superman (New Edition)",
+      "author": "Dan Jurgens",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401266657"
+    },
+    {
+      "stories": [
+        "knightfall"
+      ],
+      "title": "Batman: Knightfall Omnibus Vol. 1 (New Edition)",
+      "author": "Doug Moench, Chuck Dixon",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779523408"
+    },
+    {
+      "stories": [
+        "smblackmoon"
+      ],
+      "title": "Sailor Moon Eternal Edition 3",
+      "author": "Naoko Takeuchi",
+      "publisher": "Kodansha Comics",
+      "format": "Paperback",
+      "amazon_asin": "163236154X"
+    },
+    {
+      "stories": [
+        "dbbuu"
+      ],
+      "title": "Dragon Ball Z, Vol. 23",
+      "author": "Akira Toriyama",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421501481"
+    },
+    {
+      "stories": [
+        "detectiveconan"
+      ],
+      "title": "Case Closed, Vol. 1",
+      "author": "Gosho Aoyama",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1591163277"
+    },
+    {
+      "stories": [
+        "evangelion"
+      ],
+      "title": "Neon Genesis Evangelion, Vol. 1",
+      "author": "Yoshiyuki Sadamoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1591164001"
+    },
+    {
+      "stories": [
+        "hellboy",
+        "wakethedevil"
+      ],
+      "title": "Hellboy Omnibus Volume 1: Seed of Destruction",
+      "author": "Mike Mignola",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506706665"
+    },
+    {
+      "stories": [
+        "kenshin"
+      ],
+      "title": "Rurouni Kenshin, Vol. 1",
+      "author": "Nobuhiro Watsuki",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1591162203"
+    },
+    {
+      "stories": [
+        "monster"
+      ],
+      "title": "Monster: The Perfect Edition, Vol. 1",
+      "author": "Naoki Urasawa",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "142156906X"
+    },
+    {
+      "stories": [
+        "preacher"
+      ],
+      "title": "Preacher Book One",
+      "author": "Garth Ennis",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401240453"
+    },
+    {
+      "stories": [
+        "kingdom"
+      ],
+      "title": "Kingdom Come",
+      "author": "Mark Waid, Alex Ross",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401290965"
+    },
+    {
+      "stories": [
+        "longhalloween"
+      ],
+      "title": "Batman: The Long Halloween",
+      "author": "Jeph Loeb, Tim Sale",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401232590"
+    },
+    {
+      "stories": [
+        "smstars"
+      ],
+      "title": "Sailor Moon Eternal Edition 9",
+      "author": "Naoko Takeuchi",
+      "publisher": "Kodansha Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632365960"
+    },
+    {
+      "stories": [
+        "forallseasons"
+      ],
+      "title": "Superman For All Seasons",
+      "author": "Jeph Loeb, Tim Sale",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779523874"
+    },
+    {
+      "stories": [
+        "hunter"
+      ],
+      "title": "Hunter x Hunter, Vol. 1",
+      "author": "Yoshihiro Togashi",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1591167531"
+    },
+    {
+      "stories": [
+        "uzumaki"
+      ],
+      "title": "Uzumaki (3-in-1 Deluxe Edition)",
+      "author": "Junji Ito",
+      "publisher": "VIZ Media",
+      "format": "Hardcover",
+      "amazon_asin": "1421561328"
+    },
+    {
+      "stories": [
+        "vagabond"
+      ],
+      "title": "Vagabond (VIZBIG Edition), Vol. 1",
+      "author": "Takehiko Inoue",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421520540"
+    },
+    {
+      "stories": [
+        "darkvictory"
+      ],
+      "title": "Batman: Dark Victory (New Edition)",
+      "author": "Jeph Loeb, Tim Sale",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401244017"
+    },
+    {
+      "stories": [
+        "persepolis"
+      ],
+      "title": "Persepolis",
+      "author": "Marjane Satrapi",
+      "publisher": "Pantheon",
+      "format": "Paperback",
+      "amazon_asin": "037571457X"
+    },
+    {
+      "stories": [
+        "conquerorworm"
+      ],
+      "title": "Hellboy Omnibus Volume 2: Strange Places",
+      "author": "Mike Mignola",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506706673"
+    },
+    {
+      "stories": [
+        "hush"
+      ],
+      "title": "Batman: Hush (New Edition)",
+      "author": "Jeph Loeb, Jim Lee",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401297242"
+    },
+    {
+      "stories": [
+        "deathnote"
+      ],
+      "title": "Death Note, Vol. 1",
+      "author": "Tsugumi Ohba, Takeshi Obata",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421501686"
+    },
+    {
+      "stories": [
+        "redson"
+      ],
+      "title": "Superman: Red Son (New Edition)",
+      "author": "Mark Millar",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "177952448X"
+    },
+    {
+      "stories": [
+        "narutovalley"
+      ],
+      "title": "Naruto, Vol. 26",
+      "author": "Masashi Kishimoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421518627"
+    },
+    {
+      "stories": [
+        "newfrontier"
+      ],
+      "title": "DC: The New Frontier",
+      "author": "Darwyn Cooke",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401290922"
+    },
+    {
+      "stories": [
+        "openies"
+      ],
+      "title": "One Piece, Vol. 40",
+      "author": "Eiichiro Oda",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421534568"
+    },
+    {
+      "stories": [
+        "vinlandsaga"
+      ],
+      "title": "Vinland Saga 1",
+      "author": "Makoto Yukimura",
+      "publisher": "Kodansha Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1612624200"
+    },
+    {
+      "stories": [
+        "allstar"
+      ],
+      "title": "All-Star Superman",
+      "author": "Grant Morrison, Frank Quitely",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401290833"
+    },
+    {
+      "stories": [
+        "civilwar"
+      ],
+      "title": "Civil War",
+      "author": "Mark Millar",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "078512179X"
+    },
+    {
+      "stories": [
+        "darknesscalls",
+        "wildhunt"
+      ],
+      "title": "Hellboy Omnibus Volume 3: The Wild Hunt",
+      "author": "Mike Mignola",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506706681"
+    },
+    {
+      "stories": [
+        "attackontitan"
+      ],
+      "title": "Attack on Titan 1",
+      "author": "Hajime Isayama",
+      "publisher": "Kodansha Comics",
+      "format": "Paperback",
+      "amazon_asin": "1612620248"
+    },
+    {
+      "stories": [
+        "daytripper"
+      ],
+      "title": "Daytripper",
+      "author": "Fábio Moon, Gabriel Bá",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401229697"
+    },
+    {
+      "stories": [
+        "blackmirror"
+      ],
+      "title": "Batman: The Black Mirror",
+      "author": "Scott Snyder",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401232078"
+    },
+    {
+      "stories": [
+        "court"
+      ],
+      "title": "Batman Vol. 1: The Court of Owls (The New 52)",
+      "author": "Scott Snyder, Greg Capullo",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401235425"
+    },
+    {
+      "stories": [
+        "flashpoint"
+      ],
+      "title": "Flashpoint (New Edition)",
+      "author": "Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779517270"
+    },
+    {
+      "stories": [
+        "tokyoghoul"
+      ],
+      "title": "Tokyo Ghoul, Vol. 1",
+      "author": "Sui Ishida",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421580365"
+    },
+    {
+      "stories": [
+        "haikyu"
+      ],
+      "title": "Haikyu!!, Vol. 1",
+      "author": "Haruichi Furudate",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421587661"
+    },
+    {
+      "stories": [
+        "hellboyinhell"
+      ],
+      "title": "Hellboy Omnibus Volume 4: Hellboy in Hell",
+      "author": "Mike Mignola",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506707491"
+    },
+    {
+      "stories": [
+        "onepunchman"
+      ],
+      "title": "One-Punch Man, Vol. 1",
+      "author": "ONE, Yusuke Murata",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421585642"
+    },
+    {
+      "stories": [
+        "saga"
+      ],
+      "title": "Saga, Vol. 1",
+      "author": "Brian K. Vaughan, Fiona Staples",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607066017"
+    },
+    {
+      "stories": [
+        "lazarus"
+      ],
+      "title": "Lazarus, Vol. 1",
+      "author": "Greg Rucka",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607068095"
+    },
+    {
+      "stories": [
+        "wytches"
+      ],
+      "title": "Wytches, Vol. 1",
+      "author": "Scott Snyder",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632153807"
+    },
+    {
+      "stories": [
+        "monstress"
+      ],
+      "title": "Monstress, Vol. 1: Awakening",
+      "author": "Marjorie Liu, Sana Takeda",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632157098"
+    },
+    {
+      "stories": [
+        "papergirls"
+      ],
+      "title": "Paper Girls, Vol. 1",
+      "author": "Brian K. Vaughan",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632156741"
+    },
+    {
+      "stories": [
+        "mistermiracle17"
+      ],
+      "title": "Mister Miracle",
+      "author": "Tom King",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401283543"
+    },
+    {
+      "stories": [
+        "frieren"
+      ],
+      "title": "Frieren: Beyond Journey’s End, Vol. 1",
+      "author": "Kanehito Yamada, Tsukasa Abe",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974725766"
+    },
+    {
+      "stories": [
+        "lastronin"
+      ],
+      "title": "Teenage Mutant Ninja Turtles: The Last Ronin",
+      "author": "Kevin Eastman, Peter Laird",
+      "publisher": "IDW Publishing",
+      "format": "Hardcover",
+      "amazon_asin": "1684058414"
+    },
+    {
+      "stories": [
+        "dandadan"
+      ],
+      "title": "Dandadan, Vol. 1",
+      "author": "Yukinobu Tatsu",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974734633"
+    },
+    {
+      "stories": [
+        "geiger"
+      ],
+      "title": "Geiger, Vol. 1",
+      "author": "Geoff Johns, Gary Frank",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534320024"
+    },
+    {
+      "stories": [
+        "radiantblack"
+      ],
+      "title": "Radiant Black, Vol. 1",
+      "author": "Kyle Higgins",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534319166"
+    },
+    {
+      "stories": [
+        "naruto"
+      ],
+      "title": "Naruto, Vol. 1",
+      "author": "Masashi Kishimoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1569319006"
+    },
+    {
+      "stories": [
+        "onepiece"
+      ],
+      "title": "One Piece, Vol. 1",
+      "author": "Eiichiro Oda",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1569319014"
+    },
+    {
+      "stories": [
+        "inuyasha"
+      ],
+      "title": "Inuyasha (VIZBIG Edition), Vol. 1",
+      "author": "Rumiko Takahashi",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421532808"
+    },
+    {
+      "stories": [
+        "dbsaiyan"
+      ],
+      "title": "Dragon Ball Z, Vol. 1",
+      "author": "Akira Toriyama",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1569319308"
+    },
+    {
+      "stories": [
+        "oparabasta"
+      ],
+      "title": "One Piece, Vol. 18",
+      "author": "Eiichiro Oda",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421515121"
+    },
+    {
+      "stories": [
+        "bleach"
+      ],
+      "title": "Bleach, Vol. 1",
+      "author": "Tite Kubo",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1591164419"
+    },
+    {
+      "stories": [
+        "fullmetal"
+      ],
+      "title": "Fullmetal Alchemist, Vol. 1",
+      "author": "Hiromu Arakawa",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1591169208"
+    },
+    {
+      "stories": [
+        "narutopain"
+      ],
+      "title": "Naruto, Vol. 46",
+      "author": "Masashi Kishimoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421533049"
+    },
+    {
+      "stories": [
+        "opmarineford"
+      ],
+      "title": "One Piece, Vol. 57",
+      "author": "Eiichiro Oda",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421538512"
+    },
+    {
+      "stories": [
+        "narutoend"
+      ],
+      "title": "Naruto, Vol. 72",
+      "author": "Masashi Kishimoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421582848"
+    },
+    {
+      "stories": [
+        "heroacademia"
+      ],
+      "title": "My Hero Academia, Vol. 1",
+      "author": "Kōhei Horikoshi",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421582694"
+    },
+    {
+      "stories": [
+        "demonslayer"
+      ],
+      "title": "Demon Slayer: Kimetsu no Yaiba, Vol. 1",
+      "author": "Koyoharu Gotouge",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974700526"
+    },
+    {
+      "stories": [
+        "promisedneverland"
+      ],
+      "title": "The Promised Neverland, Vol. 1",
+      "author": "Kaiu Shirai, Posuka Demizu",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1421597128"
+    },
+    {
+      "stories": [
+        "chainsawman"
+      ],
+      "title": "Chainsaw Man, Vol. 1",
+      "author": "Tatsuki Fujimoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974709930"
+    },
+    {
+      "stories": [
+        "jujutsukaisen"
+      ],
+      "title": "Jujutsu Kaisen, Vol. 1",
+      "author": "Gege Akutami",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974710025"
+    },
+    {
+      "stories": [
+        "spyxfamily"
+      ],
+      "title": "Spy x Family, Vol. 1",
+      "author": "Tatsuya Endo",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974715469"
+    },
+    {
+      "stories": [
+        "spiderman"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: Great Power",
+      "author": "Stan Lee, Steve Ditko",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302946854"
+    },
+    {
+      "stories": [
+        "spawn"
+      ],
+      "title": "Spawn Origins, Vol. 1",
+      "author": "Todd McFarlane",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534313893"
+    },
+    {
+      "stories": [
+        "invincible"
+      ],
+      "title": "Invincible, Vol. 1: Family Matters",
+      "author": "Robert Kirkman",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582407118"
+    },
+    {
+      "stories": [
+        "walkingdead"
+      ],
+      "title": "The Walking Dead, Vol. 1: Days Gone Bye",
+      "author": "Robert Kirkman",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582406723"
+    }
+  ],
   "events": [
     {
       "id": "superman",
