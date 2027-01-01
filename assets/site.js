@@ -1,4 +1,4 @@
-import { collectCompounds, fold, foldTitle, rankFields, textMatches, tokenize } from './search.js'
+import { collectCompounds, fold, foldTitle, rankFields, textMatches, titleKey, tokenize } from './search.js'
 
 const modal = document.querySelector("#lookup")
 const input = modal.querySelector('input')
@@ -70,27 +70,41 @@ function suggestions(label, values) {
 }
 
 const compounds = new Map()
-function indexEntry(link) {
-  const {kind, img, pub, era, format} = link.dataset
-  const title = link.firstChild.textContent.trim()
-  const details = link.querySelector('small').textContent.split(' · ')
+function prepareEntry({href, kind, img, pub, era, format, title, details}) {
   const badges = [pub === 'Dell' ? 'Disney' : pub, era && eraLabel(era), format === 'run' && 'Story run'].filter(Boolean)
   const name = fold(title)
+  const metadata = fold([...details, ...badges].join(' '))
   collectCompounds(title, compounds)
-  return {link, kind, img, title, name, details, badges, words: name.split(/ +/),
-    metadata: fold([...details, ...badges].join(' '))}
+  return {
+    href, kind, img, pub, era, format, title, name, details, badges,
+    words: name.split(/ +/).filter(Boolean),
+    metadata,
+    metaWords: metadata.split(/ +/).filter(Boolean),
+    bare: titleKey(title)
+  }
+}
+
+function indexEntry(link) {
+  const {kind, img, pub, era, format} = link.dataset
+  return prepareEntry({
+    href: link.getAttribute('href'),
+    kind, img, pub, era, format,
+    title: link.firstChild.textContent.trim(),
+    details: link.querySelector('small').textContent.split(' · ')
+  })
 }
 
 function indexHit(hit) {
-  const link = document.createElement('a')
-  link.href = hit.href
-  link.dataset.kind = hit.kind
-  link.dataset.img = hit.img
-  if (hit.pub) link.dataset.pub = hit.pub
-  if (hit.era) link.dataset.era = hit.era
-  if (hit.format) link.dataset.format = hit.format
-  link.append(hit.title + ' ', Object.assign(document.createElement('small'), {textContent: hit.details}))
-  return indexEntry(link)
+  return prepareEntry({
+    href: hit.href,
+    kind: hit.kind,
+    img: hit.img,
+    pub: hit.pub,
+    era: hit.era,
+    format: hit.format,
+    title: hit.title,
+    details: String(hit.details || '').split(' · ')
+  })
 }
 
 async function loadSearchIndex() {
@@ -110,7 +124,7 @@ async function loadSearchIndex() {
 }
 
 function rank(entry, tokens) {
-  const ranked = rankFields(entry.title, [...entry.details, ...entry.badges].join(' '), tokens)
+  const ranked = rankFields(entry.title, entry.metadata, tokens, entry)
   return ranked ? {entry, score: ranked.score, terms: ranked.terms} : undefined
 }
 
@@ -125,11 +139,14 @@ function highlight(node, text, terms) {
 }
 
 function resultLink({entry, terms}) {
-  const {link, img, title, details, badges} = entry
-  const image = link.querySelector('img') || new Image()
+  const {href, img, title, details, badges, kind} = entry
+  const link = document.createElement('a')
+  link.href = href
+  link.dataset.kind = kind
+  const image = new Image()
   image.alt = ''
   image.loading = 'lazy'
-  if (!image.src) image.src = img
+  image.src = img
   const copy = document.createElement('div')
   const heading = document.createElement('strong')
   highlight(heading, title, terms)
@@ -147,7 +164,6 @@ function resultLink({entry, terms}) {
     copy.append(row)
   }
   link.replaceChildren(image, copy)
-  link.classList.remove('active')
   link.tabIndex = -1
   link.setAttribute('role', 'option')
   link.setAttribute('aria-selected', 'false')
@@ -197,7 +213,6 @@ function destinationMatch(matches) {
 
 function fillResults(target, matches, kind, expanded) {
   const links = []
-  const used = new Set()
   const addGroup = (label, group, id) => {
     if (!group.length) return
     const section = element('div', '')
@@ -216,14 +231,13 @@ function fillResults(target, matches, kind, expanded) {
     }
     target.append(section)
     links.push(...nodes)
-    for (const item of group) used.add(item.entry.link.href)
   }
   if (kind === 'all') {
     const best = matches.filter(m => m.score >= 14).slice(0, 5)
     addGroup('Best matches', best, 'search-best')
     addGroup('Destinations', destinationMatch(matches).filter(m => !best.includes(m)), 'search-destinations')
     for (const groupKind of ['character', 'creator', 'story', 'series', 'publisher', 'tag', 'year']) {
-      addGroup(kindLabels[groupKind], matches.filter(m => m.entry.kind === groupKind && !best.some(b => b.entry.link.href === m.entry.link.href)), 'search-' + groupKind)
+      addGroup(kindLabels[groupKind], matches.filter(m => m.entry.kind === groupKind && !best.some(b => b.entry.href === m.entry.href)), 'search-' + groupKind)
     }
   } else {
     addGroup(kindLabels[kind] || 'Results', matches, 'search-' + kind)

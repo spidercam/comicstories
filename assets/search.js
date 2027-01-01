@@ -28,11 +28,11 @@ export function titleKey(name) {
   return fold(name).replace(/^the /, '').trim()
 }
 
-export function rankFields(title, metadata, tokens) {
-  const name = fold(title)
-  const words = name.split(/ +/).filter(Boolean)
-  const meta = fold(metadata)
-  const metaWords = meta.split(/ +/).filter(Boolean)
+export function rankFields(title, metadata, tokens, prepared) {
+  const name = prepared?.name ?? fold(title)
+  const words = prepared?.words ?? name.split(/ +/).filter(Boolean)
+  const meta = prepared?.metadata ?? fold(metadata)
+  const metaWords = prepared?.metaWords ?? meta.split(/ +/).filter(Boolean)
   const terms = [...tokens]
   let score = 0
   for (const token of tokens) {
@@ -48,7 +48,7 @@ export function rankFields(title, metadata, tokens) {
     }
   }
   const phrase = tokens.join(' ')
-  const bare = titleKey(title)
+  const bare = prepared?.bare ?? titleKey(title)
   if (name.trim() === phrase || bare === phrase) score += 20
   else if (name.startsWith(phrase) || bare.startsWith(phrase)) score += 10
   return { score, terms }

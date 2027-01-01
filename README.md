@@ -4,7 +4,7 @@ An interactive Golden, Silver, Bronze and Modern Age timeline of DC, Marvel, Tim
 
 ## Local development
 
-Install [mise](https://mise.jdx.dev/) and [Blood](https://blood-lang.org/) 0.0.25. The mise configuration adds ~/.blood/bin to PATH. In this directory, review mise.toml and run:
+Install [mise](https://mise.jdx.dev/) and [Blood](https://blood-lang.org/) 0.0.30. The mise configuration adds ~/.blood/bin to PATH. In this directory, review mise.toml and run:
 
 ```sh
 mise trust
@@ -20,7 +20,7 @@ Open http://127.0.0.1:4306/ (served directly by Blood; set `PORT` to override). 
 
 Edit `content/atlas.json` to add creators and milestones. Include a cover year (the original Japanese serialization start for manga), selected collaborators, tags, a source, a related story ID and a note explaining the connection (plus optional `cover` and `role_overrides` fields when an issue shares a cover or needs per-issue role labels). For each new creator, add a square portrait at `assets/portraits/<creator-id>.webp` with room for a circular crop. Add the matching issue thumbnail in `assets/issues` and credit its source on the About page. These are trusted repository inputs.
 
-Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story, series, publisher, tag, character and creator pages, saved stories, support, about, and search pages, 404 page, search index, `connections.json`, and `sitemap.xml`). `mise run covers` records each issue thumbnail’s intrinsic size. Run `mise run check` to confirm Blood 0.0.25, then run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
+Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story, series, publisher, tag, character and creator pages, saved stories, support, about, and search pages, 404 page, search index, `connections.json`, and `sitemap.xml`). `mise run covers` records each issue thumbnail’s intrinsic size. Run `mise run check` to confirm Blood 0.0.30, then run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
 
 pnpm manages the Cloudflare CLI and self-hosted fonts. The reader needs JavaScript only for filtering, inspection, search, Discover, and the saved-story list.
 

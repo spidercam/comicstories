@@ -1,4 +1,4 @@
-import { collectCompounds, rankFields, tokenize } from './search.js'
+import { collectCompounds, fold, rankFields, titleKey, tokenize } from './search.js'
 
 export const normalize = value => value.toLowerCase().replaceAll('×', 'x').normalize('NFD')
   .replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '')
@@ -21,10 +21,18 @@ export function catalog({ events, people, characters, publishers, series = [] })
   function add(key, name, works, detail, extra = '') {
     if (!works.length) return
     collectCompounds(name, compounds)
+    const terms = [name, detail, extra].filter(Boolean).join(' ')
+    const folded = fold(name)
+    const metadata = fold(terms)
     picks.set(key, {
       key, name, works, detail,
       label: normalize(name.replace(/^The /, '')),
-      terms: [name, detail, extra].filter(Boolean).join(' ')
+      terms,
+      folded,
+      words: folded.split(/ +/).filter(Boolean),
+      metadata,
+      metaWords: metadata.split(/ +/).filter(Boolean),
+      bare: titleKey(name)
     })
   }
   for (const e of events) {
@@ -76,7 +84,13 @@ export function catalog({ events, people, characters, publishers, series = [] })
     const tokens = tokenize(value, compounds)
     if (!tokens.length) return []
     return [...picks.values()].filter(p => !selected.includes(p)).map(p => {
-      const ranked = rankFields(p.name, p.terms, tokens)
+      const ranked = rankFields(p.name, p.terms, tokens, {
+        name: p.folded,
+        words: p.words,
+        metadata: p.metadata,
+        metaWords: p.metaWords,
+        bare: p.bare
+      })
       return ranked ? { pick: p, score: ranked.score } : null
     }).filter(Boolean)
       .sort((a, b) => b.score - a.score || b.pick.works.length - a.pick.works.length || a.pick.name.localeCompare(b.pick.name))
