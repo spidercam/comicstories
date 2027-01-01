@@ -1169,15 +1169,7 @@ pub fn render_home_page(atlas: Atlas, idx: AtlasIndex) -> str {
         out.push("</div></section>")
     }
 
-    out.push("\n<section class=\"home-section\" aria-labelledby=\"pubs-heading\">\n  <div class=\"section-head\"><h2 id=\"pubs-heading\">Explore by publisher or collection</h2></div>\n  <div class=\"pub-cards\">")
-    for p in atlas.publishers {
-        let n = idx.pub_counts.lookup(p.id) ?? 0
-        if n == 0 {
-            continue
-        }
-        out.push("<a class=\"pub-card ${p.id}\" href=\"/publishers/${publisher_slug(p.id)}/\"><small>${escape_html(p.label)}</small><strong>${n}</strong><span>milestone stories →</span></a>")
-    }
-    out.push("</div>\n</section>")
+    out.push("<section class=\"home-section\" aria-labelledby=\"pubs-heading\"><div class=\"section-head\"><h2 id=\"pubs-heading\">Publishers and collections</h2></div>${render_publisher_cards(atlas, idx)}</section>")
     out
 }
 
@@ -1678,17 +1670,45 @@ pub fn render_series_detail(atlas: Atlas, idx: AtlasIndex, series: Series) -> st
     out
 }
 
-pub fn render_publishers_index(atlas: Atlas, idx: AtlasIndex) -> str {
-    let out = "<article><h1>Publishers and collections</h1><p>Open a publisher to browse its milestone stories, characters, and creators.</p><div class=\"pub-cards\">"
-    for p in atlas.publishers {
+priv fn render_publisher_cards(atlas: Atlas, idx: AtlasIndex) -> str {
+    let featured = "<div class=\"pub-cards\">"
+    let others = Vec.new<u64>()
+    for i in 0..atlas.publishers.len() {
+        let p = atlas.publishers[i]
         let n = idx.pub_counts.lookup(p.id) ?? 0
         if n == 0 {
             continue
         }
-        out.push("<a class=\"pub-card ${p.id}\" href=\"/publishers/${publisher_slug(p.id)}/\"><small>${escape_html(p.label)}</small><strong>${n}</strong><span>milestone stories →</span></a>")
+        if p.id != "DC" && p.id != "Marvel" {
+            // Keep the directory alphabetical without changing the timeline filter order.
+            let j = others.len()
+            others.push(i)
+            while j > 0 && atlas.publishers[others[j - 1]].label > p.label {
+                others[j] = others[j - 1]
+                j = j - 1
+            }
+            others[j] = i
+            continue
+        }
+        let covers = if p.id == "DC" { ["batman", "superman"] } else { ["xmen", "spiderman"] }
+        featured.push("<a class=\"pub-card pub-feature ${p.id}\" href=\"/publishers/${publisher_slug(p.id)}/\"><strong>${escape_html(p.label)}</strong><span>${n} stories ${render_icon("arrow")}</span>")
+        for cover in covers {
+            featured.push("<img alt=\"\" src=\"/issues/${cover}.webp\" loading=\"lazy\" decoding=\"async\">")
+        }
+        featured.push("</a>")
     }
-    out.push("</div></article>")
-    out
+    for i in others {
+        let p = atlas.publishers[i]
+        let n = idx.pub_counts.lookup(p.id) ?? 0
+        let noun = if n == 1 { "story" } else { "stories" }
+        featured.push("<a class=\"pub-card pub-row ${p.id}\" href=\"/publishers/${publisher_slug(p.id)}/\"><strong>${escape_html(p.label)}</strong><span>${n} ${noun}</span>${render_icon("arrow")}</a>")
+    }
+    featured.push("</div>")
+    featured
+}
+
+pub fn render_publishers_index(atlas: Atlas, idx: AtlasIndex) -> str {
+    "<article><h1>Publishers and collections</h1><p>Open a publisher to browse its milestone stories, characters, and creators.</p>${render_publisher_cards(atlas, idx)}</article>"
 }
 
 pub fn render_publisher_detail(atlas: Atlas, idx: AtlasIndex, publisher: Publisher) -> str {
