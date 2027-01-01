@@ -4659,6 +4659,186 @@
       "publisher": "VIZ Media",
       "format": "Paperback",
       "amazon_asin": "1974719294"
+    },
+    {
+      "stories": [
+        "secretwars84"
+      ],
+      "title": "Marvel Super Heroes Secret Wars",
+      "author": "Jim Shooter",
+      "publisher": "Marvel Universe",
+      "format": "Paperback",
+      "amazon_asin": "0785158685"
+    },
+    {
+      "stories": [
+        "booster86"
+      ],
+      "title": "Booster Gold: The Big Fall",
+      "author": "Dan Jurgens",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779500750"
+    },
+    {
+      "stories": [
+        "booster86"
+      ],
+      "title": "Booster Gold: The Complete 2007 Series Book One",
+      "author": "Geoff Johns, Jeff Katz",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779527233"
+    },
+    {
+      "stories": [
+        "jli"
+      ],
+      "title": "Justice League International Book One: Born Again (2025 Edition)",
+      "author": "Keith Giffen, J.M. DeMatteis",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "179950056X"
+    },
+    {
+      "stories": [
+        "weaponx"
+      ],
+      "title": "Wolverine: Weapon X Deluxe Edition",
+      "author": "Barry Windsor-Smith",
+      "publisher": "Marvel Universe",
+      "format": "Paperback",
+      "amazon_asin": "1302949861"
+    },
+    {
+      "stories": [
+        "glrebirth"
+      ],
+      "title": "Green Lantern: Rebirth",
+      "author": "Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401227554"
+    },
+    {
+      "stories": [
+        "identitycrisis"
+      ],
+      "title": "Identity Crisis 20th Anniversary Deluxe Edition",
+      "author": "Brad Meltzer",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779525923"
+    },
+    {
+      "stories": [
+        "infinitecrisis"
+      ],
+      "title": "Infinite Crisis (2023 Edition)",
+      "author": "Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779522991"
+    },
+    {
+      "stories": [
+        "house"
+      ],
+      "title": "House of M",
+      "author": "Brian Michael Bendis",
+      "publisher": "Marvel Universe",
+      "format": "Paperback",
+      "amazon_asin": "0785117210"
+    },
+    {
+      "stories": [
+        "planethulk"
+      ],
+      "title": "Hulk: Planet Hulk",
+      "author": "Greg Pak",
+      "publisher": "Marvel Universe",
+      "format": "Paperback",
+      "amazon_asin": "0785120122"
+    },
+    {
+      "stories": [
+        "fiftytwo"
+      ],
+      "title": "52 Omnibus (2022 edition)",
+      "author": "Geoff Johns, Grant Morrison, Greg Rucka, Mark Waid",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "177951543X"
+    },
+    {
+      "stories": [
+        "sinestrocorps"
+      ],
+      "title": "Green Lantern: The Sinestro Corps War",
+      "author": "Geoff Johns, Dave Gibbons, Peter J. Tomasi",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401233015"
+    },
+    {
+      "stories": [
+        "oldmanlogan"
+      ],
+      "title": "Wolverine: Old Man Logan",
+      "author": "Mark Millar",
+      "publisher": "Marvel Universe",
+      "format": "Paperback",
+      "amazon_asin": "0785131728"
+    },
+    {
+      "stories": [
+        "blackestnight"
+      ],
+      "title": "Blackest Night Saga (DC Essential Edition)",
+      "author": "Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401290914"
+    },
+    {
+      "stories": [
+        "aquaman11"
+      ],
+      "title": "Aquaman Vol. 1: The Trench (The New 52)",
+      "author": "Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140123710X"
+    },
+    {
+      "stories": [
+        "jlaorigin"
+      ],
+      "title": "Justice League: Origin: DC Compact Comics Edition",
+      "author": "Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "179950980X"
+    },
+    {
+      "stories": [
+        "wars"
+      ],
+      "title": "Secret Wars",
+      "author": "Jonathan Hickman",
+      "publisher": "Marvel Universe",
+      "format": "Paperback",
+      "amazon_asin": "0785198954"
+    },
+    {
+      "stories": [
+        "doomsdayclock"
+      ],
+      "title": "Doomsday Clock: The Complete Collection",
+      "author": "Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779506058"
     }
   ],
   "events": [
@@ -12267,7 +12447,7 @@
         "jurgens"
       ],
       "summary": "Disgraced 25th-century football star Michael Jon Carter steals futuristic tech from a museum and travels back to the 1980s to become a corporate-sponsored superhero.",
-      "story": "Created, written, and drawn by Dan Jurgens, Booster Gold became DC’s first major post-Crisis character debut—evolving from fame-chasing showboat into one of the DCU’s truest heroes.",
+      "story": "Dan Jurgens wrote and drew Booster Gold’s 1986 debut, collected in The Big Fall. Two decades later, writers Geoff Johns and Jeff Katz teamed up with Jurgens on the 2007 series. This time, Booster sets out to save his friend Ted Kord, the Blue Beetle, by changing the past.",
       "source": "https://en.wikipedia.org/wiki/Booster_Gold",
       "next": "jli",
       "connection": "Soon after his solo debut, Booster Gold joined Justice League International and forged comics’ funniest friendship with Blue Beetle.",
@@ -12659,7 +12839,7 @@
       "era": "modern",
       "pub": "DC",
       "name": "Justice League International",
-      "issue": "Justice League #1–7",
+      "issue": "Justice League #1–6 · Justice League International #7",
       "credits": [
         "giffen",
         "dematteis"
@@ -14146,7 +14326,7 @@
       "name": "Weapon X",
       "issue": "Marvel Comics Presents #72–84",
       "credits": [
-        "claremont"
+        "barrywindsor"
       ],
       "summary": "Barry Windsor-Smith reveals the horrifying experiment that bonded adamantium to Wolverine’s bones.",
       "story": "Told in clinical, claustrophobic terror, Weapon X shows Logan stripped of his humanity by a secret laboratory and turned into a living weapon—creating the iconic visor-and-wires silhouette of his escape.",
@@ -14154,7 +14334,9 @@
       "next": "wolverine82",
       "connection": "Weapon X filled in the brutal origins hinted at since Wolverine’s 1974 debut and 1982 Japan miniseries.",
       "cover": "",
-      "role_overrides": {},
+      "role_overrides": {
+        "barrywindsor": "Writer & artist"
+      },
       "tags": [
         "X-Men"
       ],
