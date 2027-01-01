@@ -488,26 +488,26 @@ test "edition links use the product ASIN and site tracking ID" {
     assert !valid_asin("1234567890X")
     assert !valid_asin("123456789/")
     let book = Edition { stories: ["a", "b"], title: "A & B", author: "Writer", publisher: "DC Comics", format: "Paperback", amazon_asin: "1401207529" }
-    let card = edition_card(book, "Collected edition")
-    assert card.contains("A &amp; B")
-    assert card.contains("Paperback · DC Comics")
-    assert card.contains("Collected edition")
     let atlas = Atlas {
         publishers: []
         people: []
         events: []
-        editions: [book.clone(), Edition { amazon_asin: "B015XEABR4", ..book }]
+        editions: [book.clone(), Edition { stories: ["a"], format: "Hardcover", amazon_asin: "B015XEABR4", ..book }]
     }
     let html = render_reading_links(atlas, sample_event("a", 2000, "modern", "b"))
-    assert html.contains("Search Open Library ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
-    assert html.contains("rel=\"sponsored noopener noreferrer\">Amazon ↗</a></p>")
-    assert !html.contains("B015XEABR4")
+    assert html.contains("A &amp; B (Paperback) ↗")
+    assert html.contains("A &amp; B (Hardcover) ↗")
+    assert html.contains("B015XEABR4")
+    let single = render_reading_links(atlas, sample_event("b", 2000, "modern", "a"))
+    assert single.contains("Search Open Library ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
+    assert single.contains("rel=\"sponsored noopener noreferrer\">Amazon ↗</a></p>")
+    assert !single.contains("B015XEABR4")
     assert !html.contains("I may earn a commission on purchases through Amazon links.")
     let other = render_reading_links(atlas, sample_event("c", 2000, "modern", "b"))
     assert !other.contains("Amazon")
 }
 
-test "character and series starters use a single edition of their opening story" {
+test "character and series starters show all editions of their opening story" {
     let events = Vec.new<Event>()
     for i in 0..8 {
         events.push(Event { characters: ["hero"], ..sample_event("story${i}", 2000 + i, "modern", "story0") })
@@ -526,12 +526,12 @@ test "character and series starters use a single edition of their opening story"
     assert start.contains("/stories/story0/")
     assert start.contains("/stories/story4/")
     assert start.contains("/stories/story7/")
-    assert start.contains("Start here")
+    assert start.contains("Where to read")
     assert start.contains("First volume")
-    assert !start.contains("Another printing")
+    assert start.contains("Another printing")
     let series = Series { key: "DC:hero", slug: "hero", name: "Hero", pub_id: "DC", works: [0, 1] }
     let page = render_series_detail(atlas, idx, series)
     assert page.contains("First volume")
-    assert !page.contains("Another printing")
+    assert page.contains("Another printing")
     assert !render_series_detail(atlas, idx, Series { works: [1, 2], ..series }).contains("amazon.com/dp/")
 }
