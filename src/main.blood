@@ -108,6 +108,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
 
     let sitemap = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
     let search = ""
+    let search_index = Vec.new<SearchHit>()
 
     let home_desc = "An interactive Golden, Silver, Bronze and Modern Age atlas of DC, Marvel, Timely, Disney, Image, Dark Horse, Top Cow, CrossGen, indie comics, and manga, 1938 to the present."
     sitemap.push(write_page(layout, Page { slug: "", title: "Explore Comics & Manga", desc: home_desc.clone(), body: render_home_page(atlas, idx) })?)
@@ -125,6 +126,14 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         let img = character_cover_image(atlas, idx, ch)
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: ch.name.clone(), desc: "Follow ${ch.name} (${ch.alias}) through comic book history from ${ch.debut} to the present.", image: img.clone(), body: detail.0 })?)
         search.push("<a href=\"/${slug}\" data-kind=\"character\" data-pub=\"${ch.pub}\" data-img=\"/${img}\">${escape_html(ch.name)} <small>${detail.1}</small></a>")
+        search_index.push(SearchHit {
+            href: "/${slug}"
+            kind: "character"
+            title: ch.name.clone()
+            details: character_search_terms(atlas, idx, ch)
+            img: "/${img}"
+            pub: ch.pub.clone()
+        })
     }
 
     for person in atlas.people {
@@ -133,6 +142,13 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         let img = creator_cover_image(atlas, idx, person.id)
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden, Silver, Bronze and Modern Age comic stories and collaborators.", image: img, body: detail.0 })?)
         search.push("<a href=\"/${slug}\" data-kind=\"creator\" data-img=\"/portraits/${person.id}.webp\">${escape_html(person.name)} <small>${detail.1}</small></a>")
+        search_index.push(SearchHit {
+            href: "/${slug}"
+            kind: "creator"
+            title: person.name.clone()
+            details: creator_search_terms(atlas, idx, person)
+            img: "/portraits/${person.id}.webp"
+        })
     }
 
     for e in atlas.events {
@@ -141,6 +157,16 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         let img = "issues/${event_cover_slug(e)}.webp"
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img.clone(), body: detail.0 })?)
         search.push("<a href=\"/${slug}\" data-kind=\"story\" data-format=\"${e.kind}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-img=\"/${img}\">${escape_html(e.name)} <small>${detail.1}</small></a>")
+        search_index.push(SearchHit {
+            href: "/${slug}"
+            kind: "story"
+            title: e.name.clone()
+            details: story_search_terms(atlas, idx, e)
+            img: "/${img}"
+            pub: e.pub.clone()
+            era: e.era.clone()
+            format: e.kind.clone()
+        })
     }
 
     let discover = std.sys.Fs.read_text("content/discover.html")?
@@ -160,6 +186,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
 
     std.sys.Fs.make_dir_all("dist/search")?
     std.sys.Fs.write_atomic("dist/search/index.html", search)?
+    std.sys.Fs.write_atomic("dist/search-index.json", std.json.encode(search_index))?
     std.sys.Fs.write_atomic("dist/connections.json", std.json.encode(atlas))?
 }
 

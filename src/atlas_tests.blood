@@ -281,6 +281,11 @@ test "build_site renders pages into MemFs" {
         assert search.contains("/stories/superman/")
         assert search.contains("/creators/siegel/")
         assert search.contains("Donald Duck Scrooge McDuck")
+        let search_index = std.sys.Fs.read_text("dist/search-index.json")?
+        assert search_index.contains("\"href\":\"/stories/superman/\"")
+        assert search_index.contains("\"href\":\"/creators/siegel/\"")
+        assert search_index.contains("Donald Duck Scrooge McDuck")
+        assert timeline.contains("width=\"210\" height=\"323\"")
 
         let not_found = std.sys.Fs.read_text("dist/404.html")?
         assert not_found.contains("Page missing")

@@ -75,6 +75,34 @@ function indexEntry(link) {
     metadata: fold([...details, ...badges].join(' '))}
 }
 
+function indexHit(hit) {
+  const link = document.createElement('a')
+  link.href = hit.href
+  link.dataset.kind = hit.kind
+  link.dataset.img = hit.img
+  if (hit.pub) link.dataset.pub = hit.pub
+  if (hit.era) link.dataset.era = hit.era
+  if (hit.format) link.dataset.format = hit.format
+  link.append(hit.title + ' ', Object.assign(document.createElement('small'), {textContent: hit.details}))
+  return indexEntry(link)
+}
+
+async function loadSearchIndex() {
+  try {
+    const response = await fetch('/search-index.json')
+    if (!response.ok) throw Error()
+    const hits = await response.json()
+    if (!Array.isArray(hits)) throw Error()
+    return hits.map(indexHit)
+  } catch {
+    const response = await fetch('/search/')
+    if (!response.ok) throw Error()
+    const template = document.createElement('template')
+    template.innerHTML = await response.text()
+    return [...template.content.querySelectorAll('a[data-kind]')].map(indexEntry)
+  }
+}
+
 // Allow a single missing, extra, substituted or transposed letter in a title word.
 function similar(word, token) {
   if (Math.abs(word.length - token.length) > 1) return false
@@ -142,16 +170,28 @@ function resultLink({entry, terms}) {
   }
   link.replaceChildren(image, copy)
   link.classList.remove('active')
+  link.setAttribute('role', 'option')
+  link.setAttribute('aria-selected', 'false')
   return link
+}
+
+function setComboboxState() {
+  input.setAttribute('aria-expanded', modal.open ? 'true' : 'false')
+  const current = items[activeIndex]
+  if (modal.open && current?.id) input.setAttribute('aria-activedescendant', current.id)
+  else input.removeAttribute('aria-activedescendant')
 }
 
 function setActive(index) {
   items[activeIndex]?.classList.remove('active')
+  items[activeIndex]?.setAttribute('aria-selected', 'false')
   activeIndex = (index + items.length) % items.length
   const current = items[activeIndex]
   current.classList.add('active')
+  current.setAttribute('aria-selected', 'true')
   current.scrollIntoView({block:'nearest', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'})
   count.textContent = `${activeIndex + 1} of ${items.length} · ${current.querySelector('strong').textContent}`
+  setComboboxState()
 }
 
 function renderSearch() {
@@ -192,27 +232,27 @@ function renderSearch() {
       results.append(...links)
       items.push(...links)
     }
+    items.forEach((link, i) => { link.id = `search-option-${i}` })
     if (!items.length) results.append(element('p', 'No matches. Try another name, year or category.'))
     else {
       activeIndex = 0
       items[0].classList.add('active')
+      items[0].setAttribute('aria-selected', 'true')
     }
     count.textContent = `${items.length} ${items.length === 1 ? 'result' : 'results'}`
   }
+  setComboboxState()
 }
 
 document.querySelector('#search').onclick = async () => {
   modal.showModal()
   input.select()
+  setComboboxState()
   if (entries || loading) return renderSearch()
   loading = true
   renderSearch()
   try {
-    const response = await fetch('/search/')
-    if (!response.ok) throw Error()
-    const template = document.createElement('template')
-    template.innerHTML = await response.text()
-    entries = [...template.content.querySelectorAll('a[data-kind]')].map(indexEntry)
+    entries = await loadSearchIndex()
   } catch {
     entries = null
   }
@@ -255,6 +295,8 @@ document.addEventListener('keydown', event => {
 modal.addEventListener('click', event => {
   if (event.target === modal) modal.close()
 })
+
+modal.addEventListener('close', setComboboxState)
 
 modal.addEventListener('keydown', event => {
   if (event.key === 'Escape') {
@@ -436,6 +478,15 @@ if (explorer) {
     const aside = explorer.querySelector('aside')
     const info = aside.querySelector('.inspector')
     const mobile = matchMedia('(max-width: 900px)')
+    function syncInspectorDialog() {
+      if (!aside.hidden && mobile.matches) {
+        aside.setAttribute('role', 'dialog')
+        aside.setAttribute('aria-modal', 'true')
+      } else {
+        aside.removeAttribute('role')
+        aside.removeAttribute('aria-modal')
+      }
+    }
     const byId = Object.fromEntries(events.map(e=>[e.id,e]))
     const byPerson = Object.fromEntries(people.map(p=>[p.id,p]))
     const byCharacter = new Map(characters.map(c => [c.id, c]))
@@ -506,6 +557,7 @@ if (explorer) {
       }
       aside.hidden=false
       aside.className = (e || connected[0]).pub
+      syncInspectorDialog()
       const person = byPerson[id]
       const next = e && byId[e.next]
       const incoming = e ? events.filter(t => t.next === id && t.id !== id) : []
@@ -549,6 +601,7 @@ if (explorer) {
 
     function close() {
       aside.hidden=true
+      syncInspectorDialog()
       activeId = null
       trail = []
       syncUrl(null)
@@ -644,7 +697,11 @@ if (explorer) {
       }
     })
 
-    mobile.onchange=()=>mobile.matches ? close() : show(first(), {record: true, updateUrl: false})
+    mobile.onchange=()=>{
+      if (mobile.matches) close()
+      else show(first(), {record: true, updateUrl: false})
+      syncInspectorDialog()
+    }
 
     const initialParams = new URLSearchParams(location.search)
     const initialId = initialParams.get('story') || initialParams.get('creator')

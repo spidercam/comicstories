@@ -28,7 +28,7 @@ button,select{cursor:pointer}
 button,a,select,input{transition:background-color .16s,color .16s,box-shadow .16s,border-color .16s}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 svg{display:block;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{line-height:1.2;letter-spacing:-.04em;font-weight:640;text-wrap:balance}
 h1{font-size:clamp(32px,4vw,48px)}

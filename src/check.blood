@@ -218,6 +218,11 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
         check(count_occurrences(html, "data-story=\"") == expected, "${file} story count mismatch")?
     }
     check(count_occurrences(timeline, "data-story=\"") == atlas.events.len(), "timeline story count mismatch")?
+    check(timeline.contains("width=\"210\" height=\"323\""), "timeline covers missing width/height")?
+    check(std.sys.Fs.exists("dist/search-index.json")?, "missing dist/search-index.json")?
+    let search_index = std.sys.Fs.read_text("dist/search-index.json")?
+    check(search_index.contains("/stories/superman/"), "search-index.json missing /stories/superman/")?
+    check(std.sys.Fs.exists("dist/search/index.html")?, "missing dist/search/index.html")?
 
     // Verify robots.txt and sitemap.xml.
     let robots = std.sys.Fs.read_text("dist/robots.txt")?

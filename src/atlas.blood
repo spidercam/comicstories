@@ -501,10 +501,11 @@ priv fn render_icon(name: str) -> str {
 
 priv fn render_art(e: Event, eager: bool) -> str {
     let slug = event_cover_slug(e)
+    // Intrinsic size matches the common cover raster (210×323) so the browser can reserve space.
     if eager {
-        "<img src=\"/issues/${slug}.webp\" alt=\"\" decoding=\"async\">"
+        "<img src=\"/issues/${slug}.webp\" alt=\"\" width=\"210\" height=\"323\" decoding=\"async\">"
     } else {
-        "<img src=\"/issues/${slug}.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\">"
+        "<img src=\"/issues/${slug}.webp\" alt=\"\" width=\"210\" height=\"323\" loading=\"lazy\" decoding=\"async\">"
     }
 }
 
@@ -906,10 +907,8 @@ priv fn render_splash(src: str) -> str {
 pub fn render_creator_detail(atlas: Atlas, idx: AtlasIndex, person: Person) -> (str, str) {
     let works = idx.works_by_person.lookup(person.id) ?? Vec.new<u64>()
     let partner_ids = Vec.new<str>()
-    let work_names = Vec.new<str>()
     for ei in works {
         let e = atlas.events[ei]
-        work_names.push(e.name.clone())
         for cid in e.credits {
             if cid != person.id && !partner_ids.contains(cid) {
                 partner_ids.push(cid.clone())
@@ -945,8 +944,17 @@ pub fn render_creator_detail(atlas: Atlas, idx: AtlasIndex, person: Person) -> (
         out.push("</div>")
     }
     out.push("</article>")
-    let terms = "${escape_html(person.role)} · ${escape_html(std.text.join(work_names, " · "))}"
+    let terms = escape_html(creator_search_terms(atlas, idx, person))
     (out, terms)
+}
+
+pub fn creator_search_terms(atlas: Atlas, idx: AtlasIndex, person: Person) -> str {
+    let works = idx.works_by_person.lookup(person.id) ?? Vec.new<u64>()
+    let work_names = Vec.new<str>()
+    for ei in works {
+        work_names.push(atlas.events[ei].name.clone())
+    }
+    "${person.role} · ${std.text.join(work_names, " · ")}"
 }
 
 pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str) {
@@ -1041,11 +1049,15 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
     }
     out.push("</article>")
 
+    (out, escape_html(story_search_terms(atlas, idx, e)))
+}
+
+pub fn story_search_terms(atlas: Atlas, idx: AtlasIndex, e: Event) -> str {
     let terms = Vec.new<str>()
     terms.push(e.issue.clone())
     terms.push(story_date(e))
-    terms.push(era_name)
-    terms.push(pub_label)
+    terms.push(era_label(e.era))
+    terms.push(publisher_label(atlas, idx, e.pub))
     if e.pub == "Dell" {
         terms.push("Donald Duck Scrooge McDuck")
     }
@@ -1062,7 +1074,7 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
             terms.push(atlas.characters[ci].name.clone())
         }
     }
-    (out, escape_html(std.text.join(terms, " · ")))
+    std.text.join(terms, " · ")
 }
 
 pub fn creator_cover_image(atlas: Atlas, idx: AtlasIndex, person_id: str) -> str {
@@ -1135,10 +1147,8 @@ pub fn render_characters_page(atlas: Atlas, idx: AtlasIndex) -> str {
 pub fn render_character_detail(atlas: Atlas, idx: AtlasIndex, ch: Character) -> (str, str) {
     let works = idx.works_by_character.lookup(ch.id) ?? Vec.new<u64>()
     let creator_ids = Vec.new<str>()
-    let work_names = Vec.new<str>()
     for ei in works {
         let e = atlas.events[ei]
-        work_names.push(e.name.clone())
         for cid in e.credits {
             if !creator_ids.contains(cid) {
                 creator_ids.push(cid.clone())
@@ -1183,6 +1193,29 @@ pub fn render_character_detail(atlas: Atlas, idx: AtlasIndex, ch: Character) -> 
         out.push("</div>")
     }
     out.push("</article>")
-    let terms = "${escape_html(ch.alias)} · ${escape_html(pub_label)} · Debut ${ch.debut} · ${escape_html(meta.2)} · ${escape_html(std.text.join(work_names, " · "))}"
+    let terms = escape_html(character_search_terms(atlas, idx, ch))
     (out, terms)
+}
+
+pub fn character_search_terms(atlas: Atlas, idx: AtlasIndex, ch: Character) -> str {
+    let works = idx.works_by_character.lookup(ch.id) ?? Vec.new<u64>()
+    let work_names = Vec.new<str>()
+    for ei in works {
+        work_names.push(atlas.events[ei].name.clone())
+    }
+    let meta = career(atlas, works)
+    let pub_label = publisher_label(atlas, idx, ch.pub)
+    "${ch.alias} · ${pub_label} · Debut ${ch.debut} · ${meta.2} · ${std.text.join(work_names, " · ")}"
+}
+
+@derive(std.Json)
+pub struct SearchHit {
+    href: str
+    kind: str
+    title: str
+    details: str
+    img: str
+    pub: str = ""
+    era: str = ""
+    format: str = ""
 }
