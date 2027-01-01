@@ -166,7 +166,7 @@ test "creator metadata and story chains span eras and stop at cycles" {
     assert creator.0.contains("class=\"collaborators\"")
     assert creator.0.contains("/portraits/joe.webp")
     let story = render_story_detail(atlas, idx, atlas.events[0])
-    assert story.0.contains("class=\"story-tags\"><span class=\"tag\">A &amp; B")
+    assert story.0.contains("class=\"story-tags\"><a class=\"tag\" href=\"/tags/a-b/\">A &amp; B</a>")
     assert story.0.contains("<ol class=\"chain\"><li><a href=\"/stories/b/\">Story</a></li><li><a href=\"/stories/c/\">Story</a></li></ol>")
 }
 
@@ -174,7 +174,7 @@ test "build_site renders pages into MemFs" {
     provide { std.sys.MemFs } {
         std.sys.Fs.make_dir_all("src")?
         std.sys.Fs.make_dir_all("content")?
-        std.sys.Fs.write_atomic("src/layout.html", "<!doctype html><title>@title</title><meta name=\"description\" content=\"@desc\"><meta property=\"og:image\" content=\"https://www.comicstories.org/@image\"><link rel=\"canonical\" href=\"/@path\"><nav><a href=\"/timeline/\"><svg></svg>Timeline</a><a href=\"/creators/\"><svg></svg>Creators</a><a href=\"/stories/\"><svg></svg>Stories</a><a href=\"/support/\"><svg></svg>Support</a></nav><main>@body</main>")?
+        std.sys.Fs.write_atomic("src/layout.html", "<!doctype html><title>@title</title><meta name=\"description\" content=\"@desc\"><meta property=\"og:image\" content=\"https://www.comicstories.org/@image\"><link rel=\"canonical\" href=\"/@path\"><nav><a href=\"/timeline/\"><svg></svg>Timeline</a><a href=\"/creators/\"><svg></svg>Creators</a><a href=\"/stories/\"><svg></svg>Stories</a><a href=\"/series/\"><svg></svg>Series</a><a href=\"/support/\"><svg></svg>Support</a></nav><a id=\"saved-link\" href=\"/saved/\"><svg></svg>Saved</a><main>@body</main>")?
         let mini = Atlas {
             publishers: [
                 Publisher { id: "DC", label: "DC Comics" }
@@ -271,6 +271,14 @@ test "build_site renders pages into MemFs" {
         assert stories_index.contains("All eras")
         assert stories_index.contains("class=\"find\"")
         assert stories_index.contains("id=\"empty\"")
+        assert stories_index.contains("<a href=\"/stories/\" aria-current=\"page\"><svg")
+
+        let series_index = std.sys.Fs.read_text("dist/series/index.html")?
+        assert series_index.contains("<a href=\"/series/\" aria-current=\"page\"><svg")
+        assert !series_index.contains("<a href=\"/stories/\" aria-current=\"page\"><svg")
+
+        let saved_page = std.sys.Fs.read_text("dist/saved/index.html")?
+        assert saved_page.contains("<a id=\"saved-link\" href=\"/saved/\" aria-current=\"page\"")
 
         let barks_page = std.sys.Fs.read_text("dist/creators/barks/index.html")?
         assert barks_page.contains("/portraits/barks.webp")
@@ -380,6 +388,9 @@ test "characters render directory, history timeline, and story journey links" {
     assert story1.0.contains("Follow character histories")
     assert story1.0.contains("Chapter 1 of 2")
     assert story1.0.contains("char-step-next")
+    assert detail.0.contains("/discover/?pick=character:superman")
+    assert render_series_index(atlas, idx).contains("/series/")
+    assert render_saved_page().contains("saved-grid")
     let home = render_home_page(atlas, idx)
     assert home.contains("Follow iconic characters")
     assert home.contains("/characters/superman/")

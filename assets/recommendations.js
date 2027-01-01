@@ -43,6 +43,7 @@ export function catalog({ events, people, characters, publishers }) {
     if (works.length > 1) add(key, name, works, labels.get(works[0].pub) + ' · ' + works.length + ' stories')
   }
   for (const p of people) add('creator:' + p.id, p.name, events.filter(e => e.credits.includes(p.id)), p.role)
+  for (const ch of characters) add('character:' + ch.id, ch.name, events.filter(e => e.characters.includes(ch.id)), ch.alias || labels.get(ch.pub), ch.alias)
 
   function search(value, selected) {
     const q = normalize(value)
@@ -55,7 +56,7 @@ export function catalog({ events, people, characters, publishers }) {
   // Use only the strongest path per favorite so a long run doesn't drown out a single story.
   function match(pick, candidate) {
     if (pick.works.includes(candidate)) {
-      return { score: 18, reason: pick.key.startsWith('creator:') ? 'By ' + pick.name : 'From ' + pick.name }
+      return { score: 18, reason: pick.key.startsWith('creator:') ? 'By ' + pick.name : pick.key.startsWith('character:') ? 'Features ' + pick.name : 'From ' + pick.name }
     }
     let best = { score: 0 }
     for (const e of pick.works) {

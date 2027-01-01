@@ -200,7 +200,7 @@ function renderSearch() {
   const tokens = fold(input.value).trim().split(/ +/).filter(Boolean)
     .flatMap(token => compounds.get(token)?.split(' ') || token)
   const matches = []
-  const totals = {all:0, character:0, creator:0, story:0}
+  const totals = {all:0, character:0, creator:0, story:0, series:0}
   for (const entry of entries || []) {
     const match = tokens.length ? rank(entry, tokens) : {entry}
     if (!match) continue
@@ -310,7 +310,9 @@ const find = document.querySelector('.find')
 let activePub = ''
 let activeEra = ''
 let activeKind = ''
+let activeTag = ''
 const matchesKind = item => !activeKind || item.dataset.format === activeKind
+const matchesTag = card => !activeTag || (card.dataset.tags || '').split('|').includes(activeTag)
 
 function syncFilter(key, value) {
   const url = new URL(location.href)
@@ -344,7 +346,7 @@ function filterGrid() {
   const query = foldTitle(find.value.trim())
   const results = []
   function matches({card, credits}, era, pub, kind) {
-    return (!kind || card.dataset.format === kind) &&
+    return matchesTag(card) && (!kind || card.dataset.format === kind) &&
       credits.some(([age, publisher]) => (!era || age === era) && (!pub || publisher === pub))
   }
   for (const item of gridCards) {
@@ -379,21 +381,36 @@ if (eraFilters) {
   }
 }
 
-const sort = document.querySelector('#creator-sort, #character-sort')
+const sort = document.querySelector('#creator-sort, #character-sort, #story-sort')
 if (sort) {
   sort.parentElement.hidden = false
   const grid = document.querySelector('.grid')
-  const cards = [...grid.querySelectorAll('.profile, .character-card')]
+  const cards = [...grid.querySelectorAll('.profile, .character-card, .directory ~ .grid > a.node')]
   sort.onchange = () => {
     cards.sort(({dataset: a}, {dataset: b}) => {
-      const names = a.name.localeCompare(b.name, 'en')
+      const names = (a.name || '').localeCompare(b.name || '', 'en')
       if (sort.value === 'count') return b.count - a.count || names
-      if (sort.value === 'year') return (+a.firstYear || Infinity) - (+b.firstYear || Infinity) || names
+      if (sort.value === 'year') return (+a.firstYear || +a.year || Infinity) - (+b.firstYear || +b.year || Infinity) || names
+      if (sort.value === 'newest') return (+b.year || 0) - (+a.year || 0) || names
       return names
     })
     grid.append(...cards)
   }
   sort.onchange()
+}
+
+const tagFilter = document.querySelector('#story-tag')
+if (tagFilter) {
+  tagFilter.parentElement.hidden = false
+  const initialTag = new URLSearchParams(location.search).get('tag')
+  if ([...tagFilter.options].some(option => option.value === initialTag)) activeTag = initialTag
+  tagFilter.value = activeTag
+  tagFilter.onchange = () => {
+    activeTag = tagFilter.value
+    syncFilter('tag', activeTag)
+    filterGrid()
+  }
+  if (activeTag) filterGrid()
 }
 
 let revealBranch
@@ -711,6 +728,87 @@ if (explorer) {
       show(first(), {record: true, updateUrl: false})
     }
   }
+}
+
+const savedKey = 'comicstories.saved'
+const viewedKey = 'comicstories.viewed'
+
+function readList(key) {
+  try {
+    const values = JSON.parse(localStorage.getItem(key))
+    return Array.isArray(values) ? values.filter(id => typeof id === 'string') : []
+  } catch {
+    return []
+  }
+}
+
+function writeList(key, values) {
+  try { localStorage.setItem(key, JSON.stringify(values)) } catch {}
+}
+
+function storyCard(hit) {
+  const link = document.createElement('a')
+  link.className = `node ${hit.pub}`
+  link.dataset.format = hit.format
+  link.href = hit.href
+  const img = document.createElement('img')
+  img.src = hit.img
+  img.alt = ''
+  img.loading = 'lazy'
+  const copy = document.createElement('div')
+  copy.append(Object.assign(document.createElement('small'), {textContent: hit.details.split(' · ').slice(0, 2).join(' · ')}))
+  copy.append(Object.assign(document.createElement('h2'), {textContent: hit.title}))
+  link.append(img, copy)
+  return link
+}
+
+async function loadHits() {
+  const response = await fetch('/search-index.json')
+  if (!response.ok) throw Error()
+  return response.json()
+}
+
+function renderSavedPage(hits) {
+  const byId = new Map(hits.filter(hit => hit.kind === 'story').map(hit => [hit.href.split('/')[2], hit]))
+  const fill = (id, emptyId, values) => {
+    const grid = document.querySelector(id)
+    const empty = document.querySelector(emptyId)
+    if (!grid) return
+    grid.replaceChildren()
+    const cards = values.map(storyId => byId.get(storyId)).filter(Boolean).map(storyCard)
+    grid.append(...cards)
+    if (empty) empty.hidden = cards.length > 0
+  }
+  fill('#saved-grid', '#saved-empty', readList(savedKey))
+  fill('#viewed-grid', '#viewed-empty', readList(viewedKey))
+}
+
+const storyArticle = document.querySelector('article[data-story-id]')
+if (storyArticle) {
+  const storyId = storyArticle.dataset.storyId
+  writeList(viewedKey, [storyId, ...readList(viewedKey).filter(id => id !== storyId)].slice(0, 12))
+  const save = storyArticle.querySelector('.save-story')
+  if (save) {
+    const sync = () => {
+      const saved = readList(savedKey).includes(storyId)
+      save.hidden = false
+      save.textContent = saved ? 'Saved' : 'Save story'
+      save.setAttribute('aria-pressed', saved)
+    }
+    save.onclick = () => {
+      const current = readList(savedKey)
+      writeList(savedKey, current.includes(storyId) ? current.filter(id => id !== storyId) : [storyId, ...current])
+      sync()
+    }
+    sync()
+  }
+}
+
+if (document.querySelector('#saved-grid')) {
+  loadHits().then(renderSavedPage).catch(() => {
+    const empty = document.querySelector('#saved-empty')
+    if (empty) empty.textContent = 'Saved stories could not be loaded. Refresh to try again.'
+  })
 }
 
 const choices = document.querySelector('.shelf-choices')

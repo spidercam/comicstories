@@ -150,7 +150,7 @@ function start(atlas) {
     get('favorites').replaceChildren()
     for (const p of selected) {
       const kind = p.key.split(':')[0]
-      const label = kind === 'story' ? p.name + ' (' + p.works[0].year + ')' : kind === 'title' ? p.name + ' · Title' : p.name
+      const label = kind === 'story' ? p.name + ' (' + p.works[0].year + ')' : kind === 'title' ? p.name + ' · Title' : kind === 'character' ? p.name + ' · Character' : p.name
       const chip = node('button', label)
       chip.append(node('span', '×'))
       chip.title = kind + ' · ' + p.detail
@@ -182,7 +182,7 @@ function start(atlas) {
       get('shelf').append(button)
     }
   }
-  shelf(['spiderman','returns','saga','dragonball','watch','maus'].map(id => picks.get('story:' + id)?.works?.[0]).filter(Boolean))
+  shelf(['spiderman','returns','dragonball','naruto','watch','sailormoon'].map(id => picks.get('story:' + id)?.works?.[0]).filter(Boolean))
   get('shuffle').onclick = () => {
     const pool = atlas.events.slice()
     shelf(Array.from({ length: Math.min(6, pool.length) }, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0]))

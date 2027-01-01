@@ -9,6 +9,7 @@ const pick = key => picks.get(key)
 test('every favorite produces distinct, explained matches and never recommends itself', () => {
   for (const e of atlas.events) assert.ok(pick('story:' + e.id))
   for (const p of atlas.people) assert.ok(pick('creator:' + p.id))
+  for (const ch of atlas.characters) assert.ok(pick('character:' + ch.id))
   for (const p of picks.values()) {
     const results = recommend([p])
     assert.ok(results.length, p.key)
@@ -36,6 +37,7 @@ test('title and issue searches distinguish favorites and group volume variants',
   assert.ok(search('Spider Man #50', []).some(p => p.detail.includes('#50')))
   assert.ok(search('batman', []).some(p => p.key === 'title:DC:batman'))
   assert.ok(search('batman', []).some(p => p.key === 'story:batman'))
+  assert.ok(search('batman', []).some(p => p.key === 'character:batman'))
 })
 
 test('editorial links, blended favorites, disputed credits and publisher filters', () => {

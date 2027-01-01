@@ -52,6 +52,7 @@ priv struct Page {
     title: str
     desc: str
     image: str = "comic-stories.png"
+    jsonld: str = "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\"}"
     body: str
 }
 
@@ -62,7 +63,9 @@ priv fn active_nav_href(slug: str) -> str {
         "/characters/"
     } else if slug.starts_with("creators/") {
         "/creators/"
-    } else if slug.starts_with("stories/") {
+    } else if slug.starts_with("series/") {
+        "/series/"
+    } else if slug.starts_with("stories/") || slug.starts_with("tags/") || slug.starts_with("publishers/") {
         "/stories/"
     } else if slug.starts_with("discover/") {
         "/discover/"
@@ -78,13 +81,25 @@ priv fn render_page(layout: str, p: Page) -> str {
         .replace("@title", escape_html(p.title))
         .replace("@desc", escape_html(p.desc))
         .replace("@image", escape_html(p.image))
+        .replace("@jsonld", p.jsonld)
         .replace("@body", p.body)
         .replace("@path", escape_html(p.slug))
     let nav_href = active_nav_href(p.slug)
+    if p.slug.starts_with("saved/") {
+        html = html.replace("<a id=\"saved-link\" href=\"/saved/\"", "<a id=\"saved-link\" href=\"/saved/\" aria-current=\"page\"")
+    }
     if !nav_href.is_empty() {
         html.replace("<a href=\"${nav_href}\"><svg", "<a href=\"${nav_href}\" aria-current=\"page\"><svg")
     } else {
         html
+    }
+}
+
+priv fn publisher_label_for(atlas: Atlas, idx: AtlasIndex, id: str) -> str {
+    if idx.pub_idx.lookup(id) is .Some(i) {
+        atlas.publishers[i].label.clone()
+    } else {
+        id.clone()
     }
 }
 
@@ -111,20 +126,50 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     let search_index = Vec.new<SearchHit>()
 
     let home_desc = "An interactive Golden, Silver, Bronze and Modern Age atlas of DC, Marvel, Timely, Disney, Image, Dark Horse, Top Cow, CrossGen, indie comics, and manga, 1938 to the present."
-    sitemap.push(write_page(layout, Page { slug: "", title: "Explore Comics & Manga", desc: home_desc.clone(), body: render_home_page(atlas, idx) })?)
+    sitemap.push(write_page(layout, Page { slug: "", title: "Explore Comics & Manga", desc: home_desc.clone(), jsonld: jsonld_website(), body: render_home_page(atlas, idx) })?)
     sitemap.push(write_page(layout, Page { slug: "timeline/", title: "Comic book timeline", desc: home_desc, body: render_timeline_page(atlas, idx, .None) })?)
     for era in Era.all() {
         sitemap.push(write_page(layout, Page { slug: era.slug(), title: era.title(), desc: era.desc(), body: render_timeline_page(atlas, idx, .Some(era)) })?)
     }
     sitemap.push(write_page(layout, Page { slug: "stories/", title: "Stories", desc: "Browse milestone Golden, Silver, Bronze and Modern Age comic stories across DC, Marvel, Timely, Disney, Image, Dark Horse, Top Cow, CrossGen, indie publishers, and Japanese manga magazines.", body: render_stories_page(atlas, idx) })?)
+    sitemap.push(write_page(layout, Page { slug: "series/", title: "Series", desc: "Browse comic and manga series with more than one milestone story in the Comic Stories catalog.", body: render_series_index(atlas, idx) })?)
+    sitemap.push(write_page(layout, Page { slug: "publishers/", title: "Publishers", desc: "Browse Comic Stories by publisher or collection, including DC, Marvel, Image, manga, and independent comics.", body: render_publishers_index(atlas, idx) })?)
+    sitemap.push(write_page(layout, Page { slug: "tags/", title: "Tags", desc: "Browse Comic Stories by character, genre, and collection tags.", body: render_tags_index(idx) })?)
+    sitemap.push(write_page(layout, Page { slug: "saved/", title: "Saved stories", desc: "Stories saved in this browser, plus recently viewed Comic Stories pages.", body: render_saved_page() })?)
     sitemap.push(write_page(layout, Page { slug: "characters/", title: "Characters", desc: "Follow iconic comic book characters through their chronological history across the Golden, Silver, Bronze and Modern Ages.", body: render_characters_page(atlas, idx) })?)
     sitemap.push(write_page(layout, Page { slug: "creators/", title: "Creators", desc: "Writers and artists who shaped the Golden, Silver, Bronze and Modern Ages of American comics, alongside Japanese manga creators.", body: render_creators_page(atlas, idx) })?)
+
+    for series in idx.series {
+        let slug = "series/${publisher_slug(series.pub_id)}/${series.slug}/"
+        let first = atlas.events[series.works[0]]
+        let img = "issues/${event_cover_slug(first)}.webp"
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: series.name.clone(), desc: "${series.name} milestone stories from ${publisher_label_for(atlas, idx, series.pub_id)}.", image: img.clone(), body: render_series_detail(atlas, idx, series) })?)
+        search.push("<a href=\"/${slug}\" data-kind=\"series\" data-pub=\"${series.pub_id}\" data-img=\"/${img}\">${escape_html(series.name)} <small>${escape_html(series_search_terms(atlas, idx, series))}</small></a>")
+        search_index.push(SearchHit {
+            href: "/${slug}"
+            kind: "series"
+            title: series.name.clone()
+            details: series_search_terms(atlas, idx, series)
+            img: "/${img}"
+            pub: series.pub_id.clone()
+        })
+    }
+
+    for publisher in atlas.publishers {
+        let slug = "publishers/${publisher_slug(publisher.id)}/"
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: publisher.label.clone(), desc: "Milestone ${publisher.label} stories, characters, and creators in the Comic Stories catalog.", body: render_publisher_detail(atlas, idx, publisher) })?)
+    }
+
+    for tag in idx.tags {
+        let slug = "tags/${tag_slug(tag)}/"
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: tag.clone(), desc: "Comic Stories tagged ${tag}.", body: render_tag_detail(atlas, idx, tag) })?)
+    }
 
     for ch in atlas.characters {
         let detail = render_character_detail(atlas, idx, ch)
         let slug = "characters/${ch.id}/"
         let img = character_cover_image(atlas, idx, ch)
-        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: ch.name.clone(), desc: "Follow ${ch.name} (${ch.alias}) through comic book history from ${ch.debut} to the present.", image: img.clone(), body: detail.0 })?)
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: ch.name.clone(), desc: "Follow ${ch.name} (${ch.alias}) through comic book history from ${ch.debut} to the present.", image: img.clone(), jsonld: jsonld_character(atlas, idx, ch), body: detail.0 })?)
         search.push("<a href=\"/${slug}\" data-kind=\"character\" data-pub=\"${ch.pub}\" data-img=\"/${img}\">${escape_html(ch.name)} <small>${detail.1}</small></a>")
         search_index.push(SearchHit {
             href: "/${slug}"
@@ -140,7 +185,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         let detail = render_creator_detail(atlas, idx, person)
         let slug = "creators/${person.id}/"
         let img = creator_cover_image(atlas, idx, person.id)
-        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden, Silver, Bronze and Modern Age comic stories and collaborators.", image: img, body: detail.0 })?)
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: person.name.clone(), desc: "${person.name} (${person.role}) — Golden, Silver, Bronze and Modern Age comic stories and collaborators.", image: img, jsonld: jsonld_creator(person), body: detail.0 })?)
         search.push("<a href=\"/${slug}\" data-kind=\"creator\" data-img=\"/portraits/${person.id}.webp\">${escape_html(person.name)} <small>${detail.1}</small></a>")
         search_index.push(SearchHit {
             href: "/${slug}"
@@ -155,7 +200,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         let detail = render_story_detail(atlas, idx, e)
         let slug = "stories/${e.id}/"
         let img = "issues/${event_cover_slug(e)}.webp"
-        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img.clone(), body: detail.0 })?)
+        sitemap.push(write_page(layout, Page { slug: slug.clone(), title: e.name.clone(), desc: "${e.name} (${e.issue}, ${e.year}): ${e.summary}", image: img.clone(), jsonld: jsonld_story(atlas, idx, e), body: detail.0 })?)
         search.push("<a href=\"/${slug}\" data-kind=\"story\" data-format=\"${e.kind}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-img=\"/${img}\">${escape_html(e.name)} <small>${detail.1}</small></a>")
         search_index.push(SearchHit {
             href: "/${slug}"
@@ -170,7 +215,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     }
 
     let discover = std.sys.Fs.read_text("content/discover.html")?
-    sitemap.push(write_page(layout, Page { slug: "discover/", title: "Discover comics", desc: "Find your next comic based on stories, creators and titles you love. See what connects each recommendation to your favorites.", body: discover })?)
+    sitemap.push(write_page(layout, Page { slug: "discover/", title: "Discover comics", desc: "Find your next comic based on stories, creators, characters and titles you love. See what connects each recommendation to your favorites.", body: discover })?)
 
     let about = std.sys.Fs.read_text("content/about.html")?
     sitemap.push(write_page(layout, Page { slug: "about/", title: "About", desc: "About Comic Stories, historical sources, and image credits.", body: about })?)

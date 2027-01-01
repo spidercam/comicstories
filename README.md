@@ -20,15 +20,17 @@ Open http://127.0.0.1:4306/ (served directly by Blood; set `PORT` to override). 
 
 Edit `content/atlas.json` to add creators and milestones. Include a cover year (the original Japanese serialization start for manga), selected collaborators, tags, a source, a related story ID and a note explaining the connection (plus optional `cover` and `role_overrides` fields when an issue shares a cover or needs per-issue role labels). For each new creator, add a square portrait at `assets/portraits/<creator-id>.webp` with room for a circular crop. Add the matching issue thumbnail in `assets/issues` and credit its source on the About page. These are trusted repository inputs.
 
-Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story and creator pages, support and about pages, 404 page, search index, `connections.json`, and `sitemap.xml`). Run `mise run check` to run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
+Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story, series, publisher, tag, character and creator pages, saved stories, support and about pages, 404 page, search index, `connections.json`, and `sitemap.xml`). Run `mise run check` to run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
 
-pnpm manages the Cloudflare CLI and self-hosted fonts. The reader needs JavaScript only for filtering, inspection, and search.
+pnpm manages the Cloudflare CLI and self-hosted fonts. The reader needs JavaScript only for filtering, inspection, search, Discover, and the saved-story list.
 
 ## Discover
 
-Readers can combine up to five favorites at `/discover/`. Story and creator pages prefill the editable list. Selecting **Find comics like these** generates recommendations. Shared results links restore the submitted list and publisher filter. Rankings run in the browser against the generated `connections.json`.
+Readers can combine up to five favorites at `/discover/`. Story, character, creator, and series pages prefill the editable list. Selecting **Find comics like these** generates recommendations. Shared results links restore the submitted list and publisher filter. Rankings run in the browser against the generated `connections.json`.
 
-`assets/recommendations.js` groups numbered titles by publisher and name across volumes. Only titles with multiple entries have a separate title choice. A selected creator or title favors its own works, while selected stories are excluded. Each favorite contributes its strongest match through editorial links, credits, characters, or titles. A connection through one intermediate story is a fallback. General atlas tags are excluded because several are inconsistent.
+`assets/recommendations.js` groups numbered titles by publisher and name across volumes. Only titles with multiple entries have a separate title choice. A selected creator, character, or title favors its own works, while selected stories are excluded. Each favorite contributes its strongest match through editorial links, credits, characters, or titles. A connection through one intermediate story is a fallback. General atlas tags are excluded from ranking because several are inconsistent, but readers can still browse those tags from story pages.
+
+Series pages collect numbered titles and continuing runs that already have more than one catalog story. Publisher pages gather each collection’s stories, characters, and creators. Saved stories and recently viewed pages stay in the browser.
 
 When correcting credits for ShadowHawk, Head Lopper or The Ultimates (2024), review the disputed credit exclusions in the matcher. Run `mise run check` to rebuild the site and check every favorite against the generated data.
 

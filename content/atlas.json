@@ -2149,6 +2149,420 @@
       "debut": 2018,
       "cover": "chainsawman",
       "bio": "Denji wants toast with jam, a bed, and someone who is glad he exists. Public Safety offers him work, and the work keeps asking what he is willing to become for those small wishes."
+    },
+    {
+      "id": "sara-pezzini",
+      "name": "Sara Pezzini",
+      "alias": "Witchblade",
+      "pub": "TopCow",
+      "debut": 1995,
+      "cover": "witchblade",
+      "bio": "NYPD detective Sara Pezzini inherits the Witchblade, a living weapon that chooses its wielder and never lets a case stay ordinary."
+    },
+    {
+      "id": "jackie-estacado",
+      "name": "Jackie Estacado",
+      "alias": "The Darkness",
+      "pub": "TopCow",
+      "debut": 1996,
+      "cover": "darkness96",
+      "bio": "On his twenty-first birthday, hitman Jackie Estacado wakes the Darkness, a family curse that turns the night into an army of living shadows."
+    },
+    {
+      "id": "aspen-matthews",
+      "name": "Aspen Matthews",
+      "alias": "Fathom",
+      "pub": "TopCow",
+      "debut": 1998,
+      "cover": "fathom",
+      "bio": "Marine biologist Aspen Matthews learns she belongs to an underwater civilization, and the surface world is no longer the only home she has to protect."
+    },
+    {
+      "id": "cyberforce",
+      "name": "Cyberforce",
+      "alias": "Marc Silvestri's team",
+      "pub": "TopCow",
+      "debut": 1992,
+      "cover": "cyberforce",
+      "bio": "Cybernetically enhanced fugitives break from the corporation that built them and try to live as people rather than property."
+    },
+    {
+      "id": "poet",
+      "name": "Poet",
+      "alias": "Rising Stars",
+      "pub": "TopCow",
+      "debut": 1999,
+      "cover": "risingstars",
+      "bio": "Poet narrates a generation of Specials born after a mysterious flash, watching gifted children grow into public heroes, fugitives, and weapons."
+    },
+    {
+      "id": "lara-croft",
+      "name": "Lara Croft",
+      "alias": "Tomb Raider",
+      "pub": "TopCow",
+      "debut": 1999,
+      "cover": "tombrider",
+      "bio": "Lara Croft treats lost tombs as puzzles with teeth, chasing artifacts that other people would rather keep buried."
+    },
+    {
+      "id": "david-grey",
+      "name": "David Grey",
+      "alias": "Midnight Nation",
+      "pub": "TopCow",
+      "debut": 2000,
+      "cover": "midnightnation",
+      "bio": "Detective David Grey follows a killer into a shadow America and has to decide what he is willing to become to walk back into the light."
+    },
+    {
+      "id": "aphrodite-ix",
+      "name": "Aphrodite IX",
+      "alias": "Rebuilt assassin",
+      "pub": "TopCow",
+      "debut": 2000,
+      "cover": "aphroditeix",
+      "bio": "Aphrodite IX wakes with combat skills, no memory, and a mission already written into her body."
+    },
+    {
+      "id": "patience",
+      "name": "Patience",
+      "alias": "The Magdalena",
+      "pub": "TopCow",
+      "debut": 2000,
+      "cover": "magdalena",
+      "bio": "Patience takes up the Magdalena mantle, a holy warrior charged with hunting the things the Church cannot admit are real."
+    },
+    {
+      "id": "wesley-gibson",
+      "name": "Wesley Gibson",
+      "alias": "Wanted",
+      "pub": "TopCow",
+      "debut": 2003,
+      "cover": "wanted03",
+      "bio": "Wesley Gibson learns his father was a supervillain and that the world he knows is already run by people who killed the heroes."
+    },
+    {
+      "id": "samandahl-rey",
+      "name": "Samandahl Rey",
+      "alias": "Sigil bearer",
+      "pub": "CrossGen",
+      "debut": 2000,
+      "cover": "sigil00",
+      "bio": "Human soldier Samandahl Rey is marked by an alien Sigil and thrown into a war between the Saurians and the Shadow Dwellers."
+    },
+    {
+      "id": "giselle",
+      "name": "Giselle",
+      "alias": "Mystic",
+      "pub": "CrossGen",
+      "debut": 2000,
+      "cover": "mystic00",
+      "bio": "Giselle would rather invent gadgets than inherit a kingdom, until a dying god leaves the fate of Ciress in her unfinished hands."
+    },
+    {
+      "id": "ethan-mustafa",
+      "name": "Ethan",
+      "alias": "Scion",
+      "pub": "CrossGen",
+      "debut": 2000,
+      "cover": "scion00",
+      "bio": "Ethan is pulled from a quiet life into House Heron and the old struggle between the noble houses of a divided empire."
+    },
+    {
+      "id": "sephie",
+      "name": "Sephie",
+      "alias": "Meridian",
+      "pub": "CrossGen",
+      "debut": 2000,
+      "cover": "meridian00",
+      "bio": "Sephie crosses from Cadador to Meridian and discovers that the sister she lost may still be alive on the other side of the sky."
+    },
+    {
+      "id": "the-first",
+      "name": "The First",
+      "alias": "CrossGen gods",
+      "pub": "CrossGen",
+      "debut": 2000,
+      "cover": "thefirst00",
+      "bio": "The First are the hidden powers behind the Sigilverse, watching younger heroes inherit a war the gods started."
+    },
+    {
+      "id": "crux",
+      "name": "Crux",
+      "alias": "Capricia and her crew",
+      "pub": "CrossGen",
+      "debut": 2001,
+      "cover": "crux01",
+      "bio": "A mismatched crew of Atlanteans is sent into space to recover a weapon that could decide whether their world survives."
+    },
+    {
+      "id": "sojourn",
+      "name": "Arwyn",
+      "alias": "Sojourn",
+      "pub": "CrossGen",
+      "debut": 2001,
+      "cover": "sojourn01",
+      "bio": "Archer Arwyn is driven from a fallen city and walks a war-torn land looking for the fragments of a shattered arrow."
+    },
+    {
+      "id": "simon-archard",
+      "name": "Simon Archard",
+      "alias": "Ruse",
+      "pub": "CrossGen",
+      "debut": 2001,
+      "cover": "ruse01",
+      "bio": "Detective Simon Archard solves impossible crimes in Partington, with partner Emma Bishop matching him clue for clue."
+    },
+    {
+      "id": "negation",
+      "name": "Negation",
+      "alias": "Exiles of the Sigilverse",
+      "pub": "CrossGen",
+      "debut": 2002,
+      "cover": "negation01",
+      "bio": "Prisoners taken from across the Sigilverse wake in a slave pit and have to become a resistance instead of a body count."
+    },
+    {
+      "id": "boon-sai-hong",
+      "name": "Boon Sai Hong",
+      "alias": "Way of the Rat",
+      "pub": "CrossGen",
+      "debut": 2002,
+      "cover": "wayoftherat02",
+      "bio": "Thief Boon Sai Hong is chosen by a rat god and pulled into a martial-arts war he never asked to inherit."
+    },
+    {
+      "id": "savage-dragon",
+      "name": "The Savage Dragon",
+      "alias": "Officer Dragon",
+      "pub": "Image",
+      "debut": 1992,
+      "cover": "dragon",
+      "bio": "A green amnesiac with a fin on his head joins the Chicago police and tries to keep a city of superpowered crime from swallowing him."
+    },
+    {
+      "id": "maika",
+      "name": "Maika Halfwolf",
+      "alias": "Monstress",
+      "pub": "Image",
+      "debut": 2015,
+      "cover": "monstress",
+      "bio": "Maika Halfwolf survives a war between humans and the magical Arcanics while a hunger older than either side lives under her skin."
+    },
+    {
+      "id": "marko",
+      "name": "Marko and Alana",
+      "alias": "Saga",
+      "pub": "Image",
+      "debut": 2012,
+      "cover": "saga",
+      "bio": "Two soldiers from opposite sides of a galactic war run with their newborn daughter Hazel, trying to keep a family alive in a universe that wants them dead."
+    },
+    {
+      "id": "the-spirit",
+      "name": "The Spirit",
+      "alias": "Denny Colt",
+      "pub": "Indie",
+      "debut": 1940,
+      "cover": "thespirit",
+      "bio": "Denny Colt returns from a faked death as the Spirit, a masked detective whose Central City stories mix crime, comedy, and formal experiment."
+    },
+    {
+      "id": "vladek",
+      "name": "Vladek Spiegelman",
+      "alias": "Maus",
+      "pub": "Indie",
+      "debut": 1986,
+      "cover": "maus",
+      "bio": "Art Spiegelman draws his father Vladek as a mouse and turns a survivor's testimony into a family history of the Holocaust."
+    },
+    {
+      "id": "enid-rebecca",
+      "name": "Enid and Rebecca",
+      "alias": "Ghost World",
+      "pub": "Indie",
+      "debut": 1993,
+      "cover": "ghostworld",
+      "bio": "Best friends Enid Coleslaw and Rebecca Doppelmeyer drift through the last summer after high school, watching their town and each other change."
+    },
+    {
+      "id": "scott-pilgrim",
+      "name": "Scott Pilgrim",
+      "alias": "Scott Pilgrim",
+      "pub": "Indie",
+      "debut": 2004,
+      "cover": "scottpilgrim",
+      "bio": "Scott Pilgrim has to defeat Ramona Flowers's seven evil exes, and growing up turns out to be harder than any boss fight."
+    },
+    {
+      "id": "cerebus",
+      "name": "Cerebus",
+      "alias": "Cerebus the Aardvark",
+      "pub": "Indie",
+      "debut": 1977,
+      "cover": "cerebus",
+      "bio": "Dave Sim's aardvark barbarian starts as a Conan parody and becomes a decades-long argument about power, faith, and independence."
+    },
+    {
+      "id": "jonathan-joestar",
+      "name": "Jonathan Joestar",
+      "alias": "JoJo",
+      "pub": "Manga",
+      "debut": 1987,
+      "cover": "jojo",
+      "bio": "Jonathan Joestar meets Dio Brando and inherits a family war that will pass from one JoJo to the next across generations."
+    },
+    {
+      "id": "hanamichi-sakuragi",
+      "name": "Hanamichi Sakuragi",
+      "alias": "Slam Dunk",
+      "pub": "Manga",
+      "debut": 1990,
+      "cover": "slamdunk",
+      "bio": "A delinquent with no basketball skill joins Shohoku to impress a girl and discovers he might actually love the game."
+    },
+    {
+      "id": "kenzo-tenma",
+      "name": "Kenzo Tenma",
+      "alias": "Monster",
+      "pub": "Manga",
+      "debut": 1994,
+      "cover": "monster",
+      "bio": "Surgeon Kenzo Tenma saves a boy who grows into a killer, then spends years chasing the life he chose to preserve."
+    },
+    {
+      "id": "inuyasha",
+      "name": "Inuyasha",
+      "alias": "Half-demon",
+      "pub": "Manga",
+      "debut": 1996,
+      "cover": "inuyasha",
+      "bio": "Kagome falls into the feudal past and frees the half-demon Inuyasha, then hunts the shards of a jewel that can remake the world."
+    },
+    {
+      "id": "musashi",
+      "name": "Miyamoto Musashi",
+      "alias": "Vagabond",
+      "pub": "Manga",
+      "debut": 1998,
+      "cover": "vagabond",
+      "bio": "Takehiko Inoue follows the young Musashi from a nameless brawler toward the swordsman history remembers."
+    },
+    {
+      "id": "thorfinn",
+      "name": "Thorfinn",
+      "alias": "Vinland Saga",
+      "pub": "Manga",
+      "debut": 2005,
+      "cover": "vinlandsaga",
+      "bio": "Thorfinn grows up among Vikings chasing revenge, then has to decide whether a life without war is still a life he can live."
+    },
+    {
+      "id": "loid-forger",
+      "name": "Loid Forger",
+      "alias": "Twilight",
+      "pub": "Manga",
+      "debut": 2019,
+      "cover": "spyxfamily",
+      "bio": "Spy Twilight builds a fake family for a mission and slowly discovers that the cover story is the life he wants to keep."
+    },
+    {
+      "id": "motoko-kusanagi",
+      "name": "Motoko Kusanagi",
+      "alias": "Major Kusanagi",
+      "pub": "Manga",
+      "debut": 1989,
+      "cover": "ghostintheshell",
+      "bio": "Major Motoko Kusanagi hunts hackers and ghosts in a future where a human mind can live in a manufactured body."
+    },
+    {
+      "id": "himura-kenshin",
+      "name": "Himura Kenshin",
+      "alias": "Battousai",
+      "pub": "Manga",
+      "debut": 1994,
+      "cover": "kenshin",
+      "bio": "A former assassin wanders Meiji Japan with a reverse-blade sword, trying to protect people without becoming the killer he was."
+    },
+    {
+      "id": "saitama",
+      "name": "Saitama",
+      "alias": "One-Punch Man",
+      "pub": "Manga",
+      "debut": 2012,
+      "cover": "onepunchman",
+      "bio": "Saitama trained until he could end any fight with one punch, and now boredom is the only opponent left."
+    },
+    {
+      "id": "hinata-shoyo",
+      "name": "Shoyo Hinata",
+      "alias": "Haikyu!!",
+      "pub": "Manga",
+      "debut": 2012,
+      "cover": "haikyu",
+      "bio": "A short middle blocker with impossible hops joins Karasuno and tries to take a fallen volleyball team back to nationals."
+    },
+    {
+      "id": "nausicaa",
+      "name": "Nausicaa",
+      "alias": "Princess of the Valley of the Wind",
+      "pub": "Manga",
+      "debut": 1982,
+      "cover": "nausicaa",
+      "bio": "Nausicaa walks the toxic Sea of Corruption looking for a way for humans and the mutated world to live together."
+    },
+    {
+      "id": "kenshiro",
+      "name": "Kenshiro",
+      "alias": "Fist of the North Star",
+      "pub": "Manga",
+      "debut": 1983,
+      "cover": "fistofthenorthstar",
+      "bio": "After nuclear war, Kenshiro walks a ruined world using Hokuto Shinken to protect the weak from the strong."
+    },
+    {
+      "id": "yusuke-urameshi",
+      "name": "Yusuke Urameshi",
+      "alias": "YuYu Hakusho",
+      "pub": "Manga",
+      "debut": 1990,
+      "cover": "yuyu",
+      "bio": "A delinquent dies saving a child, then returns as a spirit detective who polices demons leaking into the human world."
+    },
+    {
+      "id": "gally",
+      "name": "Gally",
+      "alias": "Alita",
+      "pub": "Manga",
+      "debut": 1990,
+      "cover": "alita",
+      "bio": "A cyborg girl wakes in a scrapyard under Zalem with no memory and a talent for the killing arts of Motorball and hunter-warriors."
+    },
+    {
+      "id": "dororo",
+      "name": "Dororo",
+      "alias": "Hyakkimaru",
+      "pub": "Manga",
+      "debut": 1967,
+      "cover": "dororo",
+      "bio": "Hyakkimaru hunts the demons who stole his body at birth, traveling with the thief Dororo through a war-torn Japan."
+    },
+    {
+      "id": "oscar-francois",
+      "name": "Oscar Francois",
+      "alias": "Lady Oscar",
+      "pub": "Manga",
+      "debut": 1972,
+      "cover": "roseofversailles",
+      "bio": "Oscar is raised as a male heir and commands the palace guard at Versailles while France slides toward revolution."
+    },
+    {
+      "id": "sandman-wesley",
+      "name": "Wesley Dodds",
+      "alias": "The Sandman",
+      "pub": "DC",
+      "debut": 1939,
+      "cover": "sandman",
+      "bio": "Wesley Dodds puts on a gas mask and a fedora, turning prophetic dreams into Golden Age justice as the Sandman."
     }
   ],
   "events": [
@@ -2581,7 +2995,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "the-spirit"
+      ]
     },
     {
       "id": "whiz2",
@@ -6143,7 +6559,9 @@
       ],
       "kind": "run",
       "span": "1967–1969",
-      "characters": []
+      "characters": [
+        "dororo"
+      ]
     },
     {
       "id": "surfer",
@@ -6769,7 +7187,9 @@
       ],
       "kind": "run",
       "span": "1972–1973",
-      "characters": []
+      "characters": [
+        "oscar-francois"
+      ]
     },
     {
       "id": "ghostrider72",
@@ -6950,7 +7370,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "sandman-wesley"
+      ]
     },
     {
       "id": "punisher74",
@@ -7387,7 +7809,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "cerebus"
+      ]
     },
     {
       "id": "blackpanther77",
@@ -7956,7 +8380,9 @@
       ],
       "kind": "run",
       "span": "1981–1983",
-      "characters": []
+      "characters": [
+        "cerebus"
+      ]
     },
     {
       "id": "nexus81",
@@ -8319,7 +8745,9 @@
       ],
       "kind": "run",
       "span": "1982–1994",
-      "characters": []
+      "characters": [
+        "nausicaa"
+      ]
     },
     {
       "id": "juggernaut82",
@@ -8524,7 +8952,9 @@
       ],
       "kind": "run",
       "span": "1983–1988",
-      "characters": []
+      "characters": [
+        "kenshiro"
+      ]
     },
     {
       "id": "forge",
@@ -9117,7 +9547,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "vladek"
+      ]
     },
     {
       "id": "whateverhappened",
@@ -9277,7 +9709,9 @@
       ],
       "kind": "run",
       "span": "1986–present",
-      "characters": []
+      "characters": [
+        "jonathan-joestar"
+      ]
     },
     {
       "id": "booster86",
@@ -10247,7 +10681,9 @@
       ],
       "kind": "run",
       "span": "1989–1990",
-      "characters": []
+      "characters": [
+        "motoko-kusanagi"
+      ]
     },
     {
       "id": "hajimenoippo",
@@ -10381,7 +10817,9 @@
       ],
       "kind": "run",
       "span": "1990–1996",
-      "characters": []
+      "characters": [
+        "hanamichi-sakuragi"
+      ]
     },
     {
       "id": "yuyu",
@@ -10406,7 +10844,9 @@
       ],
       "kind": "run",
       "span": "1990–1994",
-      "characters": []
+      "characters": [
+        "yusuke-urameshi"
+      ]
     },
     {
       "id": "alita",
@@ -10431,7 +10871,9 @@
       ],
       "kind": "run",
       "span": "1990–1995",
-      "characters": []
+      "characters": [
+        "gally"
+      ]
     },
     {
       "id": "seasonofmists",
@@ -10730,7 +11172,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "vladek"
+      ]
     },
     {
       "id": "sailormoon",
@@ -10960,7 +11404,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "savage-dragon"
+      ]
     },
     {
       "id": "wildcats",
@@ -11008,7 +11454,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "cyberforce"
+      ]
     },
     {
       "id": "spidey2099",
@@ -11446,7 +11894,9 @@
       ],
       "kind": "run",
       "span": "1993–1997",
-      "characters": []
+      "characters": [
+        "enid-rebecca"
+      ]
     },
     {
       "id": "strangersinparadise",
@@ -11756,7 +12206,9 @@
       ],
       "kind": "run",
       "span": "1994–2001",
-      "characters": []
+      "characters": [
+        "kenzo-tenma"
+      ]
     },
     {
       "id": "terminalvelocity",
@@ -11843,7 +12295,9 @@
       "role_overrides": {},
       "kind": "run",
       "span": "1994–1999",
-      "characters": [],
+      "characters": [
+        "himura-kenshin"
+      ],
       "tags": [
         "Manga",
         "Adventure"
@@ -11967,7 +12421,9 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [
+        "sara-pezzini"
+      ]
     },
     {
       "id": "preacher",
@@ -12125,7 +12581,9 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [
+        "jackie-estacado"
+      ]
     },
     {
       "id": "stormwatch",
@@ -12199,7 +12657,9 @@
       ],
       "kind": "run",
       "span": "1996–2008",
-      "characters": []
+      "characters": [
+        "inuyasha"
+      ]
     },
     {
       "id": "cardcaptorsakura",
@@ -12654,7 +13114,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "aspen-matthews"
+      ]
     },
     {
       "id": "threehundred",
@@ -12806,7 +13268,9 @@
       ],
       "kind": "run",
       "span": "1998–2015",
-      "characters": []
+      "characters": [
+        "musashi"
+      ]
     },
     {
       "cover": "",
@@ -12987,7 +13451,9 @@
       ],
       "kind": "run",
       "span": "1999–2005",
-      "characters": []
+      "characters": [
+        "poet"
+      ]
     },
     {
       "id": "leagueextraordinary",
@@ -13211,7 +13677,9 @@
       "role_overrides": {},
       "kind": "issue",
       "span": "",
-      "characters": [],
+      "characters": [
+        "lara-croft"
+      ],
       "tags": [
         "Adventure"
       ],
@@ -13463,7 +13931,9 @@
       ],
       "kind": "run",
       "span": "2000–2002",
-      "characters": []
+      "characters": [
+        "david-grey"
+      ]
     },
     {
       "id": "aphroditeix",
@@ -13488,7 +13958,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "aphrodite-ix"
+      ]
     },
     {
       "id": "mystic00",
@@ -13512,7 +13984,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "giselle"
+      ]
     },
     {
       "id": "sigil00",
@@ -13537,7 +14011,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "samandahl-rey"
+      ]
     },
     {
       "id": "scion00",
@@ -13563,7 +14039,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "ethan-mustafa"
+      ]
     },
     {
       "id": "meridian00",
@@ -13589,7 +14067,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "sephie"
+      ]
     },
     {
       "id": "thefirst00",
@@ -13614,7 +14094,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "the-first"
+      ]
     },
     {
       "id": "blacksad",
@@ -13726,7 +14208,9 @@
       "role_overrides": {},
       "kind": "run",
       "span": "2000",
-      "characters": [],
+      "characters": [
+        "patience"
+      ],
       "tags": [
         "Creator-Owned",
         "Horror"
@@ -13981,7 +14465,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "crux"
+      ]
     },
     {
       "id": "sojourn01",
@@ -14006,7 +14492,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "sojourn"
+      ]
     },
     {
       "id": "ruse01",
@@ -14032,7 +14520,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "simon-archard"
+      ]
     },
     {
       "id": "action775",
@@ -14110,7 +14600,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "negation"
+      ]
     },
     {
       "id": "psychicrescue",
@@ -14376,7 +14868,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "savage-dragon"
+      ]
     },
     {
       "id": "wayoftherat02",
@@ -14401,7 +14895,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "boon-sai-hong"
+      ]
     },
     {
       "id": "planet",
@@ -14712,7 +15208,9 @@
       "role_overrides": {},
       "kind": "run",
       "span": "2003–2005",
-      "characters": [],
+      "characters": [
+        "wesley-gibson"
+      ],
       "tags": [
         "Creator-Owned"
       ],
@@ -14978,7 +15476,9 @@
       ],
       "kind": "run",
       "span": "2004–2010",
-      "characters": []
+      "characters": [
+        "scott-pilgrim"
+      ]
     },
     {
       "id": "remina",
@@ -15356,7 +15856,9 @@
       ],
       "kind": "run",
       "span": "2005–2025",
-      "characters": []
+      "characters": [
+        "thorfinn"
+      ]
     },
     {
       "id": "youngavengers05",
@@ -17583,7 +18085,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "hazel"
+        "hazel",
+        "marko"
       ]
     },
     {
@@ -17864,7 +18367,9 @@
       ],
       "kind": "run",
       "span": "2012–present",
-      "characters": []
+      "characters": [
+        "saitama"
+      ]
     },
     {
       "id": "haikyu",
@@ -17890,7 +18395,9 @@
       ],
       "kind": "run",
       "span": "2012–2020",
-      "characters": []
+      "characters": [
+        "hinata-shoyo"
+      ]
     },
     {
       "id": "mindmgmt",
@@ -19126,7 +19633,9 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [
+        "maika"
+      ]
     },
     {
       "id": "descender",
@@ -20778,7 +21287,9 @@
       ],
       "kind": "run",
       "span": "2019–present",
-      "characters": []
+      "characters": [
+        "loid-forger"
+      ]
     },
     {
       "id": "berserkerunbound",

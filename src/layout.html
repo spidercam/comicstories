@@ -14,6 +14,7 @@
 <meta property="og:image" content="https://www.comicstories.org/@image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.comicstories.org/@path">
+<script type="application/ld+json">@jsonld</script>
 <script src="/theme.js"></script>
 <link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
@@ -29,19 +30,21 @@
 <a href="/characters/"><svg aria-hidden="true"><use href="/icons.svg#character"/></svg>Characters</a>
 <a href="/creators/"><svg aria-hidden="true"><use href="/icons.svg#people"/></svg>Creators</a>
 <a href="/stories/"><svg aria-hidden="true"><use href="/icons.svg#book"/></svg>Stories</a>
+<a href="/series/"><svg aria-hidden="true"><use href="/icons.svg#series"/></svg>Series</a>
 <a href="/discover/"><svg aria-hidden="true"><use href="/icons.svg#compass"/></svg>Discover</a>
 <a href="/support/"><svg aria-hidden="true"><use href="/icons.svg#heart"/></svg>Support</a>
 </nav>
 <div class="tools">
 <button id="search" aria-label="Search the collection" aria-keyshortcuts="/"><svg aria-hidden="true"><use href="/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button>
+<a id="saved-link" href="/saved/" aria-label="Saved stories"><svg aria-hidden="true"><use href="/icons.svg#bookmark"/></svg><span>Saved</span></a>
 <button id="theme" aria-label="Change theme"><svg aria-hidden="true"><use href="/icons.svg#moon"/></svg><svg aria-hidden="true"><use href="/icons.svg#sun"/></svg></button>
 </div></div></header>
 <main id="content" class="wrap">@body</main>
-<footer class="wrap"><a class="logo" href="/" aria-label="Comic Stories"><img src="/favicon.svg" alt="" width="40" height="40"><span>Comic <span>Stories</span></span></a><a href="/about/">About &amp; sources</a><a href="/support/">Support</a><a href="https://github.com/spidercam/comicstories">GitHub ↗</a></footer>
+<footer class="wrap"><a class="logo" href="/" aria-label="Comic Stories"><img src="/favicon.svg" alt="" width="40" height="40"><span>Comic <span>Stories</span></span></a><a href="/publishers/">Publishers</a><a href="/tags/">Tags</a><a href="/saved/">Saved</a><a href="/about/">About &amp; sources</a><a href="/support/">Support</a><a href="https://github.com/spidercam/comicstories">GitHub ↗</a></footer>
 <dialog id="lookup" aria-label="Search the collection">
   <form method="dialog">
     <svg aria-hidden="true"><use href="/icons.svg#search"/></svg>
-    <input type="search" placeholder="Character, creator, story or year…" aria-label="Search" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="results" autocomplete="off" maxlength="100" autofocus>
+    <input type="search" placeholder="Character, creator, series, story or year…" aria-label="Search" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="results" autocomplete="off" maxlength="100" autofocus>
     <button type="button" id="clear-search" aria-label="Clear search" hidden>×</button>
     <button type="submit" aria-label="Close search"><svg aria-hidden="true"><use href="/icons.svg#close"/></svg></button>
   </form>
@@ -50,6 +53,7 @@
     <button data-kind="character" aria-pressed="false">Characters <span></span></button>
     <button data-kind="creator" aria-pressed="false">Creators <span></span></button>
     <button data-kind="story" aria-pressed="false">Stories <span></span></button>
+    <button data-kind="series" aria-pressed="false">Series <span></span></button>
   </div>
   <div id="results" role="region" aria-label="Search results"></div>
   <div class="search-foot"><span id="search-count" role="status"></span><span class="hints"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>↵</kbd> open · <kbd>esc</kbd> close</span></div>

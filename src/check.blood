@@ -28,18 +28,7 @@ priv fn collect_html_files(dir: str, prefix: str, mut out: Vec<str>) needs { std
 }
 
 priv fn has_unreplaced_marker(html: str) -> bool {
-    let n = html.len()
-    let i = 0u64
-    while i + 1 < n {
-        if html.byte(i) == '@' {
-            let next = html.byte(i + 1)
-            if next >= 'a' && next <= 'z' {
-                return true
-            }
-        }
-        i += 1
-    }
-    false
+    html.contains("@title") || html.contains("@desc") || html.contains("@image") || html.contains("@body") || html.contains("@path") || html.contains("@jsonld")
 }
 
 priv fn find_sub(haystack: str, needle: str, start: u64) -> Option<u64> {
