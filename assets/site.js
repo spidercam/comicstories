@@ -1,6 +1,10 @@
 const modal = document.querySelector("#lookup")
 const input = modal.querySelector('input')
 const results = modal.querySelector('#results')
+// Keep quick-search buttons and messages outside the listbox.
+const searchHelp = document.createElement('div')
+searchHelp.id = 'search-help'
+results.before(searchHelp)
 const count = modal.querySelector('#search-count')
 let activeIndex = -1
 
@@ -54,7 +58,7 @@ function suggestions(label, values) {
     }
     chips.append(chip)
   }
-  results.append(title, chips)
+  searchHelp.append(title, chips)
 }
 
 // Keep punctuation as spaces so match offsets also work in the original copy.
@@ -170,13 +174,14 @@ function resultLink({entry, terms}) {
   }
   link.replaceChildren(image, copy)
   link.classList.remove('active')
+  link.tabIndex = -1
   link.setAttribute('role', 'option')
   link.setAttribute('aria-selected', 'false')
   return link
 }
 
 function setComboboxState() {
-  input.setAttribute('aria-expanded', modal.open ? 'true' : 'false')
+  input.setAttribute('aria-expanded', modal.open && !results.hidden)
   const current = items[activeIndex]
   if (modal.open && current?.id) input.setAttribute('aria-activedescendant', current.id)
   else input.removeAttribute('aria-activedescendant')
@@ -212,13 +217,14 @@ function renderSearch() {
     tab.setAttribute('aria-pressed', tab.dataset.kind === category)
     tab.querySelector('span').textContent = entries ? totals[tab.dataset.kind] : '…'
   }
+  searchHelp.replaceChildren()
   results.replaceChildren()
-  results.scrollTop = 0
   items = []
   activeIndex = -1
   count.textContent = loading ? 'Loading…' : ''
   if (!entries && !loading) {
-    results.append(element('p', 'Search unavailable. Close and reopen to retry.'))
+    count.textContent = 'Search unavailable'
+    searchHelp.append(element('p', 'Search unavailable. Close and reopen to retry.'))
   } else if (!tokens.length) {
     if (recent.length) suggestions('Recent searches', recent)
     suggestions('Quick searches', quick)
@@ -227,13 +233,18 @@ function renderSearch() {
     for (const tab of tabs.slice(1)) {
       const group = matches.filter(m => m.entry.kind === tab.dataset.kind)
       if (!group.length) continue
-      results.append(element('h2', tab.firstChild.textContent))
+      const section = element('div', '')
+      const title = element('h2', tab.firstChild.textContent)
+      title.id = 'search-' + tab.dataset.kind
+      section.setAttribute('role', 'group')
+      section.setAttribute('aria-labelledby', title.id)
       const links = group.map(resultLink)
-      results.append(...links)
+      section.append(title, ...links)
+      results.append(section)
       items.push(...links)
     }
     items.forEach((link, i) => { link.id = `search-option-${i}` })
-    if (!items.length) results.append(element('p', 'No matches. Try another name, year or category.'))
+    if (!items.length) searchHelp.append(element('p', 'No matches. Try another name, year or category.'))
     else {
       activeIndex = 0
       items[0].classList.add('active')
@@ -241,10 +252,14 @@ function renderSearch() {
     }
     count.textContent = `${items.length} ${items.length === 1 ? 'result' : 'results'}`
   }
+  results.hidden = !items.length
+  searchHelp.hidden = !!items.length
+  results.scrollTop = 0
   setComboboxState()
 }
 
-document.querySelector('#search').onclick = async () => {
+async function openSearch() {
+  if (document.activeElement === document.body) document.querySelector('#search').focus({preventScroll:true})
   modal.showModal()
   input.select()
   setComboboxState()
@@ -258,6 +273,13 @@ document.querySelector('#search').onclick = async () => {
   }
   loading = false
   renderSearch()
+}
+
+document.querySelector('#search').onclick = openSearch
+const initialQuery = new URLSearchParams(location.search).get('q')
+if (initialQuery !== null && ['/', '/search/', '/search'].includes(location.pathname)) {
+  input.value = initialQuery.slice(0, input.maxLength)
+  openSearch()
 }
 
 for (const tab of tabs) tab.onclick = () => {
@@ -413,7 +435,13 @@ if (tagFilter) {
   if (activeTag) filterGrid()
 }
 
-let revealBranch
+function scrollTimeline(target, block) {
+  // A long jump needs exact year heights before the browser positions the target.
+  target.closest('.axis').classList.add('measured')
+  target.scrollIntoView({block, behavior:'instant'})
+}
+
+let revealBranch, selectYearStory
 if (filters) {
   filters.hidden = false
   const branches = [...document.querySelectorAll('.branch')]
@@ -423,8 +451,10 @@ if (filters) {
     jump.onchange = () => {
       if (!jump.value) return
       const section = document.getElementById('year-'+jump.value)
-      section.querySelector('.branch:not([hidden]) .node').focus({preventScroll:true})
-      section.scrollIntoView({block:'start'})
+      const first = section.querySelector('.branch:not([hidden])')
+      first.querySelector('.node').focus({preventScroll:true})
+      selectYearStory?.(first.dataset.story)
+      scrollTimeline(section, 'start')
       jump.value = ''
     }
   }
@@ -435,7 +465,6 @@ if (filters) {
     for (const item of branches) item.hidden = !matchesKind(item) || (!!activePub && item.dataset.pub !== activePub)
     if (branches.length) document.querySelector('#empty').hidden = branches.some(item => !item.hidden)
     filterGrid()
-    for (const year of document.querySelectorAll('.axis section')) year.hidden = !year.querySelector('.branch:not([hidden])')
     for (const head of document.querySelectorAll('.era-head')) head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
     if (jump) {
       jump.disabled = !branches.some(item => !item.hidden)
@@ -444,7 +473,12 @@ if (filters) {
         updateCounts(formats, 'kind', kind => branches.filter(item => (!kind || item.dataset.format === kind) && (!activePub || item.dataset.pub === activePub)).length)
       }
       for (const option of jump.options) {
-        if (option.value) option.hidden = option.disabled = document.getElementById('year-'+option.value).hidden
+        if (!option.value) continue
+        const year = document.getElementById('year-'+option.value)
+        const total = year.querySelectorAll('.branch:not([hidden])').length
+        year.hidden = option.hidden = option.disabled = !total
+        year.style.setProperty('--stories', total)
+        option.label = `${option.value} · ${total} ${total === 1 ? 'story' : 'stories'}`
       }
       for (const group of jump.querySelectorAll('optgroup')) {
         group.hidden = ![...group.children].some(o => !o.hidden)
@@ -564,12 +598,13 @@ if (explorer) {
         if (trail.length > 12) trail = trail.slice(-12)
       }
       if (updateUrl) syncUrl(id)
-      for(const branch of branches) {
-        const story = branch.dataset.story
-        branch.querySelector('.node').classList.toggle('selected',story===id)
-        branch.querySelector('.node').classList.toggle('linked',!e && byId[story].credits.includes(id))
-        for(const person of branch.querySelectorAll('.person')){
-          person.classList.toggle('selected',person.dataset.person===id)
+      explorer.querySelectorAll('.selected,.linked').forEach(n=>n.classList.remove('selected','linked'))
+      if (e) {
+        explorer.querySelector(`.branch[data-story="${CSS.escape(id)}"] .node`)?.classList.add('selected')
+      } else {
+        for (const person of explorer.querySelectorAll(`.person[data-person="${CSS.escape(id)}"]`)) {
+          person.classList.add('selected')
+          person.closest('.branch').querySelector('.node').classList.add('linked')
         }
       }
       aside.hidden=false
@@ -604,6 +639,10 @@ if (explorer) {
       aside.scrollTop=0
     }
 
+    selectYearStory = id => {
+      if (!mobile.matches) show(id)
+    }
+
     function navigateTo(id, {record = true, scroll = true} = {}) {
       const matches = branches.filter(b => b.dataset.story === id || byId[b.dataset.story].credits.includes(id))
       const branch = matches.find(b => !b.hidden) || matches[0]
@@ -612,7 +651,7 @@ if (explorer) {
       show(id, {record})
       if (scroll) {
         const target = branch.querySelector('.selected') || branch.querySelector('.node')
-        target?.scrollIntoView({block: mobile.matches ? 'start' : 'center'})
+        scrollTimeline(target, mobile.matches ? 'start' : 'center')
       }
     }
 
@@ -674,7 +713,7 @@ if (explorer) {
         const nextId = visible[idx].dataset.story
         trail = [nextId]
         show(nextId, {record: false})
-        visible[idx].scrollIntoView({block: 'nearest'})
+        scrollTimeline(visible[idx], 'nearest')
       }
     })
 
@@ -698,7 +737,7 @@ if (explorer) {
         aside.querySelector('.close').focus({preventScroll:true})
         if (fromPanel) {
           origin = branch.querySelector('.selected')
-          origin.scrollIntoView({block:mobile.matches ? 'start' : 'center'})
+          scrollTimeline(origin, mobile.matches ? 'start' : 'center')
         }
       }
     })
@@ -804,10 +843,21 @@ if (storyArticle) {
   }
 }
 
-if (document.querySelector('#saved-grid')) {
-  loadHits().then(renderSavedPage).catch(() => {
-    const empty = document.querySelector('#saved-empty')
-    if (empty) empty.textContent = 'Saved stories could not be loaded. Refresh to try again.'
+if (document.querySelector('#saved-grid') && (readList(savedKey).length || readList(viewedKey).length)) {
+  const saved = document.querySelector('#saved-empty')
+  const viewed = document.querySelector('#viewed-empty')
+  const message = saved.textContent
+  saved.setAttribute('role', 'status')
+  saved.textContent = 'Loading saved and recently viewed stories…'
+  viewed.hidden = true
+  loadHits().then(hits => {
+    saved.textContent = message
+    renderSavedPage(hits)
+  }).catch(() => {
+    saved.hidden = false
+    saved.textContent = 'Saved stories could not be loaded. Refresh to try again.'
+    viewed.hidden = false
+    viewed.textContent = 'Recently viewed stories are unavailable.'
   })
 }
 

@@ -28,7 +28,7 @@ priv fn collect_html_files(dir: str, prefix: str, mut out: Vec<str>) needs { std
 }
 
 priv fn has_unreplaced_marker(html: str) -> bool {
-    html.contains("@title") || html.contains("@desc") || html.contains("@image") || html.contains("@body") || html.contains("@path") || html.contains("@jsonld")
+    html.contains("@title") || html.contains("@desc") || html.contains("@image") || html.contains("@ogtype") || html.contains("@body") || html.contains("@path") || html.contains("@jsonld")
 }
 
 priv fn find_sub(haystack: str, needle: str, start: u64) -> Option<u64> {
@@ -118,18 +118,17 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
     for file in pages {
         let html = std.sys.Fs.read_text("dist/${file}")?
         check(!has_unreplaced_marker(html), "${file} contains unreplaced @marker")?
-        if file != "search/index.html" {
-            check(html.contains("id=\"theme\""), "${file} missing id=\"theme\"")?
-            let .Some(theme_pos) = find_sub(html, "/theme.js", 0) else {
-                fail CheckError { message: "${file} missing /theme.js" }
-            }
-            let .Some(css_pos) = find_sub(html, "/style.css", 0) else {
-                fail CheckError { message: "${file} missing /style.css" }
-            }
-            check(theme_pos < css_pos, "${file} must load /theme.js before /style.css")?
-            check(html.contains("name=\"description\""), "${file} missing meta description")?
-            verify_og_image(file, html)?
+        check(html.contains("id=\"theme\""), "${file} missing id=\"theme\"")?
+        let .Some(theme_pos) = find_sub(html, "/theme.js", 0) else {
+            fail CheckError { message: "${file} missing /theme.js" }
         }
+        let .Some(css_pos) = find_sub(html, "/style.css", 0) else {
+            fail CheckError { message: "${file} missing /style.css" }
+        }
+        check(theme_pos < css_pos, "${file} must load /theme.js before /style.css")?
+        check(html.contains("name=\"description\""), "${file} missing meta description")?
+        check(html.contains("name=\"twitter:image\""), "${file} missing twitter:image")?
+        verify_og_image(file, html)?
         verify_local_links(file, html)?
     }
 
@@ -179,14 +178,22 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
     for ch in atlas.characters {
         let char_page = std.sys.Fs.read_text("dist/characters/${ch.id}/index.html")?
         check(char_page.contains(comicstories.escape_html(ch.name)), "character ${ch.id} page missing name")?
+        for event in atlas.events {
+            if event.characters.contains(ch.id) {
+                check(char_page.contains("/stories/${event.id}/"), "character ${ch.id} missing story ${event.id}")?
+                let story_page = std.sys.Fs.read_text("dist/stories/${event.id}/index.html")?
+                check(story_page.contains("/characters/${ch.id}/"), "${event.id} missing character link ${ch.id}")?
+            }
+        }
     }
 
-    // Verify connections.json decodes cleanly back to Atlas with matching counts.
-    let conn = std.json.decode<comicstories.Atlas>(std.sys.Fs.read_text("dist/connections.json")?)?
+    // Verify connections.json keeps the catalog counts used by Discover and the inspector.
+    let conn = std.json.decode<comicstories.Connections>(std.sys.Fs.read_text("dist/connections.json")?)?
     check(conn.events.len() == atlas.events.len(), "connections.json events count mismatch")?
     check(conn.people.len() == atlas.people.len(), "connections.json people count mismatch")?
     check(conn.characters.len() == atlas.characters.len(), "connections.json characters count mismatch")?
     check(conn.publishers.len() == atlas.publishers.len(), "connections.json publishers count mismatch")?
+    check(!std.sys.Fs.read_text("dist/connections.json")?.contains("\"source\":"), "connections.json should omit unused source URLs")?
 
     // Verify era timelines have era tabs, active tab, and matching story counts.
     let era_ids = ["golden", "silver", "bronze", "modern"]

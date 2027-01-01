@@ -1607,6 +1607,24 @@
       "name": "Ai Yazawa",
       "role": "Writer & artist",
       "bio": "Yazawa puts two women named Nana on the same Tokyo train and lets their ambitions pull in different directions. Fashion, music, and rent sit in the same panels as the friendship."
+    },
+    {
+      "id": "valentino",
+      "name": "Jim Valentino",
+      "role": "Writer & artist",
+      "bio": "Valentino launched ShadowHawk as one of Image Comics’ 1992 founding titles, drawing an armored street vigilante whose later stories took on illness, faith, and the cost of street-level justice."
+    },
+    {
+      "id": "maclean",
+      "name": "Andrew MacLean",
+      "role": "Writer & artist",
+      "bio": "MacLean created Head Lopper in oversized quarterly issues, mixing sword-and-sorcery comedy with bold silhouettes and a talking severed head that never stops complaining."
+    },
+    {
+      "id": "camp",
+      "name": "Deniz Camp",
+      "role": "Writer",
+      "bio": "Camp writes political superhero comics with a street-level pulse. On The Ultimates he turns Marvel’s 2024 Ultimate line into a resistance story about power, surveillance, and who gets to rebuild a world."
     }
   ],
   "characters": [
@@ -2050,6 +2068,15 @@
       "debut": 1980,
       "cover": "moonknight80",
       "bio": "Marc Spector comes back from the dead with a moon god in his head and more than one name to live under. The night patrol is never only about the crime in front of him."
+    },
+    {
+      "id": "captain-marvel",
+      "name": "Captain Marvel",
+      "alias": "Carol Danvers",
+      "pub": "Marvel",
+      "debut": 2012,
+      "cover": "capmarvel12",
+      "bio": "Carol Danvers claims the Captain Marvel name and flies as a pilot, soldier, and Avenger whose stories keep returning to duty, identity, and the sky."
     },
     {
       "id": "fone-bone",
@@ -2907,8 +2934,7 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Superman",
-        "Avengers"
+        "Superman"
       ],
       "kind": "issue",
       "span": "",
@@ -3202,7 +3228,6 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Superman",
         "Batman"
       ],
       "kind": "issue",
@@ -3434,6 +3459,7 @@
       "issue": "Marvel Mystery Comics #49",
       "credits": [
         "otto",
+        "jackbinder",
         "gabriele"
       ],
       "summary": "Madeline Joyce risks a lightning storm for the power of flight.",
@@ -3449,7 +3475,7 @@
         "gabriele": "Artist (attributed)"
       },
       "tags": [
-        "X-Men"
+        "Milestone"
       ],
       "kind": "issue",
       "span": "",
@@ -11599,7 +11625,7 @@
       "name": "ShadowHawk",
       "issue": "ShadowHawk #1",
       "credits": [
-        "larsen"
+        "valentino"
       ],
       "summary": "Jim Valentino’s armored street vigilante becomes one of Image Comics’ original 1992 launch hits.",
       "story": "Wearing a silver helmet and snapping criminals’ spines, ShadowHawk stood alongside Spawn and Savage Dragon in Image’s founding wave, later tackling the real-world crisis of HIV with surprising earnestness.",
@@ -15276,7 +15302,7 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Avengers",
+        "Fantasy",
         "Creator-Owned"
       ],
       "kind": "issue",
@@ -18215,7 +18241,7 @@
       "kind": "run",
       "span": "2012",
       "characters": [
-        "captain-america"
+        "captain-marvel"
       ]
     },
     {
@@ -19741,7 +19767,7 @@
       "name": "Head Lopper",
       "issue": "Head Lopper #1",
       "credits": [
-        "mignola"
+        "maclean"
       ],
       "summary": "Bearded Viking warrior Norgal roams a monster-filled archipelago carrying the severed, endlessly complaining head of a blue witch.",
       "story": "Created by Andrew MacLean in oversized quarterly issues, Head Lopper mixes Hellboy-inspired graphic silhouettes with exuberant sword-and-sorcery comedy and sprawling island quests.",
@@ -22687,7 +22713,7 @@
       "name": "The Ultimates (Earth-6160)",
       "issue": "The Ultimates #1",
       "credits": [
-        "hickman"
+        "camp"
       ],
       "summary": "Young Tony Stark and a freshly thawed Captain America spark a revolutionary network of heroes to topple the Maker’s hidden regime.",
       "story": "Written by Deniz Camp in the universe Jonathan Hickman launched with Ultimate Invasion, this bold 2024 relaunch turns the Ultimates into underground freedom fighters racing a real-time countdown.",

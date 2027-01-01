@@ -40,7 +40,7 @@ test('title and issue searches distinguish favorites and group volume variants',
   assert.ok(search('batman', []).some(p => p.key === 'character:batman'))
 })
 
-test('editorial links, blended favorites, disputed credits and publisher filters', () => {
+test('editorial links, blended favorites, corrected credits and publisher filters', () => {
   const watch = pick('story:watch')
   const moore = pick('creator:moore')
   assert.ok(recommend([watch]).some(r => r.reasons.includes(watch.works[0].connection)))
@@ -48,4 +48,8 @@ test('editorial links, blended favorites, disputed credits and publisher filters
   const outside = recommend([watch], true)
   assert.ok(outside.length && outside.every(r => r.e.pub !== 'DC'))
   assert.ok(!pick('creator:mignola').works.some(e => e.id === 'headlopper'))
+  assert.ok(pick('creator:maclean').works.some(e => e.id === 'headlopper'))
+  assert.ok(pick('creator:valentino').works.some(e => e.id === 'shadowhawk'))
+  assert.ok(pick('creator:camp').works.some(e => e.id === 'ultimates24'))
+  assert.ok(pick('character:captain-marvel').works.some(e => e.id === 'capmarvel12'))
 })

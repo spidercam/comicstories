@@ -53,7 +53,12 @@ function start(atlas) {
     if (!field.value.trim()) return
     options = search(field.value, selected)
     list.replaceChildren()
-    if (!options.length) list.append(node('p', 'No matches. Try another name or issue.'))
+    if (!options.length) {
+      const empty = node('p', 'No matches. Try another name or issue.')
+      empty.setAttribute('role', 'option')
+      empty.setAttribute('aria-disabled', 'true')
+      list.append(empty)
+    }
     options.forEach((p,i) => {
       const row = node('div')
       row.id = 'choice-' + i
@@ -168,7 +173,7 @@ function start(atlas) {
     ranked = recommend(selected, outside.checked)
     get('match-heading').textContent = ranked.length + (ranked.length === 1 ? ' recommendation' : ' recommendations')
     get('recommendations').replaceChildren()
-    if (!ranked.length) get('recommendations').append(node('p', outside.checked ? 'No connections outside these publishers. Turn off the filter to see all matches.' : 'Try adding a different favorite.'))
+    if (!ranked.length) get('recommendations').append(node('p', outside.checked ? 'No connections outside these publishers. Turn off the filter to see all matches.' : 'No connections found. Try adding a different favorite.'))
     shown = 0
     showMore()
   }
@@ -239,4 +244,7 @@ fetch('/connections.json').then(response => {
 }).then(start).catch(error => {
   console.error(error)
   notice.textContent = 'Couldn’t load the collection. Refresh to try again.'
+  const browse = node('a', 'Browse all stories')
+  browse.href = '/stories/'
+  notice.append(' ', browse)
 })

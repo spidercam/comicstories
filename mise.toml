@@ -6,18 +6,25 @@ pnpm = "12.31.0"
 _.path = ["{{env.HOME}}/.blood/bin"]
 
 [tasks.setup]
-run = "pnpm install --frozen-lockfile && blood pkg fetch"
+run = "pnpm install --frozen-lockfile && blood pkg fetch && node scripts/cover-sizes.mjs"
+
+[tasks.covers]
+description = "Record intrinsic WebP cover sizes for the generator"
+run = "node scripts/cover-sizes.mjs"
 
 [tasks.build]
 description = "Build dist/ using Blood"
+depends = ["covers"]
 run = "blood run --release"
 
 [tasks.check]
 description = "Type-check, lint, test, build, and verify dist/ and test recommendations"
-run = "blood check && blood lint && blood test && blood run --release && blood run --release comicstories.check.main && node --test tests/recommendations.test.js"
+depends = ["covers"]
+run = "blood --version | grep -F '0.0.25' && blood check && blood lint && blood test && blood run --release && blood run --release comicstories.check.main && node --test tests/recommendations.test.js"
 
 [tasks.dev]
 description = "Build and serve dist/ on http://127.0.0.1:${PORT:-4306} using Blood"
+depends = ["covers"]
 run = "blood run --release comicstories.dev.main"
 raw = true
 

@@ -20,7 +20,7 @@ Open http://127.0.0.1:4306/ (served directly by Blood; set `PORT` to override). 
 
 Edit `content/atlas.json` to add creators and milestones. Include a cover year (the original Japanese serialization start for manga), selected collaborators, tags, a source, a related story ID and a note explaining the connection (plus optional `cover` and `role_overrides` fields when an issue shares a cover or needs per-issue role labels). For each new creator, add a square portrait at `assets/portraits/<creator-id>.webp` with room for a circular crop. Add the matching issue thumbnail in `assets/issues` and credit its source on the About page. These are trusted repository inputs.
 
-Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story, series, publisher, tag, character and creator pages, saved stories, support and about pages, 404 page, search index, `connections.json`, and `sitemap.xml`). Run `mise run check` to run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
+Blood (`src/main.blood` and `src/atlas.blood`) copies assets and fonts into `dist/`, validates `content/atlas.json`, renders every route into the shared layout (including the timeline, story, series, publisher, tag, character and creator pages, saved stories, support, about, and search pages, 404 page, search index, `connections.json`, and `sitemap.xml`). `mise run covers` records each issue thumbnail’s intrinsic size. Run `mise run check` to confirm Blood 0.0.25, then run `blood check`, `blood lint`, `blood test`, build the site, and verify links and reciprocal credits.
 
 pnpm manages the Cloudflare CLI and self-hosted fonts. The reader needs JavaScript only for filtering, inspection, search, Discover, and the saved-story list.
 
@@ -32,7 +32,7 @@ Readers can combine up to five favorites at `/discover/`. Story, character, crea
 
 Series pages collect numbered titles and continuing runs that already have more than one catalog story. Publisher pages gather each collection’s stories, characters, and creators. Saved stories and recently viewed pages stay in the browser.
 
-When correcting credits for ShadowHawk, Head Lopper or The Ultimates (2024), review the disputed credit exclusions in the matcher. Run `mise run check` to rebuild the site and check every favorite against the generated data.
+ShadowHawk, Head Lopper, and The Ultimates (2024) credit Jim Valentino, Andrew MacLean, and Deniz Camp in the atlas. Run `mise run check` to rebuild the site and check every favorite against the generated data.
 
 ## Deployment
 

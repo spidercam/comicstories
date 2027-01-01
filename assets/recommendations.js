@@ -2,13 +2,8 @@ export const normalize = value => value.toLowerCase().replaceAll('×', 'x').norm
   .replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '')
 
 export function catalog({ events, people, characters, publishers }) {
-  // These records attribute the work to a different creator in the story text.
-  // Omit the disputed credits until the atlas includes the actual creators.
-  const disputed = { shadowhawk: 'larsen', headlopper: 'mignola', ultimates24: 'hickman' }
   events = events.map(e => ({
     ...e,
-    credits: e.credits.filter(id => disputed[e.id] !== id),
-    characters: e.id === 'capmarvel12' ? [] : e.characters,
     titles: []
   }))
   const picks = new Map()
