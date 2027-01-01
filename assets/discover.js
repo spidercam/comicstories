@@ -182,19 +182,21 @@ function start(atlas) {
       get('shelf').append(button)
     }
   }
-  shelf(['spiderman','returns','saga','cibola','watch','maus'].map(id => picks.get('story:' + id).works[0]))
+  shelf(['spiderman','returns','saga','cibola','watch','maus'].map(id => picks.get('story:' + id)?.works?.[0]).filter(Boolean))
   get('shuffle').onclick = () => {
     const pool = atlas.events.slice()
-    shelf(Array.from({ length: 6 }, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0]))
+    shelf(Array.from({ length: Math.min(6, pool.length) }, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0]))
   }
   for (const key of ['DC:batman','Marvel:amazingspiderman','Image:invincible','Marvel:xmen','DC:actioncomics']) {
     const p = picks.get('title:' + key)
+    if (!p) continue
     const button = node('button', p.name)
     button.onclick = () => choose(p)
     get('titles').append(button)
   }
   for (const id of ['kirby','staples','moore','simone','barks','claremont']) {
     const p = picks.get('creator:' + id)
+    if (!p) continue
     const button = node('button', p.name)
     button.prepend(portrait(p))
     button.onclick = () => choose(p)
