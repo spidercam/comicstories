@@ -289,6 +289,8 @@ test "build_site renders pages into MemFs" {
         assert search.contains("/stories/superman/")
         assert search.contains("/creators/siegel/")
         assert search.contains("Donald Duck Scrooge McDuck")
+        assert search.contains("id=\"page-search\"")
+        assert search.contains("/publishers/dc/")
         let search_index = std.sys.Fs.read_text("dist/search-index.json")?
         assert search_index.contains("\"href\":\"/stories/superman/\"")
         assert search_index.contains("\"href\":\"/creators/siegel/\"")

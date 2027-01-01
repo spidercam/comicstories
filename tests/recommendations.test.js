@@ -33,11 +33,25 @@ test('manga searches accept keyboard spellings and preserve shared credits', () 
 
 test('title and issue searches distinguish favorites and group volume variants', () => {
   assert.equal(pick('title:Marvel:avengers').works.length, 10)
+  assert.equal(pick('title:DC:batman').works.length, 21)
   assert.ok(pick('title:Marvel:daredevil').works.some(e => e.issue.includes('Vol.')))
   assert.ok(search('Spider Man #50', []).some(p => p.detail.includes('#50')))
   assert.ok(search('batman', []).some(p => p.key === 'title:DC:batman'))
   assert.ok(search('batman', []).some(p => p.key === 'story:batman'))
   assert.ok(search('batman', []).some(p => p.key === 'character:batman'))
+})
+
+test('series pages and Discover share manga run picks and tolerate typos', () => {
+  for (const key of ['title:Manga:dragonball', 'title:Manga:naruto', 'title:Manga:onepiece', 'title:Manga:sailormoon']) {
+    assert.ok(pick(key), key)
+    assert.ok(pick(key).works.length > 1, key)
+  }
+  assert.equal(search('batmn', [])[0].key.startsWith('character:') || search('batmn', []).some(p => p.name === 'Batman'), true)
+  assert.ok(search('batmn', []).some(p => p.name === 'Batman'))
+  assert.ok(!search('goku', []).some(p => p.key === 'character:ichigo'))
+  assert.ok(!search('image', []).some(p => p.key === 'story:nausicaa'))
+  assert.equal(search('horror', [])[0].key, 'tag:horror')
+  assert.ok(search('clark kent', []).some(p => p.key === 'character:superman'))
 })
 
 test('editorial links, blended favorites, corrected credits and publisher filters', () => {

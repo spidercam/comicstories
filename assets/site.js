@@ -1,3 +1,5 @@
+import { collectCompounds, fold, foldTitle, rankFields, textMatches, tokenize } from './search.js'
+
 const modal = document.querySelector("#lookup")
 const input = modal.querySelector('input')
 const results = modal.querySelector('#results')
@@ -12,6 +14,12 @@ const eraLabel = era => era[0].toUpperCase() + era.slice(1) + ' Age'
 
 const tabs = [...modal.querySelectorAll('.search-tabs button')]
 const clearSearch = modal.querySelector('#clear-search')
+const searchAll = modal.querySelector('#search-all')
+const pageSearch = document.querySelector('#page-search')
+const pageResults = document.querySelector('#page-results')
+const pageHelp = document.querySelector('#page-search-help')
+const pageCount = document.querySelector('#page-search-count')
+const pageTabs = [...document.querySelectorAll('.page-tabs button')]
 const quick = ['Superman', 'Batman', 'Spider-Man', 'Hulk', 'Wolverine', 'Scrooge McDuck', 'Invincible', 'Goku', '1986', 'Image']
 const recentKey = 'comicstories.recent'
 let entries, loading = false, category = 'all', items = []
@@ -61,9 +69,6 @@ function suggestions(label, values) {
   searchHelp.append(title, chips)
 }
 
-// Keep punctuation as spaces so match offsets also work in the original copy.
-const foldTitle = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('×', 'x')
-const fold = text => foldTitle(text).replace(/[^\p{L}\p{N}]/gu, ' ')
 const compounds = new Map()
 function indexEntry(link) {
   const {kind, img, pub, era, format} = link.dataset
@@ -71,10 +76,7 @@ function indexEntry(link) {
   const details = link.querySelector('small').textContent.split(' · ')
   const badges = [pub === 'Dell' ? 'Disney' : pub, era && eraLabel(era), format === 'run' && 'Story run'].filter(Boolean)
   const name = fold(title)
-  for (const part of title.match(/[\p{L}]+(?:-[\p{L}]+)+/gu) || []) {
-    const phrase = fold(part)
-    compounds.set(phrase.replaceAll(' ', ''), phrase)
-  }
+  collectCompounds(title, compounds)
   return {link, kind, img, title, name, details, badges, words: name.split(/ +/),
     metadata: fold([...details, ...badges].join(' '))}
 }
@@ -107,37 +109,9 @@ async function loadSearchIndex() {
   }
 }
 
-// Allow a single missing, extra, substituted or transposed letter in a title word.
-function similar(word, token) {
-  if (Math.abs(word.length - token.length) > 1) return false
-  let i = 0
-  while (i < word.length && word[i] === token[i]) i++
-  if (word.length > token.length) return word.slice(i+1) === token.slice(i)
-  if (word.length < token.length) return word.slice(i) === token.slice(i+1)
-  return word.slice(i+1) === token.slice(i+1) ||
-    (word[i] === token[i+1] && word[i+1] === token[i] && word.slice(i+2) === token.slice(i+2))
-}
-
 function rank(entry, tokens) {
-  const {name, words, metadata} = entry
-  const terms = [...tokens]
-  let score = 0
-  for (const token of tokens) {
-    if (words.includes(token)) score += 4
-    else if (words.some(w => w.startsWith(token))) score += 3
-    else if (name.includes(token)) score += 2
-    else if (metadata.includes(token)) score += 1
-    else {
-      if (token.length < 4 || /\d/.test(token)) return
-      const typo = words.find(w => similar(w, token))
-      if (!typo) return
-      terms.push(typo)
-    }
-  }
-  const phrase = tokens.join(' ')
-  if (name.trim() === phrase) score += 20
-  else if (name.startsWith(phrase)) score += 10
-  return {entry, score, terms}
+  const ranked = rankFields(entry.title, [...entry.details, ...entry.badges].join(' '), tokens)
+  return ranked ? {entry, score: ranked.score, terms: ranked.terms} : undefined
 }
 
 function highlight(node, text, terms) {
@@ -199,20 +173,103 @@ function setActive(index) {
   setComboboxState()
 }
 
-function renderSearch() {
-  clearSearch.hidden = !input.value
-  // Accept unhyphenated names such as “Spiderman” alongside “Spider-Man”.
-  const tokens = fold(input.value).trim().split(/ +/).filter(Boolean)
-    .flatMap(token => compounds.get(token)?.split(' ') || token)
+const kindLabels = {character:'Characters', creator:'Creators', story:'Stories', series:'Series', publisher:'Publishers', tag:'Tags', year:'Years'}
+const previewLimit = 3
+
+function searchState(query, kind) {
+  const tokens = tokenize(query, compounds)
   const matches = []
-  const totals = {all:0, character:0, creator:0, story:0, series:0}
+  const totals = {all:0, character:0, creator:0, story:0, series:0, publisher:0, tag:0, year:0}
   for (const entry of entries || []) {
     const match = tokens.length ? rank(entry, tokens) : {entry}
     if (!match) continue
     totals.all++
-    totals[entry.kind]++
-    if (tokens.length && (category === 'all' || category === entry.kind)) matches.push(match)
+    totals[entry.kind] = (totals[entry.kind] || 0) + 1
+    if (tokens.length && (kind === 'all' || kind === entry.kind)) matches.push(match)
   }
+  matches.sort((a,b) => b.score - a.score || a.entry.title.length - b.entry.title.length)
+  return {tokens, matches, totals}
+}
+
+function destinationMatch(matches) {
+  return matches.filter(m => ['publisher', 'tag', 'year'].includes(m.entry.kind) && m.score >= 10)
+}
+
+function fillResults(target, matches, kind, expanded) {
+  const links = []
+  const used = new Set()
+  const addGroup = (label, group, id) => {
+    if (!group.length) return
+    const section = element('div', '')
+    const title = element('h2', label)
+    title.id = id
+    section.setAttribute('role', 'group')
+    section.setAttribute('aria-labelledby', title.id)
+    const preview = label === 'Best matches' ? group.length : previewLimit
+    const shown = expanded || kind !== 'all' ? group : group.slice(0, preview)
+    const nodes = shown.map(resultLink)
+    section.append(title, ...nodes)
+    if (!expanded && kind === 'all' && label !== 'Best matches' && label !== 'Destinations' && group.length > previewLimit) {
+      const more = element('a', `See all ${group.length} ${label.toLowerCase()} →`, 'search-more')
+      more.href = `/search/?q=${encodeURIComponent(input.value.trim() || pageSearch?.value.trim() || '')}&kind=${group[0].entry.kind}`
+      section.append(more)
+    }
+    target.append(section)
+    links.push(...nodes)
+    for (const item of group) used.add(item.entry.link.href)
+  }
+  if (kind === 'all') {
+    const best = matches.filter(m => m.score >= 14).slice(0, 5)
+    addGroup('Best matches', best, 'search-best')
+    addGroup('Destinations', destinationMatch(matches).filter(m => !best.includes(m)), 'search-destinations')
+    for (const groupKind of ['character', 'creator', 'story', 'series', 'publisher', 'tag', 'year']) {
+      addGroup(kindLabels[groupKind], matches.filter(m => m.entry.kind === groupKind && !best.some(b => b.entry.link.href === m.entry.link.href)), 'search-' + groupKind)
+    }
+  } else {
+    addGroup(kindLabels[kind] || 'Results', matches, 'search-' + kind)
+  }
+  return links
+}
+
+function emptyHelp(target, totals, kind, query) {
+  if (kind !== 'all' && totals[kind] === 0 && totals.all > 0) {
+    const other = Object.entries(kindLabels).find(([key]) => totals[key])
+    target.append(element('p', `No ${kindLabels[kind].toLowerCase()} match. ${totals.all} ${totals.all === 1 ? 'result matches' : 'results match'} in other categories.`))
+    if (other) {
+      const show = element('button', `Show ${totals[other[0]]} ${other[1].toLowerCase()}`)
+      show.onclick = () => {
+        category = other[0]
+        if (pageSearch) renderPageSearch()
+        else renderSearch()
+      }
+      target.append(show)
+    }
+    const all = element('button', 'Search all categories')
+    all.onclick = () => {
+      category = 'all'
+      if (pageSearch) renderPageSearch()
+      else renderSearch()
+    }
+    target.append(all)
+    return
+  }
+  target.append(element('p', `No matches for “${query}”. Try another name, year, publisher or tag.`))
+}
+
+function syncSearchUrl(query, kind) {
+  if (!['/search/', '/search'].includes(location.pathname) && location.pathname !== '/') return
+  const url = new URL(location.href)
+  if (query) url.searchParams.set('q', query)
+  else url.searchParams.delete('q')
+  if (kind && kind !== 'all') url.searchParams.set('kind', kind)
+  else url.searchParams.delete('kind')
+  history.replaceState(null, '', url)
+}
+
+function renderSearch() {
+  clearSearch.hidden = !input.value
+  const query = input.value.trim()
+  const {tokens, matches, totals} = searchState(query, category)
   for (const tab of tabs) {
     tab.setAttribute('aria-pressed', tab.dataset.kind === category)
     tab.querySelector('span').textContent = entries ? totals[tab.dataset.kind] : '…'
@@ -222,6 +279,10 @@ function renderSearch() {
   items = []
   activeIndex = -1
   count.textContent = loading ? 'Loading…' : ''
+  if (searchAll) {
+    searchAll.hidden = !query
+    searchAll.href = `/search/?q=${encodeURIComponent(query)}${category !== 'all' ? '&kind=' + category : ''}`
+  }
   if (!entries && !loading) {
     count.textContent = 'Search unavailable'
     searchHelp.append(element('p', 'Search unavailable. Close and reopen to retry.'))
@@ -229,33 +290,50 @@ function renderSearch() {
     if (recent.length) suggestions('Recent searches', recent)
     suggestions('Quick searches', quick)
   } else if (entries) {
-    matches.sort((a,b) => b.score - a.score || a.entry.title.length - b.entry.title.length)
-    for (const tab of tabs.slice(1)) {
-      const group = matches.filter(m => m.entry.kind === tab.dataset.kind)
-      if (!group.length) continue
-      const section = element('div', '')
-      const title = element('h2', tab.firstChild.textContent)
-      title.id = 'search-' + tab.dataset.kind
-      section.setAttribute('role', 'group')
-      section.setAttribute('aria-labelledby', title.id)
-      const links = group.map(resultLink)
-      section.append(title, ...links)
-      results.append(section)
-      items.push(...links)
-    }
+    items = fillResults(results, matches, category, false)
     items.forEach((link, i) => { link.id = `search-option-${i}` })
-    if (!items.length) searchHelp.append(element('p', 'No matches. Try another name, year or category.'))
+    if (!items.length) emptyHelp(searchHelp, totals, category, query)
     else {
       activeIndex = 0
       items[0].classList.add('active')
       items[0].setAttribute('aria-selected', 'true')
     }
-    count.textContent = `${items.length} ${items.length === 1 ? 'result' : 'results'}`
+    count.textContent = `${matches.length} ${matches.length === 1 ? 'result' : 'results'}`
   }
   results.hidden = !items.length
   searchHelp.hidden = !!items.length
   results.scrollTop = 0
   setComboboxState()
+  if (modal.open) syncSearchUrl(query, category)
+}
+
+function renderPageSearch() {
+  if (!pageSearch) return
+  const query = pageSearch.value.trim()
+  const {tokens, matches, totals} = searchState(query, category)
+  for (const tab of pageTabs) {
+    tab.setAttribute('aria-pressed', tab.dataset.kind === category)
+    tab.querySelector('span').textContent = entries ? totals[tab.dataset.kind] : '…'
+  }
+  pageHelp.replaceChildren()
+  pageResults.replaceChildren()
+  if (!entries) {
+    pageCount.textContent = loading ? 'Loading…' : 'Search unavailable'
+    return
+  }
+  if (!tokens.length) {
+    pageCount.textContent = 'Type a character, creator, series, story, publisher, tag or year.'
+    pageResults.hidden = true
+    document.querySelector('.page-tabs').hidden = true
+    syncSearchUrl('', 'all')
+    return
+  }
+  document.querySelector('.page-tabs').hidden = false
+  const links = fillResults(pageResults, matches, category, true)
+  if (!links.length) emptyHelp(pageHelp, totals, category, query)
+  pageResults.hidden = !links.length
+  pageCount.textContent = `${matches.length} ${matches.length === 1 ? 'result' : 'results'}`
+  syncSearchUrl(query, category)
 }
 
 async function openSearch() {
@@ -276,8 +354,31 @@ async function openSearch() {
 }
 
 document.querySelector('#search').onclick = openSearch
-const initialQuery = new URLSearchParams(location.search).get('q')
-if (initialQuery !== null && ['/', '/search/', '/search'].includes(location.pathname)) {
+const initialParams = new URLSearchParams(location.search)
+const initialQuery = initialParams.get('q')
+const initialKind = initialParams.get('kind')
+if (initialKind && ['all', 'character', 'creator', 'story', 'series'].includes(initialKind)) category = initialKind
+if (pageSearch) {
+  document.querySelector('.page-tabs').hidden = false
+  if (initialQuery) pageSearch.value = initialQuery.slice(0, pageSearch.maxLength)
+  loading = true
+  renderPageSearch()
+  loadSearchIndex().then(hits => {
+    entries = hits
+    loading = false
+    renderPageSearch()
+  }).catch(() => {
+    entries = null
+    loading = false
+    renderPageSearch()
+  })
+  pageSearch.oninput = renderPageSearch
+  for (const tab of pageTabs) tab.onclick = () => {
+    category = tab.dataset.kind
+    renderPageSearch()
+    pageSearch.focus()
+  }
+} else if (initialQuery !== null && location.pathname === '/') {
   input.value = initialQuery.slice(0, input.maxLength)
   openSearch()
 }
@@ -328,7 +429,7 @@ modal.addEventListener('keydown', event => {
   }
 })
 
-const find = document.querySelector('.find')
+const find = document.querySelector('.bar.directory .find')
 let activePub = ''
 let activeEra = ''
 let activeKind = ''
@@ -346,9 +447,9 @@ function syncFilter(key, value) {
 const eraFilters = document.querySelector('.era-filters')
 const filters = document.querySelector('.publishers')
 const formats = document.querySelector('.kind-filters')
-const gridCards = [...document.querySelectorAll('.directory ~ .grid > a')].map(card => ({
+const gridCards = [...document.querySelectorAll('.directory ~ .grid > a, .directory ~ p + .grid > a, .directory ~ p + p + .grid > a')].map(card => ({
   card,
-  text: foldTitle(card.textContent),
+  text: foldTitle([card.textContent, card.dataset.search || ''].join(' ')),
   credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
 }))
 
@@ -365,16 +466,16 @@ function updateCounts(group, key, countMatches) {
 
 function filterGrid() {
   if (!gridCards.length) return
-  const query = foldTitle(find.value.trim())
+  const query = find.value.trim()
   const results = []
   function matches({card, credits}, era, pub, kind) {
     return matchesTag(card) && (!kind || card.dataset.format === kind) &&
       credits.some(([age, publisher]) => (!era || age === era) && (!pub || publisher === pub))
   }
   for (const item of gridCards) {
-    const textMatches = item.text.includes(query)
-    if (textMatches) results.push(item)
-    item.card.hidden = !textMatches || !matches(item, activeEra, activePub, activeKind)
+    const matched = !query || textMatches(item.text, query, compounds)
+    if (matched) results.push(item)
+    item.card.hidden = !matched || !matches(item, activeEra, activePub, activeKind)
   }
   document.querySelector('#empty').hidden = results.some(item => !item.card.hidden)
   const count = (era, pub, kind) => results.filter(item => matches(item, era, pub, kind)).length
@@ -442,6 +543,31 @@ function scrollTimeline(target, block) {
 }
 
 let revealBranch, selectYearStory
+const timelineFind = document.querySelector('#timeline-find')
+if (timelineFind) {
+  timelineFind.hidden = false
+  timelineFind.oninput = () => {
+    const query = timelineFind.value.trim()
+    const branches = [...document.querySelectorAll('.branch')]
+    let visible = 0
+    for (const branch of branches) {
+      const text = [branch.textContent, branch.dataset.search || ''].join(' ')
+      const matched = !query || textMatches(text, query, compounds)
+      const allowed = matchesKind(branch) && (!activePub || branch.dataset.pub === activePub)
+      branch.hidden = !matched || !allowed
+      if (!branch.hidden) visible++
+    }
+    const empty = document.querySelector('#empty')
+    if (empty) empty.hidden = visible > 0
+    for (const section of document.querySelectorAll('.axis section')) {
+      section.hidden = !section.querySelector('.branch:not([hidden])')
+    }
+    for (const head of document.querySelectorAll('.era-head')) {
+      head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
+    }
+  }
+}
+
 if (filters) {
   filters.hidden = false
   const branches = [...document.querySelectorAll('.branch')]
@@ -465,6 +591,7 @@ if (filters) {
     for (const item of branches) item.hidden = !matchesKind(item) || (!!activePub && item.dataset.pub !== activePub)
     if (branches.length) document.querySelector('#empty').hidden = branches.some(item => !item.hidden)
     filterGrid()
+    if (timelineFind?.value.trim()) timelineFind.oninput()
     for (const head of document.querySelectorAll('.era-head')) head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
     if (jump) {
       jump.disabled = !branches.some(item => !item.hidden)
@@ -853,6 +980,14 @@ if (document.querySelector('#saved-grid') && (readList(savedKey).length || readL
   loadHits().then(hits => {
     saved.textContent = message
     renderSavedPage(hits)
+    const discoverSaved = document.querySelector('#saved-discover')
+    const savedIds = readList(savedKey).slice(0, 5)
+    if (discoverSaved && savedIds.length) {
+      discoverSaved.hidden = false
+      discoverSaved.onclick = () => {
+        location.href = '/discover/?' + savedIds.map(id => 'pick=story:' + encodeURIComponent(id)).join('&') + '&results=1'
+      }
+    }
   }).catch(() => {
     saved.hidden = false
     saved.textContent = 'Saved stories could not be loaded. Refresh to try again.'
@@ -870,6 +1005,11 @@ if (choices) {
     button.addEventListener('click', () => {
       for (const item of shelves) item.hidden = item !== shelf
       for (const choice of choices.children) choice.setAttribute('aria-pressed', choice === button)
+      const more = document.querySelector('.shelf-more')
+      if (more) {
+        more.href = shelf.dataset.more || '/stories/'
+        more.textContent = shelf.dataset.moreLabel || more.textContent
+      }
     })
     choices.append(button)
   }

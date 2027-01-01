@@ -207,11 +207,21 @@ pub struct ConnectionEvent {
 }
 
 @derive(std.Json)
+pub struct ConnectionSeries {
+    key: str
+    name: str
+    pub: str
+    href: str
+    works: Vec<str>
+}
+
+@derive(std.Json)
 pub struct Connections {
     publishers: Vec<Publisher>
     people: Vec<Person>
     characters: Vec<Character> = []
     events: Vec<ConnectionEvent>
+    series: Vec<ConnectionSeries> = []
 }
 
 @derive(std.Eq, std.Show)
@@ -332,7 +342,12 @@ pub fn AtlasIndex.with_cover_dims(move idx: AtlasIndex, move dims: Map<str, Cove
     }
 }
 
+pub fn series_title_key(series: Series) -> str {
+    "title:${series.pub_id}:${slugify(title_key_name(series.name)).replace("-", "")}"
+}
+
 pub fn connections_from(atlas: Atlas) -> Connections {
+    let idx = AtlasIndex.build(atlas)
     let events = Vec.new<ConnectionEvent>()
     for e in atlas.events {
         events.push(ConnectionEvent {
@@ -354,11 +369,26 @@ pub fn connections_from(atlas: Atlas) -> Connections {
             characters: e.characters.clone()
         })
     }
+    let series = Vec.new<ConnectionSeries>()
+    for item in idx.series {
+        let works = Vec.new<str>()
+        for wi in item.works {
+            works.push(atlas.events[wi].id.clone())
+        }
+        series.push(ConnectionSeries {
+            key: series_title_key(item)
+            name: item.name.clone()
+            pub: item.pub_id.clone()
+            href: series_href(item)
+            works
+        })
+    }
     Connections {
         publishers: atlas.publishers.clone()
         people: atlas.people.clone()
         characters: atlas.characters.clone()
         events
+        series
     }
 }
 
@@ -905,10 +935,25 @@ priv fn render_node(atlas: Atlas, idx: AtlasIndex, e: Event, heading_tag: str) -
     let name = escape_html(e.name)
     let issue = escape_html(e.issue)
     let tag_slugs = Vec.new<str>()
+    let search_bits = Vec.new<str>()
     for tag in e.tags {
         tag_slugs.push(tag_slug(tag))
+        search_bits.push(tag.clone())
     }
-    "<a class=\"node ${e.pub}\" href=\"/stories/${e.id}/\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-format=\"${e.kind}\" data-year=\"${e.year}\" data-name=\"${name}\" data-tags=\"${std.text.join(tag_slugs, "|")}\">${render_art(idx, e, false)}<div><small>${pub_label} · ${story_meta(e)}</small><${heading_tag}>${name}</${heading_tag}><span>${issue}</span></div></a>"
+    for cid in e.credits {
+        if idx.person_idx.lookup(cid) is .Some(pi) {
+            search_bits.push(atlas.people[pi].name.clone())
+        }
+    }
+    for chid in e.characters {
+        if idx.character_idx.lookup(chid) is .Some(ci) {
+            search_bits.push(atlas.characters[ci].name.clone())
+            if !atlas.characters[ci].alias.is_empty() {
+                search_bits.push(atlas.characters[ci].alias.clone())
+            }
+        }
+    }
+    "<a class=\"node ${e.pub}\" href=\"/stories/${e.id}/\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-format=\"${e.kind}\" data-year=\"${e.year}\" data-name=\"${name}\" data-tags=\"${std.text.join(tag_slugs, "|")}\" data-search=\"${escape_html(std.text.join(search_bits, " "))}\">${render_art(idx, e, false)}<div><small>${pub_label} · ${story_meta(e)}</small><${heading_tag}>${name}</${heading_tag}><span>${issue}</span></div></a>"
 }
 
 priv fn render_person_node(e: Event, person: Person) -> str {
@@ -942,7 +987,24 @@ priv fn render_story_credits(atlas: Atlas, idx: AtlasIndex, e: Event) -> str {
 priv fn render_branch(atlas: Atlas, idx: AtlasIndex, e: Event) -> str {
     let pub_label = escape_html(publisher_label(atlas, idx, e.pub))
     let meta = if e.kind == "run" { "${pub_label} · ${story_meta(e)}" } else { pub_label }
-    "<div class=\"branch ${e.pub}\" data-story=\"${e.id}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-format=\"${e.kind}\">\n      ${render_art(idx, e, false)}\n      <div>\n        <a class=\"node\" href=\"/stories/${e.id}/\"><small>${meta}</small><h3>${escape_html(e.name)}</h3><span>${escape_html(e.issue)}</span><p>${escape_html(e.summary)}</p></a>\n        <div class=\"byline\">${render_credits(atlas, idx, e)}</div>\n      </div>\n    </div>"
+    let search_bits = Vec.new<str>()
+    search_bits.push(e.name.clone())
+    search_bits.push(e.issue.clone())
+    search_bits.push(e.summary.clone())
+    for tag in e.tags {
+        search_bits.push(tag.clone())
+    }
+    for cid in e.credits {
+        if idx.person_idx.lookup(cid) is .Some(pi) {
+            search_bits.push(atlas.people[pi].name.clone())
+        }
+    }
+    for chid in e.characters {
+        if idx.character_idx.lookup(chid) is .Some(ci) {
+            search_bits.push(atlas.characters[ci].name.clone())
+        }
+    }
+    "<div class=\"branch ${e.pub}\" data-story=\"${e.id}\" data-pub=\"${e.pub}\" data-era=\"${e.era}\" data-format=\"${e.kind}\" data-search=\"${escape_html(std.text.join(search_bits, " "))}\">\n      ${render_art(idx, e, false)}\n      <div>\n        <a class=\"node\" href=\"/stories/${e.id}/\"><small>${meta}</small><h3>${escape_html(e.name)}</h3><span>${escape_html(e.issue)}</span><p>${escape_html(e.summary)}</p></a>\n        <div class=\"byline\">${render_credits(atlas, idx, e)}</div>\n      </div>\n    </div>"
 }
 
 priv fn count_runs(atlas: Atlas, indices: Vec<u64>) -> u64 {
@@ -1051,9 +1113,9 @@ priv fn render_bar(atlas: Atlas, indices: Vec<u64>, years: Vec<u64>, is_timeline
     let publishers = render_publishers(atlas, indices)
     let formats = render_formats(atlas, indices)
     if is_timeline {
-        "<div id=\"timeline\" class=\"bar timeline-tools\"><h2>Timeline</h2>${formats}${render_jump(atlas, indices, years)}${publishers}</div>"
+        "<div id=\"timeline\" class=\"bar timeline-tools\"><h2>Timeline</h2><label class=\"directory-search timeline-search\">${render_icon("search")}<input class=\"find\" id=\"timeline-find\" type=\"search\" aria-label=\"Find a story, character or creator\" placeholder=\"Find a story, character or creator…\" hidden></label>${formats}${render_jump(atlas, indices, years)}${publishers}</div>"
     } else {
-        "<div id=\"timeline\" class=\"bar directory\"><h1>Stories</h1>${formats}<label class=\"sort\" hidden><select id=\"story-sort\" aria-label=\"Sort stories\"><option value=\"year\">Oldest first</option><option value=\"newest\">Newest first</option><option value=\"name\">A–Z</option></select>${render_icon("chevron")}</label><label class=\"directory-search\">${render_icon("search")}<input class=\"find\" type=\"search\" aria-label=\"Filter stories\" placeholder=\"Filter by title, issue or year…\" hidden></label><label class=\"tag-filter\" hidden><select id=\"story-tag\" aria-label=\"Filter by tag\"><option value=\"\">All tags</option></select>${render_icon("chevron")}</label>${render_era_filters()}${publishers}</div>"
+        "<div id=\"timeline\" class=\"bar directory\"><h1>Stories</h1>${formats}<label class=\"sort\" hidden><select id=\"story-sort\" aria-label=\"Sort stories\"><option value=\"year\">Oldest first</option><option value=\"newest\">Newest first</option><option value=\"name\">A–Z</option></select>${render_icon("chevron")}</label><label class=\"directory-search\">${render_icon("search")}<input class=\"find\" type=\"search\" aria-label=\"Filter stories\" placeholder=\"Filter by title, creator, tag or year…\" hidden></label><label class=\"tag-filter\" hidden><select id=\"story-tag\" aria-label=\"Filter by tag\"><option value=\"\">All tags</option></select>${render_icon("chevron")}</label>${render_era_filters()}${publishers}</div>"
     }
 }
 
@@ -1103,9 +1165,26 @@ priv fn render_era_card(atlas: Atlas, era: Era) -> str {
     "<a class=\"era-card ${era.id()}\" href=\"/${era.slug()}\">${stack}<div class=\"era-card-body\"><small>${span} · ${count} ${noun}</small><h2>${title}</h2><p>${era.blurb()}</p><span class=\"era-cta\">Explore ${title} →</span></div></a>"
 }
 
+priv fn shelf_more(label: str, total: u64) -> (str, str) {
+    if label == "Manga" {
+        ("/tags/manga/", "All manga stories →")
+    } else if label == "Horror" {
+        ("/tags/horror/", "Browse horror →")
+    } else if label == "Indie" {
+        ("/publishers/indie/", "Browse indie stories →")
+    } else if label == "Superheroes" {
+        ("/stories/", "All ${total} stories →")
+    } else if label == "Sci-fi" {
+        ("/stories/", "All ${total} stories →")
+    } else {
+        ("/stories/", "All ${total} stories →")
+    }
+}
+
 priv fn render_shelf(atlas: Atlas, idx: AtlasIndex, label: str, ids: Vec<str>) -> str {
     let hidden = if label == "Highlights" { "" } else { " hidden" }
-    let out = "<div class=\"shelf\" data-shelf=\"${label}\"${hidden}>"
+    let more = shelf_more(label, atlas.events.len())
+    let out = "<div class=\"shelf\" data-shelf=\"${label}\" data-more=\"${more.0}\" data-more-label=\"${more.1}\"${hidden}>"
     for id in ids {
         if idx.event_idx.lookup(id) is .Some(ei) {
             let e = atlas.events[ei]
@@ -1133,7 +1212,7 @@ pub fn render_home_page(atlas: Atlas, idx: AtlasIndex) -> str {
     }
     out.push("</div></div>")
 
-    out.push("<section class=\"home-section picks\" aria-labelledby=\"picks-heading\"><div class=\"section-head\"><h2 id=\"picks-heading\">Find your next story</h2><a href=\"/stories/\">All ${atlas.events.len()} stories →</a></div><div class=\"shelf-choices\" role=\"group\" aria-label=\"Story collections\" hidden></div>")
+    out.push("<section class=\"home-section picks\" aria-labelledby=\"picks-heading\"><div class=\"section-head\"><h2 id=\"picks-heading\">Find your next story</h2><a class=\"shelf-more\" href=\"/stories/\">All ${atlas.events.len()} stories →</a></div><div class=\"shelf-choices\" role=\"group\" aria-label=\"Story collections\" hidden></div>")
     out.push(render_shelf(atlas, idx, "Highlights", ["superman", "akira", "watch", "dragonball", "spawn", "sailormoon"]))
     out.push(render_shelf(atlas, idx, "Manga", ["astroboy", "naruto", "slamdunk", "berserk", "fullmetal", "demonslayer"]))
     out.push(render_shelf(atlas, idx, "Superheroes", ["batman", "miles", "wonder", "invincible", "heroacademia", "hulk181"]))
@@ -1313,9 +1392,23 @@ pub fn render_creator_detail(atlas: Atlas, idx: AtlasIndex, person: Person) -> (
     pills.push("</div>")
     let escaped_name = escape_html(person.name)
     let splash = render_splash("portraits/${person.id}")
-    let out = "${splash}<article><a href=\"/creators/\">← Creators</a><div class=\"creator-head\"><img class=\"portrait\" src=\"/portraits/${person.id}.webp\" alt=\"${escaped_name}\" width=\"108\" height=\"108\" decoding=\"async\"><div><small>${escape_html(person.role)}</small><h1>${escaped_name}</h1>${pills}</div></div><p>${escape_html(person.bio)}</p><a class=\"story-discover\" href=\"/discover/?pick=creator:${person.id}\">Find stories based on this creator →</a>\n<h2>Stories</h2>"
+    let out = "${splash}<article><a href=\"/creators/\">← Creators</a><div class=\"creator-head\"><img class=\"portrait\" src=\"/portraits/${person.id}.webp\" alt=\"${escaped_name}\" width=\"108\" height=\"108\" decoding=\"async\"><div><small>${escape_html(person.role)}</small><h1>${escaped_name}</h1>${pills}</div></div><p>${escape_html(person.bio)}</p><a class=\"story-discover\" href=\"/discover/?pick=creator:${person.id}\">Find stories based on this creator →</a>"
+    if meta.0.len() > 1 {
+        out.push("\n<nav class=\"era-jumps\" aria-label=\"Jump to era\">")
+        for era in meta.0 {
+            out.push("<a href=\"#era-${era}\">${era_label(era)}</a>")
+        }
+        out.push("</nav>")
+    }
+    out.push("\n<h2>Stories</h2>")
+    let current_era = ""
     for ei in works {
-        out.push(render_node(atlas, idx, atlas.events[ei], "h3"))
+        let e = atlas.events[ei]
+        if e.era != current_era {
+            out.push("<h3 class=\"era-head\" id=\"era-${e.era}\" data-era=\"${e.era}\">${era_label(e.era)}</h3>")
+            current_era = e.era.clone()
+        }
+        out.push(render_node(atlas, idx, e, "h3"))
     }
     if partner_ids.len() > 0 {
         out.push("\n<h2>Collaborators</h2><div class=\"collaborators\">")
@@ -1365,7 +1458,7 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
     }
     let source_label = if e.source.contains("wikipedia.org") { "Wikipedia" } else if e.source.contains("imagecomics.com") || e.source.contains("marvel.com") || e.source.contains("dc.com") || e.source.contains("darkhorse.com") { "Publisher page" } else { "Source" }
     let library = "https://openlibrary.org/search?q=${query_escape(e.name)}"
-    let out = "${splash}<article data-story-id=\"${e.id}\"><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub} story-detail\">${render_art(idx, e, true)}<div class=\"story-copy flow\"><div class=\"story-heading\"><h1>${escape_html(e.name)}</h1><strong>${issue_html}</strong><small class=\"story-meta\">${escape_html(pub_label)}<span class=\"story-era\"> · ${era_name}</span> · <span>${escape_html(story_date(e))}</span></small></div><p>${escape_html(e.summary)}</p>${tag_html}<div class=\"story-actions\"><a class=\"story-discover\" href=\"/discover/?pick=story:${e.id}\">Find more like this →</a><button type=\"button\" class=\"save-story\" data-story=\"${e.id}\" hidden>Save story</button></div></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<div class=\"where-to-read\"><h2>Where to read</h2><p><a href=\"${escape_html(e.source)}\">${source_label} ↗</a> · <a href=\"${library}\">Search collected editions ↗</a></p></div>"
+    let out = "${splash}<article data-story-id=\"${e.id}\"><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub} story-detail\">${render_art(idx, e, true)}<div class=\"story-copy flow\"><div class=\"story-heading\"><h1>${escape_html(e.name)}</h1><strong>${issue_html}</strong><small class=\"story-meta\"><a href=\"/publishers/${publisher_slug(e.pub)}/\">${escape_html(pub_label)}</a><span class=\"story-era\"> · ${era_name}</span> · <span>${escape_html(story_date(e))}</span></small></div><p>${escape_html(e.summary)}</p>${tag_html}<div class=\"story-actions\"><a class=\"story-discover\" href=\"/discover/?pick=story:${e.id}\">Find more like this →</a><button type=\"button\" class=\"save-story\" data-story=\"${e.id}\" hidden>Save story</button></div></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<div class=\"where-to-read\"><h2>Where to read</h2><p><a href=\"${escape_html(e.source)}\">${source_label} ↗</a> · <a href=\"${library}\">Search collected editions ↗</a></p></div>"
     if e.characters.len() > 0 {
         out.push("\n<h2>Follow character histories</h2><div class=\"story-characters\">")
         for chid in e.characters {
@@ -1420,6 +1513,40 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
     }
     if hops.len() >= 2 {
         out.push("<h2>Connection chain</h2><ol class=\"chain\">${std.text.join(hops, "")}</ol>")
+    }
+    let related = Vec.new<u64>()
+    for i in 0..atlas.events.len() {
+        if related.len() >= 4 {
+            break
+        }
+        let other = atlas.events[i]
+        if other.id == e.id || other.id == e.next {
+            continue
+        }
+        let shared_tag = for tag in e.tags {
+            if tag != "Milestone" && tag != "Creator-Owned" && other.tags.contains(tag) {
+                break true
+            }
+        } else {
+            false
+        }
+        let shared_character = for chid in e.characters {
+            if other.characters.contains(chid) {
+                break true
+            }
+        } else {
+            false
+        }
+        if shared_tag || shared_character {
+            related.push(i)
+        }
+    }
+    if related.len() > 0 {
+        out.push("\n<h2>Related stories</h2><div class=\"grid\">")
+        for ri in related {
+            out.push(render_node(atlas, idx, atlas.events[ri], "h3"))
+        }
+        out.push("</div>")
     }
     if idx.incoming_by_event.lookup(e.id) is .Some(incoming) && incoming.len() > 0 {
         out.push("\n<h2>Stories that lead here</h2><div class=\"grid\">")
@@ -1564,14 +1691,22 @@ pub fn render_character_detail(atlas: Atlas, idx: AtlasIndex, ch: Character) -> 
     let splash_slug = if img.ends_with(".webp") { img[0..img.len() - 5].clone() } else { img.clone() }
     let splash = render_splash(splash_slug)
     let dim = cover_dim(idx, cover_slug_from_path(img))
-    let out = "${splash}<article><a href=\"/characters/\">← Characters</a><div class=\"detail ${ch.pub}\"><img src=\"/${img}\" alt=\"${escaped_name}\" width=\"${dim.w}\" height=\"${dim.h}\" decoding=\"async\"><div><small>${escape_html(pub_label)} · Character history</small><h1>${escaped_name}</h1><strong>${escape_html(ch.alias)}</strong><p>${escape_html(ch.bio)}</p>${pills}<a class=\"story-discover\" href=\"/discover/?pick=character:${ch.id}\">Find stories based on this character →</a></div></div>\n<h2>History timeline</h2><div class=\"char-timeline\">"
+    let out = "${splash}<article><a href=\"/characters/\">← Characters</a><div class=\"detail ${ch.pub}\"><img src=\"/${img}\" alt=\"${escaped_name}\" width=\"${dim.w}\" height=\"${dim.h}\" decoding=\"async\"><div><small>${escape_html(pub_label)} · Character history</small><h1>${escaped_name}</h1><strong>${escape_html(ch.alias)}</strong><p>${escape_html(ch.bio)}</p>${pills}<a class=\"story-discover\" href=\"/discover/?pick=character:${ch.id}\">Find stories based on this character →</a></div></div>"
+    if meta.0.len() > 1 {
+        out.push("\n<nav class=\"era-jumps\" aria-label=\"Jump to era\">")
+        for era in meta.0 {
+            out.push("<a href=\"#era-${era}\">${era_label(era)}</a>")
+        }
+        out.push("</nav>")
+    }
+    out.push("\n<h2>History timeline</h2><div class=\"char-timeline\">")
     let current_era = ""
     let step_num: u64 = 0
     for ei in works {
         step_num += 1
         let e = atlas.events[ei]
         if e.era != current_era {
-            out.push("<div class=\"char-era-head\"><span>${era_label(e.era)}</span></div>")
+            out.push("<div class=\"char-era-head\" id=\"era-${e.era}\"><span>${era_label(e.era)}</span></div>")
             current_era = e.era.clone()
         }
         out.push("<div class=\"char-stop ${e.pub}\"><div class=\"char-stop-year\"><span>${e.year}</span><small>#${step_num}</small></div><div class=\"char-stop-card\"><a class=\"node ${e.pub}\" href=\"/stories/${e.id}/\">${render_art(idx, e, false)}<div><small>${escape_html(publisher_label(atlas, idx, e.pub))} · ${story_meta(e)}</small><h3>${escape_html(e.name)}</h3><span>${escape_html(e.issue)}</span><p>${escape_html(e.summary)}</p></div></a></div></div>")
@@ -1622,7 +1757,8 @@ priv fn sorted_series_indices(idx: AtlasIndex) -> Vec<u64> {
 
 pub fn render_series_index(atlas: Atlas, idx: AtlasIndex) -> str {
     let order = sorted_series_indices(idx)
-    let out = "<div class=\"bar directory\"><h1>Series</h1><label class=\"directory-search\">${render_icon("search")}<input class=\"find\" type=\"search\" aria-label=\"Filter series\" placeholder=\"Filter by series or publisher…\" hidden></label></div><p class=\"directory-links\">Numbered titles and continuing runs with more than one catalog story.</p><p id=\"empty\" hidden>No matching series.</p><div class=\"grid\">"
+    let publishers = render_publishers(atlas, event_indices_for_era(atlas, .None))
+    let out = "<div class=\"bar directory\"><h1>Series</h1><label class=\"directory-search\">${render_icon("search")}<input class=\"find\" type=\"search\" aria-label=\"Filter series\" placeholder=\"Filter by series or publisher…\" hidden></label>${publishers}</div><p class=\"directory-links\">Numbered titles and continuing runs with more than one catalog story.</p><p id=\"empty\" hidden>No matching series.</p><div class=\"grid\">"
     for si in order {
         let series = idx.series[si]
         let first = atlas.events[series.works[0]]
@@ -1650,8 +1786,8 @@ pub fn render_series_detail(atlas: Atlas, idx: AtlasIndex, series: Series) -> st
         }
     }
     let splash = render_splash("issues/${event_cover_slug(first)}")
-    let title_key = "title:${series.pub_id}:${slugify(title_key_name(series.name)).replace("-", "")}"
-    let out = "${splash}<article><a href=\"/series/\">← Series</a><div class=\"detail ${series.pub_id}\">${render_art(idx, first, true)}<div><small>${escape_html(pub_label)} · Series</small><h1>${escape_html(series.name)}</h1><strong>${series.works.len()} catalog stories · ${span}</strong><p>Milestone issues and runs from ${escape_html(series.name)}, in publication order.</p><a class=\"story-discover\" href=\"/discover/?pick=${title_key}\">Find stories based on this series →</a></div></div>\n<h2>Stories</h2><div class=\"grid\">"
+    let title_key = series_title_key(series)
+    let out = "${splash}<article><a href=\"/series/\">← Series</a><div class=\"detail ${series.pub_id}\">${render_art(idx, first, true)}<div><small>${escape_html(pub_label)} · Series</small><h1>${escape_html(series.name)}</h1><strong>${series.works.len()} catalog stories · ${span}</strong><p>Milestone issues and runs from ${escape_html(series.name)}, in publication order.</p><p class=\"directory-links\"><a href=\"/stories/${first.id}/\">Start with ${escape_html(first.name)} →</a></p><a class=\"story-discover\" href=\"/discover/?pick=${title_key}\">Find stories based on this series →</a></div></div>\n<h2>Stories</h2><div class=\"grid\">"
     for wi in series.works {
         out.push(render_node(atlas, idx, atlas.events[wi], "h3"))
     }
@@ -1663,6 +1799,28 @@ pub fn render_series_detail(atlas: Atlas, idx: AtlasIndex, series: Series) -> st
                 let person = atlas.people[pi]
                 out.push("<a href=\"/creators/${pid}/\"><img class=\"portrait\" src=\"/portraits/${pid}.webp\" alt=\"\" width=\"32\" height=\"32\" loading=\"lazy\">${escape_html(person.name)}</a>")
             }
+        }
+        out.push("</div>")
+    }
+    let related = Vec.new<u64>()
+    for i in 0..idx.series.len() {
+        if related.len() >= 4 {
+            break
+        }
+        if idx.series[i].key != series.key && idx.series[i].pub_id == series.pub_id {
+            related.push(i)
+        }
+    }
+    if related.len() > 0 {
+        out.push("\n<h2>Related series</h2><div class=\"grid\">")
+        for si in related {
+            let other = idx.series[si]
+            let other_first = atlas.events[other.works[0]]
+            let other_last = atlas.events[other.works[other.works.len() - 1]]
+            let other_span = if other_first.year == other_last.year { "${other_first.year}" } else { "${other_first.year}–${other_last.year}" }
+            let other_pub = escape_html(publisher_label(atlas, idx, other.pub_id))
+            let other_name = escape_html(other.name)
+            out.push("<a class=\"node ${other.pub_id}\" href=\"${series_href(other)}\" data-pub=\"${other.pub_id}\" data-name=\"${other_name}\">${render_art(idx, other_first, false)}<div><small>${other_pub} · ${other.works.len()} stories</small><h3>${other_name}</h3><span>${other_span}</span></div></a>")
         }
         out.push("</div>")
     }
@@ -1720,7 +1878,7 @@ pub fn render_publisher_detail(atlas: Atlas, idx: AtlasIndex, publisher: Publish
     }
     let first = if works.len() > 0 { atlas.events[works[0]] } else { atlas.events[0] }
     let splash = render_splash("issues/${event_cover_slug(first)}")
-    let out = "${splash}<article><a href=\"/publishers/\">← Publishers</a><div class=\"detail ${publisher.id}\">${render_art(idx, first, true)}<div><small>Publisher or collection</small><h1>${escape_html(publisher.label)}</h1><strong>${works.len()} milestone stories</strong><p>Browse ${escape_html(publisher.label)} on the timeline, or follow the characters and creators collected here.</p><a class=\"story-discover\" href=\"/timeline/?pub=${publisher.id}\">Open on the timeline →</a></div></div>"
+    let out = "${splash}<article><a href=\"/publishers/\">← Publishers</a><div class=\"detail ${publisher.id}\">${render_art(idx, first, true)}<div><small>Publisher or collection</small><h1>${escape_html(publisher.label)}</h1><strong>${works.len()} milestone stories</strong><p>Browse ${escape_html(publisher.label)} on the timeline, or follow the characters and creators collected here.</p><p class=\"directory-links\"><a href=\"/stories/?pub=${publisher.id}\">Browse all stories →</a></p><a class=\"story-discover\" href=\"/timeline/?pub=${publisher.id}\">Open on the timeline →</a></div></div>"
     let chars = Vec.new<u64>()
     for i in 0..atlas.characters.len() {
         if atlas.characters[i].pub == publisher.id {
@@ -1760,13 +1918,36 @@ pub fn render_publisher_detail(atlas: Atlas, idx: AtlasIndex, publisher: Publish
     out
 }
 
-pub fn render_tags_index(idx: AtlasIndex) -> str {
-    let out = "<article><h1>Tags</h1><p>Browse milestone stories by character, genre, or collection.</p><div class=\"tag-cloud\">"
-    for tag in idx.tags {
-        let n = (idx.works_by_tag.lookup(tag) ?? Vec.new<u64>()).len()
-        out.push("<a class=\"tag\" href=\"/tags/${tag_slug(tag)}/\">${escape_html(tag)} <span>${n}</span></a>")
+priv fn tag_group(tag: str) -> str {
+    if tag == "Creator-Owned" || tag == "Manga" || tag == "Milestone" || tag == "Vertigo" || tag == "Duckburg" {
+        "Collections"
+    } else if tag == "Avengers" || tag == "Batman" || tag == "Daredevil" || tag == "Fantastic Four" || tag == "Flash" || tag == "Fourth World" || tag == "Green Lantern" || tag == "Justice League" || tag == "Spider-Man" || tag == "Superman" || tag == "Wonder Woman" || tag == "X-Men" {
+        "Characters and teams"
+    } else {
+        "Genres"
     }
-    out.push("</div></article>")
+}
+
+priv fn render_tag_group(idx: AtlasIndex, heading: str) -> str {
+    let out = "<section class=\"tag-group\"><h2>${heading}</h2><div class=\"tag-cloud\">"
+    let n: u64 = 0
+    for tag in idx.tags {
+        if tag_group(tag) == heading {
+            let count = (idx.works_by_tag.lookup(tag) ?? Vec.new<u64>()).len()
+            out.push("<a class=\"tag\" href=\"/tags/${tag_slug(tag)}/\">${escape_html(tag)} <span>${count}</span></a>")
+            n += 1
+        }
+    }
+    out.push("</div></section>")
+    if n == 0 { "" } else { out }
+}
+
+pub fn render_tags_index(idx: AtlasIndex) -> str {
+    let out = "<article><h1>Tags</h1><p>Browse milestone stories by character, genre, or collection.</p>"
+    out.push(render_tag_group(idx, "Genres"))
+    out.push(render_tag_group(idx, "Characters and teams"))
+    out.push(render_tag_group(idx, "Collections"))
+    out.push("</article>")
     out
 }
 
@@ -1781,7 +1962,7 @@ pub fn render_tag_detail(atlas: Atlas, idx: AtlasIndex, tag: str) -> str {
 }
 
 pub fn render_saved_page() -> str {
-    "<article class=\"saved-page\"><h1>Saved stories</h1><p id=\"saved-empty\">Save a story from its page. This list stays in this browser.</p><div class=\"grid\" id=\"saved-grid\"></div><h2>Recently viewed</h2><p id=\"viewed-empty\">Stories you open will appear here.</p><div class=\"grid\" id=\"viewed-grid\"></div></article>"
+    "<article class=\"saved-page\"><h1>Saved stories</h1><p id=\"saved-empty\">Save a story from its page. This list stays in this browser. <a href=\"/stories/\">Browse stories</a> or <a href=\"/discover/\">get recommendations</a>.</p><p class=\"directory-links\"><button type=\"button\" id=\"saved-discover\" hidden>Get recommendations from saved stories</button></p><div class=\"grid\" id=\"saved-grid\"></div><h2>Recently viewed</h2><p id=\"viewed-empty\">Stories you open will appear here.</p><div class=\"grid\" id=\"viewed-grid\"></div></article>"
 }
 
 pub fn jsonld_website() -> str {

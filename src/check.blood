@@ -193,6 +193,7 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
     check(conn.people.len() == atlas.people.len(), "connections.json people count mismatch")?
     check(conn.characters.len() == atlas.characters.len(), "connections.json characters count mismatch")?
     check(conn.publishers.len() == atlas.publishers.len(), "connections.json publishers count mismatch")?
+    check(conn.series.len() > 0, "connections.json missing series")?
     check(!std.sys.Fs.read_text("dist/connections.json")?.contains("\"source\":"), "connections.json should omit unused source URLs")?
 
     // Verify era timelines have era tabs, active tab, and matching story counts.
@@ -218,6 +219,9 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
     check(std.sys.Fs.exists("dist/search-index.json")?, "missing dist/search-index.json")?
     let search_index = std.sys.Fs.read_text("dist/search-index.json")?
     check(search_index.contains("/stories/superman/"), "search-index.json missing /stories/superman/")?
+    check(search_index.contains("/publishers/darkhorse/"), "search-index.json missing Dark Horse publisher")?
+    check(search_index.contains("/tags/horror/"), "search-index.json missing Horror tag")?
+    check(search_index.contains("/timeline/#year-1986"), "search-index.json missing 1986 timeline destination")?
     check(std.sys.Fs.exists("dist/search/index.html")?, "missing dist/search/index.html")?
 
     // Verify robots.txt and sitemap.xml.

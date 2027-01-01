@@ -18,6 +18,9 @@
 /site.js
   Cache-Control: public, max-age=3600, must-revalidate
 
+/search.js
+  Cache-Control: public, max-age=3600, must-revalidate
+
 /theme.js
   Cache-Control: public, max-age=3600, must-revalidate
 

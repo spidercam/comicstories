@@ -172,12 +172,62 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
 
     for publisher in atlas.publishers {
         let slug = "publishers/${publisher_slug(publisher.id)}/"
+        let n = idx.pub_counts.lookup(publisher.id) ?? 0
+        let noun = if n == 1 { "story" } else { "stories" }
+        let details = "${n} ${noun}"
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: publisher.label.clone(), desc: "Milestone ${publisher.label} stories, characters, and creators in the Comic Stories catalog.", body: render_publisher_detail(atlas, idx, publisher) })?)
+        search.push("<a href=\"/${slug}\" data-kind=\"publisher\" data-pub=\"${publisher.id}\" data-img=\"/comic-stories.png\">${escape_html(publisher.label)} <small>${details}</small></a>")
+        search_index.push(SearchHit {
+            href: "/${slug}"
+            kind: "publisher"
+            title: publisher.label.clone()
+            details: details.clone()
+            img: "/comic-stories.png"
+            pub: publisher.id.clone()
+        })
     }
 
     for tag in idx.tags {
         let slug = "tags/${tag_slug(tag)}/"
+        let n = (idx.works_by_tag.lookup(tag) ?? Vec.new<u64>()).len()
+        let noun = if n == 1 { "story" } else { "stories" }
+        let details = "${n} ${noun}"
         sitemap.push(write_page(layout, Page { slug: slug.clone(), title: tag.clone(), desc: "Comic Stories tagged ${tag}.", body: render_tag_detail(atlas, idx, tag) })?)
+        search.push("<a href=\"/${slug}\" data-kind=\"tag\" data-img=\"/comic-stories.png\">${escape_html(tag)} <small>${details}</small></a>")
+        search_index.push(SearchHit {
+            href: "/${slug}"
+            kind: "tag"
+            title: tag.clone()
+            details: details.clone()
+            img: "/comic-stories.png"
+        })
+    }
+
+    let years = Vec.new<u64>()
+    for e in atlas.events {
+        if !years.contains(e.year) {
+            years.push(e.year)
+        }
+    }
+    for year in years {
+        let n = 0u64
+        for e in atlas.events {
+            if e.year == year {
+                n += 1
+            }
+        }
+        let noun = if n == 1 { "story" } else { "stories" }
+        let href = "/timeline/#year-${year}"
+        let title = "${year}"
+        let details = "Explore ${year} on the timeline · ${n} ${noun}"
+        search.push("<a href=\"${href}\" data-kind=\"year\" data-img=\"/comic-stories.png\">${title} <small>${details}</small></a>")
+        search_index.push(SearchHit {
+            href: href.clone()
+            kind: "year"
+            title: title.clone()
+            details: details.clone()
+            img: "/comic-stories.png"
+        })
     }
 
     for ch in atlas.characters {
@@ -245,7 +295,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     std.sys.Fs.write_atomic("dist/404.html", render_page(layout, Page { slug: "404.html", title: "Page missing", desc: "We couldn’t find this page in the collection.", body: not_found_body }))?
 
     std.sys.Fs.make_dir_all("dist/search")?
-    let search_body = "<article class=\"search-page\"><h1>Search</h1><p>Search the collection from the header, or open a result below.</p><div class=\"search-index\">${search}</div></article>"
+    let search_body = "<article class=\"search-page\"><h1>Search</h1><p>Find characters, creators, series, stories, publishers, tags, or a year.</p><form class=\"search-page-form\" role=\"search\"><label class=\"directory-search\"><input class=\"find\" id=\"page-search\" type=\"search\" aria-label=\"Search the collection\" placeholder=\"Character, creator, series, story or year…\" maxlength=\"100\"></label></form><div class=\"search-tabs page-tabs\" role=\"group\" aria-label=\"Filter search results\" hidden><button data-kind=\"all\" aria-pressed=\"true\">All <span></span></button><button data-kind=\"character\" aria-pressed=\"false\">Characters <span></span></button><button data-kind=\"creator\" aria-pressed=\"false\">Creators <span></span></button><button data-kind=\"story\" aria-pressed=\"false\">Stories <span></span></button><button data-kind=\"series\" aria-pressed=\"false\">Series <span></span></button></div><p id=\"page-search-count\" role=\"status\"></p><div id=\"page-results\" class=\"search-page-results\" hidden></div><div id=\"page-search-help\"></div><details class=\"search-fallback\"><summary>Browse the full index</summary><div class=\"search-index\">${search}</div></details></article>"
     std.sys.Fs.write_atomic("dist/search/index.html", render_page(layout, Page { slug: "search/", title: "Search", desc: "Search Comic Stories by character, creator, series, story, or year.", body: search_body }))?
     std.sys.Fs.write_atomic("dist/search-index.json", std.json.encode(search_index))?
     std.sys.Fs.write_atomic("dist/connections.json", std.json.encode(connections_from(atlas)))?

@@ -26,8 +26,10 @@ const cover = e => image('issues/' + (e.cover || e.id))
 const portrait = p => image('portraits/' + p.key.slice(8))
 
 function start(atlas) {
-  const { picks, search, recommend } = catalog(atlas)
-  const selected = [...new Set(url.searchParams.getAll('pick'))].map(k => picks.get(k)).filter(Boolean).slice(0, limit)
+  const { picks, search, recommend, recommendShelves } = catalog(atlas)
+  const requested = [...new Set(url.searchParams.getAll('pick'))]
+  const selected = requested.map(k => picks.get(k)).filter(Boolean).slice(0, limit)
+  const missing = requested.filter(k => !picks.get(k))
   outside.checked = url.searchParams.has('outside')
   let options = [], active = -1, ranked = [], shown = 0
 
@@ -63,16 +65,22 @@ function start(atlas) {
       const row = node('div')
       row.id = 'choice-' + i
       row.setAttribute('role', 'option')
+      if (i === 0) row.setAttribute('aria-selected', 'true')
       const kind = p.key.split(':')[0]
       const label = node('span', p.name)
-      label.append(node('small', p.detail))
+      const detail = kind === 'story' ? p.works[0].year + ' story · ' + p.detail : kind === 'title' ? 'Series · ' + p.detail : kind === 'character' ? 'Character · ' + p.detail : kind === 'tag' ? 'Genre · ' + p.detail : p.detail
+      label.append(node('small', detail))
       const art = kind === 'creator' ? portrait(p) : cover(p.works[0])
       art.loading = 'lazy'
-      row.append(art, label, node('em', kind))
+      row.append(art, label, node('em', kind === 'title' ? 'series' : kind === 'tag' ? 'genre' : kind))
       row.onmousedown = event => event.preventDefault()
       row.onclick = () => choose(p)
       list.append(row)
     })
+    if (options.length) {
+      active = 0
+      field.setAttribute('aria-activedescendant', 'choice-0')
+    }
     list.hidden = false
     list.scrollTop = 0
     field.setAttribute('aria-expanded', 'true')
@@ -112,8 +120,15 @@ function start(atlas) {
     }
   }
 
+  const shownIds = new Set()
   function showMore() {
-    for (const { e, reasons, publisher } of ranked.slice(shown, shown + 8)) {
+    let added = 0
+    for (const { e, reasons, publisher } of ranked.slice(shown)) {
+      if (added >= 8) break
+      shown++
+      if (shownIds.has(e.id)) continue
+      shownIds.add(e.id)
+      added++
       const card = node('div')
       const link = node('a')
       link.href = '/stories/' + e.id + '/'
@@ -124,8 +139,8 @@ function start(atlas) {
       link.append(cover(e), info)
       card.append(link)
       if (selected.length < limit) {
-        const add = node('button', '+ Add to favorites')
-        add.setAttribute('aria-label', 'Add ' + e.name + ' to favorites')
+        const add = node('button', 'Use as a pick')
+        add.setAttribute('aria-label', 'Use ' + e.name + ' as a pick')
         add.onclick = () => {
           choose(picks.get('story:' + e.id))
           field.scrollIntoView({ block: 'center' })
@@ -134,7 +149,6 @@ function start(atlas) {
       }
       get('recommendations').append(card)
     }
-    shown += 8
     get('more').hidden = shown >= ranked.length
   }
 
@@ -155,7 +169,7 @@ function start(atlas) {
     get('favorites').replaceChildren()
     for (const p of selected) {
       const kind = p.key.split(':')[0]
-      const label = kind === 'story' ? p.name + ' (' + p.works[0].year + ')' : kind === 'title' ? p.name + ' · Title' : kind === 'character' ? p.name + ' · Character' : p.name
+      const label = kind === 'story' ? p.name + ' (' + p.works[0].year + ')' : kind === 'title' ? p.name + ' · Series' : kind === 'character' ? p.name + ' · Character' : kind === 'tag' ? p.name + ' · Genre' : p.name
       const chip = node('button', label)
       chip.append(node('span', '×'))
       chip.title = kind + ' · ' + p.detail
@@ -168,12 +182,49 @@ function start(atlas) {
       }
       get('favorites').append(chip)
     }
-    notice.textContent = ''
+    notice.textContent = missing.length ? 'Some favorites in this link are no longer available.' : ''
     if (empty || !showResults) return
-    ranked = recommend(selected, outside.checked)
+    const shelves = recommendShelves(selected, outside.checked)
+    ranked = shelves.all
+    shownIds.clear()
     get('match-heading').textContent = ranked.length + (ranked.length === 1 ? ' recommendation' : ' recommendations')
     get('recommendations').replaceChildren()
-    if (!ranked.length) get('recommendations').append(node('p', outside.checked ? 'No connections outside these publishers. Turn off the filter to see all matches.' : 'No connections found. Try adding a different favorite.'))
+    const pubs = [...new Set(selected.flatMap(p => p.works.map(e => e.pub)))]
+    get('outside-help').hidden = !outside.checked
+    get('outside-help').textContent = outside.checked ? 'Hiding ' + pubs.join(', ') + '.' : ''
+    if (!ranked.length) {
+      const empty = node('p', outside.checked ? 'No connections outside these publishers.' : 'No connections found. Try adding a different favorite.')
+      get('recommendations').append(empty)
+      if (outside.checked) {
+        const showAll = node('button', 'Show all matches')
+        showAll.onclick = () => {
+          outside.checked = false
+          render(true)
+        }
+        get('recommendations').append(showAll)
+      }
+    } else if (!outside.checked && (shelves.more.length || shelves.similar.length || shelves.beyond.length)) {
+      const addShelf = (title, items) => {
+        if (!items.length) return
+        const heading = node('h3', title)
+        heading.className = 'shelf-heading'
+        get('recommendations').append(heading)
+        const hold = ranked
+        ranked = items
+        shown = 0
+        const start = get('recommendations').children.length
+        showMore()
+        ranked = hold
+        return start
+      }
+      addShelf('More like these', shelves.more.slice(0, 4))
+      addShelf('Similar stories', shelves.similar.slice(0, 4))
+      addShelf('Beyond these publishers', shelves.beyond.slice(0, 4))
+      ranked = shelves.all
+      shown = 0
+      get('more').hidden = shownIds.size >= ranked.length
+      return
+    }
     shown = 0
     showMore()
   }
@@ -207,6 +258,13 @@ function start(atlas) {
     button.onclick = () => choose(p)
     get('makers').append(button)
   }
+  for (const tag of ['Horror', 'Fantasy', 'Adventure', 'Mystery']) {
+    const p = picks.get('tag:' + tag.toLowerCase().replaceAll(' ', ''))
+    if (!p) continue
+    const button = node('button', p.name)
+    button.onclick = () => choose(p)
+    get('genres').append(button)
+  }
   get('more').onclick = showMore
   get('clear-picks').onclick = () => {
     selected.length = 0
@@ -234,6 +292,7 @@ function start(atlas) {
       notice.textContent = 'Copy the address in your browser to share these picks.'
     }
   }
+  if (missing.length) notice.textContent = 'Some favorites in this link are no longer available.'
   render(url.searchParams.has('results'))
 }
 
