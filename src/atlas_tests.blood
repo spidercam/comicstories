@@ -485,17 +485,23 @@ test "edition links use the product ASIN and site tracking ID" {
     assert !valid_asin("1234567890X")
     assert !valid_asin("123456789/")
     let book = Edition { stories: ["a", "b"], title: "A & B", author: "Writer", publisher: "DC Comics", format: "Paperback", amazon_asin: "1401207529" }
-    let books: Vec<Edition> = [book]
-    assert render_editions(books, "c").is_empty()
-    let html = render_editions(books, "a")
-    assert html == render_editions(books, "b")
-    assert html.contains("A &amp; B")
-    assert html.contains("Paperback · DC Comics")
-    assert html.contains("<a class=\"edition\" href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
-    assert html.contains("rel=\"sponsored noopener noreferrer\"")
-    assert html.contains("Collected edition")
-    assert html.contains("I may earn a commission on purchases through Amazon links.")
-    assert html.contains("</a><p class=\"affiliate-note\">")
+    let card = edition_card(book, "Collected edition")
+    assert card.contains("A &amp; B")
+    assert card.contains("Paperback · DC Comics")
+    assert card.contains("Collected edition")
+    let atlas = Atlas {
+        publishers: []
+        people: []
+        events: []
+        editions: [book.clone(), Edition { amazon_asin: "B015XEABR4", ..book }]
+    }
+    let html = render_reading_links(atlas, sample_event("a", 2000, "modern", "b"))
+    assert html.contains("Search Open Library ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
+    assert html.contains("rel=\"sponsored noopener noreferrer\">Amazon ↗</a></p>")
+    assert !html.contains("B015XEABR4")
+    assert !html.contains("I may earn a commission on purchases through Amazon links.")
+    let other = render_reading_links(atlas, sample_event("c", 2000, "modern", "b"))
+    assert !other.contains("Amazon")
 }
 
 test "character and series starters use a single edition of their opening story" {

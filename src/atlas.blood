@@ -1592,24 +1592,24 @@ pub fn render_feed(atlas: Atlas) -> str {
     out
 }
 
-priv fn edition_note() -> str {
-    "<p class=\"affiliate-note\">I may earn a commission on purchases through Amazon links.</p>"
+priv fn amazon_url(book: Edition) -> str {
+    "https://www.amazon.com/dp/${book.amazon_asin}/ref=nosim?tag=comicstories-20"
 }
 
 priv fn edition_card(book: Edition, label: str) -> str {
-    let url = "https://www.amazon.com/dp/${book.amazon_asin}/ref=nosim?tag=comicstories-20"
-    "<a class=\"edition\" href=\"${url}\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><div><strong>${escape_html(book.title)}</strong><small>${escape_html(book.format)} · ${escape_html(book.publisher)}</small><small>${escape_html(book.author)}</small></div><div><small>${label}</small><span>Amazon ↗</span></div></a>"
+    let url = amazon_url(book)
+    "<a class=\"edition\" href=\"${url}\" target=\"_blank\" rel=\"sponsored noopener noreferrer\"><div><strong>${escape_html(book.title)}</strong><small>${label} · ${escape_html(book.format)} · ${escape_html(book.publisher)}</small><small>${escape_html(book.author)}</small></div><span>Amazon ↗</span></a>"
 }
 
-priv fn render_editions(editions: Vec<Edition>, story_id: str) -> str {
-    let out = ""
-    for book in editions_for_story(editions, story_id) {
-        out.push(edition_card(book, "Collected edition"))
+priv fn render_reading_links(atlas: Atlas, e: Event) -> str {
+    let source_label = if e.source.contains("wikipedia.org") { "Wikipedia" } else if e.source.contains("imagecomics.com") || e.source.contains("marvel.com") || e.source.contains("dc.com") || e.source.contains("darkhorse.com") { "Publisher page" } else { "Source" }
+    let library = "https://openlibrary.org/search?q=${query_escape(library_search_query(atlas, e))}"
+    let links = "<p class=\"reading-links\"><a href=\"${escape_html(e.source)}\">${source_label} ↗</a> · <a href=\"${library}\">Search Open Library ↗</a>"
+    let books = editions_for_story(atlas.editions, e.id)
+    if books.len() == 0 {
+        return "${links}</p>"
     }
-    if !out.is_empty() {
-        out.push(edition_note())
-    }
-    out
+    "${links} · <a href=\"${amazon_url(books[0])}\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Amazon ↗</a></p>"
 }
 
 priv fn first_edition(atlas: Atlas, story: Event, label: str) -> str {
@@ -1617,7 +1617,7 @@ priv fn first_edition(atlas: Atlas, story: Event, label: str) -> str {
     if books.len() == 0 {
         return ""
     }
-    "${edition_card(books[0], label)}${edition_note()}"
+    edition_card(books[0], label)
 }
 
 pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str) {
@@ -1642,9 +1642,7 @@ pub fn render_story_detail(atlas: Atlas, idx: AtlasIndex, e: Event) -> (str, str
             issue_html = "<a href=\"${series_href(series)}\">${escape_html(e.issue)}</a>"
         }
     }
-    let source_label = if e.source.contains("wikipedia.org") { "Wikipedia" } else if e.source.contains("imagecomics.com") || e.source.contains("marvel.com") || e.source.contains("dc.com") || e.source.contains("darkhorse.com") { "Publisher page" } else { "Source" }
-    let library = "https://openlibrary.org/search?q=${query_escape(library_search_query(atlas, e))}"
-    let out = "${splash}<article data-story-id=\"${e.id}\"><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub} story-detail\">${render_art(idx, e, true)}<div class=\"story-copy flow\"><div class=\"story-heading\"><h1>${escape_html(e.name)}</h1><strong>${issue_html}</strong><small class=\"story-meta\"><a href=\"/publishers/${publisher_slug(e.pub)}/\">${escape_html(pub_label)}</a><span class=\"story-era\"> · ${era_name}</span> · <span>${escape_html(story_date(e))}</span></small></div><p>${escape_html(e.summary)}</p>${tag_html}<div class=\"story-actions\"><a class=\"story-discover\" href=\"/discover/?pick=story:${e.id}\">Find more like this →</a><button type=\"button\" class=\"save-story\" data-story=\"${e.id}\" hidden>Save story</button><button type=\"button\" class=\"copy-story\" hidden>Copy link</button><span class=\"copy-status\" role=\"status\"></span></div>${render_editions(atlas.editions, e.id)}</div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<div class=\"where-to-read\"><h2>Where to read</h2><p class=\"reading-links\"><a href=\"${escape_html(e.source)}\">${source_label} ↗</a> · <a href=\"${library}\">Search Open Library ↗</a></p></div>"
+    let out = "${splash}<article data-story-id=\"${e.id}\"><a href=\"/${e.era}-age/#year-${e.year}\">← ${era_name} timeline</a><div class=\"detail ${e.pub} story-detail\">${render_art(idx, e, true)}<div class=\"story-copy flow\"><div class=\"story-heading\"><h1>${escape_html(e.name)}</h1><strong>${issue_html}</strong><small class=\"story-meta\"><a href=\"/publishers/${publisher_slug(e.pub)}/\">${escape_html(pub_label)}</a><span class=\"story-era\"> · ${era_name}</span> · <span>${escape_html(story_date(e))}</span></small></div><p>${escape_html(e.summary)}</p>${tag_html}<div class=\"story-actions\"><a class=\"story-discover\" href=\"/discover/?pick=story:${e.id}\">Find more like this →</a><button type=\"button\" class=\"save-story\" data-story=\"${e.id}\" hidden>Save story</button><button type=\"button\" class=\"copy-story\" hidden>Copy link</button><span class=\"copy-status\" role=\"status\"></span></div></div></div>\n<h2>Creators</h2><div class=\"credits\">${render_story_credits(atlas, idx, e)}</div>\n<h2>Inside the story</h2><p>${escape_html(e.story)}</p>\n<div class=\"where-to-read\"><h2>Where to read</h2>${render_reading_links(atlas, e)}</div>"
     if e.characters.len() > 0 {
         out.push("\n<h2>Follow character histories</h2><div class=\"story-characters\">")
         for chid in e.characters {
@@ -2245,7 +2243,7 @@ pub fn render_tag_detail(atlas: Atlas, idx: AtlasIndex, tag: str) -> str {
 }
 
 pub fn render_saved_page() -> str {
-    "<article class=\"saved-page\"><h1>Saved stories</h1><p id=\"saved-empty\">Save a story from its page. This list stays in this browser. <a href=\"/stories/\">Browse stories</a> or <a href=\"/discover/\">get recommendations</a>.</p><p class=\"directory-links\"><button type=\"button\" id=\"saved-discover\" hidden>Get recommendations from saved stories</button></p><div class=\"grid\" id=\"saved-grid\"></div><section id=\"saved-editions\" hidden><h2>Collected editions</h2>${edition_note()}<ul></ul></section><h2>Recently viewed</h2><p id=\"viewed-empty\">Stories you open will appear here.</p><div class=\"grid\" id=\"viewed-grid\"></div></article>"
+    "<article class=\"saved-page\"><h1>Saved stories</h1><p id=\"saved-empty\">Save a story from its page. This list stays in this browser. <a href=\"/stories/\">Browse stories</a> or <a href=\"/discover/\">get recommendations</a>.</p><p class=\"directory-links\"><button type=\"button\" id=\"saved-discover\" hidden>Get recommendations from saved stories</button></p><div class=\"grid\" id=\"saved-grid\"></div><section id=\"saved-editions\" hidden><h2>Collected editions</h2><ul></ul></section><h2>Recently viewed</h2><p id=\"viewed-empty\">Stories you open will appear here.</p><div class=\"grid\" id=\"viewed-grid\"></div></article>"
 }
 
 pub fn jsonld_website() -> str {

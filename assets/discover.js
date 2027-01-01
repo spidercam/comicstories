@@ -142,7 +142,6 @@ function start(atlas) {
       const book = atlas.editions?.find(book => book.stories.includes(e.id))
       if (book) {
         card.append(editionLink(book))
-        get('discover-disclosure').hidden = false
       }
       if (selected.length < limit) {
         const add = node('button', 'Use as a pick')
@@ -196,7 +195,6 @@ function start(atlas) {
     shownIds.clear()
     get('match-heading').textContent = ranked.length + (ranked.length === 1 ? ' recommendation' : ' recommendations')
     get('recommendations').replaceChildren()
-    get('discover-disclosure').hidden = true
     const pubs = [...new Set(selected.flatMap(p => p.works.map(e => e.pub)))]
     get('outside-help').hidden = !outside.checked
     get('outside-help').textContent = outside.checked ? 'Hiding ' + pubs.join(', ') + '.' : ''

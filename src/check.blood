@@ -121,9 +121,9 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
             let depth = file.split("/").len()
             let detail = (file.starts_with("stories/") || file.starts_with("characters/")) && depth == 3
             check(detail || (file.starts_with("series/") && depth == 4), "${file} unexpected product link on a browse page")?
-            check(html.contains("class=\"affiliate-note\""), "${file} missing commission disclosure")?
             check(count_occurrences(html, "amazon.com/dp/") == count_occurrences(html, "rel=\"sponsored noopener noreferrer\""), "${file} missing sponsored link attributes")?
         }
+        check(html.contains("<small class=\"affiliate-note\">I may earn a commission on purchases through Amazon links.</small>"), "${file} missing footer commission disclosure")?
         check(!has_unreplaced_marker(html), "${file} contains unreplaced @marker")?
         check(html.contains("id=\"theme\""), "${file} missing id=\"theme\"")?
         let .Some(theme_pos) = find_sub(html, "/theme.js", 0) else {
@@ -173,8 +173,9 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
                 matched = true
                 check(page.contains("https://www.amazon.com/dp/${book.amazon_asin}/ref=nosim?tag=comicstories-20"), "${event.id} missing Amazon product link ${book.amazon_asin}")?
                 check(page.contains("rel=\"sponsored noopener noreferrer\""), "${event.id} missing sponsored Amazon link")?
-                check(page.contains("Collected edition"), "${event.id} missing edition label")?
-                check(page.contains("I may earn a commission on purchases through Amazon links."), "${event.id} missing nearby affiliate disclosure")?
+                check(count_occurrences(page, "amazon.com/dp/") == 1 && page.contains(">Amazon ↗</a></p>"), "${event.id} expected one final Amazon reading link")?
+                check(page.contains("<small class=\"affiliate-note\">I may earn a commission on purchases through Amazon links.</small>"), "${event.id} missing footer affiliate disclosure")?
+                break
             }
         }
         if !matched {
