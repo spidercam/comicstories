@@ -1872,7 +1872,7 @@
       "pub": "Manga",
       "debut": 1984,
       "cover": "dragonball",
-      "bio": "Raised in the mountains, Goku takes his first journey with Bulma carrying a staff that grows on command. His appetite for a good fight turns some of his toughest opponents into friends."
+      "bio": "Raised in the mountains, Goku takes his first journey with Bulma carrying a staff that grows on command. The fights that follow keep widening, from tournament rivals to invaders who know the name of his vanished people."
     },
     {
       "id": "sailor-moon",
@@ -1881,7 +1881,7 @@
       "pub": "Manga",
       "debut": 1991,
       "cover": "sailormoon",
-      "bio": "Usagi starts out fighting monsters in a sailor suit because a cat told her to. The friends she makes along the way become her strongest reason to keep going."
+      "bio": "Usagi starts out fighting monsters in a sailor suit because a cat told her to. The friends she makes become her strongest reason to keep going, even when the battle moves from Tokyo to the future of the Moon."
     },
     {
       "id": "ranma-saotome",
@@ -1917,7 +1917,7 @@
       "pub": "Manga",
       "debut": 1997,
       "cover": "onepiece",
-      "bio": "Luffy builds a pirate crew by asking people what they want most in the world. His own ambition is to find the One Piece, but he will happily take a detour to keep a promise to a friend."
+      "bio": "Luffy builds a pirate crew by asking people what they want most in the world. The voyage keeps testing those promises, from a desert kingdom to a war that the whole sea is watching."
     },
     {
       "id": "deku",
@@ -1953,7 +1953,7 @@
       "pub": "Manga",
       "debut": 1999,
       "cover": "naruto",
-      "bio": "Naruto’s loudest boasts are usually a bid to be noticed. The boy who wants the respect of an entire village starts by earning the trust of his teacher Iruka."
+      "bio": "Naruto’s loudest boasts are usually a bid to be noticed. The boy who wants the respect of an entire village has to keep choosing that village, even after friendship, invasion, and war pull him in different directions."
     },
     {
       "id": "ichigo",
@@ -1981,6 +1981,132 @@
       "debut": 2016,
       "cover": "demonslayer",
       "bio": "A charcoal seller’s keen sense of smell becomes a swordsman’s guide in battle. Tanjiro carries his sister Nezuko in a wooden box to shield her from sunlight."
+    },
+    {
+      "id": "fantastic-four",
+      "name": "The Fantastic Four",
+      "alias": "Reed Richards · Sue Storm · Johnny Storm · Ben Grimm",
+      "pub": "Marvel",
+      "debut": 1961,
+      "cover": "ff",
+      "bio": "Four explorers come back from space with powers they never asked for. Their arguments, grief, and loyalty make Marvel’s first family feel like a household that also happens to save the world."
+    },
+    {
+      "id": "x-men",
+      "name": "The X-Men",
+      "alias": "Cyclops · Jean Grey · Storm · Beast · and the Xavier school",
+      "pub": "Marvel",
+      "debut": 1963,
+      "cover": "xmen",
+      "bio": "Xavier’s students are born with powers the world already fears. The team keeps changing, but the question stays the same: how do you protect people who would rather you disappeared?"
+    },
+    {
+      "id": "moon-knight",
+      "name": "Moon Knight",
+      "alias": "Marc Spector · Steven Grant · Jake Lockley",
+      "pub": "Marvel",
+      "debut": 1980,
+      "cover": "moonknight80",
+      "bio": "Marc Spector comes back from the dead with a moon god in his head and more than one name to live under. The night patrol is never only about the crime in front of him."
+    },
+    {
+      "id": "fone-bone",
+      "name": "Fone Bone",
+      "alias": "The Bone cousins",
+      "pub": "Indie",
+      "debut": 1991,
+      "cover": "bone",
+      "bio": "Fone Bone is the cousin who still believes a map and a good intention can get everyone home. The valley he stumbles into asks more of him than Boneville ever did."
+    },
+    {
+      "id": "sin-city",
+      "name": "Sin City",
+      "alias": "Marv · Dwight McCarthy · John Hartigan",
+      "pub": "DarkHorse",
+      "debut": 1991,
+      "cover": "sincity",
+      "bio": "Basin City keeps its stories in alleys, cheap rooms, and unpaid debts. Marv, Dwight, and Hartigan each learn that a promise made in the dark still has to be kept in daylight."
+    },
+    {
+      "id": "rick-grimes",
+      "name": "Rick Grimes",
+      "alias": "The Walking Dead",
+      "pub": "Image",
+      "debut": 2003,
+      "cover": "walkingdead",
+      "bio": "Rick wakes from a coma into a world that no longer has room for the rules he used to enforce. Keeping people alive turns out to be harder than killing what hunts them."
+    },
+    {
+      "id": "hazel",
+      "name": "Hazel",
+      "alias": "Saga",
+      "pub": "Image",
+      "debut": 2012,
+      "cover": "saga",
+      "bio": "Hazel is born in the middle of a war and grows up telling it. Her parents are soldiers from opposite sides, which makes every safe place they find feel temporary."
+    },
+    {
+      "id": "paper-girls",
+      "name": "Paper Girls",
+      "alias": "Erin · MacKenzie · KJ · Tiffany",
+      "pub": "Image",
+      "debut": 2015,
+      "cover": "papergirls",
+      "bio": "Four newspaper carriers start a Halloween morning route and ride straight into a fight they do not understand. Growing up, for them, means deciding which future is worth delivering."
+    },
+    {
+      "id": "kaneda",
+      "name": "Kaneda",
+      "alias": "Shotaro Kaneda",
+      "pub": "Manga",
+      "debut": 1982,
+      "cover": "akira",
+      "bio": "Kaneda wants his friend back more than he wants to understand the military program that took him. Neo-Tokyo keeps getting larger around two boys who used to share a classroom."
+    },
+    {
+      "id": "gon",
+      "name": "Gon Freecss",
+      "alias": "Gon",
+      "pub": "Manga",
+      "debut": 1998,
+      "cover": "hunter",
+      "bio": "Gon leaves Whale Island to find the father who chose the Hunter life over staying home. The exam keeps asking whether wanting something badly is the same as being ready for it."
+    },
+    {
+      "id": "light-yagami",
+      "name": "Light Yagami",
+      "alias": "Kira",
+      "pub": "Manga",
+      "debut": 2003,
+      "cover": "deathnote",
+      "bio": "Light finds a notebook that can kill with a name and a face. The longer he uses it, the harder it becomes to tell justice from the pleasure of not being caught."
+    },
+    {
+      "id": "eren-yeager",
+      "name": "Eren Yeager",
+      "alias": "Eren Jaeger",
+      "pub": "Manga",
+      "debut": 2009,
+      "cover": "attackontitan",
+      "bio": "Eren watches a Titan take his home and decides the walls are a cage. Every answer he finds about the world outside makes freedom look more expensive."
+    },
+    {
+      "id": "yuji-itadori",
+      "name": "Yuji Itadori",
+      "alias": "Sukuna’s vessel",
+      "pub": "Manga",
+      "debut": 2018,
+      "cover": "jujutsukaisen",
+      "bio": "Yuji swallows a cursed finger to save his friends and inherits a passenger who would rather watch the world burn. Staying himself becomes the real fight."
+    },
+    {
+      "id": "denji",
+      "name": "Denji",
+      "alias": "Chainsaw Man",
+      "pub": "Manga",
+      "debut": 2018,
+      "cover": "chainsawman",
+      "bio": "Denji wants toast with jam, a bed, and someone who is glad he exists. Public Safety offers him work, and the work keeps asking what he is willing to become for those small wishes."
     }
   ],
   "events": [
@@ -4704,7 +4830,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fantastic-four"
+      ]
     },
     {
       "id": "magica",
@@ -4941,7 +5069,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "doctor-doom"
+        "doctor-doom",
+        "fantastic-four"
       ]
     },
     {
@@ -4993,7 +5122,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fantastic-four"
+      ]
     },
     {
       "id": "caveofalibaba",
@@ -5099,7 +5230,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "strange",
@@ -5177,7 +5310,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fantastic-four"
+      ]
     },
     {
       "id": "reverseflash",
@@ -5474,7 +5609,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fantastic-four"
+      ]
     },
     {
       "id": "ffwedding",
@@ -5501,7 +5638,8 @@
       "span": "",
       "characters": [
         "doctor-doom",
-        "spider-man"
+        "spider-man",
+        "fantastic-four"
       ]
     },
     {
@@ -5583,7 +5721,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "titans",
@@ -5639,7 +5779,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "silver-surfer"
+        "silver-surfer",
+        "fantastic-four"
       ]
     },
     {
@@ -5665,7 +5806,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fantastic-four"
+      ]
     },
     {
       "id": "master",
@@ -5745,7 +5888,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "black-panther"
+        "black-panther",
+        "fantastic-four"
       ]
     },
     {
@@ -5957,7 +6101,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "silver-surfer"
+        "silver-surfer",
+        "fantastic-four"
       ]
     },
     {
@@ -6031,7 +6176,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "glga",
@@ -6890,7 +7037,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -6942,7 +7090,8 @@
         "X-Men"
       ],
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7043,7 +7192,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7144,7 +7294,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7251,7 +7402,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7411,7 +7563,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7466,7 +7619,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7495,7 +7649,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7547,7 +7702,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "moon-knight"
+      ]
     },
     {
       "id": "maison",
@@ -7650,7 +7807,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7705,7 +7863,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7807,7 +7966,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7885,7 +8045,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -7961,7 +8122,9 @@
       ],
       "kind": "run",
       "span": "1982–1990",
-      "characters": []
+      "characters": [
+        "kaneda"
+      ]
     },
     {
       "id": "rocketeer",
@@ -8318,7 +8481,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "anatomy",
@@ -8500,8 +8665,8 @@
       "summary": "Bulma needs the strange ball that Goku keeps as a memento of his grandfather.",
       "story": "A radar leads Bulma to a boy with a monkey’s tail. Their hunt for seven wish-granting balls takes Goku out of the mountains and into a world where every tournament offers a new teacher.",
       "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
-      "next": "sandland",
-      "connection": "Toriyama sends another unlikely party on the road, this time in search of water.",
+      "next": "dbsaiyan",
+      "connection": "The mountain boy’s first journey is only the start. A stranger with a tail arrives and tells Goku where he really came from.",
       "cover": "",
       "role_overrides": {},
       "tags": [
@@ -8671,7 +8836,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "fortheman",
@@ -9015,7 +9182,8 @@
       "kind": "run",
       "span": "1986–1987",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -9777,8 +9945,36 @@
       "kind": "run",
       "span": "1988–1989",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1988–1989",
+      "characters": [
+        "goku"
+      ],
+      "tags": [
+        "Manga",
+        "Adventure"
+      ],
+      "id": "dbsaiyan",
+      "year": 1988,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Dragon Ball: The Saiyans Arrive",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "toriyama"
+      ],
+      "summary": "Goku learns he was sent from another world, then dies buying time for Earth.",
+      "story": "A stranger with a tail arrives looking for Kakarot and finds a brother who chose Earth instead. The fight that follows leaves Goku dead and the planet waiting for two stronger Saiyans, so the survivors have one year to become someone else.",
+      "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
+      "next": "dbsupersaiyan",
+      "connection": "The battle Goku loses on Earth sends the survivors to Namek, where a worse tyrant is already hunting the same wish."
     },
     {
       "id": "arkham",
@@ -10064,7 +10260,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "torment",
@@ -10280,7 +10478,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "xmen91",
@@ -10306,7 +10506,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -10331,7 +10532,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fone-bone"
+      ]
     },
     {
       "id": "xforce91",
@@ -10355,7 +10558,9 @@
       "tags": [
         "X-Men"
       ],
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "weaponx",
@@ -10406,7 +10611,9 @@
       ],
       "kind": "run",
       "span": "1991–1992",
-      "characters": []
+      "characters": [
+        "sin-city"
+      ]
     },
     {
       "id": "fromhell",
@@ -10471,8 +10678,8 @@
       "summary": "A talking cat gives schoolgirl Usagi Tsukino a brooch and a mission to find a princess.",
       "story": "Usagi can barely get to school on time, but a cry for help from her best friend brings out Sailor Moon. Finding the other guardians draws her closer to the story of a lost kingdom on the Moon.",
       "source": "https://en.wikipedia.org/wiki/Sailor_Moon",
-      "next": "princessknight",
-      "connection": "Go back to Sapphire, whose duties as a royal heir also demand a secret identity.",
+      "next": "smblackmoon",
+      "connection": "Once the guardians find their princess, a girl from the future arrives with a warning about Crystal Tokyo.",
       "cover": "",
       "role_overrides": {},
       "tags": [
@@ -10560,6 +10767,33 @@
       "kind": "run",
       "span": "1991–1992",
       "characters": []
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1990–1991",
+      "characters": [
+        "goku"
+      ],
+      "tags": [
+        "Manga",
+        "Adventure"
+      ],
+      "id": "dbsupersaiyan",
+      "year": 1991,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Dragon Ball: The Legendary Super Saiyan",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "toriyama"
+      ],
+      "summary": "On Namek, Goku’s grief finally unlocks a transformation nobody living has seen.",
+      "story": "Freeza treats other people’s lives as a demonstration. When Krillin dies in front of him, Goku stops holding back and becomes the Super Saiyan the old stories only threatened. The victory does not make the planet safe, but it changes what Goku believes a fight can demand of him.",
+      "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
+      "next": "dbbuu",
+      "connection": "Years after Cell, a sealed demon gives Goku one last fight that asks whether strength alone can save the world."
     },
     {
       "id": "borntorun",
@@ -10990,7 +11224,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "knightfall",
@@ -11220,7 +11456,9 @@
       ],
       "kind": "run",
       "span": "1993–1994",
-      "characters": []
+      "characters": [
+        "sin-city"
+      ]
     },
     {
       "id": "maximumcarnage",
@@ -11248,6 +11486,33 @@
         "spider-man",
         "venom"
       ]
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1993–1994",
+      "characters": [
+        "sailor-moon"
+      ],
+      "tags": [
+        "Manga",
+        "Magic"
+      ],
+      "id": "smblackmoon",
+      "year": 1993,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Sailor Moon: The Black Moon Clan",
+      "issue": "Nakayoshi",
+      "credits": [
+        "takeuchi"
+      ],
+      "summary": "A girl from the future arrives with a warning, and Usagi has to protect a Crystal Tokyo that does not exist yet.",
+      "story": "Chibiusa appears with a broken future in her pocket and very little trust to spare. The Black Moon Clan wants the Silver Crystal badly enough to rewrite history. Usagi’s fight is no longer only about finding a princess. It is about becoming the queen that frightened child already remembers.",
+      "source": "https://en.wikipedia.org/wiki/Sailor_Moon",
+      "next": "smstars",
+      "connection": "The last arc asks the guardians to face a war that reaches beyond Earth and the Moon."
     },
     {
       "id": "impulse",
@@ -11480,6 +11745,33 @@
       ]
     },
     {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1994–1995",
+      "characters": [
+        "goku"
+      ],
+      "tags": [
+        "Manga",
+        "Adventure"
+      ],
+      "id": "dbbuu",
+      "year": 1994,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Dragon Ball: The Buu Saga",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "toriyama"
+      ],
+      "summary": "A revived demon turns the final tournament into a fight for the whole planet.",
+      "story": "The tournament is supposed to be a reunion. Instead Babidi wakes Majin Buu, and Goku has to spend a borrowed day among the living. Fusion, sacrifice, and a wish made by almost everyone on Earth close a series that began with a boy chasing seven magic balls.",
+      "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
+      "next": "sandland",
+      "connection": "Toriyama sends another unlikely party on the road, this time in search of water."
+    },
+    {
       "id": "underworld",
       "year": 1995,
       "era": "modern",
@@ -11553,7 +11845,8 @@
         "X-Men"
       ],
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -11864,7 +12157,9 @@
       ],
       "kind": "run",
       "span": "1996",
-      "characters": []
+      "characters": [
+        "sin-city"
+      ]
     },
     {
       "id": "wakethedevil",
@@ -11921,6 +12216,33 @@
         "batman",
         "superman"
       ]
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "1996–1997",
+      "characters": [
+        "sailor-moon"
+      ],
+      "tags": [
+        "Manga",
+        "Magic"
+      ],
+      "id": "smstars",
+      "year": 1996,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Sailor Moon: Sailor Stars",
+      "issue": "Nakayoshi",
+      "credits": [
+        "takeuchi"
+      ],
+      "summary": "New warriors from another star system force Usagi to decide what she is willing to lose to end the war.",
+      "story": "The Sailor Starlights arrive as idols and as soldiers, chasing a princess of their own. Galaxia’s war leaves Usagi with fewer allies and a harder choice than any earlier battle. The series closes by asking whether love can survive even after the guardians have given everything they have.",
+      "source": "https://en.wikipedia.org/wiki/Sailor_Moon",
+      "next": "princessknight",
+      "connection": "Go back to Sapphire, whose duties as a royal heir also demand a secret identity."
     },
     {
       "id": "jla97",
@@ -12062,8 +12384,8 @@
       "summary": "Monkey D. Luffy sets sail to become King of the Pirates with a straw hat and no crew.",
       "story": "A Devil Fruit gives Luffy a rubber body and takes away his ability to swim. His first recruit is a swordsman tied to a post in a Marine base, waiting for a promise that the officers have no intention of keeping.",
       "source": "https://en.wikipedia.org/wiki/One_Piece",
-      "next": "hunter",
-      "connection": "Gon also leaves an island home to follow a legend and finds his first allies on a ship.",
+      "next": "oparabasta",
+      "connection": "After the first recruits join, Luffy agrees to carry a princess home and sails into a desert war.",
       "cover": "",
       "role_overrides": {},
       "tags": [
@@ -12340,7 +12662,9 @@
       ],
       "kind": "run",
       "span": "1998–present",
-      "characters": []
+      "characters": [
+        "gon"
+      ]
     },
     {
       "id": "battlechasers",
@@ -12610,8 +12934,8 @@
       "summary": "A lonely prankster wants to become the leader of the village that shuns him.",
       "story": "Naruto can cover the faces of past Hokage in paint, but he can’t pass a simple test to make a copy of himself. A stolen scroll and a teacher willing to stand up for him change what he can do in a single night.",
       "source": "https://en.wikipedia.org/wiki/Naruto",
-      "next": "heroacademia",
-      "connection": "Another would-be hero gets his first real chance when a teacher recognizes his potential.",
+      "next": "narutovalley",
+      "connection": "The friend Naruto finally makes is the same friend he later has to chase to the Valley of the End.",
       "cover": "",
       "role_overrides": {},
       "tags": [
@@ -13205,6 +13529,33 @@
       ]
     },
     {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2000–2002",
+      "characters": [
+        "luffy"
+      ],
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "id": "oparabasta",
+      "year": 2000,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "One Piece: Arabasta",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "oda"
+      ],
+      "summary": "Luffy agrees to carry a princess home and walks into a war built on a lie.",
+      "story": "Vivi has been living undercover to learn who is starving her country. In Arabasta the Straw Hats fight Crocodile’s Baroque Works while a rebellion closes in on the palace. Luffy’s promise is simple: get Vivi home, even if the kingdom is already coming apart.",
+      "source": "https://en.wikipedia.org/wiki/One_Piece",
+      "next": "openies",
+      "connection": "The next time a crewmate is taken, the Straw Hats sail straight at the World Government to bring her back."
+    },
+    {
       "id": "newx",
       "year": 2001,
       "era": "modern",
@@ -13228,7 +13579,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -13591,7 +13943,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "ylastman",
@@ -13880,7 +14234,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "birthright",
@@ -13957,7 +14313,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "rick-grimes"
+      ]
     },
     {
       "id": "runaways",
@@ -14153,7 +14511,9 @@
       ],
       "kind": "run",
       "span": "2003–2006",
-      "characters": []
+      "characters": [
+        "light-yagami"
+      ]
     },
     {
       "id": "disassembled",
@@ -14206,7 +14566,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fone-bone"
+      ]
     },
     {
       "id": "newfrontier",
@@ -14292,7 +14654,8 @@
       "kind": "run",
       "span": "2004",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -14532,6 +14895,33 @@
       ]
     },
     {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2004–2005",
+      "characters": [
+        "naruto-uzumaki"
+      ],
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "id": "narutovalley",
+      "year": 2004,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Naruto: The Valley of the End",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "kishimoto"
+      ],
+      "summary": "Naruto chases Sasuke to the statues of the village’s first rivals and fails to bring him home.",
+      "story": "Sasuke has decided that leaving is the only way to become strong enough for his revenge. Naruto follows him to the Valley of the End, where the fight is less about winning than about refusing to let a friend disappear. Kakashi arrives too late, and the promise Naruto makes there has to last for years.",
+      "source": "https://en.wikipedia.org/wiki/Naruto",
+      "next": "narutopain",
+      "connection": "When Pain levels Konoha, Naruto comes home as the person the village once refused to see."
+    },
+    {
       "id": "house",
       "year": 2005,
       "era": "modern",
@@ -14557,7 +14947,8 @@
       "characters": [
         "wolverine",
         "spider-man",
-        "captain-america"
+        "captain-america",
+        "x-men"
       ]
     },
     {
@@ -14777,6 +15168,33 @@
         "captain-america",
         "iron-man"
       ]
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2005–2006",
+      "characters": [
+        "luffy"
+      ],
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "id": "openies",
+      "year": 2005,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "One Piece: Enies Lobby",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "oda"
+      ],
+      "summary": "The crew declares war on the World Government to rescue Nico Robin.",
+      "story": "Robin has spent her life being told she should not exist. At Enies Lobby she finally asks to live, and Luffy answers by burning a flag the rest of the world treats as untouchable. The Going Merry spends the last of her strength bringing them home.",
+      "source": "https://en.wikipedia.org/wiki/One_Piece",
+      "next": "opmarineford",
+      "connection": "The war at Marineford asks Luffy to save one brother in a battle the whole world is watching."
     },
     {
       "id": "allstar",
@@ -15481,7 +15899,8 @@
       "kind": "run",
       "span": "2007–2008",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -15661,7 +16080,9 @@
       ],
       "kind": "run",
       "span": "2007–2008",
-      "characters": []
+      "characters": [
+        "rick-grimes"
+      ]
     },
     {
       "id": "ikillgiants",
@@ -15883,6 +16304,33 @@
       "characters": []
     },
     {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2008–2009",
+      "characters": [
+        "naruto-uzumaki"
+      ],
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "id": "narutopain",
+      "year": 2008,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Naruto: Pain’s Assault",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "kishimoto"
+      ],
+      "summary": "Pain destroys Konoha, and Naruto returns to face the man who believes peace requires suffering.",
+      "story": "Jiraiya’s death leaves Naruto with a teacher’s last lesson and a village that can no longer pretend it is safe. Pain turns Konoha into a crater to prove a point about hatred. Naruto’s answer is not only a stronger technique. It is a refusal to repeat the cycle that made Pain.",
+      "source": "https://en.wikipedia.org/wiki/Naruto",
+      "next": "narutoend",
+      "connection": "The last fight returns Naruto and Sasuke to the Valley of the End, older and still unable to leave each other behind."
+    },
+    {
       "id": "reborn",
       "year": 2009,
       "era": "modern",
@@ -16010,7 +16458,8 @@
       "span": "2009–2012",
       "characters": [
         "doctor-doom",
-        "spider-man"
+        "spider-man",
+        "fantastic-four"
       ]
     },
     {
@@ -16193,7 +16642,9 @@
       ],
       "kind": "run",
       "span": "2009–2021",
-      "characters": []
+      "characters": [
+        "eren-yeager"
+      ]
     },
     {
       "id": "beastsofburden",
@@ -16271,6 +16722,33 @@
       "kind": "run",
       "span": "2009",
       "characters": []
+    },
+    {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2009–2010",
+      "characters": [
+        "luffy"
+      ],
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "id": "opmarineford",
+      "year": 2009,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "One Piece: Marineford",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "oda"
+      ],
+      "summary": "Luffy breaks into Marine headquarters to stop his brother’s execution.",
+      "story": "Ace is already on the execution platform when Luffy arrives with escaped prisoners and no real plan beyond reaching him. Whitebeard brings a fleet for the same reason. The war ends with two deaths that redraw the map of the sea and leave Luffy with a promise he is not yet strong enough to keep.",
+      "source": "https://en.wikipedia.org/wiki/One_Piece",
+      "next": "hunter",
+      "connection": "Gon also leaves an island home to follow a legend and finds his first allies on a ship."
     },
     {
       "id": "brucereturns",
@@ -16376,7 +16854,8 @@
       "kind": "run",
       "span": "2010–2012",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -16859,7 +17338,8 @@
       "characters": [
         "captain-america",
         "iron-man",
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -16885,7 +17365,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "hazel"
+      ]
     },
     {
       "id": "negan",
@@ -16910,7 +17392,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "rick-grimes"
+      ]
     },
     {
       "id": "hawkeye12",
@@ -17717,7 +18201,8 @@
       "kind": "run",
       "span": "2013",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -17915,7 +18400,9 @@
       ],
       "kind": "run",
       "span": "2014",
-      "characters": []
+      "characters": [
+        "moon-knight"
+      ]
     },
     {
       "id": "mightythor14",
@@ -18295,6 +18782,33 @@
       ]
     },
     {
+      "cover": "",
+      "role_overrides": {},
+      "kind": "run",
+      "span": "2014",
+      "characters": [
+        "naruto-uzumaki"
+      ],
+      "tags": [
+        "Manga",
+        "Shōnen"
+      ],
+      "id": "narutoend",
+      "year": 2014,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Naruto: The Final Valley",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "kishimoto"
+      ],
+      "summary": "Naruto and Sasuke settle their long fight where it first broke, then choose different ways to protect the village.",
+      "story": "The war is over, but the two boys who started as rivals still have one argument left. At the Valley of the End they fight until neither can throw another punch. The ending is not a victory speech. It is two friends finally able to stop, and a village that has to decide what Naruto’s dream looks like in peacetime.",
+      "source": "https://en.wikipedia.org/wiki/Naruto",
+      "next": "heroacademia",
+      "connection": "Another would-be hero gets his first real chance when a teacher recognizes his potential."
+    },
+    {
       "id": "wars",
       "year": 2015,
       "era": "modern",
@@ -18344,7 +18858,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "paper-girls"
+      ]
     },
     {
       "id": "vision15",
@@ -18852,7 +19368,9 @@
       ],
       "kind": "run",
       "span": "2016–2017",
-      "characters": []
+      "characters": [
+        "moon-knight"
+      ]
     },
     {
       "id": "afterdeath",
@@ -19645,7 +20163,9 @@
       ],
       "kind": "run",
       "span": "2018–2024",
-      "characters": []
+      "characters": [
+        "yuji-itadori"
+      ]
     },
     {
       "id": "chainsawman",
@@ -19671,7 +20191,9 @@
       ],
       "kind": "run",
       "span": "2018–2026",
-      "characters": []
+      "characters": [
+        "denji"
+      ]
     },
     {
       "id": "doctorstar",
@@ -19775,7 +20297,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -19908,7 +20431,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "rick-grimes"
+      ]
     },
     {
       "id": "undiscoveredcountry",
@@ -20147,7 +20672,8 @@
       "kind": "run",
       "span": "2020",
       "characters": [
-        "wolverine"
+        "wolverine",
+        "x-men"
       ]
     },
     {
@@ -20428,7 +20954,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "womantomorrow",
@@ -20553,7 +21081,9 @@
       ],
       "kind": "run",
       "span": "2021–2022",
-      "characters": []
+      "characters": [
+        "moon-knight"
+      ]
     },
     {
       "id": "radiantblack",
@@ -20820,7 +21350,9 @@
       ],
       "kind": "run",
       "span": "2022–2023",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "axejudgment",
@@ -20848,7 +21380,8 @@
       "characters": [
         "captain-america",
         "iron-man",
-        "spider-man"
+        "spider-man",
+        "x-men"
       ]
     },
     {
@@ -21032,7 +21565,9 @@
       ],
       "kind": "run",
       "span": "2022–2024",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "fantasticfour22",
@@ -21056,7 +21591,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "fantastic-four"
+      ]
     },
     {
       "id": "invasion",
@@ -21667,7 +22204,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "x-men"
+      ]
     },
     {
       "id": "bloodhunt24",
@@ -21778,7 +22317,8 @@
         "doctor-doom",
         "spider-man",
         "iron-man",
-        "doctor-strange"
+        "doctor-strange",
+        "fantastic-four"
       ]
     },
     {

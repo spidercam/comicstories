@@ -182,7 +182,7 @@ function start(atlas) {
       get('shelf').append(button)
     }
   }
-  shelf(['spiderman','returns','saga','cibola','watch','maus'].map(id => picks.get('story:' + id)?.works?.[0]).filter(Boolean))
+  shelf(['spiderman','returns','saga','dragonball','watch','maus'].map(id => picks.get('story:' + id)?.works?.[0]).filter(Boolean))
   get('shuffle').onclick = () => {
     const pool = atlas.events.slice()
     shelf(Array.from({ length: Math.min(6, pool.length) }, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0]))

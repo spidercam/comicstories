@@ -8,7 +8,7 @@ const eraLabel = era => era[0].toUpperCase() + era.slice(1) + ' Age'
 
 const tabs = [...modal.querySelectorAll('.search-tabs button')]
 const clearSearch = modal.querySelector('#clear-search')
-const quick = ['Superman', 'Batman', 'Spider-Man', 'Hulk', 'Wolverine', 'Scrooge McDuck', 'Invincible', '1986', 'Image']
+const quick = ['Superman', 'Batman', 'Spider-Man', 'Hulk', 'Wolverine', 'Scrooge McDuck', 'Invincible', 'Goku', '1986', 'Image']
 const recentKey = 'comicstories.recent'
 let entries, loading = false, category = 'all', items = []
 let recent = []
