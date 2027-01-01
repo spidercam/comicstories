@@ -429,25 +429,14 @@ modal.addEventListener('keydown', event => {
   }
 })
 
-const find = document.querySelector('.bar.directory .find')
-let activePub = ''
-let activeEra = ''
-let activeKind = ''
-let activeTag = ''
-const matchesKind = item => !activeKind || item.dataset.format === activeKind
-const matchesTag = card => !activeTag || (card.dataset.tags || '').split('|').includes(activeTag)
-
-function syncFilter(key, value) {
-  const url = new URL(location.href)
-  if (value) url.searchParams.set(key, value)
-  else url.searchParams.delete(key)
-  history.replaceState(null, '', url)
-}
-
+const find = document.querySelector('.bar .find')
+const selection = {pub: '', era: '', kind: '', tag: ''}
+const tagFilter = document.querySelector('#story-tag')
 const eraFilters = document.querySelector('.era-filters')
 const filters = document.querySelector('.publishers')
 const formats = document.querySelector('.kind-filters')
-const gridCards = [...document.querySelectorAll('.directory ~ .grid > a, .directory ~ p + .grid > a, .directory ~ p + p + .grid > a')].map(card => ({
+const jump = document.querySelector('#year')
+const filterCards = [...document.querySelectorAll('.directory ~ .grid > a, .axis .branch')].map(card => ({
   card,
   text: foldTitle([card.textContent, card.dataset.search || ''].join(' ')),
   credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
@@ -464,43 +453,33 @@ function updateCounts(group, key, countMatches) {
   }
 }
 
-function filterGrid() {
-  if (!gridCards.length) return
+function filterCardsBySelection() {
+  const {pub: activePub, era: activeEra, kind: activeKind, tag} = selection
   const query = find.value.trim()
   const results = []
   function matches({card, credits}, era, pub, kind) {
-    return matchesTag(card) && (!kind || card.dataset.format === kind) &&
+    return (!kind || card.dataset.format === kind) &&
       credits.some(([age, publisher]) => (!era || age === era) && (!pub || publisher === pub))
   }
-  for (const item of gridCards) {
-    const matched = !query || textMatches(item.text, query, compounds)
+  let visible = 0
+  for (const item of filterCards) {
+    const matched = (!tag || item.card.dataset.tags.split('|').includes(tag)) &&
+      (!query || textMatches(item.text, query, compounds))
     if (matched) results.push(item)
     item.card.hidden = !matched || !matches(item, activeEra, activePub, activeKind)
+    if (!item.card.hidden) visible++
   }
-  document.querySelector('#empty').hidden = results.some(item => !item.card.hidden)
+  document.querySelector('#empty').hidden = visible > 0
+  const filtered = query || activeEra || activePub || activeKind || tag
+  filterSummary.hidden = !filtered
+  filterStatus.textContent = filtered ? `Showing ${visible} of ${filterCards.length}` : ''
   const count = (era, pub, kind) => results.filter(item => matches(item, era, pub, kind)).length
   updateCounts(eraFilters, 'era', era => count(era, activePub, activeKind))
   updateCounts(filters, 'filter', pub => count(activeEra, pub, activeKind))
   updateCounts(formats, 'kind', kind => count(activeEra, activePub, kind))
-}
-if (find) {
-  find.hidden = false
-  find.oninput = filterGrid
-}
-
-if (eraFilters) {
-  eraFilters.hidden = false
-  const buttons = [...eraFilters.children]
-  function applyEra(era) {
-    activeEra = era
-    for (const button of buttons) button.setAttribute('aria-pressed', button.dataset.era === era)
-    filterGrid()
-  }
-  const initial = new URLSearchParams(location.search).get('era')
-  applyEra(buttons.some(b => b.dataset.era === initial) ? initial : '')
-  for (const button of buttons) button.onclick = () => {
-    applyEra(button.dataset.era)
-    syncFilter('era', activeEra)
+  if (jump) {
+    updateYears(visible)
+    document.dispatchEvent(new Event('filterchange'))
   }
 }
 
@@ -522,18 +501,22 @@ if (sort) {
   sort.onchange()
 }
 
-const tagFilter = document.querySelector('#story-tag')
-if (tagFilter) {
-  tagFilter.parentElement.hidden = false
-  const initialTag = new URLSearchParams(location.search).get('tag')
-  if ([...tagFilter.options].some(option => option.value === initialTag)) activeTag = initialTag
-  tagFilter.value = activeTag
-  tagFilter.onchange = () => {
-    activeTag = tagFilter.value
-    syncFilter('tag', activeTag)
-    filterGrid()
+function updateYears(visible) {
+  jump.disabled = !visible
+  for (const head of document.querySelectorAll('.era-head')) {
+    head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
   }
-  if (activeTag) filterGrid()
+  for (const option of jump.options) {
+    if (!option.value) continue
+    const year = document.getElementById('year-'+option.value)
+    const total = year.querySelectorAll('.branch:not([hidden])').length
+    year.hidden = option.hidden = option.disabled = !total
+    year.style.setProperty('--stories', total)
+    option.label = `${option.value} · ${total} ${total === 1 ? 'story' : 'stories'}`
+  }
+  for (const group of jump.querySelectorAll('optgroup')) {
+    group.hidden = ![...group.children].some(o => !o.hidden)
+  }
 }
 
 function scrollTimeline(target, block) {
@@ -543,103 +526,76 @@ function scrollTimeline(target, block) {
 }
 
 let revealBranch, selectYearStory
-const timelineFind = document.querySelector('#timeline-find')
-if (timelineFind) {
-  timelineFind.hidden = false
-  timelineFind.oninput = () => {
-    const query = timelineFind.value.trim()
-    const branches = [...document.querySelectorAll('.branch')]
-    let visible = 0
-    for (const branch of branches) {
-      const text = [branch.textContent, branch.dataset.search || ''].join(' ')
-      const matched = !query || textMatches(text, query, compounds)
-      const allowed = matchesKind(branch) && (!activePub || branch.dataset.pub === activePub)
-      branch.hidden = !matched || !allowed
-      if (!branch.hidden) visible++
+const filterSummary = document.querySelector('.filter-summary')
+const filterStatus = filterSummary?.querySelector('[role="status"]')
+if (filters) {
+  const params = new URLSearchParams(location.search)
+  const groups = [
+    [filters, 'filter', 'pub'],
+    [formats, 'kind', 'kind'],
+    [eraFilters, 'era', 'era']
+  ]
+  function apply(changes) {
+    if (changes) {
+      const url = new URL(location.href)
+      for (const [key, value] of Object.entries(changes)) {
+        selection[key] = value
+        if (value) url.searchParams.set(key, value)
+        else url.searchParams.delete(key)
+      }
+      history.replaceState(null, '', url)
     }
-    const empty = document.querySelector('#empty')
-    if (empty) empty.hidden = visible > 0
-    for (const section of document.querySelectorAll('.axis section')) {
-      section.hidden = !section.querySelector('.branch:not([hidden])')
+    for (const [group, key, param] of groups) {
+      for (const button of group?.children || []) {
+        button.setAttribute('aria-pressed', button.dataset[key] === selection[param])
+      }
     }
-    for (const head of document.querySelectorAll('.era-head')) {
-      head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
+    if (tagFilter) tagFilter.value = selection.tag
+    filterCardsBySelection()
+  }
+  for (const [group, key, param] of groups) {
+    if (!group) continue
+    const initial = params.get(param)
+    if ([...group.children].some(b => b.dataset[key] === initial)) selection[param] = initial
+    group.hidden = false
+    group.onclick = ({target}) => {
+      const button = target.closest('button')
+      if (button) apply({[param]: button.dataset[key]})
     }
   }
-}
-
-if (filters) {
-  filters.hidden = false
-  const branches = [...document.querySelectorAll('.branch')]
-  const jump = document.querySelector('#year')
+  if (tagFilter) {
+    tagFilter.parentElement.hidden = false
+    const initial = params.get('tag')
+    if ([...tagFilter.options].some(o => o.value === initial)) selection.tag = initial
+    tagFilter.onchange = () => apply({tag: tagFilter.value})
+  }
   if (jump) {
     jump.parentElement.hidden = false
     jump.onchange = () => {
       if (!jump.value) return
       const section = document.getElementById('year-'+jump.value)
       const first = section.querySelector('.branch:not([hidden])')
+      jump.value = ''
+      if (!first) return
       first.querySelector('.node').focus({preventScroll:true})
       selectYearStory?.(first.dataset.story)
       scrollTimeline(section, 'start')
-      jump.value = ''
     }
   }
-  function apply(pub) {
-    activePub = pub || ''
-    for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === activePub)
-    for (const button of formats?.children || []) button.setAttribute('aria-pressed', button.dataset.kind === activeKind)
-    for (const item of branches) item.hidden = !matchesKind(item) || (!!activePub && item.dataset.pub !== activePub)
-    if (branches.length) document.querySelector('#empty').hidden = branches.some(item => !item.hidden)
-    filterGrid()
-    if (timelineFind?.value.trim()) timelineFind.oninput()
-    for (const head of document.querySelectorAll('.era-head')) head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
-    if (jump) {
-      jump.disabled = !branches.some(item => !item.hidden)
-      if (formats) {
-        updateCounts(filters, 'filter', pub => branches.filter(item => matchesKind(item) && (!pub || item.dataset.pub === pub)).length)
-        updateCounts(formats, 'kind', kind => branches.filter(item => (!kind || item.dataset.format === kind) && (!activePub || item.dataset.pub === activePub)).length)
-      }
-      for (const option of jump.options) {
-        if (!option.value) continue
-        const year = document.getElementById('year-'+option.value)
-        const total = year.querySelectorAll('.branch:not([hidden])').length
-        year.hidden = option.hidden = option.disabled = !total
-        year.style.setProperty('--stories', total)
-        option.label = `${option.value} · ${total} ${total === 1 ? 'story' : 'stories'}`
-      }
-      for (const group of jump.querySelectorAll('optgroup')) {
-        group.hidden = ![...group.children].some(o => !o.hidden)
-      }
-    }
-    document.dispatchEvent(new Event("filterchange"))
+  find.hidden = false
+  find.oninput = filterCardsBySelection
+  filterSummary.querySelector('button').onclick = () => {
+    find.value = ''
+    apply({pub: '', era: '', kind: '', tag: ''})
+    find.focus()
   }
-  const params = new URLSearchParams(location.search)
-  if (formats) {
-    formats.hidden = false
-    if ([...formats.children].some(b => b.dataset.kind === params.get('kind'))) activeKind = params.get('kind')
-    formats.onclick = ({target}) => {
-      const button = target.closest('button')
-      if (!button) return
-      activeKind = button.dataset.kind
-      syncFilter('kind', activeKind)
-      apply(activePub)
-    }
-  }
-  apply([...filters.children].some(b => b.dataset.filter === params.get('pub')) ? params.get('pub') : '')
-  function selectPublisher(pub) {
-    syncFilter('pub', pub)
-    apply(pub)
-  }
+  apply()
   revealBranch = branch => {
-    if (!matchesKind(branch)) {
-      activeKind = ''
-      syncFilter('kind', '')
-    }
-    selectPublisher(activePub === branch.dataset.pub ? activePub : '')
-  }
-  filters.onclick = ({target}) => {
-    const btn = target.closest('button')
-    if (btn && filters.contains(btn)) selectPublisher(btn.dataset.filter)
+    const changes = {}
+    if (selection.kind !== branch.dataset.format) changes.kind = ''
+    if (selection.pub !== branch.dataset.pub) changes.pub = ''
+    if (!textMatches(branch.textContent + ' ' + branch.dataset.search, find.value, compounds)) find.value = ''
+    apply(changes)
   }
 }
 
@@ -782,14 +738,14 @@ if (explorer) {
       }
     }
 
-    function close() {
+    function close(restoreFocus = true) {
       aside.hidden=true
       syncInspectorDialog()
       activeId = null
       trail = []
       syncUrl(null)
       explorer.querySelectorAll('.selected,.linked').forEach(n=>n.classList.remove('selected','linked'))
-      origin?.focus({preventScroll:true})
+      if (restoreFocus) origin?.focus({preventScroll:true})
     }
 
     aside.querySelector('.close').onclick=close
@@ -876,7 +832,7 @@ if (explorer) {
         trail = []
         const nextFirst = first()
         if (nextFirst) show(nextFirst)
-        else close()
+        else close(false)
       }
     })
 

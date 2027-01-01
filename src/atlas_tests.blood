@@ -335,6 +335,8 @@ test "story runs show dates, format controls and home highlights" {
     let timeline = render_timeline_page(atlas, idx, .None)
     assert stories.contains("DC Comics · 1993 <span class=\"run-badge\">Story run</span>")
     for page in [stories, timeline] {
+        assert page.contains("class=\"filter-summary\" hidden")
+        assert page.contains("Clear filters</button>")
         assert page.contains("data-format=\"run\"")
         assert page.contains("data-format=\"issue\"")
         assert page.contains("1992–1993 <span class=\"run-badge\">Story run</span>")
@@ -396,4 +398,45 @@ test "characters render directory, history timeline, and story journey links" {
     let home = render_home_page(atlas, idx)
     assert home.contains("Follow iconic characters")
     assert home.contains("/characters/superman/")
+}
+
+test "publisher cards feature Image and Manga and long grids link to populated decades" {
+    let events = Vec.new<Event>()
+    for i in 0..20 {
+        let year = if i == 0 { 1999 } else { 2010 }
+        events.push(Event { pub: "Image", ..sample_event("image${i}", year, "modern", "image0") })
+    }
+    events.push(Event { pub: "Manga", ..sample_event("manga", 2012, "modern", "image0") })
+    events.push(Event { pub: "Indie", ..sample_event("indie", 2014, "modern", "image0") })
+    let atlas = Atlas {
+        publishers: [
+            Publisher { id: "Image", label: "Image" }
+            Publisher { id: "Manga", label: "Manga" }
+            Publisher { id: "Indie", label: "Indie" }
+        ]
+        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+        events
+    }
+    let idx = AtlasIndex.build(atlas)
+    for page in [render_home_page(atlas, idx), render_publishers_index(atlas, idx)] {
+        assert page.contains("pub-card pub-feature Image")
+        assert page.contains("pub-card pub-feature Manga")
+        assert page.contains("pub-card pub-row Indie")
+    }
+    let detail = render_publisher_detail(atlas, idx, atlas.publishers[0])
+    assert detail.contains("href=\"#stories\"")
+    assert detail.contains("href=\"#creators\"")
+    assert !detail.contains("href=\"#characters\"")
+    assert detail.contains("href=\"#stories-1990\"")
+    assert !detail.contains("href=\"#stories-2000\"")
+    assert detail.contains("id=\"stories-2010\"")
+    assert detail.contains("1990s <small>1 story</small>")
+    assert detail.contains("2010s <small>19 stories</small>")
+    for i in 0..20 {
+        assert detail.contains("href=\"/stories/image${i}/\"")
+    }
+    assert !detail.contains("/stories/manga/")
+    let short = render_publisher_detail(atlas, idx, atlas.publishers[1])
+    assert !short.contains("Jump to decade")
+    assert short.contains("/stories/manga/")
 }
