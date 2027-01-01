@@ -813,7 +813,7 @@ pub fn render_timeline_page(atlas: Atlas, idx: AtlasIndex, era_filter: Option<Er
     }
     let subtitle = match era_filter {
         .Some(era) => era.subtitle()
-        .None => "Trace DC, Marvel, Timely, Disney, Image, Dark Horse, indie comics and manga from Superman’s first rescue to the streets of Absolute Batman."
+        .None => "Trace DC, Marvel, Timely, Disney, Image, Dark Horse, Top Cow, CrossGen, indie comics and manga from Superman’s first rescue to the streets of Absolute Batman."
     }
     let out = "<div class=\"banner\">\n  ${left_fan}\n  <div class=\"intro\">\n    <span class=\"era\">${render_icon("book")}${first_year} – ${last_year}</span>\n    <h1>${heading}</h1>\n    <p>${subtitle}</p>\n  </div>\n  ${right_fan}\n</div>"
     out.push(render_era_tabs(atlas, era_filter))
@@ -837,7 +837,7 @@ pub fn render_timeline_page(atlas: Atlas, idx: AtlasIndex, era_filter: Option<Er
         }
         out.push("</section>")
     }
-    out.push("</div>\n<aside hidden aria-label=\"Connection details\"><button class=\"close\" aria-label=\"Close details\">${render_icon("close")}</button><div class=\"inspector\" aria-live=\"polite\"></div></aside>\n</div>\n<p class=\"note\">Years follow issue cover dates. Manga runs start with their original Japanese serialization. DC includes its predecessor publishers. Timely was the early home of Marvel Comics. Dell published the Disney stories. Dark Horse tracks milestones from Mike Mignola’s Hellboy universe, Sin City, 300, Black Hammer and more. Indie groups creator-owned milestones from Eclipse, Mirage, Fantagraphics, Cartoon Books, BOOM! Studios and Aardvark-Vanaheim.</p>")
+    out.push("</div>\n<aside hidden aria-label=\"Connection details\"><button class=\"close\" aria-label=\"Close details\">${render_icon("close")}</button><div class=\"inspector\" aria-live=\"polite\"></div></aside>\n</div>\n<p class=\"note\">Years follow issue cover dates. Manga runs start with their original Japanese serialization. DC includes its predecessor publishers. Timely was the early home of Marvel Comics. Dell and later Gladstone published the Disney stories. Dark Horse tracks Hellboy, Sin City, 300, Black Hammer and more. Top Cow highlights Witchblade, The Darkness, Cyberforce, Fathom, Rising Stars, Midnight Nation and Aphrodite IX. CrossGen gathers the core first-issue launches of the Sigilverse. Indie groups creator-owned milestones from Eclipse, Mirage, Fantagraphics, Cartoon Books, BOOM! Studios and Aardvark-Vanaheim.</p>")
     out
 }
 

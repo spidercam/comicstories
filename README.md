@@ -1,6 +1,6 @@
 # Comic Stories
 
-An interactive Golden, Silver, Bronze and Modern Age timeline of DC, Marvel, Timely, Dell’s Disney, Image, Dark Horse, independent comics, and Japanese manga, 1938 to the present, at [www.comicstories.org](https://www.comicstories.org). Explore connected stories and creators. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
+An interactive Golden, Silver, Bronze and Modern Age timeline of DC, Marvel, Timely, Dell’s Disney, Image, Dark Horse, Top Cow, CrossGen, independent comics, and Japanese manga, 1938 to the present, at [www.comicstories.org](https://www.comicstories.org). Explore connected stories and creators. [Read on Cloudflare](https://comicstories.spidercamxneo.workers.dev/).
 
 ## Local development
 

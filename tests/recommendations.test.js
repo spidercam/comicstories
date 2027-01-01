@@ -31,7 +31,7 @@ test('manga searches accept keyboard spellings and preserve shared credits', () 
 })
 
 test('title and issue searches distinguish favorites and group volume variants', () => {
-  assert.equal(pick('title:Marvel:avengers').works.length, 9)
+  assert.equal(pick('title:Marvel:avengers').works.length, 10)
   assert.ok(pick('title:Marvel:daredevil').works.some(e => e.issue.includes('Vol.')))
   assert.ok(search('Spider Man #50', []).some(p => p.detail.includes('#50')))
   assert.ok(search('batman', []).some(p => p.key === 'title:DC:batman'))
