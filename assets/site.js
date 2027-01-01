@@ -868,30 +868,29 @@ function writeList(key, values) {
   try { localStorage.setItem(key, JSON.stringify(values)) } catch {}
 }
 
-function storyCard(hit) {
+function storyCard(story) {
   const link = document.createElement('a')
-  link.className = `node ${hit.pub}`
-  link.dataset.format = hit.format
-  link.href = hit.href
+  link.className = `node ${story.pub}`
+  link.dataset.format = story.kind
+  link.href = `/stories/${story.id}/`
   const img = document.createElement('img')
-  img.src = hit.img
+  img.src = `/issues/${story.cover || story.id}.webp`
   img.alt = ''
   img.loading = 'lazy'
   const copy = document.createElement('div')
-  copy.append(Object.assign(document.createElement('small'), {textContent: hit.details.split(' · ').slice(0, 2).join(' · ')}))
-  copy.append(Object.assign(document.createElement('h2'), {textContent: hit.title}))
+  copy.append(element('small', story.issue + ' · ' + story.year), element('h2', story.name))
   link.append(img, copy)
   return link
 }
 
-async function loadHits() {
-  const response = await fetch('/search-index.json')
+async function loadCollection() {
+  const response = await fetch('/connections.json')
   if (!response.ok) throw Error()
   return response.json()
 }
 
-function renderSavedPage(hits) {
-  const byId = new Map(hits.filter(hit => hit.kind === 'story').map(hit => [hit.href.split('/')[2], hit]))
+function renderSavedPage({ events, editions = [] }, editionLink) {
+  const byId = new Map(events.map(story => [story.id, story]))
   const fill = (id, emptyId, values) => {
     const grid = document.querySelector(id)
     const empty = document.querySelector(emptyId)
@@ -901,14 +900,39 @@ function renderSavedPage(hits) {
     grid.append(...cards)
     if (empty) empty.hidden = cards.length > 0
   }
-  fill('#saved-grid', '#saved-empty', readList(savedKey))
+  const saved = readList(savedKey).filter(id => byId.has(id))
+  fill('#saved-grid', '#saved-empty', saved)
   fill('#viewed-grid', '#viewed-empty', readList(viewedKey))
+  const section = document.querySelector('#saved-editions')
+  const list = section.querySelector('ul')
+  // A single volume can collect several saved stories.
+  for (const book of editions) {
+    if (!book.stories.some(id => saved.includes(id))) continue
+    const item = document.createElement('li')
+    item.append(editionLink(book))
+    list.append(item)
+  }
+  section.hidden = !list.childElementCount
+  return saved
 }
 
 const storyArticle = document.querySelector('article[data-story-id]')
 if (storyArticle) {
   const storyId = storyArticle.dataset.storyId
   writeList(viewedKey, [storyId, ...readList(viewedKey).filter(id => id !== storyId)].slice(0, 12))
+  const share = storyArticle.querySelector('.copy-story')
+  if (share) {
+    share.hidden = false
+    share.onclick = async () => {
+      const status = storyArticle.querySelector('.copy-status')
+      try {
+        await navigator.clipboard.writeText(document.querySelector('link[rel="canonical"]').href)
+        status.textContent = 'Story link copied.'
+      } catch {
+        status.textContent = 'Copy the address in your browser to share this story.'
+      }
+    }
+  }
   const save = storyArticle.querySelector('.save-story')
   if (save) {
     const sync = () => {
@@ -929,15 +953,14 @@ if (storyArticle) {
 if (document.querySelector('#saved-grid') && (readList(savedKey).length || readList(viewedKey).length)) {
   const saved = document.querySelector('#saved-empty')
   const viewed = document.querySelector('#viewed-empty')
-  const message = saved.textContent
+  const message = [...saved.childNodes]
   saved.setAttribute('role', 'status')
   saved.textContent = 'Loading saved and recently viewed stories…'
   viewed.hidden = true
-  loadHits().then(hits => {
-    saved.textContent = message
-    renderSavedPage(hits)
+  Promise.all([loadCollection(), import('./editions.js')]).then(([atlas, { editionLink }]) => {
+    saved.replaceChildren(...message)
+    const savedIds = renderSavedPage(atlas, editionLink).slice(0, 5)
     const discoverSaved = document.querySelector('#saved-discover')
-    const savedIds = readList(savedKey).slice(0, 5)
     if (discoverSaved && savedIds.length) {
       discoverSaved.hidden = false
       discoverSaved.onclick = () => {

@@ -26,7 +26,7 @@ pnpm manages the Cloudflare CLI and self-hosted fonts. The reader needs JavaScri
 
 ## Reading links
 
-Under “Where to read”, story pages show the source and Open Library, followed by any matching editions. Add each edition once to `editions` in `content/atlas.json`. List the applicable story IDs in `stories`, then supply `title`, `author`, `publisher`, `format` and `amazon_asin`. Verify the US product identifier against the publisher’s Amazon link or vendor record for that format. Leave unmatched stories out. The build generates direct product URLs using the tracking ID in `render_editions` in `src/atlas.blood`.
+Under “Where to read”, story pages show the source and Open Library, followed by any matching editions. Open Library searches use the collected-edition title when one is cataloged, otherwise the issue and story name. Add each edition once to `editions` in `content/atlas.json`. List the applicable story IDs in `stories`, then supply `title`, `author`, `publisher`, `format` and `amazon_asin`. Verify the US product identifier against the publisher’s Amazon link or vendor record for that format. Leave unmatched stories out. The build generates direct product URLs using the tracking ID in `render_editions` in `src/atlas.blood`, and writes the same edition records into `connections.json` for Discover and Saved. `dist/feed.xml` lists the 40 most recent catalog stories.
 
 ## Discover
 

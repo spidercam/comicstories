@@ -4839,6 +4839,318 @@
       "publisher": "DC Comics",
       "format": "Paperback",
       "amazon_asin": "1779506058"
+    },
+    {
+      "stories": [
+        "miles"
+      ],
+      "title": "Ultimate Comics Spider-Man: Death of Spider-Man Fallout",
+      "author": "Brian Michael Bendis, Jonathan Hickman",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785159134"
+    },
+    {
+      "stories": [
+        "wonder",
+        "cheetah"
+      ],
+      "title": "Wonder Woman: The Golden Age Omnibus Vol. 1 (2023 Edition)",
+      "author": "William Moulton Marston, H. G. Peter",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779527071"
+    },
+    {
+      "stories": [
+        "hulk181"
+      ],
+      "title": "Incredible Hulk Epic Collection: And Now… The Wolverine",
+      "author": "Len Wein, Herb Trimpe",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302933604"
+    },
+    {
+      "stories": [
+        "future"
+      ],
+      "title": "X-Men: Days of Future Past",
+      "author": "Chris Claremont, John Byrne",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302928538"
+    },
+    {
+      "stories": [
+        "descender"
+      ],
+      "title": "Descender, Vol. 1: Tin Stars",
+      "author": "Jeff Lemire, Dustin Nguyen",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632154269"
+    },
+    {
+      "stories": [
+        "swampthing1"
+      ],
+      "title": "Swamp Thing: Dark Genesis",
+      "author": "Len Wein, Bernie Wrightson",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563890445"
+    },
+    {
+      "stories": [
+        "siktc"
+      ],
+      "title": "Something is Killing the Children Vol. 1",
+      "author": "James Tynion IV, Werther Dell'Edera",
+      "publisher": "BOOM! Studios",
+      "format": "Paperback",
+      "amazon_asin": "1684155584"
+    },
+    {
+      "stories": [
+        "bone"
+      ],
+      "title": "Out from Boneville (Bone #1)",
+      "author": "Jeff Smith",
+      "publisher": "Scholastic Graphix",
+      "format": "Paperback",
+      "amazon_asin": "0439706238"
+    },
+    {
+      "stories": [
+        "tmnt"
+      ],
+      "title": "Teenage Mutant Ninja Turtles: The Ultimate Collection, Vol. 1",
+      "author": "Kevin Eastman, Peter Laird",
+      "publisher": "IDW Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1631409905"
+    },
+    {
+      "stories": [
+        "ghostworld"
+      ],
+      "title": "Ghost World",
+      "author": "Daniel Clowes",
+      "publisher": "Fantagraphics",
+      "format": "Paperback",
+      "amazon_asin": "1560974273"
+    },
+    {
+      "stories": [
+        "usagi"
+      ],
+      "title": "Usagi Yojimbo, Book 1: The Ronin",
+      "author": "Stan Sakai",
+      "publisher": "Fantagraphics",
+      "format": "Paperback",
+      "amazon_asin": "0930193350"
+    },
+    {
+      "stories": [
+        "scottpilgrim"
+      ],
+      "title": "Scott Pilgrim, Vol. 1: Scott Pilgrim's Precious Little Life",
+      "author": "Bryan Lee O'Malley",
+      "publisher": "Oni Press",
+      "format": "Paperback",
+      "amazon_asin": "1932664084"
+    },
+    {
+      "stories": [
+        "ff"
+      ],
+      "title": "Fantastic Four Epic Collection: World's Greatest Comic Magazine",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302960423"
+    },
+    {
+      "stories": [
+        "hulk"
+      ],
+      "title": "Incredible Hulk Epic Collection: Man or Monster?",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302960431"
+    },
+    {
+      "stories": [
+        "thor"
+      ],
+      "title": "Thor Epic Collection: The God of Thunder",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302933981"
+    },
+    {
+      "stories": [
+        "avengers"
+      ],
+      "title": "Avengers Epic Collection: Earth's Mightiest Heroes",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957988"
+    },
+    {
+      "stories": [
+        "xmen"
+      ],
+      "title": "X-Men Epic Collection: Children of the Atom",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "130295783X"
+    },
+    {
+      "stories": [
+        "ironman"
+      ],
+      "title": "Iron Man Epic Collection: The Golden Avenger",
+      "author": "Stan Lee, Don Heck",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785188630"
+    },
+    {
+      "stories": [
+        "daredevil"
+      ],
+      "title": "Daredevil Epic Collection: The Man Without Fear",
+      "author": "Stan Lee, Bill Everett",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950363"
+    },
+    {
+      "stories": [
+        "wolverine82"
+      ],
+      "title": "Wolverine by Claremont & Miller: Deluxe Edition",
+      "author": "Chris Claremont, Frank Miller",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302931644"
+    },
+    {
+      "stories": [
+        "jla",
+        "crisisearthone"
+      ],
+      "title": "Justice League of America: The Silver Age Omnibus Vol. 1 (2026 Edition)",
+      "author": "Gardner Fox, Mike Sekowsky",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799508528"
+    },
+    {
+      "stories": [
+        "sincity"
+      ],
+      "title": "Sin City Volume 1: The Hard Goodbye",
+      "author": "Frank Miller",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593072937"
+    },
+    {
+      "stories": [
+        "fromhell"
+      ],
+      "title": "From Hell",
+      "author": "Alan Moore, Eddie Campbell",
+      "publisher": "Top Shelf Productions",
+      "format": "Paperback",
+      "amazon_asin": "0958578346"
+    },
+    {
+      "stories": [
+        "ylastman"
+      ],
+      "title": "Y: The Last Man, Book One Deluxe Edition",
+      "author": "Brian K. Vaughan, Pia Guerra",
+      "publisher": "Vertigo",
+      "format": "Hardcover",
+      "amazon_asin": "1401219217"
+    },
+    {
+      "stories": [
+        "marvels"
+      ],
+      "title": "Marvels: The Remastered Edition",
+      "author": "Kurt Busiek, Alex Ross",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302913166"
+    },
+    {
+      "stories": [
+        "absolute"
+      ],
+      "title": "Absolute Batman Vol. 1: The Zoo",
+      "author": "Scott Snyder, Nick Dragotta",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799505251"
+    },
+    {
+      "stories": [
+        "absolutesuperman"
+      ],
+      "title": "Absolute Superman Vol. 1: Last Dust of Krypton",
+      "author": "Jason Aaron, Rafa Sandoval",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799505332"
+    },
+    {
+      "stories": [
+        "absolutewonderwoman"
+      ],
+      "title": "Absolute Wonder Woman Vol. 1: The Last Amazon",
+      "author": "Kelly Thompson, Hayden Sherman",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799505308"
+    },
+    {
+      "stories": [
+        "lifeandtimes"
+      ],
+      "title": "The Complete Life and Times of Scrooge McDuck Vol. 1",
+      "author": "Don Rosa",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683961749"
+    },
+    {
+      "stories": [
+        "gold"
+      ],
+      "title": "Walt Disney's Donald Duck: Donald Duck Finds Pirate Gold",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "B0DLZ1QWP3"
+    },
+    {
+      "stories": [
+        "frozengold"
+      ],
+      "title": "Walt Disney's Donald Duck: Frozen Gold",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "168396988X"
     }
   ],
   "events": [

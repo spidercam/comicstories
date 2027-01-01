@@ -1,4 +1,5 @@
 import { catalog } from './recommendations.js'
+import { editionLink } from './editions.js'
 
 const get = id => document.getElementById(id)
 const field = get('favorite')
@@ -138,6 +139,11 @@ function start(atlas) {
       for (const reason of reasons.slice(0, 2)) info.append(node('div', reason))
       link.append(cover(e), info)
       card.append(link)
+      const book = atlas.editions?.find(book => book.stories.includes(e.id))
+      if (book) {
+        card.append(editionLink(book))
+        get('discover-disclosure').hidden = false
+      }
       if (selected.length < limit) {
         const add = node('button', 'Use as a pick')
         add.setAttribute('aria-label', 'Use ' + e.name + ' as a pick')
@@ -161,6 +167,7 @@ function start(atlas) {
     if (outside.checked) url.searchParams.set('outside', '1')
     history.replaceState(null, '', url)
     get('starters').hidden = !empty
+    get('reading-paths').hidden = !empty
     get('matches').hidden = empty || !showResults
     get('clear-picks').hidden = empty
     submit.disabled = empty || !!field.value.trim()
@@ -189,6 +196,7 @@ function start(atlas) {
     shownIds.clear()
     get('match-heading').textContent = ranked.length + (ranked.length === 1 ? ' recommendation' : ' recommendations')
     get('recommendations').replaceChildren()
+    get('discover-disclosure').hidden = true
     const pubs = [...new Set(selected.flatMap(p => p.works.map(e => e.pub)))]
     get('outside-help').hidden = !outside.checked
     get('outside-help').textContent = outside.checked ? 'Hiding ' + pubs.join(', ') + '.' : ''

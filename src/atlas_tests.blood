@@ -384,6 +384,8 @@ test "characters render directory, history timeline, and story journey links" {
     assert dir.contains("character-sort")
     let detail = render_character_detail(atlas, idx, atlas.characters[0])
     assert detail.0.contains("History timeline")
+    assert !detail.0.contains("Where to start")
+    assert !detail.0.contains("amazon.com/dp/")
     assert detail.0.contains("Golden Age")
     assert detail.0.contains("Modern Age")
     assert detail.0.contains("/stories/superman/")
@@ -395,6 +397,7 @@ test "characters render directory, history timeline, and story journey links" {
     assert detail.0.contains("/discover/?pick=character:superman")
     assert render_series_index(atlas, idx).contains("/series/")
     assert render_saved_page().contains("saved-grid")
+    assert render_saved_page().contains("saved-editions")
     let home = render_home_page(atlas, idx)
     assert home.contains("Follow iconic characters")
     assert home.contains("/characters/superman/")
@@ -441,6 +444,41 @@ test "publisher cards feature Image and Manga and long grids link to populated d
     assert short.contains("/stories/manga/")
 }
 
+test "library search prefers a collected edition title" {
+    let watch = Event { issue: "Watchmen #1", ..sample_event("watch", 1986, "modern", "returns") }
+    let other = sample_event("returns", 1986, "modern", "watch")
+    let atlas = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [Person { id: "moore", name: "Alan Moore", role: "Writer", bio: "Bio" }]
+        events: [watch, other]
+        editions: [Edition { stories: ["watch"], title: "Watchmen (2019 Edition)", author: "Alan Moore, Dave Gibbons", publisher: "DC Comics", format: "Paperback", amazon_asin: "1779501129" }]
+    }
+    assert library_search_query(atlas, atlas.events[0]) == "Watchmen (2019 Edition)"
+    assert library_search_query(atlas, atlas.events[1]) == "Issue #1 Story"
+}
+
+test "related stories rank shared characters and creators ahead of catalog order" {
+    let watch = Event { credits: ["moore"], characters: ["hero"], tags: ["Milestone"], ..sample_event("watch", 1986, "modern", "returns") }
+    let returns = Event { credits: ["miller"], characters: ["hero"], tags: ["batman"], ..sample_event("returns", 1986, "modern", "yearone") }
+    let yearone = Event { credits: ["miller"], characters: ["batman"], tags: ["batman"], ..sample_event("yearone", 1987, "modern", "watch") }
+    let older = Event { credits: ["moore"], characters: ["hero"], tags: ["Milestone"], ..sample_event("vfor", 1982, "bronze", "watch") }
+    let atlas = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [
+            Person { id: "moore", name: "Alan Moore", role: "Writer", bio: "Bio" }
+            Person { id: "miller", name: "Frank Miller", role: "Writer", bio: "Bio" }
+        ]
+        characters: [
+            Character { id: "hero", name: "Hero", pub: "DC", debut: 1986, bio: "Bio" }
+            Character { id: "batman", name: "Batman", pub: "DC", debut: 1939, bio: "Bio" }
+        ]
+        events: [watch, returns, yearone, older]
+    }
+    let related = related_indices(atlas, atlas.events[0])
+    assert related.len() == 1
+    assert atlas.events[related[0]].id == "vfor"
+}
+
 test "edition links use the product ASIN and site tracking ID" {
     assert valid_asin("B015XEABR4")
     assert !valid_asin("123456789")
@@ -452,9 +490,39 @@ test "edition links use the product ASIN and site tracking ID" {
     let html = render_editions(books, "a")
     assert html == render_editions(books, "b")
     assert html.contains("A &amp; B")
+    assert html.contains("Paperback · DC Comics")
     assert html.contains("<a class=\"edition\" href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
     assert html.contains("rel=\"sponsored noopener noreferrer\"")
-    assert html.contains("Paid link")
-    assert html.contains("We may earn a commission from purchases made through affiliate links.")
+    assert html.contains("Collected edition")
+    assert html.contains("I may earn a commission on purchases through Amazon links.")
     assert html.contains("</a><p class=\"affiliate-note\">")
+}
+
+test "character and series starters use a single edition of their opening story" {
+    let events = Vec.new<Event>()
+    for i in 0..8 {
+        events.push(Event { characters: ["hero"], ..sample_event("story${i}", 2000 + i, "modern", "story0") })
+    }
+    let book = Edition { stories: ["story0"], title: "First volume", author: "Writer", publisher: "DC", format: "Paperback", amazon_asin: "1401207529" }
+    let atlas = Atlas {
+        publishers: [Publisher { id: "DC", label: "DC Comics" }]
+        people: [Person { id: "siegel", name: "Jerry Siegel", role: "Writer", bio: "Bio" }]
+        characters: [Character { id: "hero", name: "Hero", pub: "DC", debut: 2000, bio: "Bio" }]
+        events
+        editions: [book.clone(), Edition { title: "Another printing", amazon_asin: "B015XEABR4", ..book }]
+    }
+    let idx = AtlasIndex.build(atlas)
+    let start = character_start(atlas, idx, atlas.characters[0], [0, 1, 2, 3, 4, 5, 6, 7])
+    assert start.contains("Where to start")
+    assert start.contains("/stories/story0/")
+    assert start.contains("/stories/story4/")
+    assert start.contains("/stories/story7/")
+    assert start.contains("Start here")
+    assert start.contains("First volume")
+    assert !start.contains("Another printing")
+    let series = Series { key: "DC:hero", slug: "hero", name: "Hero", pub_id: "DC", works: [0, 1] }
+    let page = render_series_detail(atlas, idx, series)
+    assert page.contains("First volume")
+    assert !page.contains("Another printing")
+    assert !render_series_detail(atlas, idx, Series { works: [1, 2], ..series }).contains("amazon.com/dp/")
 }
