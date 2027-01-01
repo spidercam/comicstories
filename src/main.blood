@@ -120,7 +120,7 @@ priv fn write_page(layout: str, p: Page) -> str needs { std.sys.Fs } fails { std
     std.sys.Fs.make_dir_all(dir)?
     let html = render_page(layout, p)
     std.sys.Fs.write_atomic("${dir}/index.html", html)?
-    "<url><loc>https://www.comicstories.org/${escape_html(p.slug)}</loc></url>\n"
+    "<url><loc>https://www.comicstories.org/${escape_html(p.slug)}</loc><lastmod>2027-01-01</lastmod></url>\n"
 }
 
 pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, std.Malformed, ValidationError } {
