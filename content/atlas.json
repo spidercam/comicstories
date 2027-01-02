@@ -4415,7 +4415,8 @@
         "catwoman",
         "clayface",
         "joker",
-        "robin"
+        "robin",
+        "scarecrow"
       ],
       "title": "Batman: The Golden Age Omnibus Vol. 1 (2023 Edition)",
       "author": "Bill Finger, Bob Kane",
@@ -4445,7 +4446,9 @@
     },
     {
       "stories": [
-        "darkphoenix"
+        "darkphoenix",
+        "kitty",
+        "dark"
       ],
       "title": "X-Men: Dark Phoenix Saga",
       "author": "Chris Claremont, John Byrne",
@@ -5359,7 +5362,9 @@
     },
     {
       "stories": [
-        "spiderman"
+        "spiderman",
+        "goblin",
+        "sinistersix"
       ],
       "title": "Amazing Spider-Man Epic Collection: Great Power",
       "author": "Stan Lee, Steve Ditko",
@@ -6040,7 +6045,8 @@
     },
     {
       "stories": [
-        "future"
+        "future",
+        "demonchristmas"
       ],
       "title": "X-Men: Days of Future Past",
       "author": "Chris Claremont, John Byrne",
@@ -6130,7 +6136,10 @@
     },
     {
       "stories": [
-        "ff"
+        "ff",
+        "submariner62",
+        "doom",
+        "watcher"
       ],
       "title": "Fantastic Four Epic Collection: World's Greatest Comic Magazine",
       "author": "Stan Lee, Jack Kirby",
@@ -6160,7 +6169,9 @@
     },
     {
       "stories": [
-        "avengers"
+        "avengers",
+        "return",
+        "avengers16"
       ],
       "title": "Avengers Epic Collection: Earth's Mightiest Heroes",
       "author": "Stan Lee, Jack Kirby",
@@ -6170,7 +6181,8 @@
     },
     {
       "stories": [
-        "xmen"
+        "xmen",
+        "xmen14"
       ],
       "title": "X-Men Epic Collection: Children of the Atom",
       "author": "Stan Lee, Jack Kirby",
@@ -6180,7 +6192,9 @@
     },
     {
       "stories": [
-        "ironman"
+        "ironman",
+        "blackwidow64",
+        "hawkeye64"
       ],
       "title": "Iron Man Epic Collection: The Golden Avenger",
       "author": "Stan Lee, Don Heck",
@@ -6301,7 +6315,8 @@
     },
     {
       "stories": [
-        "gold"
+        "gold",
+        "mummy"
       ],
       "title": "Walt Disney's Donald Duck: Donald Duck Finds Pirate Gold",
       "author": "Carl Barks",
@@ -6311,7 +6326,8 @@
     },
     {
       "stories": [
-        "frozengold"
+        "frozengold",
+        "threedirty"
       ],
       "title": "Walt Disney's Donald Duck: Frozen Gold",
       "author": "Carl Barks",
@@ -6471,7 +6487,9 @@
     },
     {
       "stories": [
-        "andes"
+        "andes",
+        "goldentree",
+        "voodoohoodoo"
       ],
       "title": "Walt Disney's Donald Duck: Lost in the Andes",
       "author": "Carl Barks",
@@ -6482,7 +6500,10 @@
     {
       "stories": [
         "scrooge",
-        "klondike"
+        "klondike",
+        "horseradish",
+        "atlantis54",
+        "trallala"
       ],
       "title": "Walt Disney's Uncle Scrooge: Only a Poor Old Man",
       "author": "Carl Barks",
@@ -6492,7 +6513,11 @@
     },
     {
       "stories": [
-        "cibola"
+        "cibola",
+        "stoneray",
+        "lemming55",
+        "philosopherstone",
+        "goldenfleecing"
       ],
       "title": "Walt Disney's Uncle Scrooge: The Seven Cities of Gold",
       "author": "Carl Barks",
@@ -6502,7 +6527,8 @@
     },
     {
       "stories": [
-        "sonofthesun"
+        "sonofthesun",
+        "cashflow87"
       ],
       "title": "Walt Disney's Uncle Scrooge and Donald Duck: The Son of the Sun",
       "author": "Don Rosa",
@@ -7320,6 +7346,6489 @@
       "publisher": "Image Comics",
       "format": "Paperback",
       "amazon_asin": "1534322477"
+    },
+    {
+      "stories": [
+        "cyberforce"
+      ],
+      "title": "Complete Cyberforce, Volume 1",
+      "author": "Marc Silvestri, Eric Silvestri",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534322213"
+    },
+    {
+      "stories": [
+        "witchblade"
+      ],
+      "title": "The Complete Witchblade, Volume 1",
+      "author": "David Wohl, Brian Haberlin, Michael Turner",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534316450"
+    },
+    {
+      "stories": [
+        "darkness96"
+      ],
+      "title": "The Complete Darkness, Volume 1",
+      "author": "Garth Ennis, Marc Silvestri",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534317945"
+    },
+    {
+      "stories": [
+        "fathom"
+      ],
+      "title": "Fathom, Vol. 1",
+      "author": "Michael Turner",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582402108"
+    },
+    {
+      "stories": [
+        "risingstars"
+      ],
+      "title": "Rising Stars Compendium",
+      "author": "J. Michael Straczynski",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152460"
+    },
+    {
+      "stories": [
+        "tombrider"
+      ],
+      "title": "Tomb Raider Colossal Collection Volume 1",
+      "author": "Dan Jurgens, Andy Park",
+      "publisher": "Dark Horse Books",
+      "format": "Hardcover",
+      "amazon_asin": "1506746071"
+    },
+    {
+      "stories": [
+        "aphroditeix"
+      ],
+      "title": "Aphrodite IX: Time Out of Mind",
+      "author": "David Wohl, David Finch",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582403724"
+    },
+    {
+      "stories": [
+        "magdalena"
+      ],
+      "title": "Magdalena Origins, Volume 1",
+      "author": "Malachy Coney, Marcia Chen, Joe Benitez",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152452"
+    },
+    {
+      "stories": [
+        "midnightnation"
+      ],
+      "title": "Midnight Nation",
+      "author": "J. Michael Straczynski, Gary Frank",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582404607"
+    },
+    {
+      "stories": [
+        "wanted03"
+      ],
+      "title": "Wanted",
+      "author": "Mark Millar, J.G. Jones",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534309160"
+    },
+    {
+      "stories": [
+        "meridian00"
+      ],
+      "title": "Meridian, Vol. 1: Flying Solo",
+      "author": "Barbara Kesel, Joshua Middleton",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484031"
+    },
+    {
+      "stories": [
+        "mystic00"
+      ],
+      "title": "Mystic, Vol. 1: Rite of Passage",
+      "author": "Ron Marz, Brandon Peterson",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484007"
+    },
+    {
+      "stories": [
+        "scion00"
+      ],
+      "title": "Scion, Vol. 1: Conflict of Conscience",
+      "author": "Ron Marz, Jim Cheung",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484023"
+    },
+    {
+      "stories": [
+        "sigil00"
+      ],
+      "title": "Sigil, Vol. 1: Mark of Power",
+      "author": "Barbara Kesel, Ben Lai",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484015"
+    },
+    {
+      "stories": [
+        "thefirst00"
+      ],
+      "title": "The First, Vol. 1: Two Houses Divided",
+      "author": "Barbara Kesel, Bart Sears",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "193148404X"
+    },
+    {
+      "stories": [
+        "crux01"
+      ],
+      "title": "Crux, Vol. 1: Atlantis Rising",
+      "author": "Mark Waid, Steve Epting",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484147"
+    },
+    {
+      "stories": [
+        "ruse01"
+      ],
+      "title": "Ruse, Vol. 1: Enter the Detective",
+      "author": "Mark Waid, Butch Guice",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484198"
+    },
+    {
+      "stories": [
+        "sojourn01"
+      ],
+      "title": "Sojourn, Vol. 1: From the Ashes",
+      "author": "Ron Marz, Greg Land",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484155"
+    },
+    {
+      "stories": [
+        "negation01"
+      ],
+      "title": "Negation, Vol. 1: Bohica!",
+      "author": "Tony Bedard, Paul Pelletier",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484309"
+    },
+    {
+      "stories": [
+        "wayoftherat02"
+      ],
+      "title": "Way of the Rat, Vol. 1: Walls of Zhumar",
+      "author": "Chuck Dixon, Jeff Johnson",
+      "publisher": "CrossGen Comics",
+      "format": "Paperback",
+      "amazon_asin": "1931484511"
+    },
+    {
+      "stories": [
+        "namor",
+        "torch",
+        "clash"
+      ],
+      "title": "Golden Age Marvel Comics Omnibus Vol. 1",
+      "author": "Bill Everett, Carl Burgos, Paul Gustavson",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302918974"
+    },
+    {
+      "stories": [
+        "cap"
+      ],
+      "title": "Golden Age Captain America Omnibus Vol. 1",
+      "author": "Joe Simon, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302926691"
+    },
+    {
+      "stories": [
+        "squad"
+      ],
+      "title": "Marvel Masterworks: Golden Age All-Winners Vol. 4",
+      "author": "Bill Finger, Syd Shores, Al Avison",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "0785133593"
+    },
+    {
+      "stories": [
+        "youngmen"
+      ],
+      "title": "Marvel Masterworks: Atlas Era Heroes Vol. 1",
+      "author": "Stan Lee, Bill Everett, John Romita Sr.",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "078512408X"
+    },
+    {
+      "stories": [
+        "cyborg009"
+      ],
+      "title": "Cyborg 009, Vol. 1",
+      "author": "Shotaro Ishinomori",
+      "publisher": "TOKYOPOP",
+      "format": "Paperback",
+      "amazon_asin": "1591826764"
+    },
+    {
+      "stories": [
+        "gto"
+      ],
+      "title": "GTO: Great Teacher Onizuka, Vol. 1",
+      "author": "Toru Fujisawa",
+      "publisher": "TOKYOPOP",
+      "format": "Paperback",
+      "amazon_asin": "1931514933"
+    },
+    {
+      "stories": [
+        "catseye81"
+      ],
+      "title": "Cat's Eye: Omnibus Volume 1",
+      "author": "Tsukasa Hojo",
+      "publisher": "Abrams ComicArts",
+      "format": "Paperback",
+      "amazon_asin": "1419785923"
+    },
+    {
+      "stories": [
+        "doraemon"
+      ],
+      "title": "Doraemon, Vol. 1",
+      "author": "Fujiko F. Fujio",
+      "publisher": "Shogakukan",
+      "format": "Kindle",
+      "amazon_asin": "B00GTG4776"
+    },
+    {
+      "stories": [
+        "chihayafuru"
+      ],
+      "title": "Chihayafuru, Vol. 1 (Kodansha Bilingual Comics)",
+      "author": "Yuki Suetsugu",
+      "publisher": "Kodansha",
+      "format": "Paperback",
+      "amazon_asin": "4062501503"
+    },
+    {
+      "stories": [
+        "hajimenoippo"
+      ],
+      "title": "Hajime no Ippo: Fighting Spirit! Omnibus 1 (Volumes 1-3)",
+      "author": "George Morikawa",
+      "publisher": "Kodansha Comics",
+      "format": "Paperback",
+      "amazon_asin": "B0HTDCBCDH"
+    },
+    {
+      "stories": [
+        "kinnikuman"
+      ],
+      "title": "Kinnikuman (M.U.S.C.L.E.) Book 1: Road to the Championship Saga",
+      "author": "Yudetamago",
+      "publisher": "Lulu.com",
+      "format": "Paperback",
+      "amazon_asin": "1300963190"
+    },
+    {
+      "stories": [
+        "concrete87"
+      ],
+      "title": "Concrete, Volume 1: Depths",
+      "author": "Paul Chadwick",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593073437"
+    },
+    {
+      "stories": [
+        "aliens88"
+      ],
+      "title": "Aliens: The Original Years Omnibus Vol. 1",
+      "author": "Mark Verheiden, Mark A. Nelson",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302928155"
+    },
+    {
+      "stories": [
+        "predator89"
+      ],
+      "title": "Predator: The Original Years Omnibus Vol. 1",
+      "author": "Mark Verheiden, Chris Warner",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302928961"
+    },
+    {
+      "stories": [
+        "givemeliberty",
+        "marthawashington"
+      ],
+      "title": "The Life and Times of Martha Washington in the Twenty-First Century",
+      "author": "Frank Miller, Dave Gibbons",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506705391"
+    },
+    {
+      "stories": [
+        "hardboiled"
+      ],
+      "title": "Hard Boiled (Second Edition)",
+      "author": "Frank Miller, Geof Darrow",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506731090"
+    },
+    {
+      "stories": [
+        "darkempire"
+      ],
+      "title": "Star Wars Legends Epic Collection: The New Republic Vol. 5",
+      "author": "Tom Veitch, Cam Kennedy",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302926985"
+    },
+    {
+      "stories": [
+        "themask91"
+      ],
+      "title": "The Mask Omnibus Volume 1 (Second Edition)",
+      "author": "John Arcudi, Doug Mahnke",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506712533"
+    },
+    {
+      "stories": [
+        "nextmen"
+      ],
+      "title": "John Byrne's Compleat Next Men, Vol. 1",
+      "author": "John Byrne",
+      "publisher": "IDW Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1600101739"
+    },
+    {
+      "stories": [
+        "dametokillfor"
+      ],
+      "title": "Frank Miller's Sin City Volume 2: A Dame to Kill For (Fourth Edition)",
+      "author": "Frank Miller",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506722830"
+    },
+    {
+      "stories": [
+        "bigguy"
+      ],
+      "title": "The Big Guy and Rusty the Boy Robot (Second Edition)",
+      "author": "Frank Miller, Geof Darrow",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506731112"
+    },
+    {
+      "stories": [
+        "ghostdh"
+      ],
+      "title": "Ghost Omnibus Volume 1",
+      "author": "Eric Luke, Adam Hughes",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593079923"
+    },
+    {
+      "stories": [
+        "yellowbastard"
+      ],
+      "title": "Frank Miller's Sin City Volume 4: That Yellow Bastard (Fourth Edition)",
+      "author": "Frank Miller",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506722857"
+    },
+    {
+      "stories": [
+        "grasscutter"
+      ],
+      "title": "Usagi Yojimbo Volume 12: Grasscutter",
+      "author": "Stan Sakai",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1569714134"
+    },
+    {
+      "stories": [
+        "threehundred"
+      ],
+      "title": "300",
+      "author": "Frank Miller, Lynn Varley",
+      "publisher": "Dark Horse Books",
+      "format": "Hardcover",
+      "amazon_asin": "1569714029"
+    },
+    {
+      "stories": [
+        "criminalmacabre"
+      ],
+      "title": "Criminal Macabre Omnibus Volume 1",
+      "author": "Steve Niles, Ben Templesmith",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1595827463"
+    },
+    {
+      "stories": [
+        "bprd"
+      ],
+      "title": "B.P.R.D. Omnibus Volume 1",
+      "author": "Mike Mignola, John Arcudi, Guy Davis",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506729495"
+    },
+    {
+      "stories": [
+        "conan04"
+      ],
+      "title": "Conan Volume 1: The Frost Giant's Daughter and Other Stories",
+      "author": "Kurt Busiek, Cary Nord",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593073011"
+    },
+    {
+      "stories": [
+        "serenity"
+      ],
+      "title": "Serenity: Those Left Behind",
+      "author": "Joss Whedon, Brett Matthews, Will Conrad",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593074492"
+    },
+    {
+      "stories": [
+        "kotor"
+      ],
+      "title": "Star Wars Legends Epic Collection: The Old Republic Vol. 1",
+      "author": "John Jackson Miller, Brian Ching",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957864"
+    },
+    {
+      "stories": [
+        "buffyseason8"
+      ],
+      "title": "Buffy the Vampire Slayer Season 8, Volume 1: The Long Way Home",
+      "author": "Joss Whedon, Georges Jeanty",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593078226"
+    },
+    {
+      "stories": [
+        "empowered"
+      ],
+      "title": "Empowered, Volume 1",
+      "author": "Adam Warren",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "159307672X"
+    },
+    {
+      "stories": [
+        "lobsterjohnson"
+      ],
+      "title": "Lobster Johnson Volume 1: The Iron Prometheus",
+      "author": "Mike Mignola, Jason Armstrong",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593079753"
+    },
+    {
+      "stories": [
+        "umbrellaacademy"
+      ],
+      "title": "The Umbrella Academy Volume 1: Apocalypse Suite",
+      "author": "Gerard Way, Gabriel Bá",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1593079788"
+    },
+    {
+      "stories": [
+        "abesapien"
+      ],
+      "title": "Abe Sapien Volume 1: The Drowning",
+      "author": "Mike Mignola, Jason Shawn Alexander",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1595821856"
+    },
+    {
+      "stories": [
+        "crookedman08"
+      ],
+      "title": "Hellboy: The Complete Short Stories Volume 1",
+      "author": "Mike Mignola, Richard Corben",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506706649"
+    },
+    {
+      "stories": [
+        "beastsofburden"
+      ],
+      "title": "Beasts of Burden: Animal Rites",
+      "author": "Evan Dorkin, Jill Thompson",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506706363"
+    },
+    {
+      "stories": [
+        "baltimore"
+      ],
+      "title": "Baltimore Omnibus Volume 1",
+      "author": "Mike Mignola, Christopher Golden, Ben Stenbeck",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "150673569X"
+    },
+    {
+      "stories": [
+        "bprdhellonearth"
+      ],
+      "title": "B.P.R.D.: Hell on Earth Volume 1: New World",
+      "author": "Mike Mignola, John Arcudi, Guy Davis",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1595827072"
+    },
+    {
+      "stories": [
+        "thestrain"
+      ],
+      "title": "The Strain, Volume 1",
+      "author": "David Lapham, Guillermo del Toro, Chuck Hogan, Mike Huddleston",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1616550325"
+    },
+    {
+      "stories": [
+        "avatarpromise"
+      ],
+      "title": "Avatar: The Last Airbender — The Promise Omnibus",
+      "author": "Gene Luen Yang, Gurihiru",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506717845"
+    },
+    {
+      "stories": [
+        "mindmgmt"
+      ],
+      "title": "MIND MGMT Omnibus Part 1",
+      "author": "Matt Kindt",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506704603"
+    },
+    {
+      "stories": [
+        "residentalien"
+      ],
+      "title": "Resident Alien Omnibus Volume 1",
+      "author": "Peter Hogan, Steve Parkhouse",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506720439"
+    },
+    {
+      "stories": [
+        "themassive"
+      ],
+      "title": "The Massive Omnibus Volume 1",
+      "author": "Brian Wood, Kristian Donaldson",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506713327"
+    },
+    {
+      "stories": [
+        "witcher"
+      ],
+      "title": "The Witcher Volume 1: House of Glass",
+      "author": "Paul Tobin, Joe Querio",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1616554746"
+    },
+    {
+      "stories": [
+        "harrowcounty"
+      ],
+      "title": "Harrow County Omnibus Volume 1",
+      "author": "Cullen Bunn, Tyler Crook",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506719910"
+    },
+    {
+      "stories": [
+        "ladykiller"
+      ],
+      "title": "Lady Killer Library Edition",
+      "author": "Joëlle Jones, Jamie S. Rich",
+      "publisher": "Dark Horse Books",
+      "format": "Hardcover",
+      "amazon_asin": "1506716520"
+    },
+    {
+      "stories": [
+        "blackhammer"
+      ],
+      "title": "Black Hammer Omnibus, Volume 1",
+      "author": "Jeff Lemire, Dean Ormston",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506731465"
+    },
+    {
+      "stories": [
+        "depth"
+      ],
+      "title": "Dept. H Omnibus Volume 1",
+      "author": "Matt Kindt",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "150671093X"
+    },
+    {
+      "stories": [
+        "ether16"
+      ],
+      "title": "Ether Volume 1: Death of the Last Golden Blaze",
+      "author": "Matt Kindt, David Rubín",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506701744"
+    },
+    {
+      "stories": [
+        "korraturf"
+      ],
+      "title": "The Legend of Korra: Turf Wars Omnibus",
+      "author": "Michael Dante DiMartino, Irene Koh",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506733883"
+    },
+    {
+      "stories": [
+        "doctorstar"
+      ],
+      "title": "Doctor Star & the Kingdom of Lost Tomorrows",
+      "author": "Jeff Lemire, Max Fiumara",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506706592"
+    },
+    {
+      "stories": [
+        "strangerthings"
+      ],
+      "title": "Stranger Things: The Other Side",
+      "author": "Jody Houser, Stefano Martino",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506709761"
+    },
+    {
+      "stories": [
+        "berserkerunbound"
+      ],
+      "title": "Berserker Unbound",
+      "author": "Jeff Lemire, Mike Deodato Jr.",
+      "publisher": "Dark Horse Books",
+      "format": "Hardcover",
+      "amazon_asin": "1506713378"
+    },
+    {
+      "stories": [
+        "thespirit"
+      ],
+      "title": "The Best of the Spirit",
+      "author": "Will Eisner",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401207553"
+    },
+    {
+      "stories": [
+        "talesfromthecrypt"
+      ],
+      "title": "The EC Archives: Tales from the Crypt Volume 1",
+      "author": "Al Feldstein, Jack Davis, Johnny Craig",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506721117"
+    },
+    {
+      "stories": [
+        "weirdscience"
+      ],
+      "title": "The EC Archives: Weird Science Volume 1",
+      "author": "Al Feldstein, Wally Wood, Harvey Kurtzman",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506721184"
+    },
+    {
+      "stories": [
+        "mad1"
+      ],
+      "title": "The MAD Archives Volume 1",
+      "author": "Harvey Kurtzman, Wally Wood, Jack Davis",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1563898160"
+    },
+    {
+      "stories": [
+        "zapcomix"
+      ],
+      "title": "The Complete Zap Comix",
+      "author": "Robert Crumb, S. Clay Wilson, Gilbert Shelton",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606997874"
+    },
+    {
+      "stories": [
+        "americansplendor"
+      ],
+      "title": "American Splendor: The Life and Times of Harvey Pekar",
+      "author": "Harvey Pekar, Robert Crumb",
+      "publisher": "Ballantine Books",
+      "format": "Paperback",
+      "amazon_asin": "0345468309"
+    },
+    {
+      "stories": [
+        "cerebus"
+      ],
+      "title": "Cerebus",
+      "author": "Dave Sim",
+      "publisher": "Aardvark-Vanaheim",
+      "format": "Paperback",
+      "amazon_asin": "0919359086"
+    },
+    {
+      "stories": [
+        "contractwithgod"
+      ],
+      "title": "A Contract with God",
+      "author": "Will Eisner",
+      "publisher": "W. W. Norton & Company",
+      "format": "Paperback",
+      "amazon_asin": "039332804X"
+    },
+    {
+      "stories": [
+        "elfquest"
+      ],
+      "title": "The Complete Elfquest Volume 1",
+      "author": "Wendy Pini, Richard Pini",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "161655407X"
+    },
+    {
+      "stories": [
+        "highsociety"
+      ],
+      "title": "Cerebus: High Society",
+      "author": "Dave Sim",
+      "publisher": "Aardvark-Vanaheim",
+      "format": "Paperback",
+      "amazon_asin": "0919359078"
+    },
+    {
+      "stories": [
+        "nexus81"
+      ],
+      "title": "Nexus Omnibus Volume 1",
+      "author": "Mike Baron, Steve Rude",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1616550341"
+    },
+    {
+      "stories": [
+        "grendel"
+      ],
+      "title": "Grendel Omnibus Volume 1: Hunter Rose (Second Edition)",
+      "author": "Matt Wagner",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506732305"
+    },
+    {
+      "stories": [
+        "groo"
+      ],
+      "title": "The Groo Chronicles",
+      "author": "Sergio Aragonés, Mark Evanier",
+      "publisher": "Graphitti Designs",
+      "format": "Hardcover",
+      "amazon_asin": "0936211180"
+    },
+    {
+      "stories": [
+        "loveandrockets"
+      ],
+      "title": "Maggie the Mechanic: A Love and Rockets Book",
+      "author": "Jaime Hernandez",
+      "publisher": "Fantagraphics",
+      "format": "Paperback",
+      "amazon_asin": "1560977841"
+    },
+    {
+      "stories": [
+        "rocketeer"
+      ],
+      "title": "The Rocketeer: The Complete Adventures",
+      "author": "Dave Stevens",
+      "publisher": "IDW Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1631402277"
+    },
+    {
+      "stories": [
+        "americanflagg"
+      ],
+      "title": "American Flagg! Volume 1",
+      "author": "Howard Chaykin",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582404186"
+    },
+    {
+      "stories": [
+        "palomar"
+      ],
+      "title": "Heartbreak Soup: A Love and Rockets Book",
+      "author": "Gilbert Hernandez",
+      "publisher": "Fantagraphics",
+      "format": "Paperback",
+      "amazon_asin": "1560977833"
+    },
+    {
+      "stories": [
+        "grimjack"
+      ],
+      "title": "GrimJack Omnibus Volume 1",
+      "author": "John Ostrander, Timothy Truman",
+      "publisher": "IDW Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1600106013"
+    },
+    {
+      "stories": [
+        "mage1"
+      ],
+      "title": "Mage: The Hero Discovered, Book One",
+      "author": "Matt Wagner",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582403880"
+    },
+    {
+      "stories": [
+        "zot84"
+      ],
+      "title": "Zot!: The Complete Black and White Collection",
+      "author": "Scott McCloud",
+      "publisher": "HarperCollins",
+      "format": "Paperback",
+      "amazon_asin": "0061537276"
+    },
+    {
+      "stories": [
+        "miracleman",
+        "olympus"
+      ],
+      "title": "Miracleman Omnibus",
+      "author": "Alan Moore, Garry Leach, Alan Davis, John Totleben",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "130294729X"
+    },
+    {
+      "stories": [
+        "usagi87"
+      ],
+      "title": "Usagi Yojimbo Book 2: Samurai",
+      "author": "Stan Sakai",
+      "publisher": "Fantagraphics",
+      "format": "Paperback",
+      "amazon_asin": "0930193881"
+    },
+    {
+      "stories": [
+        "deathofspeedy"
+      ],
+      "title": "The Girl from H.O.P.P.E.R.S.: A Love and Rockets Book",
+      "author": "Jaime Hernandez",
+      "publisher": "Fantagraphics",
+      "format": "Paperback",
+      "amazon_asin": "1560978511"
+    },
+    {
+      "stories": [
+        "thetick"
+      ],
+      "title": "The Tick: The Complete Edlund",
+      "author": "Ben Edlund",
+      "publisher": "New England Comics",
+      "format": "Paperback",
+      "amazon_asin": "B0056IM8OC"
+    },
+    {
+      "stories": [
+        "eightball"
+      ],
+      "title": "The Complete Eightball 1-18",
+      "author": "Daniel Clowes",
+      "publisher": "Fantagraphics",
+      "format": "Paperback",
+      "amazon_asin": "1683965507"
+    },
+    {
+      "stories": [
+        "thecrow"
+      ],
+      "title": "The Crow: Special Edition",
+      "author": "James O'Barr",
+      "publisher": "Gallery Books",
+      "format": "Paperback",
+      "amazon_asin": "1451627254"
+    },
+    {
+      "stories": [
+        "madman"
+      ],
+      "title": "Madman Library Edition Volume 1",
+      "author": "Mike Allred",
+      "publisher": "Dark Horse Books",
+      "format": "Hardcover",
+      "amazon_asin": "150672244X"
+    },
+    {
+      "stories": [
+        "xomanowar92"
+      ],
+      "title": "X-O Manowar Classic Omnibus Volume 1",
+      "author": "Jim Shooter, Bob Layton",
+      "publisher": "Valiant Entertainment",
+      "format": "Hardcover",
+      "amazon_asin": "1939346304"
+    },
+    {
+      "stories": [
+        "strangersinparadise"
+      ],
+      "title": "Strangers in Paradise Omnibus",
+      "author": "Terry Moore",
+      "publisher": "Abstract Studio",
+      "format": "Paperback",
+      "amazon_asin": "1892597543"
+    },
+    {
+      "stories": [
+        "straybullets"
+      ],
+      "title": "Stray Bullets: Uber Alles Edition",
+      "author": "David Lapham",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607069474"
+    },
+    {
+      "stories": [
+        "leagueextraordinary"
+      ],
+      "title": "The League of Extraordinary Gentlemen, Volume 1",
+      "author": "Alan Moore, Kevin O'Neill",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563898586"
+    },
+    {
+      "stories": [
+        "thegoon"
+      ],
+      "title": "The Goon: Bunch of Old Crap Omnibus Volume 1",
+      "author": "Eric Powell",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "150674687X"
+    },
+    {
+      "stories": [
+        "blacksad"
+      ],
+      "title": "Blacksad",
+      "author": "Juan Díaz Canales, Juanjo Guarnido",
+      "publisher": "Dark Horse Books",
+      "format": "Hardcover",
+      "amazon_asin": "159582393X"
+    },
+    {
+      "stories": [
+        "jimmycorrigan"
+      ],
+      "title": "Jimmy Corrigan: The Smartest Kid on Earth",
+      "author": "Chris Ware",
+      "publisher": "Pantheon Books",
+      "format": "Paperback",
+      "amazon_asin": "0375714545"
+    },
+    {
+      "stories": [
+        "bonecrown"
+      ],
+      "title": "Bone, Vol. 9: Crown of Horns",
+      "author": "Jeff Smith",
+      "publisher": "Graphix",
+      "format": "Paperback",
+      "amazon_asin": "0439706327"
+    },
+    {
+      "stories": [
+        "americanbornchinese"
+      ],
+      "title": "American Born Chinese",
+      "author": "Gene Luen Yang",
+      "publisher": "First Second",
+      "format": "Paperback",
+      "amazon_asin": "1596431520"
+    },
+    {
+      "stories": [
+        "criminal"
+      ],
+      "title": "Criminal, Vol. 1: Coward",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632151707"
+    },
+    {
+      "stories": [
+        "mouseguard"
+      ],
+      "title": "Mouse Guard: Fall 1152",
+      "author": "David Petersen",
+      "publisher": "Archaia",
+      "format": "Hardcover",
+      "amazon_asin": "1932386572"
+    },
+    {
+      "stories": [
+        "theboys"
+      ],
+      "title": "The Boys Omnibus Volume 1",
+      "author": "Garth Ennis, Darick Robertson",
+      "publisher": "Dynamite Entertainment",
+      "format": "Paperback",
+      "amazon_asin": "1524108596"
+    },
+    {
+      "stories": [
+        "essexcounty"
+      ],
+      "title": "The Complete Essex County",
+      "author": "Jeff Lemire",
+      "publisher": "Top Shelf Productions",
+      "format": "Paperback",
+      "amazon_asin": "160309038X"
+    },
+    {
+      "stories": [
+        "amulet08"
+      ],
+      "title": "Amulet, Book 1: The Stonekeeper",
+      "author": "Kazu Kibuishi",
+      "publisher": "Graphix",
+      "format": "Paperback",
+      "amazon_asin": "0439846811"
+    },
+    {
+      "stories": [
+        "lockeandkey"
+      ],
+      "title": "Locke & Key, Vol. 1: Welcome to Lovecraft",
+      "author": "Joe Hill, Gabriel Rodríguez",
+      "publisher": "IDW Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1600103847"
+    },
+    {
+      "stories": [
+        "asteriospolyp"
+      ],
+      "title": "Asterios Polyp",
+      "author": "David Mazzucchelli",
+      "publisher": "Pantheon Books",
+      "format": "Hardcover",
+      "amazon_asin": "0307377326"
+    },
+    {
+      "stories": [
+        "irredeemable"
+      ],
+      "title": "The Complete Irredeemable",
+      "author": "Mark Waid, Peter Krause",
+      "publisher": "BOOM! Studios",
+      "format": "Paperback",
+      "amazon_asin": "1684159199"
+    },
+    {
+      "stories": [
+        "parkerhunter"
+      ],
+      "title": "Richard Stark's Parker: The Hunter",
+      "author": "Darwyn Cooke",
+      "publisher": "IDW Publishing",
+      "format": "Hardcover",
+      "amazon_asin": "1600104932"
+    },
+    {
+      "stories": [
+        "sixthgun"
+      ],
+      "title": "The Sixth Gun, Vol. 1: Cold Dead Fingers",
+      "author": "Cullen Bunn, Brian Hurtt",
+      "publisher": "Oni Press",
+      "format": "Paperback",
+      "amazon_asin": "1934964603"
+    },
+    {
+      "stories": [
+        "smile10"
+      ],
+      "title": "Smile",
+      "author": "Raina Telgemeier",
+      "publisher": "Graphix",
+      "format": "Paperback",
+      "amazon_asin": "0545132061"
+    },
+    {
+      "stories": [
+        "buildingstories"
+      ],
+      "title": "Building Stories",
+      "author": "Chris Ware",
+      "publisher": "Pantheon Books",
+      "format": "Hardcover",
+      "amazon_asin": "0375424334"
+    },
+    {
+      "stories": [
+        "klaus"
+      ],
+      "title": "Klaus",
+      "author": "Grant Morrison, Dan Mora",
+      "publisher": "BOOM! Studios",
+      "format": "Paperback",
+      "amazon_asin": "1608869032"
+    },
+    {
+      "stories": [
+        "coda18"
+      ],
+      "title": "Coda, Vol. 1",
+      "author": "Simon Spurrier, Matías Bergara",
+      "publisher": "BOOM! Studios",
+      "format": "Paperback",
+      "amazon_asin": "1684153212"
+    },
+    {
+      "stories": [
+        "brzrkr"
+      ],
+      "title": "BRZRKR, Vol. 1",
+      "author": "Keanu Reeves, Matt Kindt, Ron Garney",
+      "publisher": "BOOM! Studios",
+      "format": "Paperback",
+      "amazon_asin": "1684156858"
+    },
+    {
+      "stories": [
+        "foreignlegion"
+      ],
+      "title": "Walt Disney's Mickey Mouse, Vol. 4: House of the Seven Haunts",
+      "author": "Floyd Gottfredson",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606995758"
+    },
+    {
+      "stories": [
+        "phantomblot"
+      ],
+      "title": "Walt Disney's Mickey Mouse, Vol. 5: Outwits the Phantom Blot",
+      "author": "Floyd Gottfredson",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "160699736X"
+    },
+    {
+      "stories": [
+        "mickeygleam"
+      ],
+      "title": "Walt Disney's Mickey Mouse, Vol. 6: Lost in Lands of Long Ago",
+      "author": "Floyd Gottfredson",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606997823"
+    },
+    {
+      "stories": [
+        "plainawful"
+      ],
+      "title": "Walt Disney's Uncle Scrooge and Donald Duck: Return to Plain Awful",
+      "author": "Don Rosa",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606997807"
+    },
+    {
+      "stories": [
+        "universalsolvent"
+      ],
+      "title": "Walt Disney's Uncle Scrooge and Donald Duck: The Universal Solvent",
+      "author": "Don Rosa",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606999613"
+    },
+    {
+      "stories": [
+        "blackknight",
+        "kalevala"
+      ],
+      "title": "Walt Disney's Uncle Scrooge and Donald Duck: Escape from Forbidden Valley",
+      "author": "Don Rosa",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "168396053X"
+    },
+    {
+      "stories": [
+        "templars"
+      ],
+      "title": "Walt Disney's Uncle Scrooge and Donald Duck: The Three Caballeros Ride Again",
+      "author": "Don Rosa",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683961021"
+    },
+    {
+      "stories": [
+        "letterfromhome"
+      ],
+      "title": "Walt Disney's Uncle Scrooge and Donald Duck: The Old Castle's Other Secret",
+      "author": "Don Rosa",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "168396134X"
+    },
+    {
+      "stories": [
+        "terrorriver"
+      ],
+      "title": "Walt Disney's Donald Duck: Maharajah Donald",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683969006"
+    },
+    {
+      "stories": [
+        "bear",
+        "grotto",
+        "volcanovalley"
+      ],
+      "title": "Walt Disney's Donald Duck: Christmas on Bear Mountain",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606996975"
+    },
+    {
+      "stories": [
+        "oldcastle",
+        "bulletvalley",
+        "winterwager"
+      ],
+      "title": "Walt Disney's Donald Duck: The Old Castle's Secret",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606996533"
+    },
+    {
+      "stories": [
+        "trailoftheunicorn",
+        "lucknorth"
+      ],
+      "title": "Walt Disney's Donald Duck: Trail of the Unicorn",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606997416"
+    },
+    {
+      "stories": [
+        "pixilatedparrot",
+        "persia",
+        "vacation50"
+      ],
+      "title": "Walt Disney's Donald Duck: The Pixilated Parrot",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "160699834X"
+    },
+    {
+      "stories": [
+        "beagles",
+        "financialfable",
+        "oldcalifornia"
+      ],
+      "title": "Walt Disney's Donald Duck: Terror of the Beagle Boys",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606999206"
+    },
+    {
+      "stories": [
+        "shacktown",
+        "goldenhelmet",
+        "gildedman",
+        "gyro52"
+      ],
+      "title": "Walt Disney's Donald Duck: A Christmas for Shacktown",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "160699574X"
+    },
+    {
+      "stories": [
+        "trickortreat52",
+        "flipdecision"
+      ],
+      "title": "Walt Disney's Donald Duck: Trick or Treat",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1606998749"
+    },
+    {
+      "stories": [
+        "landbeneath",
+        "secondrichest"
+      ],
+      "title": "Walt Disney's Uncle Scrooge: The Lost Crown of Genghis Khan",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683960130"
+    },
+    {
+      "stories": [
+        "forbiddenvalley"
+      ],
+      "title": "Walt Disney's Donald Duck: The Black Pearls of Tabu Yama",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683961234"
+    },
+    {
+      "stories": [
+        "crownmayas"
+      ],
+      "title": "Walt Disney's Uncle Scrooge: The Mines of King Solomon",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683961870"
+    },
+    {
+      "stories": [
+        "twentyfourcarat"
+      ],
+      "title": "Walt Disney's Uncle Scrooge: The Twenty-Four Carat Moon",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683962915"
+    },
+    {
+      "stories": [
+        "islandinsky"
+      ],
+      "title": "Walt Disney's Uncle Scrooge: Island in the Sky",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683964012"
+    },
+    {
+      "stories": [
+        "magica"
+      ],
+      "title": "Walt Disney's Uncle Scrooge: The Golden Nugget Boat",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683965655"
+    },
+    {
+      "stories": [
+        "caveofalibaba"
+      ],
+      "title": "Walt Disney's Uncle Scrooge: Cave of Ali Baba",
+      "author": "Carl Barks",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683967631"
+    },
+    {
+      "stories": [
+        "statusseeker"
+      ],
+      "title": "Disney Presents Carl Barks' Greatest DuckTales Stories, Vol. 2",
+      "author": "Carl Barks",
+      "publisher": "Gemstone Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1888472383"
+    },
+    {
+      "stories": [
+        "microducks"
+      ],
+      "title": "Disney Presents Carl Barks' Greatest DuckTales Stories, Vol. 1",
+      "author": "Carl Barks",
+      "publisher": "Gemstone Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1888472367"
+    },
+    {
+      "stories": [
+        "dragon"
+      ],
+      "title": "Savage Dragon, Vol. 1: Baptism of Fire",
+      "author": "Erik Larsen",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582401659"
+    },
+    {
+      "stories": [
+        "shadowhawk"
+      ],
+      "title": "Shadowhawk Chronicles, Vol. 1",
+      "author": "Jim Valentino",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607062674"
+    },
+    {
+      "stories": [
+        "wildcats"
+      ],
+      "title": "WildC.A.T.s Compendium One",
+      "author": "Jim Lee, Brandon Choi",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779526024"
+    },
+    {
+      "stories": [
+        "youngblood"
+      ],
+      "title": "Youngblood: Vault Edition, Vol. 1",
+      "author": "Rob Liefeld",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534328114"
+    },
+    {
+      "stories": [
+        "deathblow93"
+      ],
+      "title": "Deathblow: The Deluxe Edition",
+      "author": "Jim Lee, Brandon Choi, Tim Sale",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401247601"
+    },
+    {
+      "stories": [
+        "shamanstears"
+      ],
+      "title": "Shaman's Tears",
+      "author": "Mike Grell",
+      "publisher": "IDW Publishing",
+      "format": "Paperback",
+      "amazon_asin": "1613770952"
+    },
+    {
+      "stories": [
+        "spawn9",
+        "spawn10"
+      ],
+      "title": "Spawn Compendium, Vol. 1",
+      "author": "Todd McFarlane, Neil Gaiman, Dave Sim",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534319352"
+    },
+    {
+      "stories": [
+        "spawn100"
+      ],
+      "title": "Spawn Compendium, Vol. 2",
+      "author": "Todd McFarlane, Greg Capullo",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534320954"
+    },
+    {
+      "stories": [
+        "themaxx"
+      ],
+      "title": "The Maxx: Maxximized, Vol. 1",
+      "author": "Sam Kieth, William Messner-Loebs",
+      "publisher": "IDW Publishing",
+      "format": "Hardcover",
+      "amazon_asin": "1613779593"
+    },
+    {
+      "stories": [
+        "gen13"
+      ],
+      "title": "Gen 13: Starting Over",
+      "author": "Jim Lee, Brandon Choi, J. Scott Campbell",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563895447"
+    },
+    {
+      "stories": [
+        "wetworks"
+      ],
+      "title": "Wetworks: Rebirth",
+      "author": "Whilce Portacio, Brandon Choi",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1887279334"
+    },
+    {
+      "stories": [
+        "astrocity"
+      ],
+      "title": "Astro City Metrobook, Vol. 1",
+      "author": "Kurt Busiek, Brent Anderson, Alex Ross",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534322043"
+    },
+    {
+      "stories": [
+        "dv8"
+      ],
+      "title": "DV8: Neighborhood Threat",
+      "author": "Warren Ellis, Humberto Ramos",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563899272"
+    },
+    {
+      "stories": [
+        "leaveittochance"
+      ],
+      "title": "Leave It to Chance, Vol. 1: Shaman's Rain",
+      "author": "James Robinson, Paul Smith",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582402531"
+    },
+    {
+      "stories": [
+        "stormwatch"
+      ],
+      "title": "Stormwatch, Vol. 1: Force of Nature",
+      "author": "Warren Ellis, Tom Raney",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "156389646X"
+    },
+    {
+      "stories": [
+        "supreme96"
+      ],
+      "title": "Supreme: The Story of the Year",
+      "author": "Alan Moore",
+      "publisher": "Checker Book Publishing Group",
+      "format": "Paperback",
+      "amazon_asin": "0971024952"
+    },
+    {
+      "stories": [
+        "kabuki"
+      ],
+      "title": "Kabuki: Masks of the Noh",
+      "author": "David Mack",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "158240108X"
+    },
+    {
+      "stories": [
+        "mage2"
+      ],
+      "title": "Mage: The Hero Defined",
+      "author": "Matt Wagner",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582405107"
+    },
+    {
+      "stories": [
+        "ageofbronze"
+      ],
+      "title": "Age of Bronze, Vol. 1: A Thousand Ships",
+      "author": "Eric Shanower",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534308296"
+    },
+    {
+      "stories": [
+        "battlechasers"
+      ],
+      "title": "Battle Chasers Anthology",
+      "author": "Joe Madureira",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534315225"
+    },
+    {
+      "stories": [
+        "crimson98"
+      ],
+      "title": "Crimson, Vol. 1: Loyalty and Loss",
+      "author": "Brian Augustyn, Humberto Ramos",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563895323"
+    },
+    {
+      "stories": [
+        "dangergirl"
+      ],
+      "title": "Danger Girl: The Ultimate Collection",
+      "author": "J. Scott Campbell, Andy Hartnell",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563895498"
+    },
+    {
+      "stories": [
+        "torso98"
+      ],
+      "title": "Torso",
+      "author": "Brian Michael Bendis, Marc Andreyko",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582406979"
+    },
+    {
+      "stories": [
+        "samandtwitch"
+      ],
+      "title": "Sam and Twitch: The Complete Collection, Book 1",
+      "author": "Brian Michael Bendis",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1607062402"
+    },
+    {
+      "stories": [
+        "tellos"
+      ],
+      "title": "Tellos, Vol. 1: Reluctant Heroes",
+      "author": "Todd DeZago, Mike Wieringo",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582401861"
+    },
+    {
+      "stories": [
+        "powers"
+      ],
+      "title": "Powers, Vol. 1: Who Killed Retro Girl?",
+      "author": "Brian Michael Bendis, Michael Avon Oeming",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582401837"
+    },
+    {
+      "stories": [
+        "steampunk00"
+      ],
+      "title": "Steampunk, Vol. 1: Manimatron",
+      "author": "Joe Kelly, Chris Bachalo",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563897628"
+    },
+    {
+      "stories": [
+        "noblecauses"
+      ],
+      "title": "Noble Causes, Vol. 1: In Sickness and in Health",
+      "author": "Jay Faerber",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582402930"
+    },
+    {
+      "stories": [
+        "rexmundi03"
+      ],
+      "title": "Rex Mundi Omnibus, Vol. 1",
+      "author": "Arvid Nelson, EricJ",
+      "publisher": "Dark Horse Comics",
+      "format": "Paperback",
+      "amazon_asin": "1595829636"
+    },
+    {
+      "stories": [
+        "savagedragon100"
+      ],
+      "title": "Savage Dragon Archives, Vol. 4",
+      "author": "Erik Larsen",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582408351"
+    },
+    {
+      "stories": [
+        "techjacket"
+      ],
+      "title": "Tech Jacket, Vol. 1: Lost and Found",
+      "author": "Robert Kirkman, E.J. Su",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582403147"
+    },
+    {
+      "stories": [
+        "thepro02"
+      ],
+      "title": "The Pro",
+      "author": "Garth Ennis, Amanda Conner, Jimmy Palmiotti",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "160706555X"
+    },
+    {
+      "stories": [
+        "brit"
+      ],
+      "title": "Brit, Vol. 1: Old Soldier",
+      "author": "Robert Kirkman, Tony Moore, Cliff Rathburn",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582406782"
+    },
+    {
+      "stories": [
+        "capes"
+      ],
+      "title": "Capes, Vol. 1: Punching the Clock",
+      "author": "Robert Kirkman, Mark Englert",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582407568"
+    },
+    {
+      "stories": [
+        "firebreather"
+      ],
+      "title": "Firebreather, Vol. 1: Growing Pains",
+      "author": "Phil Hester, Andy Kuhn",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582403805"
+    },
+    {
+      "stories": [
+        "invincible12"
+      ],
+      "title": "Invincible Compendium, Vol. 1",
+      "author": "Robert Kirkman, Cory Walker, Ryan Ottley",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607064111"
+    },
+    {
+      "stories": [
+        "invinciblewar",
+        "invincible61",
+        "viltrumite"
+      ],
+      "title": "Invincible Compendium, Vol. 2",
+      "author": "Robert Kirkman, Ryan Ottley",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607067722"
+    },
+    {
+      "stories": [
+        "ultra04"
+      ],
+      "title": "Ultra: Seven Days",
+      "author": "Jonathan Luna, Joshua Luna",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582404836"
+    },
+    {
+      "stories": [
+        "walkingdead13",
+        "walkingdead48"
+      ],
+      "title": "The Walking Dead Compendium, Vol. 1",
+      "author": "Robert Kirkman, Tony Moore, Charlie Adlard",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607060760"
+    },
+    {
+      "stories": [
+        "negan"
+      ],
+      "title": "The Walking Dead, Vol. 17: Something to Fear",
+      "author": "Robert Kirkman, Charlie Adlard",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607066157"
+    },
+    {
+      "stories": [
+        "fearagent"
+      ],
+      "title": "Fear Agent, Vol. 1: Final Edition",
+      "author": "Rick Remender, Tony Moore, Jerome Opena",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534307974"
+    },
+    {
+      "stories": [
+        "fell"
+      ],
+      "title": "Fell, Vol. 1: Feral City",
+      "author": "Warren Ellis, Ben Templesmith",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582406936"
+    },
+    {
+      "stories": [
+        "girls05"
+      ],
+      "title": "Girls: The Complete Collection",
+      "author": "Jonathan Luna, Joshua Luna",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607064669"
+    },
+    {
+      "stories": [
+        "godland"
+      ],
+      "title": "Godland, Vol. 1: Hello, Cosmic!",
+      "author": "Joe Casey, Tom Scioli",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582405816"
+    },
+    {
+      "stories": [
+        "casanova"
+      ],
+      "title": "Casanova, Vol. 1: Luxuria (The Complete Edition)",
+      "author": "Matt Fraction, Gabriel Ba, Fabio Moon",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1632151618"
+    },
+    {
+      "stories": [
+        "elephantmen"
+      ],
+      "title": "Elephantmen, Vol. 1: Wounded Animals",
+      "author": "Richard Starkings, Moritat",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "158240691X"
+    },
+    {
+      "stories": [
+        "phonogram"
+      ],
+      "title": "Phonogram, Vol. 1: Rue Britannia",
+      "author": "Kieron Gillen, Jamie McKelvie",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582406944"
+    },
+    {
+      "stories": [
+        "dynamo5"
+      ],
+      "title": "Dynamo 5, Vol. 1: Post-Nuclear Family",
+      "author": "Jay Faerber, Mahmud A. Asrar",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582408599"
+    },
+    {
+      "stories": [
+        "proof07"
+      ],
+      "title": "Proof, Vol. 1: Goatsucker",
+      "author": "Alex Grecian, Riley Rossmo",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582409447"
+    },
+    {
+      "stories": [
+        "thesword"
+      ],
+      "title": "The Sword, Vol. 1: Fire",
+      "author": "Joshua Luna, Jonathan Luna",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582408793"
+    },
+    {
+      "stories": [
+        "wolfman"
+      ],
+      "title": "The Astounding Wolf-Man, Vol. 1",
+      "author": "Robert Kirkman, Jason Howard",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1582408629"
+    },
+    {
+      "stories": [
+        "ikillgiants"
+      ],
+      "title": "I Kill Giants",
+      "author": "Joe Kelly, J.M. Ken Niimura",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607060922"
+    },
+    {
+      "stories": [
+        "chew"
+      ],
+      "title": "Chew, Vol. 1: Taster's Choice",
+      "author": "John Layman, Rob Guillory",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607061597"
+    },
+    {
+      "stories": [
+        "haunt"
+      ],
+      "title": "Haunt, Vol. 1",
+      "author": "Robert Kirkman, Todd McFarlane, Greg Capullo, Ryan Ottley",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607061546"
+    },
+    {
+      "stories": [
+        "morningglories"
+      ],
+      "title": "Morning Glories, Vol. 1: For a Better Future",
+      "author": "Nick Spencer, Joe Eisma",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607063077"
+    },
+    {
+      "stories": [
+        "orcstain"
+      ],
+      "title": "Orc Stain, Vol. 1",
+      "author": "James Stokoe",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "160706295X"
+    },
+    {
+      "stories": [
+        "skullkickers10"
+      ],
+      "title": "Skullkickers, Vol. 1: 1000 Opas and a Dead Body",
+      "author": "Jim Zub, Edwin Huang",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607063662"
+    },
+    {
+      "stories": [
+        "jakeellis11"
+      ],
+      "title": "Who Is Jake Ellis?, Vol. 1",
+      "author": "Nathan Edmondson, Tonci Zonjic",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607064596"
+    },
+    {
+      "stories": [
+        "lutherstrode"
+      ],
+      "title": "The Strange Talent of Luther Strode, Vol. 1",
+      "author": "Justin Jordan, Tradd Moore",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607065312"
+    },
+    {
+      "stories": [
+        "witchdoctor"
+      ],
+      "title": "Witch Doctor, Vol. 1: Under the Knife",
+      "author": "Brandon Seifert, Lukas Ketner",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607064413"
+    },
+    {
+      "stories": [
+        "bedlam12"
+      ],
+      "title": "Bedlam, Vol. 1",
+      "author": "Nick Spencer, Riley Rossmo",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607067358"
+    },
+    {
+      "stories": [
+        "fatale"
+      ],
+      "title": "Fatale, Vol. 1: Death Chases Me",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607065630"
+    },
+    {
+      "stories": [
+        "manhattanprojects"
+      ],
+      "title": "The Manhattan Projects, Vol. 1: Science. Bad.",
+      "author": "Jonathan Hickman, Nick Pitarra",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607066084"
+    },
+    {
+      "stories": [
+        "mindthegap12"
+      ],
+      "title": "Mind the Gap, Vol. 1: Intimate Strangers",
+      "author": "Jim McCann, Rodin Esquejo",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607065983"
+    },
+    {
+      "stories": [
+        "nowheremen"
+      ],
+      "title": "Nowhere Men, Vol. 1: Fates Worse Than Death",
+      "author": "Eric Stephenson, Nate Bellegarde",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607066912"
+    },
+    {
+      "stories": [
+        "peterpanzerfaust"
+      ],
+      "title": "Peter Panzerfaust, Vol. 1: The Great Escape",
+      "author": "Kurtis J. Wiebe, Tyler Jenkins",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607065827"
+    },
+    {
+      "stories": [
+        "prophet12"
+      ],
+      "title": "Prophet, Vol. 1: Remission",
+      "author": "Brandon Graham, Simon Roy",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607066114"
+    },
+    {
+      "stories": [
+        "revival12"
+      ],
+      "title": "Revival, Vol. 1: You're Among Friends",
+      "author": "Tim Seeley, Mike Norton",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607066599"
+    },
+    {
+      "stories": [
+        "alexandada13"
+      ],
+      "title": "Alex + Ada, Vol. 1",
+      "author": "Jonathan Luna, Sarah Vaughn",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632150069"
+    },
+    {
+      "stories": [
+        "blackscience"
+      ],
+      "title": "Black Science, Vol. 1: How to Fall Forever",
+      "author": "Rick Remender, Matteo Scalera",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607069679"
+    },
+    {
+      "stories": [
+        "eastofwest"
+      ],
+      "title": "East of West, Vol. 1: The Promise",
+      "author": "Jonathan Hickman, Nick Dragotta",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607067706"
+    },
+    {
+      "stories": [
+        "fiveghosts13"
+      ],
+      "title": "Five Ghosts, Vol. 1: The Haunting of Fabian Gray",
+      "author": "Frank J. Barbiere, Chris Mooneyham",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607067900"
+    },
+    {
+      "stories": [
+        "jupiterslegacy"
+      ],
+      "title": "Jupiter's Legacy, Vol. 1",
+      "author": "Mark Millar, Frank Quitely",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632153106"
+    },
+    {
+      "stories": [
+        "manifestdestiny"
+      ],
+      "title": "Manifest Destiny, Vol. 1: Flora & Fauna",
+      "author": "Chris Dingess, Matthew Roberts",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607069822"
+    },
+    {
+      "stories": [
+        "prettydeadly"
+      ],
+      "title": "Pretty Deadly, Vol. 1: The Shrike",
+      "author": "Kelly Sue DeConnick, Emma Rios",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607069628"
+    },
+    {
+      "stories": [
+        "ratqueens"
+      ],
+      "title": "Rat Queens, Vol. 1: Sass & Sorcery",
+      "author": "Kurtis J. Wiebe, Roc Upchurch",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607069458"
+    },
+    {
+      "stories": [
+        "sexcriminals"
+      ],
+      "title": "Sex Criminals, Vol. 1: One Weird Trick",
+      "author": "Matt Fraction, Chip Zdarsky",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607069466"
+    },
+    {
+      "stories": [
+        "sheltered13"
+      ],
+      "title": "Sheltered, Vol. 1",
+      "author": "Ed Brisson, Johnnie Christmas",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607068419"
+    },
+    {
+      "stories": [
+        "velvet"
+      ],
+      "title": "Velvet, Vol. 1: Before the Living End",
+      "author": "Ed Brubaker, Steve Epting",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1607069644"
+    },
+    {
+      "stories": [
+        "zero13"
+      ],
+      "title": "Zero, Vol. 1: An Emergency",
+      "author": "Ales Kot, Michael Walsh",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "160706863X"
+    },
+    {
+      "stories": [
+        "autumnlands"
+      ],
+      "title": "The Autumnlands, Vol. 1: Tooth and Claw",
+      "author": "Kurt Busiek, Benjamin Dewey",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152770"
+    },
+    {
+      "stories": [
+        "birthright14"
+      ],
+      "title": "Birthright, Vol. 1: Homecoming",
+      "author": "Joshua Williamson, Andrei Bressan",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152312"
+    },
+    {
+      "stories": [
+        "bitchplanet"
+      ],
+      "title": "Bitch Planet, Vol. 1: Extraordinary Machine",
+      "author": "Kelly Sue DeConnick, Valentine De Landro",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632153661"
+    },
+    {
+      "stories": [
+        "copperhead14"
+      ],
+      "title": "Copperhead, Vol. 1: A New Sheriff in Town",
+      "author": "Jay Faerber, Scott Godlewski",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152215"
+    },
+    {
+      "stories": [
+        "cowl14"
+      ],
+      "title": "C.O.W.L., Vol. 1: Principles of Power",
+      "author": "Kyle Higgins, Alec Siegel, Rod Reis",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632151111"
+    },
+    {
+      "stories": [
+        "deadlyclass"
+      ],
+      "title": "Deadly Class, Vol. 1: Reagan Youth",
+      "author": "Rick Remender, Wes Craig",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632150034"
+    },
+    {
+      "stories": [
+        "drifter14"
+      ],
+      "title": "Drifter, Vol. 1: Out of the Night",
+      "author": "Ivan Brandon, Nic Klein",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152819"
+    },
+    {
+      "stories": [
+        "fadeout"
+      ],
+      "title": "The Fade Out: The Complete Collection",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534308601"
+    },
+    {
+      "stories": [
+        "low14"
+      ],
+      "title": "Low, Vol. 1: The Delirium of Hope",
+      "author": "Rick Remender, Greg Tocchini",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632151944"
+    },
+    {
+      "stories": [
+        "nailbiter"
+      ],
+      "title": "Nailbiter, Vol. 1: There Will Be Blood",
+      "author": "Joshua Williamson, Mike Henderson",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "163215112X"
+    },
+    {
+      "stories": [
+        "outcast14"
+      ],
+      "title": "Outcast by Kirkman & Azaceta, Vol. 1: A Darkness Surrounds Him",
+      "author": "Robert Kirkman, Paul Azaceta",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632150530"
+    },
+    {
+      "stories": [
+        "rumble14"
+      ],
+      "title": "Rumble, Vol. 1: What Color of Darkness",
+      "author": "John Arcudi, James Harren",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632153831"
+    },
+    {
+      "stories": [
+        "saga19"
+      ],
+      "title": "Saga, Vol. 4",
+      "author": "Brian K. Vaughan, Fiona Staples",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632150778"
+    },
+    {
+      "stories": [
+        "shutter14"
+      ],
+      "title": "Shutter, Vol. 1: Wanderlost",
+      "author": "Joe Keatinge, Leila del Duca",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632151456"
+    },
+    {
+      "stories": [
+        "southernbastards"
+      ],
+      "title": "Southern Bastards, Vol. 1: Here Was a Man",
+      "author": "Jason Aaron, Jason Latour",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632150166"
+    },
+    {
+      "stories": [
+        "spread14"
+      ],
+      "title": "Spread, Vol. 1: No Hope",
+      "author": "Justin Jordan, Kyle Strahm",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152568"
+    },
+    {
+      "stories": [
+        "thehumans14"
+      ],
+      "title": "The Humans, Vol. 1: Humans for Life",
+      "author": "Keenan Marshall Keller, Tom Neely",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152592"
+    },
+    {
+      "stories": [
+        "trees"
+      ],
+      "title": "Trees, Vol. 1: In Shadows",
+      "author": "Warren Ellis, Jason Howard",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632152703"
+    },
+    {
+      "stories": [
+        "wayward"
+      ],
+      "title": "Wayward, Vol. 1: String Theory",
+      "author": "Jim Zub, Steven Cummings",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632151731"
+    },
+    {
+      "stories": [
+        "wickdiv"
+      ],
+      "title": "The Wicked + The Divine, Vol. 1: The Faust Act",
+      "author": "Kieron Gillen, Jamie McKelvie",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632150190"
+    },
+    {
+      "stories": [
+        "chrononauts"
+      ],
+      "title": "Chrononauts, Vol. 1",
+      "author": "Mark Millar, Sean Murphy",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632154064"
+    },
+    {
+      "stories": [
+        "headlopper"
+      ],
+      "title": "Head Lopper, Vol. 1: The Island or a Plague of Beasts",
+      "author": "Andrew MacLean",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632158868"
+    },
+    {
+      "stories": [
+        "huck"
+      ],
+      "title": "Huck, Vol. 1: All-American",
+      "author": "Mark Millar, Rafael Albuquerque",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632157292"
+    },
+    {
+      "stories": [
+        "ihatefairyland"
+      ],
+      "title": "I Hate Fairyland, Vol. 1: Madly Ever After",
+      "author": "Skottie Young",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632156857"
+    },
+    {
+      "stories": [
+        "injection"
+      ],
+      "title": "Injection, Vol. 1",
+      "author": "Warren Ellis, Declan Shalvey",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "163215479X"
+    },
+    {
+      "stories": [
+        "plutona"
+      ],
+      "title": "Plutona",
+      "author": "Jeff Lemire, Emi Lenox",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632156016"
+    },
+    {
+      "stories": [
+        "thebeauty15"
+      ],
+      "title": "The Beauty, Vol. 1",
+      "author": "Jeremy Haun, Jason A. Hurley",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632155508"
+    },
+    {
+      "stories": [
+        "tokyoghost"
+      ],
+      "title": "Tokyo Ghost, Vol. 1: Atomic Garden",
+      "author": "Rick Remender, Sean Murphy",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632156636"
+    },
+    {
+      "stories": [
+        "afterdeath"
+      ],
+      "title": "A.D.: After Death",
+      "author": "Scott Snyder, Jeff Lemire",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "163215868X"
+    },
+    {
+      "stories": [
+        "blackmonday"
+      ],
+      "title": "The Black Monday Murders, Vol. 1: All Hail, God Mammon",
+      "author": "Jonathan Hickman, Tomm Coker",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534300279"
+    },
+    {
+      "stories": [
+        "killorbekilled"
+      ],
+      "title": "Kill or Be Killed, Vol. 1",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534300287"
+    },
+    {
+      "stories": [
+        "moonshine16"
+      ],
+      "title": "Moonshine, Vol. 1",
+      "author": "Brian Azzarello, Eduardo Risso",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534300643"
+    },
+    {
+      "stories": [
+        "motorcrush16"
+      ],
+      "title": "Motor Crush, Vol. 1",
+      "author": "Brenden Fletcher, Cameron Stewart, Babs Tarr",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534301895"
+    },
+    {
+      "stories": [
+        "papergirlslater"
+      ],
+      "title": "Paper Girls, Vol. 2",
+      "author": "Brian K. Vaughan, Cliff Chiang",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632158957"
+    },
+    {
+      "stories": [
+        "seventoeternity"
+      ],
+      "title": "Seven to Eternity, Vol. 1: The God of Whispers",
+      "author": "Rick Remender, Jerome Opeña",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534300619"
+    },
+    {
+      "stories": [
+        "snotgirl16"
+      ],
+      "title": "Snotgirl, Vol. 1: Green Hair Don't Care",
+      "author": "Bryan Lee O'Malley, Leslie Hung",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534300368"
+    },
+    {
+      "stories": [
+        "thefix16"
+      ],
+      "title": "The Fix, Vol. 1: Where Beagles Dare",
+      "author": "Nick Spencer, Steve Lieber",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1632159120"
+    },
+    {
+      "stories": [
+        "cursewords17"
+      ],
+      "title": "Curse Words, Vol. 1: The Devil's Devil",
+      "author": "Charles Soule, Ryan Browne",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534302212"
+    },
+    {
+      "stories": [
+        "extremity"
+      ],
+      "title": "Extremity, Vol. 1: Artist",
+      "author": "Daniel Warren Johnson",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534302425"
+    },
+    {
+      "stories": [
+        "godcountry"
+      ],
+      "title": "God Country",
+      "author": "Donny Cates, Geoff Shaw",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534302344"
+    },
+    {
+      "stories": [
+        "redneck"
+      ],
+      "title": "Redneck, Vol. 1: Deep in the Heart",
+      "author": "Donny Cates, Lisandro Estherren",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534303316"
+    },
+    {
+      "stories": [
+        "royalcity"
+      ],
+      "title": "Royal City, Vol. 1: Next of Kin",
+      "author": "Jeff Lemire",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "153430262X"
+    },
+    {
+      "stories": [
+        "crowded18"
+      ],
+      "title": "Crowded, Vol. 1: Soft Apocalypse",
+      "author": "Christopher Sebela, Ro Stein",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534310541"
+    },
+    {
+      "stories": [
+        "die18"
+      ],
+      "title": "DIE, Vol. 1: Fantasy Heartbreaker",
+      "author": "Kieron Gillen, Stephanie Hans",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534312706"
+    },
+    {
+      "stories": [
+        "farmhand"
+      ],
+      "title": "Farmhand, Vol. 1: Reap What Was Sown",
+      "author": "Rob Guillory",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534309853"
+    },
+    {
+      "stories": [
+        "gideonfalls"
+      ],
+      "title": "Gideon Falls, Vol. 1: The Black Barn",
+      "author": "Jeff Lemire, Andrea Sorrentino",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534308520"
+    },
+    {
+      "stories": [
+        "icecreamman"
+      ],
+      "title": "Ice Cream Man, Vol. 1: Rainbow Sprinkles",
+      "author": "W. Maxwell Prince, Martín Morazzo",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534306757"
+    },
+    {
+      "stories": [
+        "invincible144"
+      ],
+      "title": "Invincible, Vol. 25: The End of All Things, Part 2",
+      "author": "Robert Kirkman, Ryan Ottley",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534305033"
+    },
+    {
+      "stories": [
+        "isola18"
+      ],
+      "title": "Isola, Vol. 1",
+      "author": "Brenden Fletcher, Karl Kerschl",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534309225"
+    },
+    {
+      "stories": [
+        "magicorder"
+      ],
+      "title": "The Magic Order, Vol. 1",
+      "author": "Mark Millar, Olivier Coipel",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534308717"
+    },
+    {
+      "stories": [
+        "middlewest"
+      ],
+      "title": "Middlewest, Book One",
+      "author": "Skottie Young, Jorge Corona",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "153431217X"
+    },
+    {
+      "stories": [
+        "murderfalcon"
+      ],
+      "title": "Murder Falcon",
+      "author": "Daniel Warren Johnson",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534312358"
+    },
+    {
+      "stories": [
+        "oblivionsong"
+      ],
+      "title": "Oblivion Song, Vol. 1",
+      "author": "Robert Kirkman, Lorenzo De Felici",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534306420"
+    },
+    {
+      "stories": [
+        "ascender"
+      ],
+      "title": "Ascender, Vol. 1: The Haunted Galaxy",
+      "author": "Jeff Lemire, Dustin Nguyen",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534313486"
+    },
+    {
+      "stories": [
+        "criminal19"
+      ],
+      "title": "Criminal Deluxe Edition, Vol. 3",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534317066"
+    },
+    {
+      "stories": [
+        "littlebird"
+      ],
+      "title": "Little Bird: The Fight for Elder's Hope",
+      "author": "Darcy Van Poelgeest, Ian Bertram",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534316949"
+    },
+    {
+      "stories": [
+        "undiscoveredcountry"
+      ],
+      "title": "Undiscovered Country, Vol. 1: Destiny",
+      "author": "Scott Snyder, Charles Soule, Giuseppe Camuncoli",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534315993"
+    },
+    {
+      "stories": [
+        "walkingdead193"
+      ],
+      "title": "The Walking Dead, Vol. 32: Rest in Peace",
+      "author": "Robert Kirkman, Charlie Adlard",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534312412"
+    },
+    {
+      "stories": [
+        "crossover20"
+      ],
+      "title": "Crossover, Vol. 1: Kids Love Chains",
+      "author": "Donny Cates, Geoff Shaw",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534318933"
+    },
+    {
+      "stories": [
+        "cruelsummer"
+      ],
+      "title": "Cruel Summer",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534316434"
+    },
+    {
+      "stories": [
+        "decorum"
+      ],
+      "title": "Decorum",
+      "author": "Jonathan Hickman, Mike Huddleston",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534318232"
+    },
+    {
+      "stories": [
+        "deptoftruth"
+      ],
+      "title": "The Department of Truth, Vol. 1: The End of the World",
+      "author": "James Tynion IV, Martin Simmonds",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "153431833X"
+    },
+    {
+      "stories": [
+        "firepower"
+      ],
+      "title": "Fire Power, Vol. 1: Prelude",
+      "author": "Robert Kirkman, Chris Samnee",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534316558"
+    },
+    {
+      "stories": [
+        "homesickpilots"
+      ],
+      "title": "Home Sick Pilots, Vol. 1: Teenage Haunts",
+      "author": "Dan Watters, Caspar Wijngaard",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534318925"
+    },
+    {
+      "stories": [
+        "pulp20"
+      ],
+      "title": "Pulp",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534316442"
+    },
+    {
+      "stories": [
+        "reckless"
+      ],
+      "title": "Reckless",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1534318518"
+    },
+    {
+      "stories": [
+        "furthestplace"
+      ],
+      "title": "What's the Furthest Place From Here?, Vol. 1: Getting Lost at the End of the World",
+      "author": "Matthew Rosenberg, Tyler Boss",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534322280"
+    },
+    {
+      "stories": [
+        "nocterra"
+      ],
+      "title": "Nocterra, Vol. 1: Full Throttle Dark",
+      "author": "Scott Snyder, Tony S. Daniel",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534319948"
+    },
+    {
+      "stories": [
+        "silvercoin"
+      ],
+      "title": "The Silver Coin, Vol. 1",
+      "author": "Michael Walsh",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534319921"
+    },
+    {
+      "stories": [
+        "straydogs"
+      ],
+      "title": "Stray Dogs",
+      "author": "Tony Fleecs, Trish Forstner",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534319832"
+    },
+    {
+      "stories": [
+        "doapowerbomb"
+      ],
+      "title": "Do a Powerbomb!",
+      "author": "Daniel Warren Johnson",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534324747"
+    },
+    {
+      "stories": [
+        "eightbilliongenies"
+      ],
+      "title": "Eight Billion Genies",
+      "author": "Charles Soule, Ryan Browne",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534331689"
+    },
+    {
+      "stories": [
+        "junkyardjoe"
+      ],
+      "title": "Junkyard Joe, Vol. 1",
+      "author": "Geoff Johns, Gary Frank",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534325891"
+    },
+    {
+      "stories": [
+        "publicdomain"
+      ],
+      "title": "Public Domain, Vol. 1: Past Mistakes",
+      "author": "Chip Zdarsky",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534324577"
+    },
+    {
+      "stories": [
+        "roguesun"
+      ],
+      "title": "Rogue Sun, Vol. 1: Cataclysm",
+      "author": "Ryan Parrott, Abel",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "153432237X"
+    },
+    {
+      "stories": [
+        "duke23"
+      ],
+      "title": "Duke, Vol. 1: Knowing Is Half the Battle",
+      "author": "Joshua Williamson, Tom Reilly",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534398163"
+    },
+    {
+      "stories": [
+        "localman"
+      ],
+      "title": "Local Man, Vol. 1: Heartland",
+      "author": "Tim Seeley, Tony Fleecs",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534399585"
+    },
+    {
+      "stories": [
+        "nightfever"
+      ],
+      "title": "Night Fever",
+      "author": "Ed Brubaker, Sean Phillips",
+      "publisher": "Image Comics",
+      "format": "Hardcover",
+      "amazon_asin": "153432609X"
+    },
+    {
+      "stories": [
+        "sacrificers"
+      ],
+      "title": "The Sacrificers, Vol. 1",
+      "author": "Rick Remender, Max Fiumara",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534397892"
+    },
+    {
+      "stories": [
+        "transformers23"
+      ],
+      "title": "Transformers, Vol. 1: Robots in Disguise",
+      "author": "Daniel Warren Johnson",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534398171"
+    },
+    {
+      "stories": [
+        "voidrivals"
+      ],
+      "title": "Void Rivals, Vol. 1: More Than Meets the Eye",
+      "author": "Robert Kirkman, Lorenzo De Felici",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "153439818X"
+    },
+    {
+      "stories": [
+        "w0rldtr33"
+      ],
+      "title": "W0rldtr33, Vol. 1: PH34R",
+      "author": "James Tynion IV, Fernando Blanco",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534398651"
+    },
+    {
+      "stories": [
+        "feral24"
+      ],
+      "title": "Feral, Vol. 1",
+      "author": "Tony Fleecs, Trish Forstner",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534372962"
+    },
+    {
+      "stories": [
+        "gijoe24"
+      ],
+      "title": "G.I. Joe, Vol. 1",
+      "author": "Joshua Williamson, Tom Reilly",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534328076"
+    },
+    {
+      "stories": [
+        "hydestreet"
+      ],
+      "title": "Hyde Street, Vol. 1",
+      "author": "Geoff Johns, Ivan Reis",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534335366"
+    },
+    {
+      "stories": [
+        "moonfollowing"
+      ],
+      "title": "The Moon Is Following Us, Vol. 1",
+      "author": "Daniel Warren Johnson, Riley Rossmo",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534328270"
+    },
+    {
+      "stories": [
+        "powerfantasy"
+      ],
+      "title": "The Power Fantasy, Vol. 1: The Superpowers",
+      "author": "Kieron Gillen, Caspar Wijngaard",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534395563"
+    },
+    {
+      "stories": [
+        "redcoat24"
+      ],
+      "title": "Redcoat, Vol. 1",
+      "author": "Geoff Johns, Bryan Hitch",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534373187"
+    },
+    {
+      "stories": [
+        "rookexodus"
+      ],
+      "title": "Rook: Exodus, Vol. 1: Fight or Flight",
+      "author": "Geoff Johns, Jason Fabok",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534367365"
+    },
+    {
+      "stories": [
+        "doctorfate"
+      ],
+      "title": "The Golden Age Doctor Fate Archives Vol. 1",
+      "author": "Gardner Fox, Howard Sherman",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401213480"
+    },
+    {
+      "stories": [
+        "flash"
+      ],
+      "title": "The Golden Age Flash Archives Vol. 1",
+      "author": "Gardner Fox, Harry Lampert",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1563895064"
+    },
+    {
+      "stories": [
+        "hawkmangolden"
+      ],
+      "title": "The Golden Age Hawkman Archives Vol. 1",
+      "author": "Gardner Fox, Dennis Neville",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "140120418X"
+    },
+    {
+      "stories": [
+        "lantern"
+      ],
+      "title": "Green Lantern: A Celebration of 75 Years",
+      "author": "Bill Finger, Martin Nodell, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401258190"
+    },
+    {
+      "stories": [
+        "society"
+      ],
+      "title": "DC Finest: Justice Society of America: For America and Democracy",
+      "author": "Gardner Fox, E. E. Hibbard, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779528477"
+    },
+    {
+      "stories": [
+        "spectre"
+      ],
+      "title": "The Golden Age Spectre Archives Vol. 1",
+      "author": "Jerry Siegel, Bernard Baily",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1563899558"
+    },
+    {
+      "stories": [
+        "whiz2"
+      ],
+      "title": "Shazam! A Celebration of 75 Years",
+      "author": "Bill Parker, C. C. Beck, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401255388"
+    },
+    {
+      "stories": [
+        "aquaman"
+      ],
+      "title": "Aquaman: A Celebration of 75 Years",
+      "author": "Mort Weisinger, Paul Norris, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401263941"
+    },
+    {
+      "stories": [
+        "arrow"
+      ],
+      "title": "Green Arrow: 80 Years of the Emerald Archer Deluxe Edition",
+      "author": "Mort Weisinger, George Papp, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779509146"
+    },
+    {
+      "stories": [
+        "penguin",
+        "batsignal",
+        "twoface"
+      ],
+      "title": "Batman: The Golden Age Omnibus Vol. 2 (2025 Edition)",
+      "author": "Bill Finger, Bob Kane, Jerry Robinson",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799500918"
+    },
+    {
+      "stories": [
+        "plasticman41"
+      ],
+      "title": "DC Finest: Plastic Man: The Origin of Plastic Man",
+      "author": "Jack Cole",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799500659"
+    },
+    {
+      "stories": [
+        "starman41"
+      ],
+      "title": "The Golden Age Starman Archives Vol. 1",
+      "author": "Gardner Fox, Jack Burnley",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1563896222"
+    },
+    {
+      "stories": [
+        "commandos"
+      ],
+      "title": "The Boy Commandos Vol. 1",
+      "author": "Joe Simon, Jack Kirby",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401229212"
+    },
+    {
+      "stories": [
+        "alfred"
+      ],
+      "title": "Batman: The Golden Age Omnibus Vol. 3 (New Edition)",
+      "author": "Bill Finger, Bob Kane, Jerry Robinson",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "179950767X"
+    },
+    {
+      "stories": [
+        "giganta"
+      ],
+      "title": "Wonder Woman: The Golden Age Omnibus Vol. 2",
+      "author": "William Moulton Marston, H. G. Peter",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401271464"
+    },
+    {
+      "stories": [
+        "mxyz"
+      ],
+      "title": "Superman: The Golden Age Omnibus Vol. 4",
+      "author": "Jerry Siegel, Joe Shuster, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401272576"
+    },
+    {
+      "stories": [
+        "superboy"
+      ],
+      "title": "Superboy: A Celebration of 75 Years",
+      "author": "Jerry Siegel, Joe Shuster, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779503156"
+    },
+    {
+      "stories": [
+        "canary"
+      ],
+      "title": "The Black Canary Archives Vol. 1",
+      "author": "Robert Kanigher, Carmine Infantino",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1563897342"
+    },
+    {
+      "stories": [
+        "riddler"
+      ],
+      "title": "Batman Arkham: The Riddler",
+      "author": "Bill Finger, Dick Sprang, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401255132"
+    },
+    {
+      "stories": [
+        "kryptonite"
+      ],
+      "title": "Superman in the Forties",
+      "author": "Jerry Siegel, Bill Finger, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401204570"
+    },
+    {
+      "stories": [
+        "hood"
+      ],
+      "title": "The Joker: A Celebration of 75 Years",
+      "author": "Bill Finger, Bob Kane, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401247598"
+    },
+    {
+      "stories": [
+        "ace"
+      ],
+      "title": "Batman: The Golden Age Omnibus Vol. 10",
+      "author": "Bill Finger, Sheldon Moldoff, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779523092"
+    },
+    {
+      "stories": [
+        "krypto"
+      ],
+      "title": "DC Finest: Superboy: The Super-Dog from Krypton",
+      "author": "Otto Binder, Curt Swan, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799501361"
+    },
+    {
+      "stories": [
+        "martianmanhunter"
+      ],
+      "title": "Showcase Presents: Martian Manhunter Vol. 1",
+      "author": "Joseph Samachson, Joe Certa",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401213685"
+    },
+    {
+      "stories": [
+        "barry",
+        "two_worlds"
+      ],
+      "title": "The Flash: The Silver Age Omnibus Vol. 1 (New Edition)",
+      "author": "Robert Kanigher, John Broome, Gardner Fox, Carmine Infantino",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401290752"
+    },
+    {
+      "stories": [
+        "challengers"
+      ],
+      "title": "Challengers of the Unknown by Jack Kirby",
+      "author": "Jack Kirby",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401277195"
+    },
+    {
+      "stories": [
+        "adamstrange"
+      ],
+      "title": "Adam Strange: The Silver Age Omnibus",
+      "author": "Gardner Fox, Mike Sekowsky, Carmine Infantino",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401272959"
+    },
+    {
+      "stories": [
+        "bizarro"
+      ],
+      "title": "The Greatest Superman Stories Ever Told",
+      "author": "Jerry Siegel, Otto Binder, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "0930289390"
+    },
+    {
+      "stories": [
+        "brainiac",
+        "supergirl"
+      ],
+      "title": "Superman: The Silver Age Omnibus Vol. 1",
+      "author": "Otto Binder, Curt Swan, Al Plastino",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779522932"
+    },
+    {
+      "stories": [
+        "legion"
+      ],
+      "title": "Legion of Super-Heroes: The Silver Age Omnibus Vol. 1",
+      "author": "Otto Binder, Jerry Siegel, Al Plastino",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401271022"
+    },
+    {
+      "stories": [
+        "hal",
+        "sinestro"
+      ],
+      "title": "Green Lantern: The Silver Age Omnibus Vol. 1 (2023 Edition)",
+      "author": "John Broome, Gil Kane",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779525826"
+    },
+    {
+      "stories": [
+        "sgtrock"
+      ],
+      "title": "DC Finest: Sgt. Rock: The Rock of Easy Co.",
+      "author": "Robert Kanigher, Joe Kubert",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799508099"
+    },
+    {
+      "stories": [
+        "atom"
+      ],
+      "title": "DC Finest: The Atom: Birth of the Atom",
+      "author": "Gardner Fox, Gil Kane",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799514951"
+    },
+    {
+      "stories": [
+        "generalzod"
+      ],
+      "title": "Superman vs. Zod",
+      "author": "Robert Bernstein, George Papp, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401238491"
+    },
+    {
+      "stories": [
+        "hawkman",
+        "zatanna"
+      ],
+      "title": "DC Finest: Hawkman: Wings Across Time",
+      "author": "Gardner Fox, Joe Kubert, Murphy Anderson",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799502503"
+    },
+    {
+      "stories": [
+        "metalmen62"
+      ],
+      "title": "The Metal Men Archives Vol. 1",
+      "author": "Robert Kanigher, Ross Andru",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "140120774X"
+    },
+    {
+      "stories": [
+        "doompatrol63"
+      ],
+      "title": "Doom Patrol: The Silver Age Omnibus (2025 Edition)",
+      "author": "Arnold Drake, Bruno Premiani",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799500837"
+    },
+    {
+      "stories": [
+        "reverseflash"
+      ],
+      "title": "The Flash: The Silver Age Omnibus Vol. 2",
+      "author": "John Broome, Gardner Fox, Carmine Infantino",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401265383"
+    },
+    {
+      "stories": [
+        "metamorpho65"
+      ],
+      "title": "DC Finest: Metamorpho: The Element Man",
+      "author": "Bob Haney, Ramona Fradon",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799501841"
+    },
+    {
+      "stories": [
+        "ivy"
+      ],
+      "title": "Batman Arkham: Poison Ivy",
+      "author": "Robert Kanigher, Sheldon Moldoff, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140126445X"
+    },
+    {
+      "stories": [
+        "titans"
+      ],
+      "title": "Teen Titans: The Silver Age Omnibus",
+      "author": "Bob Haney, Nick Cardy",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401267564"
+    },
+    {
+      "stories": [
+        "batgirl"
+      ],
+      "title": "Batgirl: The Bronze Age Omnibus Vol. 1",
+      "author": "Gardner Fox, Carmine Infantino, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401276407"
+    },
+    {
+      "stories": [
+        "deadman"
+      ],
+      "title": "Deadman Omnibus (2025 Edition)",
+      "author": "Arnold Drake, Carmine Infantino, Neal Adams",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "179950073X"
+    },
+    {
+      "stories": [
+        "ferrolad"
+      ],
+      "title": "Legion of Super-Heroes: The Silver Age Omnibus Vol. 2",
+      "author": "Jim Shooter, Edmond Hamilton, Curt Swan",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401280552"
+    },
+    {
+      "stories": [
+        "darkseid",
+        "barda",
+        "miracle",
+        "newgods",
+        "pact"
+      ],
+      "title": "Fourth World by Jack Kirby Omnibus",
+      "author": "Jack Kirby",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401274757"
+    },
+    {
+      "stories": [
+        "glga",
+        "johnstewart",
+        "speedy"
+      ],
+      "title": "Green Lantern/Green Arrow: Hard Travelin' Heroes Omnibus",
+      "author": "Dennis O'Neil, Neal Adams",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779525737"
+    },
+    {
+      "stories": [
+        "ra",
+        "demonlives",
+        "jokerback"
+      ],
+      "title": "Batman by Neal Adams Omnibus (2025 Edition)",
+      "author": "Dennis O'Neil, Neal Adams",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799500551"
+    },
+    {
+      "stories": [
+        "demon"
+      ],
+      "title": "The Demon by Jack Kirby",
+      "author": "Jack Kirby",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401277187"
+    },
+    {
+      "stories": [
+        "jonahex"
+      ],
+      "title": "Showcase Presents: Jonah Hex Vol. 1",
+      "author": "John Albano, Michael Fleisher, Tony DeZuniga",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140120760X"
+    },
+    {
+      "stories": [
+        "kamandi"
+      ],
+      "title": "Kamandi by Jack Kirby Omnibus (New Edition)",
+      "author": "Jack Kirby",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799508781"
+    },
+    {
+      "stories": [
+        "omac"
+      ],
+      "title": "Jack Kirby's O.M.A.C.: One Man Army Corps",
+      "author": "Jack Kirby",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401240429"
+    },
+    {
+      "stories": [
+        "joker75"
+      ],
+      "title": "The Joker: The Bronze Age Omnibus (2026 Edition)",
+      "author": "Dennis O'Neil, Various",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799507408"
+    },
+    {
+      "stories": [
+        "strangeapparitions"
+      ],
+      "title": "Legends of the Dark Knight: Marshall Rogers",
+      "author": "Steve Englehart, Marshall Rogers",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401232272"
+    },
+    {
+      "stories": [
+        "ali"
+      ],
+      "title": "Superman vs. Muhammad Ali Deluxe Edition",
+      "author": "Dennis O'Neil, Neal Adams",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401228410"
+    },
+    {
+      "stories": [
+        "newtitans"
+      ],
+      "title": "The New Teen Titans Omnibus Vol. 1 (2022 Edition)",
+      "author": "Marv Wolfman, George Pérez",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "177951672X"
+    },
+    {
+      "stories": [
+        "camelot3000"
+      ],
+      "title": "Camelot 3000 Deluxe Edition",
+      "author": "Mike W. Barr, Brian Bolland",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "140121942X"
+    },
+    {
+      "stories": [
+        "greatdarkness"
+      ],
+      "title": "Legion of Super-Heroes: The Great Darkness Saga Deluxe Edition",
+      "author": "Paul Levitz, Keith Giffen",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799500667"
+    },
+    {
+      "stories": [
+        "ronin"
+      ],
+      "title": "Ronin (2019 Edition)",
+      "author": "Frank Miller",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401290973"
+    },
+    {
+      "stories": [
+        "anatomy"
+      ],
+      "title": "Absolute Swamp Thing by Alan Moore Vol. 1",
+      "author": "Alan Moore, Stephen Bissette, John Totleben",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779506953"
+    },
+    {
+      "stories": [
+        "judascontract"
+      ],
+      "title": "DC Finest: Teen Titans: The Judas Contract",
+      "author": "Marv Wolfman, George Pérez",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "179950025X"
+    },
+    {
+      "stories": [
+        "terrortrigon"
+      ],
+      "title": "The New Teen Titans: The Terror of Trigon",
+      "author": "Marv Wolfman, George Pérez",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563899442"
+    },
+    {
+      "stories": [
+        "americangothic",
+        "constantine"
+      ],
+      "title": "Absolute Swamp Thing by Alan Moore Vol. 2",
+      "author": "Alan Moore, Stephen Bissette, John Totleben",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779502826"
+    },
+    {
+      "stories": [
+        "fortheman",
+        "whateverhappened"
+      ],
+      "title": "Superman: Whatever Happened to the Man of Tomorrow? The Deluxe Edition (2020 Edition)",
+      "author": "Alan Moore, Curt Swan, Dave Gibbons",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779504896"
+    },
+    {
+      "stories": [
+        "manofsteel86"
+      ],
+      "title": "Superman: The Man of Steel Vol. 1",
+      "author": "John Byrne",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "0930289285"
+    },
+    {
+      "stories": [
+        "longbowhunters"
+      ],
+      "title": "Green Arrow: The Longbow Hunters",
+      "author": "Mike Grell",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401238629"
+    },
+    {
+      "stories": [
+        "question87"
+      ],
+      "title": "The Question Omnibus by Dennis O'Neil and Denys Cowan Vol. 1",
+      "author": "Dennis O'Neil, Denys Cowan",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779515472"
+    },
+    {
+      "stories": [
+        "suicidesquad"
+      ],
+      "title": "Suicide Squad Vol. 1: Trial by Fire",
+      "author": "John Ostrander, Luke McDonnell",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140125831X"
+    },
+    {
+      "stories": [
+        "wonderwoman87"
+      ],
+      "title": "Wonder Woman by George Pérez Vol. 1",
+      "author": "George Pérez, Greg Potter",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401263755"
+    },
+    {
+      "stories": [
+        "animal"
+      ],
+      "title": "Animal Man by Grant Morrison Omnibus (2022 Edition)",
+      "author": "Grant Morrison, Chas Truog",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779516320"
+    },
+    {
+      "stories": [
+        "batmancult"
+      ],
+      "title": "Batman: The Cult Deluxe Edition",
+      "author": "Jim Starlin, Bernie Wrightson",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779528272"
+    },
+    {
+      "stories": [
+        "deathinthefamily"
+      ],
+      "title": "Batman: A Death in the Family",
+      "author": "Jim Starlin, Jim Aparo",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401232744"
+    },
+    {
+      "stories": [
+        "hellblazer"
+      ],
+      "title": "John Constantine, Hellblazer Vol. 5: Dangerous Habits",
+      "author": "Garth Ennis, Will Simpson",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401238025"
+    },
+    {
+      "stories": [
+        "doompatrol89"
+      ],
+      "title": "Doom Patrol by Grant Morrison Omnibus",
+      "author": "Grant Morrison, Richard Case",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401245625"
+    },
+    {
+      "stories": [
+        "gothambygaslight"
+      ],
+      "title": "Batman: Gotham by Gaslight (New Edition)",
+      "author": "Brian Augustyn, Mike Mignola",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779524056"
+    },
+    {
+      "stories": [
+        "seasonofmists"
+      ],
+      "title": "The Sandman Vol. 4: Season of Mists (30th Anniversary Edition)",
+      "author": "Neil Gaiman",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401285813"
+    },
+    {
+      "stories": [
+        "batmanvenom"
+      ],
+      "title": "Batman: Venom",
+      "author": "Dennis O'Neil",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140123383X"
+    },
+    {
+      "stories": [
+        "borntorun",
+        "barryreturn"
+      ],
+      "title": "The Flash by Mark Waid Omnibus Vol. 1",
+      "author": "Mark Waid",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779513631"
+    },
+    {
+      "stories": [
+        "impulse",
+        "terminalvelocity"
+      ],
+      "title": "The Flash by Mark Waid Omnibus Vol. 2",
+      "author": "Mark Waid",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779528418"
+    },
+    {
+      "stories": [
+        "reignofsupermen"
+      ],
+      "title": "Superman: Reign of the Supermen",
+      "author": "Dan Jurgens",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401266630"
+    },
+    {
+      "stories": [
+        "emeraldtwilight"
+      ],
+      "title": "Green Lantern: Kyle Rayner Rising Compendium",
+      "author": "Ron Marz",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "177952627X"
+    },
+    {
+      "stories": [
+        "invisibles"
+      ],
+      "title": "The Invisibles Book One",
+      "author": "Grant Morrison",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401267955"
+    },
+    {
+      "stories": [
+        "starman94"
+      ],
+      "title": "Starman Compendium One",
+      "author": "James Robinson, Tony Harris",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779509413"
+    },
+    {
+      "stories": [
+        "underworld"
+      ],
+      "title": "Underworld Unleashed: The 25th Anniversary Edition",
+      "author": "Mark Waid",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779505787"
+    },
+    {
+      "stories": [
+        "flexmentallo"
+      ],
+      "title": "Flex Mentallo: Man of Muscle Mystery Deluxe Edition (2025 Edition)",
+      "author": "Grant Morrison, Frank Quitely",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799502082"
+    },
+    {
+      "stories": [
+        "hitman96"
+      ],
+      "title": "Hitman by Garth Ennis and John McCrea Omnibus Vol. 1",
+      "author": "Garth Ennis, John McCrea",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779525907"
+    },
+    {
+      "stories": [
+        "jla97",
+        "rockofages",
+        "prometheus",
+        "avalanche"
+      ],
+      "title": "JLA by Grant Morrison Omnibus",
+      "author": "Grant Morrison, Howard Porter",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779504993"
+    },
+    {
+      "stories": [
+        "transmet"
+      ],
+      "title": "Transmetropolitan Book One",
+      "author": "Warren Ellis, Darick Robertson",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401287956"
+    },
+    {
+      "stories": [
+        "authority"
+      ],
+      "title": "The Authority Omnibus (2025 Edition)",
+      "author": "Warren Ellis, Bryan Hitch",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799502031"
+    },
+    {
+      "stories": [
+        "jsa99"
+      ],
+      "title": "JSA by Geoff Johns Book One",
+      "author": "James Robinson, David S. Goyer, Geoff Johns",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401274900"
+    },
+    {
+      "stories": [
+        "nomansland"
+      ],
+      "title": "Batman: No Man's Land Omnibus Vol. 1",
+      "author": "Chuck Dixon, Greg Rucka, Devin Grayson",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779513224"
+    },
+    {
+      "stories": [
+        "onehundredbullets"
+      ],
+      "title": "100 Bullets Book One",
+      "author": "Brian Azzarello, Eduardo Risso",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "177952577X"
+    },
+    {
+      "stories": [
+        "peaceonearth"
+      ],
+      "title": "The World's Greatest Super-Heroes (2024 Edition)",
+      "author": "Paul Dini, Alex Ross",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779527667"
+    },
+    {
+      "stories": [
+        "planetary"
+      ],
+      "title": "The Planetary Omnibus",
+      "author": "Warren Ellis, John Cassaday",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401242383"
+    },
+    {
+      "stories": [
+        "promethea"
+      ],
+      "title": "Promethea, Book One",
+      "author": "Alan Moore, J. H. Williams III",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563896672"
+    },
+    {
+      "stories": [
+        "tomstrong"
+      ],
+      "title": "Tom Strong Compendium",
+      "author": "Alan Moore, Chris Sprouse",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799517691"
+    },
+    {
+      "stories": [
+        "lucifer"
+      ],
+      "title": "Lucifer Book One",
+      "author": "Mike Carey",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401240267"
+    },
+    {
+      "stories": [
+        "tower"
+      ],
+      "title": "JLA: The Tower of Babel The Deluxe Edition",
+      "author": "Mark Waid, Howard Porter",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779509510"
+    },
+    {
+      "stories": [
+        "action775"
+      ],
+      "title": "Superman: The Greatest Stories Ever Told, Vol. 1",
+      "author": "Joe Kelly, Various",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401203396"
+    },
+    {
+      "stories": [
+        "dk2"
+      ],
+      "title": "Batman: The Dark Knight Strikes Again",
+      "author": "Frank Miller",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1563899299"
+    },
+    {
+      "stories": [
+        "fables"
+      ],
+      "title": "Fables Compendium One",
+      "author": "Bill Willingham",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1779504543"
+    },
+    {
+      "stories": [
+        "gothamcentral"
+      ],
+      "title": "Gotham Central Omnibus (2022 Edition)",
+      "author": "Ed Brubaker, Greg Rucka, Michael Lark",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779515634"
+    },
+    {
+      "stories": [
+        "hiketeia",
+        "wwgorgon"
+      ],
+      "title": "Wonder Woman by Greg Rucka Omnibus Vol. 1",
+      "author": "Greg Rucka, J.G. Jones, Drew Johnson",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799501574"
+    },
+    {
+      "stories": [
+        "birdsofprey"
+      ],
+      "title": "Birds of Prey: Of Like Minds",
+      "author": "Gail Simone, Ed Benes",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140120192X"
+    },
+    {
+      "stories": [
+        "birthright"
+      ],
+      "title": "Superman: Birthright: DC Compact Comics Edition",
+      "author": "Mark Waid, Leinil Francis Yu",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799501914"
+    },
+    {
+      "stories": [
+        "supermanbatman",
+        "supergirl04"
+      ],
+      "title": "Superman/Batman Omnibus Vol. 1",
+      "author": "Jeph Loeb, Ed McGuinness, Michael Turner",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779500297"
+    },
+    {
+      "stories": [
+        "exmachina"
+      ],
+      "title": "Ex Machina Compendium One",
+      "author": "Brian K. Vaughan, Tony Harris",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140129989X"
+    },
+    {
+      "stories": [
+        "secretidentity"
+      ],
+      "title": "Superman: Secret Identity",
+      "author": "Kurt Busiek, Stuart Immonen",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401204511"
+    },
+    {
+      "stories": [
+        "we3"
+      ],
+      "title": "WE3",
+      "author": "Grant Morrison, Frank Quitely",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1401243029"
+    },
+    {
+      "stories": [
+        "dmz"
+      ],
+      "title": "DMZ Compendium One",
+      "author": "Brian Wood, Riccardo Burchielli",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1779504357"
+    },
+    {
+      "stories": [
+        "undertheredhood"
+      ],
+      "title": "Batman: Under the Red Hood",
+      "author": "Judd Winick, Doug Mahnke",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401231454"
+    },
+    {
+      "stories": [
+        "batmanyear100"
+      ],
+      "title": "Batman: Year 100",
+      "author": "Paul Pope",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401211925"
+    },
+    {
+      "stories": [
+        "damian",
+        "bethlehem",
+        "batmanrip"
+      ],
+      "title": "Batman by Grant Morrison Omnibus Vol. 1",
+      "author": "Grant Morrison, Andy Kubert, Tony S. Daniel",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401282997"
+    },
+    {
+      "stories": [
+        "lastson",
+        "supermanbrainiac"
+      ],
+      "title": "Superman: Last Son of Krypton",
+      "author": "Geoff Johns, Richard Donner, Adam Kubert, Gary Frank",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401237797"
+    },
+    {
+      "stories": [
+        "scalped"
+      ],
+      "title": "Scalped Omnibus Vol. 1",
+      "author": "Jason Aaron, R. M. Guéra",
+      "publisher": "DC Vertigo",
+      "format": "Hardcover",
+      "amazon_asin": "1779528388"
+    },
+    {
+      "stories": [
+        "final"
+      ],
+      "title": "Final Crisis (New Edition)",
+      "author": "Grant Morrison, J.G. Jones",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "140124517X"
+    },
+    {
+      "stories": [
+        "secretsix"
+      ],
+      "title": "Secret Six by Gail Simone Omnibus Vol. 1",
+      "author": "Gail Simone, Nicola Scott",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779525958"
+    },
+    {
+      "stories": [
+        "batwomanelegy"
+      ],
+      "title": "Batwoman: Elegy (2024 Edition)",
+      "author": "Greg Rucka, J.H. Williams III",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779527926"
+    },
+    {
+      "stories": [
+        "reborn",
+        "brucereturns"
+      ],
+      "title": "Batman by Grant Morrison Omnibus Vol. 2",
+      "author": "Grant Morrison, Frank Quitely",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401288839"
+    },
+    {
+      "stories": [
+        "sweettooth"
+      ],
+      "title": "Sweet Tooth Compendium",
+      "author": "Jeff Lemire",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1779510241"
+    },
+    {
+      "stories": [
+        "unwritten"
+      ],
+      "title": "The Unwritten Compendium One",
+      "author": "Mike Carey, Peter Gross",
+      "publisher": "DC Vertigo",
+      "format": "Paperback",
+      "amazon_asin": "1779521758"
+    },
+    {
+      "stories": [
+        "americanvampire"
+      ],
+      "title": "American Vampire Omnibus Vol. 1 (2022 Edition)",
+      "author": "Scott Snyder, Rafael Albuquerque",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779516843"
+    },
+    {
+      "stories": [
+        "animalman11"
+      ],
+      "title": "Animal Man Vol. 1: The Hunt (The New 52)",
+      "author": "Jeff Lemire, Travel Foreman",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401235077"
+    },
+    {
+      "stories": [
+        "swampthing11"
+      ],
+      "title": "Swamp Thing Vol. 1: Raise Them Bones (The New 52)",
+      "author": "Scott Snyder, Yanick Paquette",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401234623"
+    },
+    {
+      "stories": [
+        "deathofthefamily",
+        "zeroyear"
+      ],
+      "title": "Batman by Scott Snyder & Greg Capullo Omnibus Vol. 1",
+      "author": "Scott Snyder, Greg Capullo",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401298842"
+    },
+    {
+      "stories": [
+        "endgame"
+      ],
+      "title": "Batman Vol. 7: Endgame (The New 52)",
+      "author": "Scott Snyder, Greg Capullo",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401261167"
+    },
+    {
+      "stories": [
+        "gothamacademy"
+      ],
+      "title": "Gotham Academy Vol. 1: Welcome to Gotham Academy",
+      "author": "Becky Cloonan, Brenden Fletcher, Karl Kerschl",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401254721"
+    },
+    {
+      "stories": [
+        "grayson14"
+      ],
+      "title": "Grayson: The Superspy Omnibus (2022 Edition)",
+      "author": "Tom King, Tim Seeley, Mikel Janín",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779517327"
+    },
+    {
+      "stories": [
+        "multiversity"
+      ],
+      "title": "The Multiversity",
+      "author": "Grant Morrison, Ivan Reis",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401265251"
+    },
+    {
+      "stories": [
+        "darkseidwar"
+      ],
+      "title": "Justice League: The Darkseid War (DC Essential Edition)",
+      "author": "Geoff Johns, Jason Fabok",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401284558"
+    },
+    {
+      "stories": [
+        "omegamen15"
+      ],
+      "title": "The Omega Men: The End is Here",
+      "author": "Tom King, Barnaby Bagenda",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401261531"
+    },
+    {
+      "stories": [
+        "allstarbatman"
+      ],
+      "title": "All-Star Batman Vol. 1: My Own Worst Enemy",
+      "author": "Scott Snyder, John Romita Jr.",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401269788"
+    },
+    {
+      "stories": [
+        "dcrebirth"
+      ],
+      "title": "DC Universe: Rebirth Deluxe Edition",
+      "author": "Geoff Johns, Gary Frank, Ivan Reis",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1401270727"
+    },
+    {
+      "stories": [
+        "superman16"
+      ],
+      "title": "Superman Vol. 1: Son of Superman (Rebirth)",
+      "author": "Peter J. Tomasi, Patrick Gleason",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401267769"
+    },
+    {
+      "stories": [
+        "metal"
+      ],
+      "title": "Dark Nights: Metal",
+      "author": "Scott Snyder, Greg Capullo",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401288588"
+    },
+    {
+      "stories": [
+        "whiteknight"
+      ],
+      "title": "Batman: White Knight",
+      "author": "Sean Murphy",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401279597"
+    },
+    {
+      "stories": [
+        "manofsteel"
+      ],
+      "title": "The Man of Steel",
+      "author": "Brian Michael Bendis, Ivan Reis",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1401291732"
+    },
+    {
+      "stories": [
+        "dceased"
+      ],
+      "title": "DCeased",
+      "author": "Tom Taylor, Trevor Hairsine",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779505655"
+    },
+    {
+      "stories": [
+        "farsector"
+      ],
+      "title": "Far Sector",
+      "author": "N. K. Jemisin, Jamal Campbell",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779512058"
+    },
+    {
+      "stories": [
+        "harleen"
+      ],
+      "title": "Superman Smashes the Klan",
+      "author": "Gene Luen Yang, Gurihiru",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779504217"
+    },
+    {
+      "stories": [
+        "upinthesky"
+      ],
+      "title": "Superman: Up in the Sky",
+      "author": "Tom King, Andy Kubert",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779505973"
+    },
+    {
+      "stories": [
+        "deathmetal"
+      ],
+      "title": "Dark Nights: Death Metal",
+      "author": "Scott Snyder, Greg Capullo",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779515111"
+    },
+    {
+      "stories": [
+        "nicehouse"
+      ],
+      "title": "The Nice House on the Lake Vol. 1",
+      "author": "James Tynion IV, Álvaro Martínez Bueno",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779514344"
+    },
+    {
+      "stories": [
+        "nightwing21"
+      ],
+      "title": "Nightwing Vol. 1: Leaping into the Light",
+      "author": "Tom Taylor, Bruno Redondo",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779516991"
+    },
+    {
+      "stories": [
+        "womantomorrow"
+      ],
+      "title": "Supergirl: Woman of Tomorrow",
+      "author": "Tom King, Bilquis Evely",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779515685"
+    },
+    {
+      "stories": [
+        "wwhistoria"
+      ],
+      "title": "Wonder Woman Historia: The Amazons",
+      "author": "Kelly Sue DeConnick, Phil Jimenez",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1779521359"
+    },
+    {
+      "stories": [
+        "darkcrisis"
+      ],
+      "title": "Dark Crisis on Infinite Earths",
+      "author": "Joshua Williamson, Daniel Sampere",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779525184"
+    },
+    {
+      "stories": [
+        "failsafe22"
+      ],
+      "title": "Batman Vol. 1: Failsafe",
+      "author": "Chip Zdarsky, Jorge Jiménez",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779524757"
+    },
+    {
+      "stories": [
+        "finest"
+      ],
+      "title": "Batman/Superman: World's Finest Vol. 1: The Devil Nezha",
+      "author": "Mark Waid, Dan Mora",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1779524706"
+    },
+    {
+      "stories": [
+        "humantarget21"
+      ],
+      "title": "The Human Target: The Deluxe Edition",
+      "author": "Tom King, Greg Smallwood",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799503224"
+    },
+    {
+      "stories": [
+        "absolutemartian"
+      ],
+      "title": "Absolute Martian Manhunter Vol. 1: Martian Vision",
+      "author": "Deniz Camp, Javier Rodríguez",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799505200"
+    },
+    {
+      "stories": [
+        "bane"
+      ],
+      "title": "Absolute Batman Vol. 2: Abomination",
+      "author": "Scott Snyder, Nick Dragotta",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799507513"
+    },
+    {
+      "stories": [
+        "newgods24"
+      ],
+      "title": "The New Gods Vol. 1: The Falling Sky",
+      "author": "Ram V, Evan Cagle",
+      "publisher": "DC Comics",
+      "format": "Hardcover",
+      "amazon_asin": "1799505618"
+    },
+    {
+      "stories": [
+        "waylon"
+      ],
+      "title": "Absolute Batman Vol. 3: Devil's Workshop",
+      "author": "Scott Snyder, Nick Dragotta",
+      "publisher": "DC Comics",
+      "format": "Paperback",
+      "amazon_asin": "1799508919"
+    },
+    {
+      "stories": [
+        "antman"
+      ],
+      "title": "Ant-Man/Giant-Man Epic Collection: The Man in the Ant Hill",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950355"
+    },
+    {
+      "stories": [
+        "ffwedding",
+        "inhumans",
+        "galactus",
+        "thisman"
+      ],
+      "title": "Fantastic Four Epic Collection: The Coming of Galactus",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "130295041X"
+    },
+    {
+      "stories": [
+        "panther",
+        "panthersrage"
+      ],
+      "title": "Black Panther Epic Collection: Panther's Rage",
+      "author": "Stan Lee, Jack Kirby, Don McGregor, Billy Graham",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302901907"
+    },
+    {
+      "stories": [
+        "blackpanther77"
+      ],
+      "title": "Black Panther by Jack Kirby, Vol. 1",
+      "author": "Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785116877"
+    },
+    {
+      "stories": [
+        "master"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: Great Responsibility",
+      "author": "Stan Lee, Steve Ditko",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950576"
+    },
+    {
+      "stories": [
+        "asm39",
+        "mjdebut",
+        "spideynomore"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: Spider-Man No More",
+      "author": "Stan Lee, John Romita Sr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302967851"
+    },
+    {
+      "stories": [
+        "drug",
+        "sixarms",
+        "morbius"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: The Death of Captain Stacy",
+      "author": "Stan Lee, Roy Thomas, Gil Kane",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302929089"
+    },
+    {
+      "stories": [
+        "gwen"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: The Goblin's Last Stand",
+      "author": "Gerry Conway, Gil Kane, John Romita Sr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302967797"
+    },
+    {
+      "stories": [
+        "punisher74"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: Man-Wolf at Midnight",
+      "author": "Gerry Conway, Ross Andru",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302933507"
+    },
+    {
+      "stories": [
+        "juggernaut82",
+        "kidcollects",
+        "asm252"
+      ],
+      "title": "Spider-Man by Roger Stern Omnibus",
+      "author": "Roger Stern, John Romita Jr.",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302928376"
+    },
+    {
+      "stories": [
+        "kravenslasthunt"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: Kraven's Last Hunt",
+      "author": "J. M. DeMatteis, Mike Zeck",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950339"
+    },
+    {
+      "stories": [
+        "venom"
+      ],
+      "title": "Amazing Spider-Man Epic Collection: Venom",
+      "author": "David Michelinie, Todd McFarlane",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302963902"
+    },
+    {
+      "stories": [
+        "torment"
+      ],
+      "title": "Spider-Man: Torment",
+      "author": "Todd McFarlane",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785162186"
+    },
+    {
+      "stories": [
+        "cloakanddagger82"
+      ],
+      "title": "Cloak and Dagger: Shadows and Light",
+      "author": "Bill Mantlo, Ed Hannigan",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302904248"
+    },
+    {
+      "stories": [
+        "sauron"
+      ],
+      "title": "X-Men Epic Collection: The Sentinels Live",
+      "author": "Roy Thomas, Neal Adams",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302928511"
+    },
+    {
+      "stories": [
+        "giantsizexmen",
+        "mutants",
+        "phoenix",
+        "starjammers"
+      ],
+      "title": "X-Men Epic Collection: Second Genesis",
+      "author": "Len Wein, Chris Claremont, Dave Cockrum",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950452"
+    },
+    {
+      "stories": [
+        "savage",
+        "eye"
+      ],
+      "title": "X-Men Epic Collection: Proteus",
+      "author": "Chris Claremont, John Byrne",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950533"
+    },
+    {
+      "stories": [
+        "brood"
+      ],
+      "title": "X-Men Epic Collection: The Brood Saga",
+      "author": "Chris Claremont, Dave Cockrum, Paul Smith",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302948814"
+    },
+    {
+      "stories": [
+        "godloves",
+        "wedding"
+      ],
+      "title": "X-Men Epic Collection: God Loves, Man Kills",
+      "author": "Chris Claremont, Brent Anderson, Paul Smith",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302955594"
+    },
+    {
+      "stories": [
+        "forge"
+      ],
+      "title": "X-Men Epic Collection: Lifedeath",
+      "author": "Chris Claremont, John Romita Jr., Barry Windsor-Smith",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302960644"
+    },
+    {
+      "stories": [
+        "storm"
+      ],
+      "title": "X-Men Epic Collection: The Gift",
+      "author": "Chris Claremont, John Romita Jr., Barry Windsor-Smith",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957945"
+    },
+    {
+      "stories": [
+        "mutantmassacre"
+      ],
+      "title": "X-Men: Mutant Massacre",
+      "author": "Chris Claremont, Louise Simonson",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785167412"
+    },
+    {
+      "stories": [
+        "fallofmutants"
+      ],
+      "title": "X-Men: Fall of the Mutants Omnibus",
+      "author": "Chris Claremont, Louise Simonson",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302934112"
+    },
+    {
+      "stories": [
+        "inferno89"
+      ],
+      "title": "X-Men: Inferno",
+      "author": "Chris Claremont, Louise Simonson",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785102221"
+    },
+    {
+      "stories": [
+        "gambit"
+      ],
+      "title": "X-Men Epic Collection: Dissolution & Rebirth",
+      "author": "Chris Claremont, Jim Lee, Marc Silvestri",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302946811"
+    },
+    {
+      "stories": [
+        "xmen91"
+      ],
+      "title": "X-Men Epic Collection: Mutant Genesis",
+      "author": "Chris Claremont, Jim Lee",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302963937"
+    },
+    {
+      "stories": [
+        "fatalattractions"
+      ],
+      "title": "X-Men Epic Collection: Fatal Attractions",
+      "author": "Fabian Nicieza, Scott Lobdell",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "130295685X"
+    },
+    {
+      "stories": [
+        "newmutants82"
+      ],
+      "title": "New Mutants Epic Collection: Renewal",
+      "author": "Chris Claremont, Bob McLeod",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302925776"
+    },
+    {
+      "stories": [
+        "deadpool"
+      ],
+      "title": "Deadpool Epic Collection: The Circle Chase",
+      "author": "Fabian Nicieza, Rob Liefeld",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302932055"
+    },
+    {
+      "stories": [
+        "xforce91"
+      ],
+      "title": "X-Force Epic Collection: Under the Gun",
+      "author": "Rob Liefeld, Fabian Nicieza",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302904574"
+    },
+    {
+      "stories": [
+        "ultron68",
+        "vision68"
+      ],
+      "title": "The Avengers Omnibus Vol. 2",
+      "author": "Roy Thomas, John Buscema",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302953567"
+    },
+    {
+      "stories": [
+        "kreeskrull",
+        "heartofatom"
+      ],
+      "title": "Avengers Epic Collection: This Beachhead Earth",
+      "author": "Roy Thomas, Sal Buscema, Neal Adams",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302950525"
+    },
+    {
+      "stories": [
+        "korvac"
+      ],
+      "title": "Avengers Epic Collection: The Yesterday Quest",
+      "author": "Jim Shooter, David Michelinie, George Pérez",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302948768"
+    },
+    {
+      "stories": [
+        "undersiege"
+      ],
+      "title": "Avengers Epic Collection: Under Siege",
+      "author": "Roger Stern, John Buscema",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302967649"
+    },
+    {
+      "stories": [
+        "elektra",
+        "bullseye",
+        "roulette"
+      ],
+      "title": "Daredevil by Frank Miller & Klaus Janson Omnibus",
+      "author": "Frank Miller, Klaus Janson",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302945548"
+    },
+    {
+      "stories": [
+        "manwithoutfear"
+      ],
+      "title": "Daredevil: The Man Without Fear",
+      "author": "Frank Miller, John Romita Jr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785134794"
+    },
+    {
+      "stories": [
+        "secretempire"
+      ],
+      "title": "Captain America Epic Collection: The Secret Empire",
+      "author": "Steve Englehart, Sal Buscema",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302948733"
+    },
+    {
+      "stories": [
+        "mad",
+        "madbombfinale"
+      ],
+      "title": "Captain America Epic Collection: The Man Who Sold the United States",
+      "author": "Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302955209"
+    },
+    {
+      "stories": [
+        "thanos73"
+      ],
+      "title": "Iron Man Epic Collection: Battle Royal",
+      "author": "Mike Friedrich, Jim Starlin",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302946102"
+    },
+    {
+      "stories": [
+        "demonbottle"
+      ],
+      "title": "Iron Man: Demon in a Bottle",
+      "author": "David Michelinie, Bob Layton, John Romita Jr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785120432"
+    },
+    {
+      "stories": [
+        "armorwars"
+      ],
+      "title": "Iron Man: Armor Wars",
+      "author": "David Michelinie, Bob Layton",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785142576"
+    },
+    {
+      "stories": [
+        "simonsonthor"
+      ],
+      "title": "Thor by Walter Simonson Omnibus",
+      "author": "Walter Simonson",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302957619"
+    },
+    {
+      "stories": [
+        "hulk340",
+        "greyhulk"
+      ],
+      "title": "Incredible Hulk by Peter David Omnibus Vol. 1",
+      "author": "Peter David, Todd McFarlane, Jeff Purves",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302921428"
+    },
+    {
+      "stories": [
+        "futureimperfect"
+      ],
+      "title": "Hulk: Future Imperfect",
+      "author": "Peter David, George Pérez",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "078519746X"
+    },
+    {
+      "stories": [
+        "surfer"
+      ],
+      "title": "Silver Surfer Omnibus Vol. 1",
+      "author": "Stan Lee, John Buscema",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302963589"
+    },
+    {
+      "stories": [
+        "marvell",
+        "deathcapmarvel"
+      ],
+      "title": "The Death of Captain Marvel",
+      "author": "Stan Lee, Gene Colan, Jim Starlin",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302915932"
+    },
+    {
+      "stories": [
+        "magussaga"
+      ],
+      "title": "Warlock by Jim Starlin: The Complete Collection",
+      "author": "Jim Starlin",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785188479"
+    },
+    {
+      "stories": [
+        "thanosquest"
+      ],
+      "title": "Silver Surfer: Rebirth of Thanos",
+      "author": "Jim Starlin, Ron Lim",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785166432"
+    },
+    {
+      "stories": [
+        "infinitywar"
+      ],
+      "title": "Infinity War",
+      "author": "Jim Starlin, Ron Lim",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785121056"
+    },
+    {
+      "stories": [
+        "fury"
+      ],
+      "title": "Marvel Masterworks: Nick Fury, Agent of S.H.I.E.L.D. Vol. 1",
+      "author": "Stan Lee, Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "0785126864"
+    },
+    {
+      "stories": [
+        "conan70"
+      ],
+      "title": "Conan the Barbarian Epic Collection: The Original Marvel Years - The Coming of Conan",
+      "author": "Roy Thomas, Barry Windsor-Smith",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302925555"
+    },
+    {
+      "stories": [
+        "defenders"
+      ],
+      "title": "Defenders Epic Collection: The Day of the Defenders",
+      "author": "Roy Thomas, Steve Englehart, Ross Andru, Sal Buscema",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302933566"
+    },
+    {
+      "stories": [
+        "ghostrider72"
+      ],
+      "title": "Ghost Rider Epic Collection: Hell on Wheels",
+      "author": "Gary Friedrich, Roy Thomas, Mike Ploog",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302946110"
+    },
+    {
+      "stories": [
+        "werewolfbynight"
+      ],
+      "title": "Werewolf by Night: The Complete Collection Vol. 1",
+      "author": "Gerry Conway, Mike Ploog",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302908391"
+    },
+    {
+      "stories": [
+        "lukecage72"
+      ],
+      "title": "Luke Cage Epic Collection: Retribution",
+      "author": "Archie Goodwin, George Tuska",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302928317"
+    },
+    {
+      "stories": [
+        "shangchi"
+      ],
+      "title": "Shang-Chi: Master of Kung Fu Omnibus Vol. 1",
+      "author": "Steve Englehart, Doug Moench, Jim Starlin, Paul Gulacy",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "130290129X"
+    },
+    {
+      "stories": [
+        "ironfist74"
+      ],
+      "title": "Iron Fist Epic Collection: The Fury of Iron Fist",
+      "author": "Roy Thomas, Chris Claremont, Gil Kane, John Byrne",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302946889"
+    },
+    {
+      "stories": [
+        "eternals76"
+      ],
+      "title": "Eternals by Jack Kirby: The Complete Collection",
+      "author": "Jack Kirby",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302922009"
+    },
+    {
+      "stories": [
+        "howardtheduck76"
+      ],
+      "title": "Howard the Duck: The Complete Collection Vol. 1",
+      "author": "Steve Gerber, Frank Brunner, Gene Colan",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785197761"
+    },
+    {
+      "stories": [
+        "msmarvel77"
+      ],
+      "title": "Ms. Marvel Epic Collection: This Woman, This Warrior",
+      "author": "Gerry Conway, Chris Claremont, John Buscema",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302916394"
+    },
+    {
+      "stories": [
+        "starwars77"
+      ],
+      "title": "Star Wars Legends Epic Collection: The Original Marvel Years Vol. 1",
+      "author": "Roy Thomas, Howard Chaykin",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302902210"
+    },
+    {
+      "stories": [
+        "rom"
+      ],
+      "title": "ROM: The Original Marvel Years Omnibus Vol. 1",
+      "author": "Bill Mantlo, Sal Buscema",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "130295671X"
+    },
+    {
+      "stories": [
+        "moonknight80"
+      ],
+      "title": "Moon Knight Epic Collection: Bad Moon Rising",
+      "author": "Doug Moench, Bill Sienkiewicz",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302929852"
+    },
+    {
+      "stories": [
+        "shehulk"
+      ],
+      "title": "The Savage She-Hulk Omnibus",
+      "author": "Stan Lee, David Anthony Kraft, John Buscema",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302934228"
+    },
+    {
+      "stories": [
+        "gijoe82"
+      ],
+      "title": "G.I. Joe: A Real American Hero Compendium Vol. 1",
+      "author": "Larry Hama, Herb Trimpe",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534371508"
+    },
+    {
+      "stories": [
+        "alphaflight83"
+      ],
+      "title": "Alpha Flight by John Byrne Omnibus",
+      "author": "John Byrne",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302952722"
+    },
+    {
+      "stories": [
+        "powerpack84"
+      ],
+      "title": "Power Pack Classic Omnibus Vol. 1",
+      "author": "Louise Simonson, June Brigman",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302923676"
+    },
+    {
+      "stories": [
+        "transformers84"
+      ],
+      "title": "The Transformers Compendium Vol. 1",
+      "author": "Bill Mantlo, Bob Budiansky",
+      "publisher": "Image Comics",
+      "format": "Paperback",
+      "amazon_asin": "1534373675"
+    },
+    {
+      "stories": [
+        "ghostrider90"
+      ],
+      "title": "Ghost Rider: Danny Ketch Omnibus Vol. 1",
+      "author": "Howard Mackie, Javier Saltares",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302959751"
+    },
+    {
+      "stories": [
+        "spidey2099"
+      ],
+      "title": "Spider-Man 2099 Omnibus Vol. 1",
+      "author": "Peter David, Rick Leonardi",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302947796"
+    },
+    {
+      "stories": [
+        "doom2099"
+      ],
+      "title": "Fantastic Four/Doom 2099 Omnibus",
+      "author": "John Francis Moore, Pat Broderick",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302964151"
+    },
+    {
+      "stories": [
+        "maximumcarnage"
+      ],
+      "title": "Spider-Man: Maximum Carnage",
+      "author": "Tom DeFalco, J. M. DeMatteis, David Michelinie",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785109870"
+    },
+    {
+      "stories": [
+        "xmen2099"
+      ],
+      "title": "X-Men 2099 Omnibus",
+      "author": "John Francis Moore, Ron Lim",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302952064"
+    },
+    {
+      "stories": [
+        "ageofapocalypse"
+      ],
+      "title": "X-Men: Age of Apocalypse Omnibus",
+      "author": "Scott Lobdell, Mark Waid, Fabian Nicieza",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302930028"
+    },
+    {
+      "stories": [
+        "onslaught"
+      ],
+      "title": "X-Men / Avengers: Onslaught Omnibus",
+      "author": "Scott Lobdell, Mark Waid, Andy Kubert",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "130293161X"
+    },
+    {
+      "stories": [
+        "thunderbolts"
+      ],
+      "title": "Thunderbolts Epic Collection: Justice, Like Lightning",
+      "author": "Kurt Busiek, Mark Bagley",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302952056"
+    },
+    {
+      "stories": [
+        "avengersforever"
+      ],
+      "title": "Avengers Forever",
+      "author": "Kurt Busiek, Roger Stern, Carlos Pacheco",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302915525"
+    },
+    {
+      "stories": [
+        "blackpanther98"
+      ],
+      "title": "Black Panther by Christopher Priest: The Complete Collection Vol. 1",
+      "author": "Christopher Priest, Mark Texeira",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785192670"
+    },
+    {
+      "stories": [
+        "guardiandevil"
+      ],
+      "title": "Daredevil: Guardian Devil",
+      "author": "Kevin Smith, Joe Quesada",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "078514143X"
+    },
+    {
+      "stories": [
+        "earthx"
+      ],
+      "title": "Earth X",
+      "author": "Alex Ross, Jim Krueger, John Paul Leon",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302924591"
+    },
+    {
+      "stories": [
+        "sentry00"
+      ],
+      "title": "The Sentry",
+      "author": "Paul Jenkins, Jae Lee",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302958712"
+    },
+    {
+      "stories": [
+        "ultimate"
+      ],
+      "title": "Ultimate Spider-Man Omnibus Vol. 1",
+      "author": "Brian Michael Bendis, Mark Bagley",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302931873"
+    },
+    {
+      "stories": [
+        "welcomebackfrank"
+      ],
+      "title": "Punisher: Welcome Back, Frank",
+      "author": "Garth Ennis, Steve Dillon",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302969323"
+    },
+    {
+      "stories": [
+        "alias"
+      ],
+      "title": "Jessica Jones: Alias Vol. 1",
+      "author": "Brian Michael Bendis, Michael Gaydos",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785198555"
+    },
+    {
+      "stories": [
+        "cominghome01"
+      ],
+      "title": "Amazing Spider-Man Modern Era Epic Collection: Coming Home",
+      "author": "J. Michael Straczynski, John Romita Jr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302964453"
+    },
+    {
+      "stories": [
+        "ddyellow",
+        "spidermanblue",
+        "hulkgray"
+      ],
+      "title": "Jeph Loeb & Tim Sale: Yellow, Blue, Gray & White Omnibus",
+      "author": "Jeph Loeb, Tim Sale",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302914057"
+    },
+    {
+      "stories": [
+        "newx",
+        "psychicrescue",
+        "planet"
+      ],
+      "title": "New X-Men by Grant Morrison Omnibus",
+      "author": "Grant Morrison, Frank Quitely",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302949845"
+    },
+    {
+      "stories": [
+        "daredevilout"
+      ],
+      "title": "Daredevil Modern Era Epic Collection: Out",
+      "author": "Brian Michael Bendis, Alex Maleev",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "130295637X"
+    },
+    {
+      "stories": [
+        "ultimates"
+      ],
+      "title": "The Ultimates: Ultimate Collection",
+      "author": "Mark Millar, Bryan Hitch",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785143874"
+    },
+    {
+      "stories": [
+        "marvel1602"
+      ],
+      "title": "Marvel 1602",
+      "author": "Neil Gaiman, Andy Kubert",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785141340"
+    },
+    {
+      "stories": [
+        "runaways"
+      ],
+      "title": "Runaways: The Complete Collection Vol. 1",
+      "author": "Brian K. Vaughan, Adrian Alphona",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785185585"
+    },
+    {
+      "stories": [
+        "astonishingxmen"
+      ],
+      "title": "Astonishing X-Men by Joss Whedon & John Cassaday Ultimate Collection Book 1",
+      "author": "Joss Whedon, John Cassaday",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785161945"
+    },
+    {
+      "stories": [
+        "disassembled",
+        "newavengers05"
+      ],
+      "title": "New Avengers by Brian Michael Bendis: The Complete Collection Vol. 1",
+      "author": "Brian Michael Bendis, David Finch",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302903624"
+    },
+    {
+      "stories": [
+        "punishermax"
+      ],
+      "title": "Punisher MAX: The Complete Collection Vol. 1",
+      "author": "Garth Ennis, Lewis LaRosa, Darick Robertson",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302900153"
+    },
+    {
+      "stories": [
+        "shehulk04"
+      ],
+      "title": "She-Hulk by Dan Slott: The Complete Collection Vol. 1",
+      "author": "Dan Slott, Juan Bobillo",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "078515440X"
+    },
+    {
+      "stories": [
+        "extremis"
+      ],
+      "title": "Iron Man: Extremis",
+      "author": "Warren Ellis, Adi Granov",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785183787"
+    },
+    {
+      "stories": [
+        "xfactor05"
+      ],
+      "title": "X-Factor by Peter David: The Complete Collection Vol. 1",
+      "author": "Peter David, Ryan Sook",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785154388"
+    },
+    {
+      "stories": [
+        "youngavengers05"
+      ],
+      "title": "Young Avengers by Allan Heinberg & Jim Cheung: The Complete Collection",
+      "author": "Allan Heinberg, Jim Cheung",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302905198"
+    },
+    {
+      "stories": [
+        "annihilation"
+      ],
+      "title": "Annihilation Omnibus",
+      "author": "Keith Giffen, Dan Abnett, Andy Lanning",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302934074"
+    },
+    {
+      "stories": [
+        "immortalironfist"
+      ],
+      "title": "Immortal Iron Fist: The Complete Collection Vol. 1",
+      "author": "Ed Brubaker, Matt Fraction, David Aja",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785185429"
+    },
+    {
+      "stories": [
+        "strangeoath"
+      ],
+      "title": "Doctor Strange: The Oath",
+      "author": "Brian K. Vaughan, Marcos Martin",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785187863"
+    },
+    {
+      "stories": [
+        "wintersoldier",
+        "deathofcap"
+      ],
+      "title": "Captain America by Ed Brubaker Omnibus Vol. 1",
+      "author": "Ed Brubaker, Steve Epting",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302927922"
+    },
+    {
+      "stories": [
+        "messiahcomplex"
+      ],
+      "title": "X-Men: Messiah Complex",
+      "author": "Ed Brubaker, Mike Carey, Peter David, Craig Kyle",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785123202"
+    },
+    {
+      "stories": [
+        "thor07"
+      ],
+      "title": "Thor by J. Michael Straczynski Vol. 1",
+      "author": "J. Michael Straczynski, Olivier Coipel",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785117229"
+    },
+    {
+      "stories": [
+        "worldwarhulk"
+      ],
+      "title": "World War Hulk",
+      "author": "Greg Pak, John Romita Jr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302920774"
+    },
+    {
+      "stories": [
+        "annihilationconquest"
+      ],
+      "title": "Annihilation: Conquest Omnibus",
+      "author": "Dan Abnett, Andy Lanning, Keith Giffen",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "0785192700"
+    },
+    {
+      "stories": [
+        "gotg08",
+        "thanosimperative"
+      ],
+      "title": "Guardians of the Galaxy by Dan Abnett & Andy Lanning Omnibus",
+      "author": "Dan Abnett, Andy Lanning",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "0785198342"
+    },
+    {
+      "stories": [
+        "secretinvasion"
+      ],
+      "title": "Secret Invasion",
+      "author": "Brian Michael Bendis, Leinil Francis Yu",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "078513297X"
+    },
+    {
+      "stories": [
+        "darkavengers"
+      ],
+      "title": "Dark Avengers by Brian Michael Bendis: The Complete Collection",
+      "author": "Brian Michael Bendis, Mike Deodato Jr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302908014"
+    },
+    {
+      "stories": [
+        "ffhickman"
+      ],
+      "title": "Fantastic Four by Jonathan Hickman Omnibus Vol. 1",
+      "author": "Jonathan Hickman, Dale Eaglesham, Steve Epting",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302932403"
+    },
+    {
+      "stories": [
+        "warofkings"
+      ],
+      "title": "War of Kings",
+      "author": "Dan Abnett, Andy Lanning, Paul Pelletier",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "078519066X"
+    },
+    {
+      "stories": [
+        "siege"
+      ],
+      "title": "Siege",
+      "author": "Brian Michael Bendis, Olivier Coipel",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "130295279X"
+    },
+    {
+      "stories": [
+        "uncannyxforce"
+      ],
+      "title": "Uncanny X-Force by Rick Remender Omnibus",
+      "author": "Rick Remender, Jerome Opena",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302957740"
+    },
+    {
+      "stories": [
+        "daredevilwaid"
+      ],
+      "title": "Daredevil by Mark Waid Omnibus Vol. 1",
+      "author": "Mark Waid, Paolo Rivera, Chris Samnee",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302952773"
+    },
+    {
+      "stories": [
+        "fearitself"
+      ],
+      "title": "Fear Itself",
+      "author": "Matt Fraction, Stuart Immonen",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785156631"
+    },
+    {
+      "stories": [
+        "avx"
+      ],
+      "title": "Avengers vs. X-Men",
+      "author": "Brian Michael Bendis, Jason Aaron, Jonathan Hickman, Ed Brubaker, Matt Fraction",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302951513"
+    },
+    {
+      "stories": [
+        "capmarvel12"
+      ],
+      "title": "Captain Marvel Vol. 1: In Pursuit of Flight",
+      "author": "Kelly Sue DeConnick, Dexter Soy",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785165495"
+    },
+    {
+      "stories": [
+        "godbutcher",
+        "mightythor14"
+      ],
+      "title": "Thor by Jason Aaron Omnibus Vol. 1",
+      "author": "Jason Aaron, Esad Ribic, Russell Dauterman",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302934856"
+    },
+    {
+      "stories": [
+        "hawkeye12"
+      ],
+      "title": "Hawkeye by Fraction & Aja: The Saga of Barton and Bishop",
+      "author": "Matt Fraction, David Aja",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302932225"
+    },
+    {
+      "stories": [
+        "spidermen12"
+      ],
+      "title": "Spider-Men",
+      "author": "Brian Michael Bendis, Sara Pichelli",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785165347"
+    },
+    {
+      "stories": [
+        "allnewxmen12"
+      ],
+      "title": "All-New X-Men Vol. 1: Yesterday's X-Men",
+      "author": "Brian Michael Bendis, Stuart Immonen",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785166378"
+    },
+    {
+      "stories": [
+        "avengersworld",
+        "infinity",
+        "newavengers13"
+      ],
+      "title": "Avengers by Jonathan Hickman Omnibus Vol. 1",
+      "author": "Jonathan Hickman, Jerome Opena, Steve Epting",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302945475"
+    },
+    {
+      "stories": [
+        "superiorspidey"
+      ],
+      "title": "Superior Spider-Man Omnibus Vol. 1",
+      "author": "Dan Slott, Ryan Stegman, Humberto Ramos",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302951076"
+    },
+    {
+      "stories": [
+        "youngavengers13"
+      ],
+      "title": "Young Avengers by Kieron Gillen & Jamie McKelvie: The Complete Collection",
+      "author": "Kieron Gillen, Jamie McKelvie",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302925687"
+    },
+    {
+      "stories": [
+        "moonknight14"
+      ],
+      "title": "Moon Knight Vol. 1: From the Dead",
+      "author": "Warren Ellis, Declan Shalvey",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785154086"
+    },
+    {
+      "stories": [
+        "msmarvel14"
+      ],
+      "title": "Ms. Marvel Vol. 1: No Normal",
+      "author": "G. Willow Wilson, Adrian Alphona",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "078519021X"
+    },
+    {
+      "stories": [
+        "originalsin"
+      ],
+      "title": "Original Sin",
+      "author": "Jason Aaron, Mike Deodato Jr.",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785154914"
+    },
+    {
+      "stories": [
+        "silversurfer14"
+      ],
+      "title": "Silver Surfer by Slott & Allred Omnibus",
+      "author": "Dan Slott, Michael Allred",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302945610"
+    },
+    {
+      "stories": [
+        "spidergwen"
+      ],
+      "title": "Spider-Gwen Vol. 0: Most Wanted?",
+      "author": "Jason Latour, Robbi Rodriguez",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785197737"
+    },
+    {
+      "stories": [
+        "spiderverse"
+      ],
+      "title": "Spider-Verse",
+      "author": "Dan Slott, Olivier Coipel, Giuseppe Camuncoli",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785190368"
+    },
+    {
+      "stories": [
+        "doctorstrange15"
+      ],
+      "title": "Doctor Strange Vol. 1: The Way of the Weird",
+      "author": "Jason Aaron, Chris Bachalo",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785199322"
+    },
+    {
+      "stories": [
+        "squirrelgirl"
+      ],
+      "title": "The Unbeatable Squirrel Girl Vol. 1: Squirrel Power",
+      "author": "Ryan North, Erica Henderson",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785197028"
+    },
+    {
+      "stories": [
+        "vision15"
+      ],
+      "title": "Vision: The Complete Collection",
+      "author": "Tom King, Gabriel Hernandez Walta",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302920553"
+    },
+    {
+      "stories": [
+        "civilwar2"
+      ],
+      "title": "Civil War II",
+      "author": "Brian Michael Bendis, David Marquez",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302901575"
+    },
+    {
+      "stories": [
+        "moonknight16"
+      ],
+      "title": "Moon Knight by Lemire & Smallwood: The Complete Collection",
+      "author": "Jeff Lemire, Greg Smallwood",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302933639"
+    },
+    {
+      "stories": [
+        "blackbolt17"
+      ],
+      "title": "Black Bolt Vol. 1: Hard Time",
+      "author": "Saladin Ahmed, Christian Ward",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302907328"
+    },
+    {
+      "stories": [
+        "secretempire17"
+      ],
+      "title": "Secret Empire",
+      "author": "Nick Spencer, Steve McNiven, Andrea Sorrentino",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785194533"
+    },
+    {
+      "stories": [
+        "immortalhulk"
+      ],
+      "title": "Immortal Hulk Omnibus",
+      "author": "Al Ewing, Joe Bennett",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302949977"
+    },
+    {
+      "stories": [
+        "thanoswins"
+      ],
+      "title": "Thanos Wins",
+      "author": "Donny Cates, Geoff Shaw",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302905597"
+    },
+    {
+      "stories": [
+        "venom18"
+      ],
+      "title": "Venomnibus by Cates & Stegman",
+      "author": "Donny Cates, Ryan Stegman",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302946412"
+    },
+    {
+      "stories": [
+        "daredevil19"
+      ],
+      "title": "Daredevil by Chip Zdarsky Omnibus Vol. 1",
+      "author": "Chip Zdarsky, Marco Checchetto",
+      "publisher": "Marvel",
+      "format": "Hardcover",
+      "amazon_asin": "1302956213"
+    },
+    {
+      "stories": [
+        "krakoa"
+      ],
+      "title": "House of X / Powers of X",
+      "author": "Jonathan Hickman, Pepe Larraz, R. B. Silva",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302915711"
+    },
+    {
+      "stories": [
+        "spidermanlifestory"
+      ],
+      "title": "Spider-Man: Life Story",
+      "author": "Chip Zdarsky, Mark Bagley",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302917331"
+    },
+    {
+      "stories": [
+        "surferblack"
+      ],
+      "title": "Silver Surfer: Black",
+      "author": "Donny Cates, Tradd Moore",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302927841"
+    },
+    {
+      "stories": [
+        "warofrealms"
+      ],
+      "title": "War of the Realms",
+      "author": "Jason Aaron, Russell Dauterman",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302914693"
+    },
+    {
+      "stories": [
+        "thor20"
+      ],
+      "title": "Thor by Donny Cates Vol. 1: The Devourer King",
+      "author": "Donny Cates, Nic Klein",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302920863"
+    },
+    {
+      "stories": [
+        "xswords"
+      ],
+      "title": "X of Swords",
+      "author": "Jonathan Hickman, Tini Howard, Pepe Larraz",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302929976"
+    },
+    {
+      "stories": [
+        "betaraybill21"
+      ],
+      "title": "Beta Ray Bill: Argent Star",
+      "author": "Daniel Warren Johnson",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302928120"
+    },
+    {
+      "stories": [
+        "eternals21"
+      ],
+      "title": "Eternals Vol. 1: Only Death Is Eternal",
+      "author": "Kieron Gillen, Esad Ribic",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302925474"
+    },
+    {
+      "stories": [
+        "inferno"
+      ],
+      "title": "Inferno",
+      "author": "Jonathan Hickman, Valerio Schiti, R. B. Silva",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302932829"
+    },
+    {
+      "stories": [
+        "moonknight21"
+      ],
+      "title": "Moon Knight Vol. 1: The Midnight Mission",
+      "author": "Jed MacKay, Alessandro Cappuccio",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302931105"
+    },
+    {
+      "stories": [
+        "axejudgment"
+      ],
+      "title": "A.X.E.: Judgment Day",
+      "author": "Kieron Gillen, Valerio Schiti",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302947001"
+    },
+    {
+      "stories": [
+        "immortalxmen"
+      ],
+      "title": "Immortal X-Men by Kieron Gillen Vol. 1",
+      "author": "Kieron Gillen, Lucas Werneck",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302928015"
+    },
+    {
+      "stories": [
+        "xmenred22"
+      ],
+      "title": "X-Men Red by Al Ewing Vol. 1",
+      "author": "Al Ewing, Stefano Caselli",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302932837"
+    },
+    {
+      "stories": [
+        "avengers23"
+      ],
+      "title": "Avengers by Jed MacKay Vol. 1: The Impossible City",
+      "author": "Jed MacKay, C. F. Villa",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302947699"
+    },
+    {
+      "stories": [
+        "doctorstrange23"
+      ],
+      "title": "Doctor Strange by Jed MacKay Vol. 1: The Life of Doctor Strange",
+      "author": "Jed MacKay, Pasqual Ferry",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302951165"
+    },
+    {
+      "stories": [
+        "fantasticfour22"
+      ],
+      "title": "Fantastic Four by Ryan North Vol. 1: Whatever Happened to the Fantastic Four?",
+      "author": "Ryan North, Iban Coello",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302932632"
+    },
+    {
+      "stories": [
+        "immortalthor"
+      ],
+      "title": "Immortal Thor Vol. 1: All Weather Turns to Storm",
+      "author": "Al Ewing, Martin Coccolo",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302954180"
+    },
+    {
+      "stories": [
+        "invasion"
+      ],
+      "title": "Ultimate Invasion",
+      "author": "Jonathan Hickman, Bryan Hitch",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "0785194738"
+    },
+    {
+      "stories": [
+        "adult"
+      ],
+      "title": "Ultimate Spider-Man by Jonathan Hickman Vol. 1: Married with Children",
+      "author": "Jonathan Hickman, Marco Checchetto",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957295"
+    },
+    {
+      "stories": [
+        "bloodhunt24"
+      ],
+      "title": "Blood Hunt",
+      "author": "Jed MacKay, Pepe Larraz",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957376"
+    },
+    {
+      "stories": [
+        "fallofx"
+      ],
+      "title": "Fall of the House of X / Rise of the Powers of X",
+      "author": "Gerry Duggan, Kieron Gillen",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302956582"
+    },
+    {
+      "stories": [
+        "ultimatebp24"
+      ],
+      "title": "Ultimate Black Panther by Bryan Hill Vol. 1: Peace and War",
+      "author": "Bryan Hill, Stefano Caselli",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957309"
+    },
+    {
+      "stories": [
+        "ultimates24"
+      ],
+      "title": "The Ultimates by Deniz Camp Vol. 1: Fix the World",
+      "author": "Deniz Camp, Juan Frigeri",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957511"
+    },
+    {
+      "stories": [
+        "ultimatexmen24"
+      ],
+      "title": "Ultimate X-Men by Peach Momoko Vol. 1: Fears and Hates",
+      "author": "Peach Momoko",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302957317"
+    },
+    {
+      "stories": [
+        "uncannyxmen24"
+      ],
+      "title": "Uncanny X-Men by Gail Simone Vol. 1: Red Wave",
+      "author": "Gail Simone, David Marquez",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302959298"
+    },
+    {
+      "stories": [
+        "oneworldunderdoom"
+      ],
+      "title": "One World Under Doom",
+      "author": "Ryan North, R. B. Silva",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "130295816X"
+    },
+    {
+      "stories": [
+        "ultimatewolverine"
+      ],
+      "title": "Ultimate Wolverine Vol. 1: The Winter Soldier",
+      "author": "Chris Condon, Alessandro Cappuccio",
+      "publisher": "Marvel",
+      "format": "Paperback",
+      "amazon_asin": "1302962051"
     }
   ],
   "events": [
