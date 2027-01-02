@@ -434,7 +434,16 @@ test "publisher cards feature Image and Manga and long grids link to populated d
         assert page.contains("pub-card pub-feature Manga")
         assert page.contains("pub-card pub-row Indie")
     }
-    let detail = render_publisher_detail(atlas, idx, atlas.publishers[0])
+    let dims = Map.new<str, CoverDim>()
+    dims.insert("image0-panorama", CoverDim { w: 800, h: 1200 })
+    let detail = render_publisher_detail(atlas, AtlasIndex.with_cover_dims(AtlasIndex.build(atlas), move dims), atlas.publishers[0])
+    assert detail.contains("src=\"/issues/image0-panorama.webp\" alt=\"\" width=\"800\" height=\"1200\"")
+    assert detail.contains("src=\"/issues/image0.webp\"")
+    assert detail.contains("src=\"/issues/image1.webp\"")
+    assert !detail.contains("image1-panorama.webp")
+    assert detail.contains("class=\"publisher-panorama\" aria-hidden=\"true\"")
+    assert detail.contains("href=\"/stories/?pub=Image\"")
+    assert detail.contains("href=\"/timeline/?pub=Image\"")
     assert detail.contains("href=\"#stories\"")
     assert detail.contains("href=\"#creators\"")
     assert !detail.contains("href=\"#characters\"")
@@ -448,6 +457,7 @@ test "publisher cards feature Image and Manga and long grids link to populated d
     }
     assert !detail.contains("/stories/manga/")
     let short = render_publisher_detail(atlas, idx, atlas.publishers[1])
+    assert short.contains("<strong>1</strong> milestone story")
     assert !short.contains("Jump to decade")
     assert short.contains("/stories/manga/")
 }

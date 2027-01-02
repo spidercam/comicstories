@@ -993,7 +993,10 @@ priv fn cover_slug_from_path(path: str) -> str {
 }
 
 priv fn render_art(idx: AtlasIndex, e: Event, eager: bool) -> str {
-    let slug = event_cover_slug(e)
+    render_cover(idx, event_cover_slug(e), eager)
+}
+
+priv fn render_cover(idx: AtlasIndex, slug: str, eager: bool) -> str {
     let dim = cover_dim(idx, slug)
     if eager {
         "<img src=\"/issues/${slug}.webp\" alt=\"\" width=\"${dim.w}\" height=\"${dim.h}\" decoding=\"async\" fetchpriority=\"high\">"
@@ -2339,6 +2342,46 @@ priv fn render_publisher_stories(atlas: Atlas, idx: AtlasIndex, works: Vec<u64>)
     "<h2 id=\"stories\" tabindex=\"-1\">Stories</h2>${nav}${grids}"
 }
 
+// Ordered left to right. The first panel sits behind the title gradient.
+priv fn publisher_panorama(atlas: Atlas, idx: AtlasIndex, pub_id: str, works: Vec<u64>) -> str {
+    let picks: Vec<str> = match pub_id {
+        "DC" => ["longhalloween", "returns", "allstar", "absolutewonderwoman"]
+        "Marvel" => ["ff", "hulk340", "spidermanblue", "blackpanther16"]
+        "Timely" => ["destroyer", "clash", "cap", "torch"]
+        "Dell" => ["phantomblot", "scrooge", "sonofthesun", "blackknight"]
+        "Image" => ["dragon", "walkingdead", "invincible", "spawn"]
+        "DarkHorse" => ["concrete87", "aliens88", "hellboy", "blackhammer"]
+        "TopCow" => ["cyberforce", "darkness96", "witchblade", "fathom"]
+        "CrossGen" => ["meridian00", "scion00", "sojourn01", "ruse01"]
+        "Indie" => ["thespirit", "usagi", "bone", "blacksad"]
+        "Manga" => ["astroboy", "naruto", "dragonball", "onepiece"]
+        _ => []
+    }
+    let panels = Vec.new<u64>()
+    for id in picks {
+        if idx.event_idx.lookup(id) is .Some(i) && atlas.events[i].pub == pub_id {
+            panels.push(i)
+        }
+    }
+    for i in works {
+        if panels.len() == 4 {
+            break
+        }
+        if !panels.contains(i) {
+            panels.push(i)
+        }
+    }
+    let out = "<div class=\"publisher-panorama\" aria-hidden=\"true\">"
+    for i in panels {
+        let slug = event_cover_slug(atlas.events[i])
+        let panorama = "${slug}-panorama"
+        let cover = if idx.cover_dims.lookup(panorama) is .Some(_) { panorama } else { slug }
+        out.push("<div>${render_cover(idx, cover, true)}</div>")
+    }
+    out.push("</div>")
+    out
+}
+
 pub fn render_publisher_detail(atlas: Atlas, idx: AtlasIndex, publisher: Publisher) -> str {
     let works = Vec.new<u64>()
     let creator_ids = Vec.new<str>()
@@ -2358,19 +2401,22 @@ pub fn render_publisher_detail(atlas: Atlas, idx: AtlasIndex, publisher: Publish
             chars.push(i)
         }
     }
-    let first = if works.len() > 0 { atlas.events[works[0]] } else { atlas.events[0] }
-    let splash = render_splash(idx, "issues/${event_cover_slug(first)}")
     let noun = if works.len() == 1 { "story" } else { "stories" }
-    let out = "${splash}<article class=\"publisher-page\"><a href=\"/publishers/\">← Publishers</a><div class=\"detail ${publisher.id}\">${render_art(idx, first, true)}<div><small>Publisher or collection</small><h1>${escape_html(publisher.label)}</h1><strong>${works.len()} milestone ${noun}</strong><p class=\"directory-links\"><a href=\"/stories/?pub=${publisher.id}\">Search and filter stories →</a></p><a class=\"story-discover\" href=\"/timeline/?pub=${publisher.id}\">Open on the timeline →</a></div></div>"
-    out.push("<nav class=\"era-jumps\" aria-label=\"On this page\">")
+    let arrow = render_icon("arrow")
+    let out = "<article class=\"publisher-page\"><div class=\"publisher-hero\"><div class=\"publisher-banner\">"
+    out.push(publisher_panorama(atlas, idx, publisher.id, works))
+    out.push("<a href=\"/publishers/\">${arrow} Publishers</a>")
+    out.push("<h1>${escape_html(publisher.label)}</h1><p><strong>${works.len()}</strong> milestone ${noun}</p>")
+    out.push("<div class=\"publisher-actions\"><a href=\"/stories/?pub=${publisher.id}\">${render_icon("search")} Search &amp; filter stories</a><a href=\"/timeline/?pub=${publisher.id}\">View timeline ${arrow}</a></div></div>")
+    out.push("<nav aria-label=\"On this page\">")
     if chars.len() > 0 {
-        out.push("<a href=\"#characters\">Characters</a>")
+        out.push("<a href=\"#characters\">Characters ${arrow}</a>")
     }
-    out.push("<a href=\"#stories\">Stories</a>")
+    out.push("<a href=\"#stories\">Stories ${arrow}</a>")
     if creator_ids.len() > 0 {
-        out.push("<a href=\"#creators\">Creators</a>")
+        out.push("<a href=\"#creators\">Creators ${arrow}</a>")
     }
-    out.push("</nav>")
+    out.push("</nav></div>")
     if chars.len() > 0 {
         out.push("\n<h2 id=\"characters\" tabindex=\"-1\">Characters</h2><div class=\"grid character-grid\">")
         for ci in chars {
