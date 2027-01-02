@@ -133,7 +133,7 @@ function highlight(node, text, terms) {
   node.append(text.slice(end))
 }
 
-function resultLink({entry, terms}) {
+function resultLink({entry, terms}, expanded) {
   const {href, img, title, details, badges, kind} = entry
   const link = document.createElement('a')
   link.href = href
@@ -159,6 +159,7 @@ function resultLink({entry, terms}) {
     copy.append(row)
   }
   link.replaceChildren(image, copy)
+  if (expanded) return link
   link.tabIndex = -1
   link.setAttribute('role', 'option')
   link.setAttribute('aria-selected', 'false')
@@ -212,12 +213,12 @@ function fillResults(target, matches, kind, expanded) {
     if (!group.length) return
     const section = element('div', '')
     const title = element('h2', label)
-    title.id = id
+    title.id = expanded ? 'page-' + id : id
     section.setAttribute('role', 'group')
     section.setAttribute('aria-labelledby', title.id)
     const preview = label === 'Best matches' ? group.length : previewLimit
     const shown = expanded || kind !== 'all' ? group : group.slice(0, preview)
-    const nodes = shown.map(resultLink)
+    const nodes = shown.map(match => resultLink(match, expanded))
     section.append(title, ...nodes)
     if (!expanded && kind === 'all' && label !== 'Best matches' && label !== 'Destinations' && group.length > previewLimit) {
       const more = element('a', `See all ${group.length} ${label.toLowerCase()} →`, 'search-more')
@@ -443,7 +444,7 @@ modal.addEventListener('keydown', event => {
 })
 
 const find = document.querySelector('.bar .find')
-const selection = {pub: '', era: '', kind: '', tag: ''}
+const selection = {pub: '', era: '', kind: '', tag: '', decade: ''}
 const tagFilter = document.querySelector('#story-tag')
 const eraFilters = document.querySelector('.era-filters')
 const filters = document.querySelector('.publishers')
@@ -451,6 +452,7 @@ const formats = document.querySelector('.kind-filters')
 const jump = document.querySelector('#year')
 const filterCards = [...document.querySelectorAll('.directory ~ .grid > a, .axis .branch')].map(card => ({
   card,
+  decade: card.dataset.year && String(Math.floor(card.dataset.year / 10) * 10),
   prepared: prepareFields([card.textContent, card.dataset.search || ''].join(' ')),
   tags: card.dataset.tags ? card.dataset.tags.split('|') : [],
   credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
@@ -495,17 +497,29 @@ function filterCardsBySelection() {
       credits.some(([age, publisher]) => (!era || age === era) && (!pub || publisher === pub))
   }
   let visible = 0
+  const decades = new Map()
   for (const item of filterCards) {
     const matched = (!tag || item.tags.includes(tag)) &&
       (!tokens.length || !!rankFields('', '', tokens, item.prepared))
-    if (matched) results.push(item)
-    item.card.hidden = !matched || !matches(item, activeEra, activePub, activeKind)
-    if (!item.card.hidden) visible++
+    const inDecade = !selection.decade || item.decade === selection.decade
+    if (matched && inDecade) results.push(item)
+    const eligible = matched && matches(item, activeEra, activePub, activeKind)
+    if (eligible && decadeFilter) decades.set(item.decade, (decades.get(item.decade) || 0) + 1)
+    const hidden = !eligible || !inDecade
+    if (item.card.hidden !== hidden) item.card.hidden = hidden
+    if (!hidden) visible++
+  }
+  for (const option of decadeFilter?.options || []) {
+    if (!option.value) continue
+    const total = decades.get(option.value) || 0
+    option.disabled = !total && selection.decade !== option.value
+    option.textContent = `${option.value}s · ${total}`
   }
   document.querySelector('#empty').hidden = visible > 0
-  const filtered = query || activeEra || activePub || activeKind || tag
-  filterSummary.hidden = !filtered
-  filterStatus.textContent = filtered ? `Showing ${visible} of ${filterCards.length}` : ''
+  const filtered = query || Object.values(selection).some(Boolean)
+  clearFilters.hidden = !filtered
+  const total = filterCards.length.toLocaleString('en-US')
+  filterStatus.textContent = filtered ? `Showing ${visible.toLocaleString('en-US')} of ${total} ${directoryName}` : `${total} ${directoryName}`
   const count = (era, pub, kind) => results.filter(item => matches(item, era, pub, kind)).length
   updateCounts(eraFilters, 'era', era => count(era, activePub, activeKind))
   updateCounts(filters, 'filter', pub => count(activeEra, pub, activeKind))
@@ -561,7 +575,21 @@ function scrollTimeline(target, block) {
 let revealBranch, selectYearStory
 const filterSummary = document.querySelector('.filter-summary')
 const filterStatus = filterSummary?.querySelector('[role="status"]')
+const clearFilters = filterSummary?.querySelector('button')
+const directoryName = jump ? 'stories' : document.querySelector('.directory h1')?.textContent.toLowerCase()
+let decadeFilter
 if (filters) {
+  filterSummary.hidden = false
+  const chips = element('div', '', 'active-filters')
+  clearFilters.before(chips)
+  if (tagFilter) {
+    decadeFilter = element('select', '', 'decade-filter')
+    decadeFilter.setAttribute('aria-label', 'Filter by decade')
+    decadeFilter.add(new Option('All decades', ''))
+    const decades = new Set(filterCards.map(item => item.decade))
+    for (const decade of [...decades].sort()) decadeFilter.add(new Option(decade + 's', decade))
+    filterSummary.prepend(decadeFilter)
+  }
   const params = new URLSearchParams(location.search)
   const groups = [
     [filters, 'filter', 'pub'],
@@ -578,12 +606,32 @@ if (filters) {
       }
       history.replaceState(null, '', url)
     }
+    chips.replaceChildren()
+    function addChip(param, label, control) {
+      const chip = element('button', label)
+      chip.type = 'button'
+      chip.setAttribute('aria-label', 'Remove filter ' + label)
+      chip.onclick = () => {
+        apply({[param]: ''})
+        control.focus()
+      }
+      chips.append(chip)
+    }
     for (const [group, key, param] of groups) {
       for (const button of group?.children || []) {
-        button.setAttribute('aria-pressed', button.dataset[key] === selection[param])
+        const active = button.dataset[key] === selection[param]
+        button.setAttribute('aria-pressed', active)
+        if (active && selection[param]) {
+          const label = button.querySelector('.era-name, span:not(.count)') || button.firstChild
+          addChip(param, label.textContent.trim(), group.firstElementChild)
+        }
       }
     }
-    if (tagFilter) tagFilter.value = selection.tag
+    if (tagFilter) {
+      tagFilter.value = selection.tag
+      decadeFilter.value = selection.decade
+      if (selection.tag) addChip('tag', tagFilter.selectedOptions[0].textContent, tagFilter)
+    }
     filterCardsBySelection()
   }
   for (const [group, key, param] of groups) {
@@ -598,9 +646,11 @@ if (filters) {
   }
   if (tagFilter) {
     tagFilter.parentElement.hidden = false
-    const initial = params.get('tag')
-    if ([...tagFilter.options].some(o => o.value === initial)) selection.tag = initial
-    tagFilter.onchange = () => apply({tag: tagFilter.value})
+    for (const [control, key] of [[tagFilter, 'tag'], [decadeFilter, 'decade']]) {
+      const initial = params.get(key)
+      if ([...control.options].some(o => o.value === initial)) selection[key] = initial
+      control.onchange = () => apply({[key]: control.value})
+    }
   }
   if (jump) {
     jump.parentElement.hidden = false
@@ -620,9 +670,9 @@ if (filters) {
     clearTimeout(filterTimer)
     filterTimer = setTimeout(filterCardsBySelection, 120)
   }
-  filterSummary.querySelector('button').onclick = () => {
+  clearFilters.onclick = () => {
     find.value = ''
-    apply({pub: '', era: '', kind: '', tag: ''})
+    apply({pub: '', era: '', kind: '', tag: '', decade: ''})
     find.focus()
   }
   apply()

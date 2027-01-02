@@ -781,8 +781,18 @@ small .run-badge,.badges .run-badge{
 .publishers button:not([data-filter=""])::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pub)}
 .bar .publishers button:enabled:hover{border-color:var(--pub,var(--muted))}
 .bar .publishers [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.filter-summary{display:flex;align-items:center;gap:16px;order:3;width:100%;grid-column:1/-1;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
-.filter-summary button{padding:8px;border-radius:8px;color:var(--accent)}
+.filter-summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;order:3;width:100%;grid-column:1/-1;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.filter-summary button,.decade-filter{min-height:40px;padding:8px;border-radius:8px;color:var(--accent)}
+.filter-summary button:hover,.decade-filter:hover{background:var(--hover)}
+.decade-filter{border:1px solid var(--line);background:var(--surface);font-weight:550}
+.active-filters{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.active-filters:empty{display:none}
+.active-filters button{background:var(--tint);padding-inline:12px;border-radius:24px;overflow-wrap:anywhere}
+.active-filters button::after{content:"×";margin-left:8px}
+@media(max-width:680px){
+  .filter-summary{gap:6px 8px;font-size:13px}
+  .filter-summary button,.decade-filter{min-height:44px}
+}
 .bar button:disabled{opacity:.45;cursor:default}
 .publishers [aria-pressed=true] .count{color:inherit;opacity:.8}
 @media(max-width:1250px){

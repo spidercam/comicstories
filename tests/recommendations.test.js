@@ -32,8 +32,12 @@ test('manga searches accept keyboard spellings and preserve shared credits', () 
 })
 
 test('title and issue searches distinguish favorites and group volume variants', () => {
-  assert.equal(pick('title:Marvel:avengers').works.length, 10)
-  assert.equal(pick('title:DC:batman').works.length, 22)
+  for (const key of ['title:Marvel:avengers', 'title:DC:batman']) {
+    const series = atlas.series.find(item => item.key === key)
+    assert.deepEqual(pick(key).works.map(e => e.id), series.works)
+  }
+  assert.ok(pick('title:Marvel:avengers').works.some(e => e.issue.startsWith('Avengers Vol.')))
+  assert.ok(pick('title:DC:batman').works.filter(e => e.issue === 'Batman #1').length > 1)
   assert.ok(pick('title:Marvel:daredevil').works.some(e => e.issue.includes('Vol.')))
   assert.ok(search('Spider Man #50', []).some(p => p.detail.includes('#50')))
   assert.ok(search('batman', []).some(p => p.key === 'title:DC:batman'))
