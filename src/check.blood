@@ -141,6 +141,10 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
 
     let atlas = std.json.decode<comicstories.Atlas>(std.sys.Fs.read_text("content/atlas.json")?)?
     let home = std.sys.Fs.read_text("dist/index.html")?
+    let discover = std.sys.Fs.read_text("dist/discover/index.html")?
+    for page in [home.clone(), discover] {
+        check(page.contains("id=\"discover-form\" action=\"/discover/\"") && page.contains("src=\"/discover.js\""), "missing Discover picker")?
+    }
     let timeline = std.sys.Fs.read_text("dist/timeline/index.html")?
     check(home.contains("/golden-age/"), "home missing /golden-age/")?
     check(home.contains("/silver-age/"), "home missing /silver-age/")?

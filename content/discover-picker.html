@@ -1,0 +1,25 @@
+    <noscript>Enable JavaScript to get recommendations, or <a href="/stories/">browse all stories</a>.</noscript>
+    <p id="notice" role="status"></p>
+    <form id="discover-form" action="/discover/" method="get">
+      <input type="hidden" name="results" value="1">
+      <div class="d-label">
+        <label for="favorite">Comics you like</label>
+        <button type="button" id="clear-picks" hidden>Clear all</button>
+      </div>
+      <div class="d-picker">
+        <div class="d-field">
+          <div id="favorites"></div>
+          <svg aria-hidden="true"><use href="/icons.svg#search"/></svg>
+          <input aria-describedby="pick-help" id="favorite" type="text" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list" autocomplete="off" maxlength="100" placeholder="Add your favorite comics, runs, or characters." disabled>
+        </div>
+        <div id="suggestions" role="listbox" aria-label="Matching favorites" hidden></div>
+      </div>
+      <p id="pick-help">Choose up to five stories, series, characters, creators or genres. Press Enter to add a suggestion.</p>
+      <div class="d-actions">
+        <label><input type="checkbox" id="outside" name="outside" value="1" disabled> Other publishers only</label>
+        <div role="group" id="titles" aria-label="Suggested titles"></div>
+        <button type="submit" id="find-comics" disabled>Show recommendations →</button>
+      </div>
+      <p id="outside-help" hidden></p>
+    </form>
+<script type="module" src="/discover.js"></script>

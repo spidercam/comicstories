@@ -223,7 +223,8 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     }
 
     let home_desc = "An interactive Golden, Silver, Bronze and Modern Age atlas of DC, Marvel, Timely, Disney, Image, Dark Horse, Top Cow, CrossGen, indie comics, and manga, 1938 to the present."
-    sitemap.push(write_page(layout, Page { slug: "", title: "Explore Comics & Manga", desc: home_desc.clone(), jsonld: jsonld_website(), body: render_home_page(atlas, idx, guides) })?)
+    let picker = std.sys.Fs.read_text("content/discover-picker.html")?
+    sitemap.push(write_page(layout, Page { slug: "", title: "Explore Comics & Manga", desc: home_desc.clone(), jsonld: jsonld_website(), body: render_home_page(atlas, idx, guides, picker) })?)
     sitemap.push(write_page(layout, Page { slug: "timeline/", title: "Comic book timeline", desc: home_desc, body: render_timeline_page(atlas, idx, .None) })?)
     for era in Era.all() {
         sitemap.push(write_page(layout, Page { slug: era.slug(), title: era.title(), desc: era.desc(), body: render_timeline_page(atlas, idx, .Some(era)) })?)
@@ -362,7 +363,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     }
 
     let discover = std.sys.Fs.read_text("content/discover.html")?
-    sitemap.push(write_page(layout, Page { slug: "discover/", title: "Discover comics", desc: "Find your next comic based on stories, creators, characters and titles you love. See what connects each recommendation to your favorites.", body: discover })?)
+    sitemap.push(write_page(layout, Page { slug: "discover/", title: "Discover comics", desc: "Find your next comic based on stories, creators, characters and titles you love. See what connects each recommendation to your favorites.", body: discover.replace("@picker", picker) })?)
 
     let about = std.sys.Fs.read_text("content/about.html")?
     sitemap.push(write_page(layout, Page { slug: "about/", title: "About", desc: "About Comic Stories, historical sources, and image credits.", body: about })?)

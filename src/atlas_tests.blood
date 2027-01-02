@@ -217,13 +217,17 @@ test "build_site renders pages into MemFs" {
         }
         std.sys.Fs.write_atomic("content/atlas.json", std.json.encode(mini))?
         std.sys.Fs.write_atomic("content/guides.json", "[]")?
-        for slug in ["about", "support", "discover"] {
+        for slug in ["about", "support", "discover-picker"] {
             std.sys.Fs.write_atomic("content/${slug}.html", "<p>${slug}</p>")?
         }
 
+        std.sys.Fs.write_atomic("content/discover.html", "<section>@picker</section>")?
         build_site()?
+        let discover = std.sys.Fs.read_text("dist/discover/index.html")?
+        assert discover.contains("<section><p>discover-picker</p></section>")
 
         let home = std.sys.Fs.read_text("dist/index.html")?
+        assert home.contains("<p>discover-picker</p>")
         assert home.contains("Four Ages of Comics")
         assert home.contains("Browse stories")
         assert home.contains("data-shelf=\"Manga\"")
@@ -354,8 +358,8 @@ test "story runs show dates, format controls and home highlights" {
     assert detail.0.contains("<div class=\"story-tags\"><span class=\"tag run-badge\">")
     assert detail.0.contains("icons.svg#book\"/></svg>Story run</span>")
     assert detail.1.contains("1992–1993")
-    let home = render_home_page(atlas, idx, [])
-    assert home.contains("Find your next story")
+    let home = render_home_page(atlas, idx, [], "")
+    assert home.contains("Story collections")
     assert home.contains("Iconic story runs")
     assert home.contains("/stories/?kind=run\">All 2 story runs →")
     assert home.contains("/stories/deathofsuperman/")
@@ -402,7 +406,7 @@ test "characters render directory, history timeline, and story journey links" {
     assert render_series_index(atlas, idx).contains("/series/")
     assert render_saved_page().contains("saved-grid")
     assert render_saved_page().contains("saved-editions")
-    let home = render_home_page(atlas, idx, [])
+    let home = render_home_page(atlas, idx, [], "")
     assert home.contains("Follow iconic characters")
     assert home.contains("/characters/superman/")
 }
@@ -425,7 +429,7 @@ test "publisher cards feature Image and Manga and long grids link to populated d
         events
     }
     let idx = AtlasIndex.build(atlas)
-    for page in [render_home_page(atlas, idx, []), render_publishers_index(atlas, idx)] {
+    for page in [render_home_page(atlas, idx, [], ""), render_publishers_index(atlas, idx)] {
         assert page.contains("pub-card pub-feature Image")
         assert page.contains("pub-card pub-feature Manga")
         assert page.contains("pub-card pub-row Indie")

@@ -3,11 +3,13 @@ import { editionLink } from './editions.js'
 
 const get = id => document.getElementById(id)
 const field = get('favorite')
+const emptyPlaceholder = field.placeholder
 const list = get('suggestions')
 const notice = get('notice')
 const outside = get('outside')
 const submit = get('find-comics')
-const url = new URL(location.href)
+const home = get('discover').classList.contains('home-discover')
+const url = new URL(home ? '/discover/' : location.href, location.href)
 const limit = 5
 
 function node(tag, text = '') {
@@ -27,10 +29,11 @@ const cover = e => image('issues/' + (e.cover || e.id))
 const portrait = p => image('portraits/' + p.key.slice(8))
 
 function start(atlas) {
-  const { picks, search, recommend, recommendShelves } = catalog(atlas)
+  const { picks, search, recommendShelves } = catalog(atlas)
   const requested = [...new Set(url.searchParams.getAll('pick'))]
   const selected = requested.map(k => picks.get(k)).filter(Boolean).slice(0, limit)
   const missing = requested.filter(k => !picks.get(k))
+  outside.disabled = false
   outside.checked = url.searchParams.has('outside')
   let options = [], active = -1, ranked = [], shown = 0
 
@@ -167,18 +170,21 @@ function start(atlas) {
   function render(showResults = false) {
     const empty = !selected.length
     if (empty) outside.checked = false
-    url.search = ''
-    for (const p of selected) url.searchParams.append('pick', p.key)
-    if (showResults && !empty) url.searchParams.set('results', '1')
-    if (outside.checked) url.searchParams.set('outside', '1')
-    history.replaceState(null, '', url)
-    get('starters').hidden = !empty
-    get('reading-paths').hidden = !empty
-    get('matches').hidden = empty || !showResults
+    if (!home) {
+      url.search = ''
+      for (const p of selected) url.searchParams.append('pick', p.key)
+      if (showResults && !empty) url.searchParams.set('results', '1')
+      if (outside.checked) url.searchParams.set('outside', '1')
+      history.replaceState(null, '', url)
+      get('starters').hidden = !empty
+      get('reading-paths').hidden = !empty
+      get('matches').hidden = empty || !showResults
+      get('outside-help').hidden = true
+    }
     get('clear-picks').hidden = empty
     submit.disabled = empty || !!field.value.trim()
     field.disabled = selected.length === limit
-    field.placeholder = field.disabled ? 'Remove a favorite to add another' : empty ? 'Try Watchmen, Jack Kirby or Batman…' : 'Add another'
+    field.placeholder = field.disabled ? 'Remove a favorite to add another' : empty ? emptyPlaceholder : 'Add another'
     get('favorites').replaceChildren()
     for (const p of selected) {
       const kind = p.key.split(':')[0]
@@ -193,7 +199,11 @@ function start(atlas) {
         render()
         field.focus()
       }
-      get('favorites').append(chip)
+      const input = node('input')
+      input.type = 'hidden'
+      input.name = 'pick'
+      input.value = p.key
+      get('favorites').append(input, chip)
     }
     notice.textContent = missing.length ? 'Some favorites in this link are no longer available.' : ''
     if (empty || !showResults) return
@@ -244,6 +254,27 @@ function start(atlas) {
     showMore()
   }
 
+  for (const key of ['DC:batman','Marvel:amazingspiderman','Image:invincible','Marvel:xmen','DC:actioncomics']) {
+    const p = picks.get('title:' + key)
+    if (!p) continue
+    const button = node('button', p.name)
+    button.type = 'button'
+    button.onclick = () => choose(p)
+    get('titles').append(button)
+  }
+  get('clear-picks').onclick = () => {
+    selected.length = 0
+    field.value = ''
+    close()
+    render()
+    field.focus()
+  }
+  // The homepage submits the shared form directly to Discover.
+  if (home) {
+    render()
+    return
+  }
+
   function shelf(stories) {
     get('shelf').replaceChildren()
     for (const e of stories) {
@@ -258,13 +289,6 @@ function start(atlas) {
     const pool = atlas.events.slice()
     shelf(Array.from({ length: Math.min(6, pool.length) }, () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0]))
   }
-  for (const key of ['DC:batman','Marvel:amazingspiderman','Image:invincible','Marvel:xmen','DC:actioncomics']) {
-    const p = picks.get('title:' + key)
-    if (!p) continue
-    const button = node('button', p.name)
-    button.onclick = () => choose(p)
-    get('titles').append(button)
-  }
   for (const id of ['kirby','staples','moore','simone','barks','claremont']) {
     const p = picks.get('creator:' + id)
     if (!p) continue
@@ -277,17 +301,11 @@ function start(atlas) {
     const p = picks.get('tag:' + tag.toLowerCase().replaceAll(' ', ''))
     if (!p) continue
     const button = node('button', p.name)
+    button.type = 'button'
     button.onclick = () => choose(p)
     get('genres').append(button)
   }
   get('more').onclick = showMore
-  get('clear-picks').onclick = () => {
-    selected.length = 0
-    field.value = ''
-    close()
-    render()
-    field.focus()
-  }
   get('discover-form').onsubmit = event => {
     event.preventDefault()
     if (submit.disabled) return

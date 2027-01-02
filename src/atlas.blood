@@ -1346,7 +1346,7 @@ pub fn render_guide(atlas: Atlas, idx: AtlasIndex, g: Guide) -> str {
     out
 }
 
-pub fn render_home_page(atlas: Atlas, idx: AtlasIndex, guides: Vec<Guide>) -> str {
+pub fn render_home_page(atlas: Atlas, idx: AtlasIndex, guides: Vec<Guide>, picker: str) -> str {
     let all_indices = event_indices_for_era(atlas, .None)
     let years = unique_years_for(atlas, all_indices)
     let first_year = if years.len() > 0 { years[0] } else { 1938 }
@@ -1362,14 +1362,16 @@ pub fn render_home_page(atlas: Atlas, idx: AtlasIndex, guides: Vec<Guide>) -> st
     }
     out.push("</div></div>")
 
-    out.push("<section class=\"home-section picks\" aria-labelledby=\"picks-heading\"><div class=\"section-head\"><h2 id=\"picks-heading\">Find your next story</h2><a class=\"shelf-more\" href=\"/stories/\">All ${atlas.events.len()} stories →</a></div><div class=\"shelf-choices\" role=\"group\" aria-label=\"Story collections\" hidden></div>")
+    out.push("<section id=\"discover\" class=\"home-discover d-intro\" aria-labelledby=\"discover-heading\"><div><h2 id=\"discover-heading\">What should I <em>read next?</em></h2><a href=\"/discover/\">Explore reading paths →</a></div><div>${picker}</div></section>")
+
+    out.push("<section class=\"home-section picks\" aria-labelledby=\"picks-heading\"><div class=\"section-head\"><h2 id=\"picks-heading\">Story collections</h2><a class=\"shelf-more\" href=\"/stories/\">All ${atlas.events.len()} stories →</a></div><div class=\"shelf-choices\" role=\"group\" aria-label=\"Story collections\" hidden></div>")
     out.push(render_shelf(atlas, idx, "Highlights", ["superman", "akira", "watch", "dragonball", "spawn", "sailormoon"]))
     out.push(render_shelf(atlas, idx, "Manga", ["astroboy", "naruto", "slamdunk", "berserk", "fullmetal", "demonslayer"]))
     out.push(render_shelf(atlas, idx, "Superheroes", ["batman", "miles", "wonder", "invincible", "heroacademia", "hulk181"]))
     out.push(render_shelf(atlas, idx, "Sci-fi", ["saga", "pluto", "future", "papergirls", "domu", "descender"]))
     out.push(render_shelf(atlas, idx, "Horror", ["uzumaki", "walkingdead", "hellboy", "tomie", "swampthing1", "siktc"]))
     out.push(render_shelf(atlas, idx, "Indie", ["bone", "maus", "tmnt", "ghostworld", "usagi", "scottpilgrim"]))
-    out.push("<a class=\"match-link\" href=\"/discover/\">${render_icon("compass")} Get recommendations based on your favorites →</a></section>")
+    out.push("</section>")
 
     if guides.len() > 0 {
         out.push("<section class=\"home-section\" aria-labelledby=\"guides-heading\"><div class=\"section-head\"><h2 id=\"guides-heading\">Reading Guides</h2><a href=\"/guides/\">All guides →</a></div>${render_guide_cards(atlas, idx, guides, true)}</section>")
