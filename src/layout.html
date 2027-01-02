@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.comicstories.org/@image">
 <link rel="canonical" href="https://www.comicstories.org/@path">
+<link rel="alternate" type="application/rss+xml" title="Comic Stories" href="/feed.xml">
 <script type="application/ld+json">@jsonld</script>
 <script src="/theme.js"></script>
 <link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -41,7 +42,7 @@
 <button id="theme" aria-label="Change theme"><svg aria-hidden="true"><use href="/icons.svg#moon"/></svg><svg aria-hidden="true"><use href="/icons.svg#sun"/></svg></button>
 </div></div></header>
 <main id="content" class="wrap">@body</main>
-<footer class="wrap"><a class="logo" href="/" aria-label="Comic Stories"><img src="/favicon.svg" alt="" width="40" height="40"><span>Comic <span>Stories</span></span></a><a href="/guides/">Reading Guides</a><a href="/publishers/">Publishers</a><a href="/tags/">Tags</a><a href="/saved/">Saved</a><a href="/about/">About &amp; sources</a><a href="/support/">Support</a><a href="https://www.cammorgan.com/">Cam Morgan</a><a href="https://github.com/spidercam/comicstories">GitHub ↗</a><small>As an Amazon Associate I earn from qualifying purchases.</small><small class="affiliate-note">I may earn a commission on purchases through Amazon links.</small></footer>
+<footer class="wrap"><a class="logo" href="/" aria-label="Comic Stories"><img src="/favicon.svg" alt="" width="40" height="40"><span>Comic <span>Stories</span></span></a><a href="/guides/">Reading Guides</a><a href="/publishers/">Publishers</a><a href="/tags/">Tags</a><a href="/saved/">Saved</a><a href="/about/">About &amp; sources</a><a href="/support/">Support</a><a href="https://www.cammorgan.com/">Cam Morgan</a><a href="https://github.com/spidercam/comicstories">GitHub ↗</a><small class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</small></footer>
 <dialog id="lookup" aria-label="Search the collection">
   <form method="dialog">
     <svg aria-hidden="true"><use href="/icons.svg#search"/></svg>
@@ -56,6 +57,9 @@
     <button data-kind="story" aria-pressed="false">Stories <span></span></button>
     <button data-kind="series" aria-pressed="false">Series <span></span></button>
     <button data-kind="guide" aria-pressed="false">Guides <span></span></button>
+    <button data-kind="publisher" data-extra aria-pressed="false" hidden>Publishers <span></span></button>
+    <button data-kind="tag" data-extra aria-pressed="false" hidden>Tags <span></span></button>
+    <button data-kind="year" data-extra aria-pressed="false" hidden>Years <span></span></button>
   </div>
   <div id="results" role="listbox" aria-label="Search results" hidden></div>
   <div class="search-foot"><span id="search-count" role="status"></span><a id="search-all" href="/search/" hidden>View all results →</a><span class="hints"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>↵</kbd> open · <kbd>esc</kbd> close</span></div>

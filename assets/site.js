@@ -1,4 +1,4 @@
-import { collectCompounds, fold, foldTitle, rankFields, textMatches, titleKey, tokenize } from './search.js'
+import { collectCompounds, fold, rankFields, textMatches, titleKey, tokenize } from './search.js'
 
 const modal = document.querySelector("#lookup")
 const input = modal.querySelector('input')
@@ -285,7 +285,9 @@ function renderSearch() {
   const query = input.value.trim()
   const {tokens, matches, totals} = searchState(query, category)
   for (const tab of tabs) {
-    tab.setAttribute('aria-pressed', tab.dataset.kind === category)
+    const active = tab.dataset.kind === category
+    if (tab.dataset.extra !== undefined) tab.hidden = !active
+    tab.setAttribute('aria-pressed', active)
     tab.querySelector('span').textContent = entries ? totals[tab.dataset.kind] : '…'
   }
   searchHelp.replaceChildren()
@@ -326,7 +328,9 @@ function renderPageSearch() {
   const query = pageSearch.value.trim()
   const {tokens, matches, totals} = searchState(query, category)
   for (const tab of pageTabs) {
-    tab.setAttribute('aria-pressed', tab.dataset.kind === category)
+    const active = tab.dataset.kind === category
+    if (tab.dataset.extra !== undefined) tab.hidden = !active
+    tab.setAttribute('aria-pressed', active)
     tab.querySelector('span').textContent = entries ? totals[tab.dataset.kind] : '…'
   }
   pageHelp.replaceChildren()
@@ -371,7 +375,7 @@ document.querySelector('#search').onclick = openSearch
 const initialParams = new URLSearchParams(location.search)
 const initialQuery = initialParams.get('q')
 const initialKind = initialParams.get('kind')
-if (initialKind && ['all', 'character', 'creator', 'story', 'series', 'guide'].includes(initialKind)) category = initialKind
+if (initialKind && (initialKind === 'all' || Object.hasOwn(kindLabels, initialKind))) category = initialKind
 if (pageSearch) {
   document.querySelector('.page-tabs').hidden = false
   if (initialQuery) pageSearch.value = initialQuery.slice(0, pageSearch.maxLength)
@@ -450,11 +454,39 @@ const eraFilters = document.querySelector('.era-filters')
 const filters = document.querySelector('.publishers')
 const formats = document.querySelector('.kind-filters')
 const jump = document.querySelector('#year')
-const filterCards = [...document.querySelectorAll('.directory ~ .grid > a, .axis .branch')].map(card => ({
-  card,
-  text: foldTitle([card.textContent, card.dataset.search || ''].join(' ')),
-  credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
-}))
+const filterCards = [...document.querySelectorAll('.directory ~ .grid > a, .axis .branch')].map(card => {
+  const raw = [card.textContent, card.dataset.search || ''].join(' ')
+  const name = fold(raw)
+  return {
+    card,
+    prepared: {
+      name,
+      words: name.split(/ +/).filter(Boolean),
+      metadata: '',
+      metaWords: [],
+      bare: titleKey(raw)
+    },
+    tags: card.dataset.tags ? card.dataset.tags.split('|') : [],
+    credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
+  }
+})
+const eraHeads = [...document.querySelectorAll('.era-head')]
+const eraBranches = new Map()
+for (const {card} of filterCards) {
+  if (!card.classList.contains('branch')) continue
+  const era = card.dataset.era
+  if (!eraBranches.has(era)) eraBranches.set(era, [])
+  eraBranches.get(era).push(card)
+}
+const yearOptions = jump ? [...jump.options].filter(o => o.value).map(option => {
+  const section = document.getElementById('year-' + option.value)
+  return { option, section, branches: [...section.querySelectorAll('.branch')] }
+}) : []
+const yearGroups = jump ? [...jump.querySelectorAll('optgroup')].map(group => ({
+  group,
+  options: [...group.children]
+})) : []
+let filterTimer = 0
 
 // Count each card once, ignoring the current choice in the group being counted.
 function updateCounts(group, key, countMatches) {
@@ -468,8 +500,10 @@ function updateCounts(group, key, countMatches) {
 }
 
 function filterCardsBySelection() {
+  clearTimeout(filterTimer)
   const {pub: activePub, era: activeEra, kind: activeKind, tag} = selection
   const query = find.value.trim()
+  const tokens = query ? tokenize(query, compounds) : []
   const results = []
   function matches({card, credits}, era, pub, kind) {
     return (!kind || card.dataset.format === kind) &&
@@ -477,8 +511,8 @@ function filterCardsBySelection() {
   }
   let visible = 0
   for (const item of filterCards) {
-    const matched = (!tag || item.card.dataset.tags.split('|').includes(tag)) &&
-      (!query || textMatches(item.text, query, compounds))
+    const matched = (!tag || item.tags.includes(tag)) &&
+      (!tokens.length || !!rankFields('', '', tokens, item.prepared))
     if (matched) results.push(item)
     item.card.hidden = !matched || !matches(item, activeEra, activePub, activeKind)
     if (!item.card.hidden) visible++
@@ -517,19 +551,19 @@ if (sort) {
 
 function updateYears(visible) {
   jump.disabled = !visible
-  for (const head of document.querySelectorAll('.era-head')) {
-    head.hidden = !document.querySelector(`.branch[data-era="${head.dataset.era}"]:not([hidden])`)
+  for (const head of eraHeads) {
+    const list = eraBranches.get(head.dataset.era) || []
+    head.hidden = !list.some(b => !b.hidden)
   }
-  for (const option of jump.options) {
-    if (!option.value) continue
-    const year = document.getElementById('year-'+option.value)
-    const total = year.querySelectorAll('.branch:not([hidden])').length
-    year.hidden = option.hidden = option.disabled = !total
-    year.style.setProperty('--stories', total)
+  for (const { option, section, branches } of yearOptions) {
+    let total = 0
+    for (const b of branches) if (!b.hidden) total++
+    section.hidden = option.hidden = option.disabled = !total
+    section.style.setProperty('--stories', total)
     option.label = `${option.value} · ${total} ${total === 1 ? 'story' : 'stories'}`
   }
-  for (const group of jump.querySelectorAll('optgroup')) {
-    group.hidden = ![...group.children].some(o => !o.hidden)
+  for (const { group, options } of yearGroups) {
+    group.hidden = !options.some(o => !o.hidden)
   }
 }
 
@@ -597,7 +631,10 @@ if (filters) {
     }
   }
   find.hidden = false
-  find.oninput = filterCardsBySelection
+  find.oninput = () => {
+    clearTimeout(filterTimer)
+    filterTimer = setTimeout(filterCardsBySelection, 120)
+  }
   filterSummary.querySelector('button').onclick = () => {
     find.value = ''
     apply({pub: '', era: '', kind: '', tag: ''})

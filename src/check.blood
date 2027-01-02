@@ -123,7 +123,7 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
             check(detail || (file.starts_with("series/") && depth == 4), "${file} unexpected product link on a browse page")?
             check(count_occurrences(html, "amazon.com/dp/") == count_occurrences(html, "rel=\"sponsored noopener noreferrer\""), "${file} missing sponsored link attributes")?
         }
-        check(html.contains("<small class=\"affiliate-note\">I may earn a commission on purchases through Amazon links.</small>"), "${file} missing footer commission disclosure")?
+        check(html.contains("<small class=\"affiliate-note\">As an Amazon Associate I earn from qualifying purchases.</small>"), "${file} missing footer affiliate disclosure")?
         check(!has_unreplaced_marker(html), "${file} contains unreplaced @marker")?
         check(html.contains("id=\"theme\""), "${file} missing id=\"theme\"")?
         let .Some(theme_pos) = find_sub(html, "/theme.js", 0) else {

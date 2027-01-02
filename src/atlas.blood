@@ -227,10 +227,20 @@ pub struct ConnectionSeries {
 }
 
 @derive(std.Json)
+pub struct ConnectionCharacter {
+    id: str
+    name: str
+    alias: str = ""
+    pub: str
+    debut: u64
+    cover: str = ""
+}
+
+@derive(std.Json)
 pub struct Connections {
     publishers: Vec<Publisher>
     people: Vec<Person>
-    characters: Vec<Character> = []
+    characters: Vec<ConnectionCharacter> = []
     events: Vec<ConnectionEvent>
     series: Vec<ConnectionSeries> = []
     editions: Vec<Edition> = []
@@ -395,10 +405,21 @@ pub fn connections_from(atlas: Atlas) -> Connections {
             works
         })
     }
+    let characters = Vec.new<ConnectionCharacter>()
+    for ch in atlas.characters {
+        characters.push(ConnectionCharacter {
+            id: ch.id.clone()
+            name: ch.name.clone()
+            alias: ch.alias.clone()
+            pub: ch.pub.clone()
+            debut: ch.debut
+            cover: ch.cover.clone()
+        })
+    }
     Connections {
         publishers: atlas.publishers.clone()
         people: atlas.people.clone()
-        characters: atlas.characters.clone()
+        characters
         events
         series
         editions: atlas.editions.clone()
@@ -536,19 +557,27 @@ priv fn series_prefix(name: str) -> str {
     }
 }
 
-priv fn remember_series(mut groups: Map<str, Series>, key: str, slug: str, pub_id: str, name: str, event_index: u64) {
-    if groups.lookup(key) is .Some(existing) {
-        if !existing.works.contains(event_index) {
-            existing.works.push(event_index)
-            groups.insert(key.clone(), existing)
+priv struct SeriesEntry {
+    key: str
+    slug: str
+    pub_id: str
+    name: str
+    event_index: u64
+}
+
+priv fn remember_series(mut groups: Map<str, Series>, entry: SeriesEntry) {
+    if groups.lookup(entry.key) is .Some(existing) {
+        if !existing.works.contains(entry.event_index) {
+            existing.works.push(entry.event_index)
+            groups.insert(entry.key.clone(), existing)
         }
     } else {
-        groups.insert(key.clone(), Series {
-            key: key.clone()
-            slug: slug.clone()
-            pub_id: pub_id.clone()
-            name: name.clone()
-            works: [event_index]
+        groups.insert(entry.key.clone(), Series {
+            key: entry.key.clone()
+            slug: entry.slug.clone()
+            pub_id: entry.pub_id.clone()
+            name: entry.name.clone()
+            works: [entry.event_index]
         })
     }
 }
@@ -566,13 +595,13 @@ priv fn build_series(atlas: Atlas) -> (Vec<Series>, Map<str, u64>, Map<str, Vec<
             found_numbered = true
             let slug = slugify(title_key_name(name))
             let key = "${publisher_slug(e.pub)}/${slug}"
-            remember_series(mut groups, key, slug, e.pub, name, i)
+            remember_series(mut groups, SeriesEntry { key, slug, pub_id: e.pub.clone(), name, event_index: i })
         }
         if !found_numbered {
             let name = series_prefix(e.name)
             let slug = slugify(title_key_name(name))
             let key = "${publisher_slug(e.pub)}/${slug}"
-            remember_series(mut groups, key, slug, e.pub, name, i)
+            remember_series(mut groups, SeriesEntry { key, slug, pub_id: e.pub.clone(), name, event_index: i })
         }
     }
 

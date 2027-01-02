@@ -122,12 +122,19 @@ function start(atlas) {
   }
 
   const shownIds = new Set()
+  let needsMoreHeading = false
   function showMore() {
     let added = 0
     for (const { e, reasons, publisher } of ranked.slice(shown)) {
       if (added >= 8) break
       shown++
       if (shownIds.has(e.id)) continue
+      if (needsMoreHeading) {
+        const heading = node('h3', 'More recommendations')
+        heading.className = 'shelf-heading'
+        get('recommendations').append(heading)
+        needsMoreHeading = false
+      }
       shownIds.add(e.id)
       added++
       const card = node('div')
@@ -193,6 +200,7 @@ function start(atlas) {
     const shelves = recommendShelves(selected, outside.checked)
     ranked = shelves.all
     shownIds.clear()
+    needsMoreHeading = false
     get('match-heading').textContent = ranked.length + (ranked.length === 1 ? ' recommendation' : ' recommendations')
     get('recommendations').replaceChildren()
     const pubs = [...new Set(selected.flatMap(p => p.works.map(e => e.pub)))]
@@ -228,6 +236,7 @@ function start(atlas) {
       addShelf('Beyond these publishers', shelves.beyond.slice(0, 4))
       ranked = shelves.all
       shown = 0
+      needsMoreHeading = true
       get('more').hidden = shownIds.size >= ranked.length
       return
     }

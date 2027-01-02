@@ -3,13 +3,64 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
   Strict-Transport-Security: max-age=31536000; includeSubDomains
 
 /
   Cache-Control: public, max-age=0, must-revalidate
 
 /*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/timeline/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/golden-age/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/silver-age/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/bronze-age/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/modern-age/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/stories/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/series/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/publishers/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/tags/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/characters/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/creators/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/guides/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/discover/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/saved/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/search/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/about/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/support/*
   Cache-Control: public, max-age=0, must-revalidate
 
 /style.css
@@ -28,6 +79,9 @@
   Cache-Control: public, max-age=3600, must-revalidate
 
 /recommendations.js
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/editions.js
   Cache-Control: public, max-age=3600, must-revalidate
 
 /search-index.json
