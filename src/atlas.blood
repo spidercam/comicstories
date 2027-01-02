@@ -180,6 +180,7 @@ pub struct Event {
     kind: str = "issue"
     span: str = ""
     characters: Vec<str> = []
+    openlibrary: str = ""
 }
 
 @derive(std.Json)
@@ -214,6 +215,7 @@ pub struct ConnectionEvent {
     kind: str = "issue"
     span: str = ""
     characters: Vec<str> = []
+    openlibrary: str = ""
 }
 
 @derive(std.Json)
@@ -710,31 +712,6 @@ pub fn json_escape(text: str) -> str {
     out
 }
 
-priv fn hex_digit(n: u8) -> str {
-    let digits = "0123456789ABCDEF"
-    let i = n.to_u64()
-    digits[i..i + 1].clone()
-}
-
-priv fn query_escape(text: str) -> str {
-    let bytes: [u8] = text
-    let out = ""
-    for i in 0..bytes.len() {
-        let b = bytes[i]
-        let unreserved = (b >= 48u8 && b <= 57u8) || (b >= 65u8 && b <= 90u8) || (b >= 97u8 && b <= 122u8) || b == 45u8 || b == 46u8 || b == 95u8 || b == 126u8
-        if unreserved {
-            out.push(text[i..i + 1])
-        } else if b == 32u8 {
-            out.push("+")
-        } else {
-            out.push("%")
-            out.push(hex_digit(b / 16u8))
-            out.push(hex_digit(b % 16u8))
-        }
-    }
-    out
-}
-
 priv fn valid_id(id: str, hyphens: bool, underscores: bool, mixed_case: bool) -> bool {
     if id.is_empty() {
         return false
@@ -917,6 +894,9 @@ pub fn validate_atlas(atlas: Atlas) fails { ValidationError } {
         }
         if e.credits.is_empty() {
             fail ValidationError { message: "missing credits in event ${e.id}" }
+        }
+        if e.openlibrary != "" && !valid_openlibrary(e.openlibrary) {
+            fail ValidationError { message: "invalid Open Library work ID ${e.openlibrary} in event ${e.id}" }
         }
         let event_credits = Set.new<str>()
         for c in e.credits {
@@ -1630,6 +1610,29 @@ priv fn valid_asin(asin: str) -> bool {
     true
 }
 
+priv fn valid_openlibrary(work_id: str) -> bool {
+    let bytes: [u8] = work_id
+    if bytes.len() < 4 {
+        return false
+    }
+    if bytes[0] != 79u8 || bytes[1] != 76u8 || bytes[bytes.len() - 1] != 87u8 {
+        return false
+    }
+    let i = 2u64
+    while i < bytes.len() - 1 {
+        let b = bytes[i]
+        if !(b >= 48u8 && b <= 57u8) {
+            return false
+        }
+        i = i + 1
+    }
+    true
+}
+
+priv fn openlibrary_url(work_id: str) -> str {
+    "https://openlibrary.org/works/${work_id}"
+}
+
 pub fn editions_for_story(editions: Vec<Edition>, story_id: str) -> Vec<Edition> {
     let matched = Vec.new<Edition>()
     for book in editions {
@@ -1638,14 +1641,6 @@ pub fn editions_for_story(editions: Vec<Edition>, story_id: str) -> Vec<Edition>
         }
     }
     matched
-}
-
-priv fn library_search_query(atlas: Atlas, e: Event) -> str {
-    let books = editions_for_story(atlas.editions, e.id)
-    if books.len() > 0 {
-        return books[0].title.clone()
-    }
-    "${e.issue} ${e.name}"
 }
 
 priv fn related_score(e: Event, other: Event) -> u64 {
@@ -1747,8 +1742,10 @@ priv fn amazon_url(book: Edition) -> str {
 }
 
 priv fn render_reading_links(atlas: Atlas, e: Event) -> str {
-    let library = "https://openlibrary.org/search?q=${query_escape(library_search_query(atlas, e))}"
-    let links = "<div class=\"where-to-read\"><h2>Where to read</h2><p class=\"reading-links\"><a href=\"${escape_html(e.source)}\" target=\"_blank\" rel=\"noopener noreferrer\">Source ↗</a> · <a href=\"${library}\" target=\"_blank\" rel=\"noopener noreferrer\">Search Open Library ↗</a>"
+    let links = "<div class=\"where-to-read\"><h2>Where to read</h2><p class=\"reading-links\"><a href=\"${escape_html(e.source)}\" target=\"_blank\" rel=\"noopener noreferrer\">Source ↗</a>"
+    if e.openlibrary != "" {
+        links.push(" · <a href=\"${openlibrary_url(e.openlibrary)}\" target=\"_blank\" rel=\"noopener noreferrer\">Open Library ↗</a>")
+    }
     let books = editions_for_story(atlas.editions, e.id)
     if books.len() > 1 {
         links.push("</p><p class=\"reading-links amazon-editions\"><span>Amazon</span>")

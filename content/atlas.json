@@ -7348,7 +7348,8 @@
       "span": "",
       "characters": [
         "superman"
-      ]
+      ],
+      "openlibrary": "OL1917817W"
     },
     {
       "id": "batman",
@@ -7375,7 +7376,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL21909343W"
     },
     {
       "id": "batmanorigin",
@@ -7403,7 +7405,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL19724798W"
     },
     {
       "id": "namor",
@@ -7429,7 +7432,8 @@
       "span": "",
       "characters": [
         "namor"
-      ]
+      ],
+      "openlibrary": "OL21213984W"
     },
     {
       "id": "torch",
@@ -7455,7 +7459,8 @@
       "span": "",
       "characters": [
         "human-torch"
-      ]
+      ],
+      "openlibrary": "OL8548338W"
     },
     {
       "id": "ultrahumanite",
@@ -7509,7 +7514,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL19724798W"
     },
     {
       "id": "clash",
@@ -7565,7 +7571,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL19724798W"
     },
     {
       "id": "doctorfate",
@@ -7590,7 +7597,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL5748475W"
     },
     {
       "id": "flash",
@@ -7617,7 +7625,8 @@
       "span": "",
       "characters": [
         "flash"
-      ]
+      ],
+      "openlibrary": "OL20001834W"
     },
     {
       "id": "joker",
@@ -7646,7 +7655,8 @@
       "characters": [
         "batman",
         "joker"
-      ]
+      ],
+      "openlibrary": "OL19724798W"
     },
     {
       "id": "lantern",
@@ -7673,7 +7683,8 @@
       "span": "",
       "characters": [
         "green-lantern"
-      ]
+      ],
+      "openlibrary": "OL8699218W"
     },
     {
       "id": "luthor",
@@ -7701,7 +7712,8 @@
       "characters": [
         "superman",
         "lex-luthor"
-      ]
+      ],
+      "openlibrary": "OL32842805W"
     },
     {
       "id": "robin",
@@ -7730,7 +7742,8 @@
       "characters": [
         "batman",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL19724798W"
     },
     {
       "id": "society",
@@ -7758,7 +7771,8 @@
       "characters": [
         "flash",
         "green-lantern"
-      ]
+      ],
+      "openlibrary": "OL20010495W"
     },
     {
       "id": "spectre",
@@ -7785,7 +7799,8 @@
       "cover": "",
       "role_overrides": {},
       "span": "",
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL1917795W"
     },
     {
       "id": "thespirit",
@@ -7812,7 +7827,8 @@
       "span": "",
       "characters": [
         "the-spirit"
-      ]
+      ],
+      "openlibrary": "OL16614347W"
     },
     {
       "id": "whiz2",
@@ -7861,7 +7877,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5748476W"
     },
     {
       "id": "aquaman",
@@ -7942,7 +7959,8 @@
       "span": "",
       "characters": [
         "captain-america"
-      ]
+      ],
+      "openlibrary": "OL3762131W"
     },
     {
       "id": "destroyer",
@@ -8020,7 +8038,8 @@
       "span": "",
       "characters": [
         "mickey-mouse"
-      ]
+      ],
+      "openlibrary": "OL29252906W"
     },
     {
       "id": "plasticman41",
@@ -8045,7 +8064,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL40611020W"
     },
     {
       "id": "scarecrow",
@@ -8099,7 +8119,8 @@
       "span": "",
       "characters": [
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL20215632W"
     },
     {
       "id": "starman41",
@@ -8125,7 +8146,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16526945W"
     },
     {
       "id": "batsignal",
@@ -8178,7 +8200,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16265599W"
     },
     {
       "id": "foreignlegion",
@@ -8506,7 +8529,8 @@
       "span": "",
       "characters": [
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL37956876W"
     },
     {
       "id": "superboy",
@@ -8533,7 +8557,8 @@
       "span": "",
       "characters": [
         "superman"
-      ]
+      ],
+      "openlibrary": "OL21886809W"
     },
     {
       "id": "phantom",
@@ -8611,7 +8636,8 @@
       "span": "",
       "characters": [
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL3688152W"
     },
     {
       "id": "bear",
@@ -8663,7 +8689,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21981529W"
     },
     {
       "id": "grotto",
@@ -8689,7 +8716,8 @@
       ],
       "characters": [
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL19989306W"
     },
     {
       "id": "volcanovalley",
@@ -8741,7 +8769,8 @@
       ],
       "characters": [
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL21260386W"
     },
     {
       "id": "goldentree",
@@ -8872,7 +8901,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL17949017W"
     },
     {
       "id": "andes",
@@ -8898,7 +8928,8 @@
       "span": "",
       "characters": [
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL31167361W"
     },
     {
       "id": "kryptonite",
@@ -8977,7 +9008,8 @@
       "characters": [
         "donald-duck",
         "scrooge-mcduck"
-      ]
+      ],
+      "openlibrary": "OL3688146W"
     },
     {
       "id": "persia",
@@ -9058,7 +9090,8 @@
       "characters": [
         "donald-duck",
         "scrooge-mcduck"
-      ]
+      ],
+      "openlibrary": "OL21265701W"
     },
     {
       "id": "vacation50",
@@ -9110,7 +9143,8 @@
       ],
       "kind": "run",
       "span": "1950–1955",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21232325W"
     },
     {
       "id": "weirdscience",
@@ -9136,7 +9170,8 @@
       ],
       "kind": "run",
       "span": "1950–1953",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27063311W"
     },
     {
       "id": "beagles",
@@ -9270,7 +9305,8 @@
       "span": "1952–1968",
       "characters": [
         "astro-boy"
-      ]
+      ],
+      "openlibrary": "OL21083925W"
     },
     {
       "id": "gildedman",
@@ -9402,7 +9438,8 @@
       "characters": [
         "donald-duck",
         "scrooge-mcduck"
-      ]
+      ],
+      "openlibrary": "OL3688149W"
     },
     {
       "id": "trickortreat52",
@@ -9429,7 +9466,8 @@
       "span": "",
       "characters": [
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL3688150W"
     },
     {
       "id": "mad1",
@@ -9561,7 +9599,8 @@
       ],
       "kind": "run",
       "span": "1953–1956",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16522271W"
     },
     {
       "id": "youngmen",
@@ -9670,7 +9709,8 @@
       "story": "Tezuka began Phoenix as a story about people chasing eternal life. The bird outlives kingdoms, laboratories, and private grief, so each new setting becomes another test of what a person will trade for one more day.",
       "source": "https://en.wikipedia.org/wiki/Phoenix_(manga)",
       "next": "astroboy",
-      "connection": "Two years earlier, Tezuka had already asked whether a made boy could be treated as a person."
+      "connection": "Two years earlier, Tezuka had already asked whether a made boy could be treated as a person.",
+      "openlibrary": "OL5769518W"
     },
     {
       "id": "stoneray",
@@ -9943,7 +9983,8 @@
       "characters": [
         "scrooge-mcduck",
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL3688156W"
     },
     {
       "id": "secondrichest",
@@ -9994,7 +10035,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20215974W"
     },
     {
       "id": "crownmayas",
@@ -10021,7 +10063,8 @@
       "characters": [
         "scrooge-mcduck",
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL26816486W"
     },
     {
       "id": "forbiddenvalley",
@@ -10181,7 +10224,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20215687W"
     },
     {
       "id": "hal",
@@ -10233,7 +10277,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL15931880W"
     },
     {
       "id": "supergirl",
@@ -10259,7 +10304,8 @@
       "span": "",
       "characters": [
         "superman"
-      ]
+      ],
+      "openlibrary": "OL20039062W"
     },
     {
       "id": "islandinsky",
@@ -10286,7 +10332,8 @@
       "characters": [
         "scrooge-mcduck",
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL36474642W"
     },
     {
       "id": "jla",
@@ -10317,7 +10364,8 @@
         "wonder-woman",
         "aquaman",
         "justice-league"
-      ]
+      ],
+      "openlibrary": "OL5748482W"
     },
     {
       "id": "atom",
@@ -10342,7 +10390,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5748470W"
     },
     {
       "id": "ff",
@@ -10369,7 +10418,8 @@
       "span": "",
       "characters": [
         "fantastic-four"
-      ]
+      ],
+      "openlibrary": "OL25324027W"
     },
     {
       "id": "generalzod",
@@ -10501,7 +10551,8 @@
       "span": "",
       "characters": [
         "flash"
-      ]
+      ],
+      "openlibrary": "OL16461241W"
     },
     {
       "id": "antman",
@@ -10554,7 +10605,8 @@
       "characters": [
         "scrooge-mcduck",
         "donald-duck"
-      ]
+      ],
+      "openlibrary": "OL31175060W"
     },
     {
       "id": "doom",
@@ -10582,7 +10634,8 @@
       "characters": [
         "doctor-doom",
         "fantastic-four"
-      ]
+      ],
+      "openlibrary": "OL25922993W"
     },
     {
       "id": "hulk",
@@ -10609,7 +10662,8 @@
       "span": "",
       "characters": [
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL3411893W"
     },
     {
       "id": "metalmen62",
@@ -10633,7 +10687,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL6046522W"
     },
     {
       "id": "spiderman",
@@ -10660,7 +10715,8 @@
       "span": "",
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL3411895W"
     },
     {
       "id": "submariner62",
@@ -10717,7 +10773,8 @@
       "span": "",
       "characters": [
         "thor"
-      ]
+      ],
+      "openlibrary": "OL19348145W"
     },
     {
       "id": "avengers",
@@ -10747,7 +10804,8 @@
         "iron-man",
         "hulk",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL19348149W"
     },
     {
       "id": "crisisearthone",
@@ -10806,7 +10864,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL22411740W"
     },
     {
       "id": "ironman",
@@ -10832,7 +10891,8 @@
       "span": "",
       "characters": [
         "iron-man"
-      ]
+      ],
+      "openlibrary": "OL21087632W"
     },
     {
       "id": "reverseflash",
@@ -10913,7 +10973,8 @@
       "span": "",
       "characters": [
         "doctor-strange"
-      ]
+      ],
+      "openlibrary": "OL20167206W"
     },
     {
       "id": "watcher",
@@ -10967,7 +11028,8 @@
       "span": "",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL19541788W"
     },
     {
       "id": "daredevil",
@@ -10994,7 +11056,8 @@
       "span": "",
       "characters": [
         "daredevil"
-      ]
+      ],
+      "openlibrary": "OL21124585W"
     },
     {
       "id": "goblin",
@@ -11051,7 +11114,8 @@
         "thor",
         "iron-man",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL19348146W"
     },
     {
       "id": "sinistersix",
@@ -11186,7 +11250,8 @@
       ],
       "kind": "run",
       "span": "1964–1981",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8575633W"
     },
     {
       "id": "gegegenokitaro",
@@ -11212,7 +11277,8 @@
       ],
       "kind": "run",
       "span": "1965–1969",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20691791W"
     },
     {
       "id": "avengers16",
@@ -11461,7 +11527,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL17949241W"
     },
     {
       "id": "master",
@@ -11570,7 +11637,8 @@
       "characters": [
         "black-panther",
         "fantastic-four"
-      ]
+      ],
+      "openlibrary": "OL26602265W"
     },
     {
       "id": "thisman",
@@ -11627,7 +11695,8 @@
         "robin",
         "flash",
         "aquaman"
-      ]
+      ],
+      "openlibrary": "OL20215835W"
     },
     {
       "id": "batgirl",
@@ -11654,7 +11723,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL16589280W"
     },
     {
       "id": "deadman",
@@ -11706,7 +11776,8 @@
       "span": "1967–1969",
       "characters": [
         "dororo"
-      ]
+      ],
+      "openlibrary": "OL17835442W"
     },
     {
       "id": "lupin",
@@ -11730,7 +11801,8 @@
       "span": "1967–1969",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8981597W"
     },
     {
       "id": "marvell",
@@ -11755,7 +11827,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL32778475W"
     },
     {
       "id": "spideynomore",
@@ -11858,7 +11931,8 @@
       "span": "1968–present",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8783428W"
     },
     {
       "id": "surfer",
@@ -11992,7 +12066,8 @@
         "doraemon"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL17619070W"
     },
     {
       "id": "sauron",
@@ -12046,7 +12121,8 @@
       "cover": "",
       "role_overrides": {},
       "span": "",
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL21205384W"
     },
     {
       "id": "darkseid",
@@ -12101,7 +12177,8 @@
       "characters": [
         "green-lantern",
         "green-arrow"
-      ]
+      ],
+      "openlibrary": "OL21334381W"
     },
     {
       "id": "lonewolf",
@@ -12178,7 +12255,8 @@
       "characters": [
         "namor"
       ],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL24348540W"
     },
     {
       "id": "drug",
@@ -12231,7 +12309,8 @@
       "span": "",
       "characters": [
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL21019601W"
     },
     {
       "id": "johnstewart",
@@ -12314,7 +12393,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19734443W"
     },
     {
       "id": "morbius",
@@ -12340,7 +12420,8 @@
       "span": "",
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL21667904W"
     },
     {
       "id": "newgods",
@@ -12475,7 +12556,8 @@
       "span": "",
       "characters": [
         "swamp-thing"
-      ]
+      ],
+      "openlibrary": "OL3640192W"
     },
     {
       "id": "demon",
@@ -12499,7 +12581,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL763050W"
     },
     {
       "id": "demonlives",
@@ -12551,7 +12634,8 @@
       "span": "1972–1973",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20173231W"
     },
     {
       "id": "ghostrider72",
@@ -12605,7 +12689,8 @@
       "cover": "",
       "role_overrides": {},
       "span": "",
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL23991982W"
     },
     {
       "id": "kamandi",
@@ -12629,7 +12714,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20174144W"
     },
     {
       "id": "pact",
@@ -12705,7 +12791,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL2564985W"
     },
     {
       "id": "werewolfbynight",
@@ -12730,7 +12817,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19764743W"
     },
     {
       "id": "lukecage72",
@@ -12784,7 +12872,8 @@
       "span": "1973–1983",
       "characters": [
         "black-jack"
-      ]
+      ],
+      "openlibrary": "OL5769567W"
     },
     {
       "id": "gwen",
@@ -12944,7 +13033,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2564985W"
     },
     {
       "id": "barefootgen",
@@ -12970,7 +13060,8 @@
       ],
       "kind": "run",
       "span": "1973–1987",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL31178540W"
     },
     {
       "id": "heartthomas",
@@ -12995,7 +13086,8 @@
       ],
       "kind": "run",
       "span": "1974",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19985568W"
     },
     {
       "id": "hulk181",
@@ -13305,7 +13397,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL3280265W"
     },
     {
       "id": "howardtheduck76",
@@ -13329,7 +13422,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21008685W"
     },
     {
       "id": "mad",
@@ -13408,7 +13502,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL21033068W"
     },
     {
       "id": "eternals76",
@@ -13510,7 +13605,8 @@
       "span": "",
       "characters": [
         "cerebus"
-      ]
+      ],
+      "openlibrary": "OL2128713W"
     },
     {
       "id": "msmarvel77",
@@ -13537,7 +13633,8 @@
       "cover": "",
       "role_overrides": {},
       "span": "",
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL21085673W"
     },
     {
       "id": "starjammers",
@@ -13589,7 +13686,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL32683145W"
     },
     {
       "id": "strangeapparitions",
@@ -13669,7 +13767,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1871604W"
     },
     {
       "id": "elfquest",
@@ -13724,7 +13823,8 @@
         "iron-man",
         "thor",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL45600429W"
     },
     {
       "id": "savage",
@@ -13806,7 +13906,8 @@
       ],
       "kind": "run",
       "span": "1978–1984",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24625572W"
     },
     {
       "id": "demonbottle",
@@ -13886,7 +13987,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL37571842W"
     },
     {
       "id": "kinnikuman",
@@ -13913,7 +14015,8 @@
       ],
       "kind": "run",
       "span": "1979–1987",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8783295W"
     },
     {
       "id": "dark",
@@ -14025,7 +14128,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL47349792W"
     },
     {
       "id": "maison",
@@ -14103,7 +14207,8 @@
       "span": "",
       "characters": [
         "robin"
-      ]
+      ],
+      "openlibrary": "OL2564991W"
     },
     {
       "id": "shehulk",
@@ -14156,7 +14261,8 @@
       ],
       "kind": "run",
       "span": "1980–1984",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5753058W"
     },
     {
       "id": "captaintsubasa",
@@ -14182,7 +14288,8 @@
       "span": "1981–1988",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL47344146W"
     },
     {
       "id": "demonchristmas",
@@ -14238,7 +14345,8 @@
       "span": "",
       "characters": [
         "daredevil"
-      ]
+      ],
+      "openlibrary": "OL15016309W"
     },
     {
       "id": "future",
@@ -14268,7 +14376,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL11334996W"
     },
     {
       "id": "highsociety",
@@ -14294,7 +14403,8 @@
       "span": "1981–1983",
       "characters": [
         "cerebus"
-      ]
+      ],
+      "openlibrary": "OL26591199W"
     },
     {
       "id": "nexus81",
@@ -14320,7 +14430,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL3093030W"
     },
     {
       "id": "touch",
@@ -14346,7 +14457,8 @@
       "span": "1981–1986",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL45858302W"
     },
     {
       "id": "catseye81",
@@ -14373,7 +14485,8 @@
       ],
       "kind": "run",
       "span": "1981–1985",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL44582370W"
     },
     {
       "id": "akira",
@@ -14400,7 +14513,8 @@
       "span": "1982–1990",
       "characters": [
         "kaneda"
-      ]
+      ],
+      "openlibrary": "OL27491663W"
     },
     {
       "id": "brood",
@@ -14478,7 +14592,8 @@
       ],
       "kind": "run",
       "span": "1982–1985",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL15004009W"
     },
     {
       "id": "deathcapmarvel",
@@ -14503,7 +14618,8 @@
         "Cosmic",
         "Milestone"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL3038468W"
     },
     {
       "id": "gijoe82",
@@ -14630,7 +14746,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL3696669W"
     },
     {
       "id": "juggernaut82",
@@ -14656,7 +14773,8 @@
       "span": "1982",
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL19347998W"
     },
     {
       "id": "loveandrockets",
@@ -14710,7 +14828,8 @@
       "span": "1982–1994",
       "characters": [
         "nausicaa"
-      ]
+      ],
+      "openlibrary": "OL3963416W"
     },
     {
       "id": "rocketeer",
@@ -14735,7 +14854,8 @@
       ],
       "kind": "run",
       "span": "1982–1984",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5022543W"
     },
     {
       "id": "vforvendetta",
@@ -14760,7 +14880,8 @@
       "span": "1982–1989",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2897797W"
     },
     {
       "id": "wolverine82",
@@ -14787,7 +14908,8 @@
       ],
       "characters": [
         "wolverine"
-      ]
+      ],
+      "openlibrary": "OL25474863W"
     },
     {
       "id": "newmutants82",
@@ -14814,7 +14936,8 @@
       "span": "",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL461803W"
     },
     {
       "id": "cloakanddagger82",
@@ -14842,7 +14965,8 @@
       "span": "",
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL20059484W"
     },
     {
       "id": "adolf",
@@ -14867,7 +14991,8 @@
       ],
       "kind": "run",
       "span": "1983–1985",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17446695W"
     },
     {
       "id": "americanflagg",
@@ -14892,7 +15017,8 @@
       ],
       "kind": "run",
       "span": "1983–1984",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8548402W"
     },
     {
       "id": "fistofthenorthstar",
@@ -14920,7 +15046,8 @@
       "span": "1983–1988",
       "characters": [
         "kenshiro"
-      ]
+      ],
+      "openlibrary": "OL8897428W"
     },
     {
       "id": "palomar",
@@ -14968,7 +15095,8 @@
       "span": "1983–1984",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL253462W"
     },
     {
       "id": "roulette",
@@ -15075,7 +15203,8 @@
       "span": "",
       "characters": [
         "wolverine"
-      ]
+      ],
+      "openlibrary": "OL47276460W"
     },
     {
       "id": "anatomy",
@@ -15156,7 +15285,8 @@
       "span": "1984–1995",
       "characters": [
         "goku"
-      ]
+      ],
+      "openlibrary": "OL5753059W"
     },
     {
       "id": "forge",
@@ -15207,7 +15337,8 @@
       ],
       "kind": "run",
       "span": "1984–1991",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24195505W"
     },
     {
       "id": "judascontract",
@@ -15286,7 +15417,8 @@
       ],
       "kind": "run",
       "span": "1984–1986",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1651030W"
     },
     {
       "id": "secretwars84",
@@ -15321,7 +15453,8 @@
         "hulk",
         "wolverine",
         "doctor-doom"
-      ]
+      ],
+      "openlibrary": "OL3677478W"
     },
     {
       "id": "tmnt",
@@ -15349,7 +15482,8 @@
       "span": "",
       "characters": [
         "tmnt"
-      ]
+      ],
+      "openlibrary": "OL42449274W"
     },
     {
       "id": "transformers84",
@@ -15424,7 +15558,8 @@
       ],
       "kind": "run",
       "span": "1984–1991",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL640815W"
     },
     {
       "id": "terrortrigon",
@@ -15478,7 +15613,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2051146W"
     },
     {
       "id": "americangothic",
@@ -15531,7 +15667,8 @@
       "span": "1985–1994",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34753253W"
     },
     {
       "id": "cityhunter",
@@ -15556,7 +15693,8 @@
       "span": "1985–1991",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL44580763W"
     },
     {
       "id": "constantine",
@@ -15613,7 +15751,8 @@
         "batman",
         "flash",
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL2564992W"
     },
     {
       "id": "fortheman",
@@ -15668,7 +15807,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL4381039W"
     },
     {
       "id": "storm",
@@ -15720,7 +15860,8 @@
       ],
       "kind": "run",
       "span": "1985–1986",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2454287W"
     },
     {
       "id": "appleseed85",
@@ -15746,7 +15887,8 @@
       ],
       "kind": "run",
       "span": "1985–1989",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8860085W"
     },
     {
       "id": "booster86",
@@ -15770,7 +15912,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL15112100W"
     },
     {
       "id": "bornagain",
@@ -15797,7 +15940,8 @@
       "span": "",
       "characters": [
         "daredevil"
-      ]
+      ],
+      "openlibrary": "OL32988110W"
     },
     {
       "id": "jojo",
@@ -15852,7 +15996,8 @@
       "characters": [
         "superman",
         "lex-luthor"
-      ]
+      ],
+      "openlibrary": "OL861474W"
     },
     {
       "id": "maus",
@@ -15879,7 +16024,8 @@
       "span": "",
       "characters": [
         "vladek"
-      ]
+      ],
+      "openlibrary": "OL34958210W"
     },
     {
       "id": "mutantmassacre",
@@ -15907,7 +16053,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL21016098W"
     },
     {
       "id": "returns",
@@ -15935,7 +16082,8 @@
         "batman",
         "superman",
         "joker"
-      ]
+      ],
+      "openlibrary": "OL45360776W"
     },
     {
       "id": "saintseiya",
@@ -15960,7 +16108,8 @@
       "span": "1986–1990",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20148631W"
     },
     {
       "id": "undersiege",
@@ -15988,7 +16137,8 @@
         "captain-america",
         "thor",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL45337817W"
     },
     {
       "id": "watch",
@@ -16013,7 +16163,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2897798W"
     },
     {
       "id": "whateverhappened",
@@ -16065,7 +16216,8 @@
       ],
       "kind": "run",
       "span": "1986–1993",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL46849349W"
     },
     {
       "id": "armorwars",
@@ -16145,7 +16297,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL4532356W"
     },
     {
       "id": "jli",
@@ -16174,7 +16327,8 @@
       "characters": [
         "batman",
         "justice-league"
-      ]
+      ],
+      "openlibrary": "OL20756057W"
     },
     {
       "id": "kravenslasthunt",
@@ -16201,7 +16355,8 @@
       ],
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL21017508W"
     },
     {
       "id": "longbowhunters",
@@ -16332,7 +16487,8 @@
       "span": "1987",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL20499341W"
     },
     {
       "id": "tomie",
@@ -16359,7 +16515,8 @@
       "span": "1987–2000",
       "characters": [
         "tomie-kawakami"
-      ]
+      ],
+      "openlibrary": "OL20475707W"
     },
     {
       "id": "usagi87",
@@ -16385,7 +16542,8 @@
       "span": "",
       "characters": [
         "usagi-yojimbo"
-      ]
+      ],
+      "openlibrary": "OL3407188W"
     },
     {
       "id": "wonderwoman87",
@@ -16438,7 +16596,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL21130612W"
     },
     {
       "id": "aliens88",
@@ -16463,7 +16622,8 @@
       ],
       "kind": "run",
       "span": "1988–1989",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1693068W"
     },
     {
       "id": "animal",
@@ -16487,7 +16647,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL6670907W"
     },
     {
       "id": "batmancult",
@@ -16517,7 +16678,8 @@
       "characters": [
         "batman",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL15617166W"
     },
     {
       "cover": "",
@@ -16544,7 +16706,8 @@
       "story": "A stranger with a tail arrives looking for Kakarot and finds a brother who chose Earth instead. The fight that follows leaves Goku dead and the planet waiting for two stronger Saiyans, so the survivors have one year to become someone else.",
       "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
       "next": "dbsupersaiyan",
-      "connection": "The battle Goku loses on Earth sends the survivors to Namek, where a worse tyrant is already hunting the same wish."
+      "connection": "The battle Goku loses on Earth sends the survivors to Namek, where a worse tyrant is already hunting the same wish.",
+      "openlibrary": "OL11661688W"
     },
     {
       "id": "deathinthefamily",
@@ -16572,7 +16735,8 @@
         "batman",
         "robin",
         "joker"
-      ]
+      ],
+      "openlibrary": "OL3038464W"
     },
     {
       "id": "deathofspeedy",
@@ -16596,7 +16760,8 @@
       ],
       "kind": "run",
       "span": "1987–1988",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8657362W"
     },
     {
       "id": "fallofmutants",
@@ -16622,7 +16787,8 @@
         "x-men"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL19962505W"
     },
     {
       "id": "greyhulk",
@@ -16758,7 +16924,8 @@
       "characters": [
         "batman",
         "joker"
-      ]
+      ],
+      "openlibrary": "OL21125343W"
     },
     {
       "id": "olympus",
@@ -16807,7 +16974,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2162817W"
     },
     {
       "id": "venom",
@@ -16834,7 +17002,8 @@
       "characters": [
         "spider-man",
         "venom"
-      ]
+      ],
+      "openlibrary": "OL38122144W"
     },
     {
       "id": "parasyte",
@@ -16860,7 +17029,8 @@
       ],
       "kind": "run",
       "span": "1989–1994",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24957977W"
     },
     {
       "id": "arkham",
@@ -16963,7 +17133,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL26249758W"
     },
     {
       "id": "ghostintheshell",
@@ -16990,7 +17161,8 @@
       "span": "1989–1990",
       "characters": [
         "motoko-kusanagi"
-      ]
+      ],
+      "openlibrary": "OL8860064W"
     },
     {
       "id": "gothambygaslight",
@@ -17100,7 +17272,8 @@
       ],
       "characters": [
         "dream"
-      ]
+      ],
+      "openlibrary": "OL21673894W"
     },
     {
       "id": "thecrow",
@@ -17151,7 +17324,8 @@
       ],
       "kind": "run",
       "span": "1989–1990",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1693062W"
     },
     {
       "id": "alita",
@@ -17178,7 +17352,8 @@
       "span": "1990–1995",
       "characters": [
         "gally"
-      ]
+      ],
+      "openlibrary": "OL19721348W"
     },
     {
       "id": "gambit",
@@ -17204,7 +17379,8 @@
       "span": "",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL27850322W"
     },
     {
       "id": "givemeliberty",
@@ -17229,7 +17405,8 @@
       "span": "1990",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL253472W"
     },
     {
       "id": "hardboiled",
@@ -17254,7 +17431,8 @@
       "span": "1990–1992",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL253474W"
     },
     {
       "id": "seasonofmists",
@@ -17308,7 +17486,8 @@
       "span": "1990–1996",
       "characters": [
         "hanamichi-sakuragi"
-      ]
+      ],
+      "openlibrary": "OL8783725W"
     },
     {
       "id": "thanosquest",
@@ -17336,7 +17515,8 @@
       "span": "1990",
       "characters": [
         "silver-surfer"
-      ]
+      ],
+      "openlibrary": "OL3038488W"
     },
     {
       "id": "torment",
@@ -17390,7 +17570,8 @@
       "span": "1990–1994",
       "characters": [
         "yusuke-urameshi"
-      ]
+      ],
+      "openlibrary": "OL8215114W"
     },
     {
       "id": "aliensvspredator90",
@@ -17416,7 +17597,8 @@
       ],
       "kind": "run",
       "span": "1990",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL12214437W"
     },
     {
       "id": "ghostrider90",
@@ -17443,7 +17625,8 @@
       "span": "",
       "characters": [
         "ghost-rider"
-      ]
+      ],
+      "openlibrary": "OL42411022W"
     },
     {
       "id": "batmanvenom",
@@ -17495,7 +17678,8 @@
       "span": "",
       "characters": [
         "fone-bone"
-      ]
+      ],
+      "openlibrary": "OL265609W"
     },
     {
       "id": "darkempire",
@@ -17520,7 +17704,8 @@
       ],
       "kind": "run",
       "span": "1991–1992",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5538024W"
     },
     {
       "cover": "",
@@ -17547,7 +17732,8 @@
       "story": "Freeza treats other people’s lives as a demonstration. When Krillin dies in front of him, Goku stops holding back and becomes the Super Saiyan the old stories only threatened. The victory does not make the planet safe, but it changes what Goku believes a fight can demand of him.",
       "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
       "next": "dbbuu",
-      "connection": "Years after Cell, a sealed demon gives Goku one last fight that asks whether strength alone can save the world."
+      "connection": "Years after Cell, a sealed demon gives Goku one last fight that asks whether strength alone can save the world.",
+      "openlibrary": "OL11661688W"
     },
     {
       "id": "deadpool",
@@ -17573,7 +17759,8 @@
       "span": "",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL27855240W"
     },
     {
       "id": "fromhell",
@@ -17598,7 +17785,8 @@
       ],
       "kind": "run",
       "span": "1991–1998",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2897795W"
     },
     {
       "id": "gauntlet",
@@ -17633,7 +17821,8 @@
         "thor",
         "hulk",
         "doctor-strange"
-      ]
+      ],
+      "openlibrary": "OL20152083W"
     },
     {
       "id": "maus2",
@@ -17660,7 +17849,8 @@
       "span": "",
       "characters": [
         "vladek"
-      ]
+      ],
+      "openlibrary": "OL34958210W"
     },
     {
       "id": "sailormoon",
@@ -17714,7 +17904,8 @@
       "span": "1991–1992",
       "characters": [
         "sin-city"
-      ]
+      ],
+      "openlibrary": "OL34907791W"
     },
     {
       "id": "themask91",
@@ -17739,7 +17930,8 @@
       ],
       "kind": "run",
       "span": "1991",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL6043329W"
     },
     {
       "id": "weaponx",
@@ -17793,7 +17985,8 @@
       ],
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL39174236W"
     },
     {
       "id": "xmen91",
@@ -17821,7 +18014,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL21005561W"
     },
     {
       "id": "borntorun",
@@ -17873,7 +18067,8 @@
       "span": "",
       "characters": [
         "cyberforce"
-      ]
+      ],
+      "openlibrary": "OL20647604W"
     },
     {
       "id": "deathofsuperman",
@@ -17901,7 +18096,8 @@
       "characters": [
         "superman",
         "lex-luthor"
-      ]
+      ],
+      "openlibrary": "OL18858726W"
     },
     {
       "id": "dragon",
@@ -17927,7 +18123,8 @@
       "span": "",
       "characters": [
         "savage-dragon"
-      ]
+      ],
+      "openlibrary": "OL4040065W"
     },
     {
       "id": "futureimperfect",
@@ -17954,7 +18151,8 @@
       "span": "1992–1993",
       "characters": [
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL26139021W"
     },
     {
       "id": "infinitywar",
@@ -18007,7 +18205,8 @@
       ],
       "characters": [
         "scrooge-mcduck"
-      ]
+      ],
+      "openlibrary": "OL31178630W"
     },
     {
       "id": "madman",
@@ -18032,7 +18231,8 @@
       ],
       "kind": "run",
       "span": "1992",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8548098W"
     },
     {
       "id": "nextmen",
@@ -18056,7 +18256,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL21279367W"
     },
     {
       "id": "ravage2099",
@@ -18104,7 +18305,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17457501W"
     },
     {
       "id": "spawn",
@@ -18130,7 +18332,8 @@
       "span": "",
       "characters": [
         "spawn"
-      ]
+      ],
+      "openlibrary": "OL3998154W"
     },
     {
       "id": "spidey2099",
@@ -18181,7 +18384,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20174126W"
     },
     {
       "id": "xomanowar92",
@@ -18230,7 +18434,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21232478W"
     },
     {
       "id": "grendelwarchild",
@@ -18256,7 +18461,8 @@
       ],
       "kind": "run",
       "span": "1992–1993",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1651017W"
     },
     {
       "id": "barryreturn",
@@ -18306,7 +18512,8 @@
       "span": "1993–2012",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5972377W"
     },
     {
       "id": "dametokillfor",
@@ -18333,7 +18540,8 @@
       "span": "1993–1994",
       "characters": [
         "sin-city"
-      ]
+      ],
+      "openlibrary": "OL15016230W"
     },
     {
       "id": "doom2099",
@@ -18359,7 +18567,8 @@
       "span": "",
       "characters": [
         "doctor-doom"
-      ]
+      ],
+      "openlibrary": "OL19348081W"
     },
     {
       "id": "fatalattractions",
@@ -18412,7 +18621,8 @@
       "span": "1993–1997",
       "characters": [
         "enid-rebecca"
-      ]
+      ],
+      "openlibrary": "OL5735251W"
     },
     {
       "id": "knightfall",
@@ -18440,7 +18650,8 @@
       "characters": [
         "batman",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL19436889W"
     },
     {
       "id": "manwithoutfear",
@@ -18466,7 +18677,8 @@
       "span": "1993–1994",
       "characters": [
         "daredevil"
-      ]
+      ],
+      "openlibrary": "OL17385636W"
     },
     {
       "id": "maximumcarnage",
@@ -18493,7 +18705,8 @@
       "characters": [
         "spider-man",
         "venom"
-      ]
+      ],
+      "openlibrary": "OL20996643W"
     },
     {
       "id": "pitt",
@@ -18626,7 +18839,8 @@
       "cover": "",
       "role_overrides": {},
       "span": "",
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL679320W"
     },
     {
       "id": "strangersinparadise",
@@ -18650,7 +18864,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5858359W"
     },
     {
       "id": "themaxx",
@@ -18726,7 +18941,8 @@
       ],
       "kind": "run",
       "span": "1993–1994",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5538037W"
     },
     {
       "id": "jsagoldenage",
@@ -18755,7 +18971,8 @@
       "characters": [
         "green-lantern",
         "flash"
-      ]
+      ],
+      "openlibrary": "OL2156293W"
     },
     {
       "id": "tribe93",
@@ -18833,7 +19050,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37819056W"
     },
     {
       "id": "deathblow93",
@@ -18859,7 +19077,8 @@
       ],
       "kind": "run",
       "span": "1993–1995",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37519598W"
     },
     {
       "cover": "",
@@ -18886,7 +19105,8 @@
       "story": "The tournament is supposed to be a reunion. Instead Babidi wakes Majin Buu, and Goku has to spend a borrowed day among the living. Fusion, sacrifice, and a wish made by almost everyone on Earth close a series that began with a boy chasing seven magic balls.",
       "source": "https://en.wikipedia.org/wiki/Dragon_Ball_(manga)",
       "next": "sandland",
-      "connection": "Toriyama sends another unlikely party on the road, this time in search of water."
+      "connection": "Toriyama sends another unlikely party on the road, this time in search of water.",
+      "openlibrary": "OL11661688W"
     },
     {
       "id": "detectiveconan",
@@ -18913,7 +19133,8 @@
         "conan-edogawa"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL8400859W"
     },
     {
       "id": "emeraldtwilight",
@@ -18940,7 +19161,8 @@
       "span": "1994",
       "characters": [
         "green-lantern"
-      ]
+      ],
+      "openlibrary": "OL861449W"
     },
     {
       "id": "evangelion",
@@ -18964,7 +19186,8 @@
       "span": "1994–2013",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19995749W"
     },
     {
       "id": "gen13",
@@ -19016,7 +19239,8 @@
       "characters": [
         "hellboy",
         "bprd"
-      ]
+      ],
+      "openlibrary": "OL19664862W"
     },
     {
       "id": "impulse",
@@ -19042,7 +19266,8 @@
       "span": "",
       "characters": [
         "flash"
-      ]
+      ],
+      "openlibrary": "OL1646665W"
     },
     {
       "id": "invisibles",
@@ -19066,7 +19291,8 @@
       "span": "1994–1996",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL22638320W"
     },
     {
       "cover": "",
@@ -19093,7 +19319,8 @@
       "story": "Kenshin arrives in Tokyo carrying the name Hitokiri Battōsai and a promise to protect people without taking another life. Kaoru offers him a place at her dojo, and the old war starts sending visitors who remember a different man.",
       "source": "https://en.wikipedia.org/wiki/Rurouni_Kenshin",
       "next": "monster",
-      "connection": "Another quiet newcomer arrives with a past that the people around him only slowly begin to understand."
+      "connection": "Another quiet newcomer arrives with a past that the people around him only slowly begin to understand.",
+      "openlibrary": "OL8756203W"
     },
     {
       "id": "madlove",
@@ -19145,7 +19372,8 @@
       "span": "1994",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21264802W"
     },
     {
       "id": "marvels",
@@ -19170,7 +19398,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL15528W"
     },
     {
       "id": "monster",
@@ -19197,7 +19426,8 @@
       "span": "1994–2001",
       "characters": [
         "kenzo-tenma"
-      ]
+      ],
+      "openlibrary": "OL19623418W"
     },
     {
       "id": "starman94",
@@ -19271,7 +19501,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19297441W"
     },
     {
       "id": "backlash94",
@@ -19324,7 +19555,8 @@
       ],
       "kind": "run",
       "span": "1994–2006",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27848126W"
     },
     {
       "id": "ageofapocalypse",
@@ -19351,7 +19583,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL25003202W"
     },
     {
       "id": "astrocity",
@@ -19378,7 +19611,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL15527W"
     },
     {
       "id": "bigguy",
@@ -19403,7 +19637,8 @@
       "span": "1995",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20017891W"
     },
     {
       "id": "ghostdh",
@@ -19427,7 +19662,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL44563351W"
     },
     {
       "id": "preacher",
@@ -19451,7 +19687,8 @@
       ],
       "kind": "run",
       "span": "1995–2000",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16341095W"
     },
     {
       "id": "straybullets",
@@ -19476,7 +19713,8 @@
       ],
       "kind": "run",
       "span": "1995–2014",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20150675W"
     },
     {
       "id": "trigun",
@@ -19500,7 +19738,8 @@
       "span": "1995–2007",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8494063W"
     },
     {
       "id": "underworld",
@@ -19524,7 +19763,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1646663W"
     },
     {
       "id": "universalsolvent",
@@ -19581,7 +19821,8 @@
       ],
       "characters": [
         "sara-pezzini"
-      ]
+      ],
+      "openlibrary": "OL20922586W"
     },
     {
       "id": "initiald",
@@ -19658,7 +19899,8 @@
       ],
       "characters": [
         "jackie-estacado"
-      ]
+      ],
+      "openlibrary": "OL858593W"
     },
     {
       "id": "dv8",
@@ -19707,7 +19949,8 @@
       "span": "1996",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16689764W"
     },
     {
       "id": "hitman96",
@@ -19735,7 +19978,8 @@
       "characters": [
         "batman",
         "superman"
-      ]
+      ],
+      "openlibrary": "OL858596W"
     },
     {
       "id": "inuyasha",
@@ -19791,7 +20035,8 @@
         "superman",
         "batman",
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL1646670W"
     },
     {
       "id": "leaveittochance",
@@ -19816,7 +20061,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL2156313W"
     },
     {
       "id": "longhalloween",
@@ -19844,7 +20090,8 @@
       "characters": [
         "batman",
         "joker"
-      ]
+      ],
+      "openlibrary": "OL44549870W"
     },
     {
       "id": "onslaught",
@@ -19872,7 +20119,8 @@
         "x-men"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL21013099W"
     },
     {
       "cover": "",
@@ -20003,7 +20251,8 @@
       "span": "1996",
       "characters": [
         "sin-city"
-      ]
+      ],
+      "openlibrary": "OL15016291W"
     },
     {
       "id": "gto",
@@ -20060,7 +20309,8 @@
         "green-lantern",
         "aquaman",
         "justice-league"
-      ]
+      ],
+      "openlibrary": "OL6670930W"
     },
     {
       "id": "kabuki",
@@ -20108,7 +20358,8 @@
       ],
       "kind": "run",
       "span": "1997–1999",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1651029W"
     },
     {
       "id": "onepiece",
@@ -20217,7 +20468,8 @@
       ],
       "kind": "run",
       "span": "1997–2002",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2888312W"
     },
     {
       "id": "hellsing",
@@ -20243,7 +20495,8 @@
       ],
       "kind": "run",
       "span": "1997–2008",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL9065983W"
     },
     {
       "id": "blame97",
@@ -20269,7 +20522,8 @@
       ],
       "kind": "run",
       "span": "1997–2003",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19729937W"
     },
     {
       "id": "avengersforever",
@@ -20296,7 +20550,8 @@
       "characters": [
         "captain-america",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL20167150W"
     },
     {
       "id": "battlechasers",
@@ -20321,7 +20576,8 @@
       ],
       "kind": "run",
       "span": "1998–2001",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL223106W"
     },
     {
       "id": "blackknight",
@@ -20374,7 +20630,8 @@
         "black-panther"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL166483W"
     },
     {
       "id": "dangergirl",
@@ -20399,7 +20656,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL23792189W"
     },
     {
       "id": "fathom",
@@ -20425,7 +20683,8 @@
       "span": "",
       "characters": [
         "aspen-matthews"
-      ]
+      ],
+      "openlibrary": "OL16367501W"
     },
     {
       "id": "forallseasons",
@@ -20453,7 +20712,8 @@
       "characters": [
         "superman",
         "lex-luthor"
-      ]
+      ],
+      "openlibrary": "OL28604378W"
     },
     {
       "cover": "",
@@ -20504,7 +20764,8 @@
       "span": "1998–1999",
       "characters": [
         "usagi-yojimbo"
-      ]
+      ],
+      "openlibrary": "OL3407148W"
     },
     {
       "id": "guardiandevil",
@@ -20587,7 +20848,8 @@
         "superman",
         "wonder-woman",
         "justice-league"
-      ]
+      ],
+      "openlibrary": "OL40880885W"
     },
     {
       "id": "threehundred",
@@ -20611,7 +20873,8 @@
       ],
       "kind": "run",
       "span": "1998",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34930125W"
     },
     {
       "id": "uzumaki",
@@ -20636,7 +20899,8 @@
       ],
       "kind": "run",
       "span": "1998–1999",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19720088W"
     },
     {
       "id": "vagabond",
@@ -20663,7 +20927,8 @@
       "span": "1998–2015",
       "characters": [
         "musashi"
-      ]
+      ],
+      "openlibrary": "OL26731895W"
     },
     {
       "id": "torso98",
@@ -20690,7 +20955,8 @@
       ],
       "kind": "run",
       "span": "1998–1999",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5799446W"
     },
     {
       "id": "crimson98",
@@ -20717,7 +20983,8 @@
       ],
       "kind": "run",
       "span": "1998–2001",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8548168W"
     },
     {
       "id": "ageofbronze",
@@ -20743,7 +21010,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL3592775W"
     },
     {
       "id": "shamanking",
@@ -20794,7 +21062,8 @@
       ],
       "kind": "run",
       "span": "1999–2000",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2888298W"
     },
     {
       "id": "avalanche",
@@ -20848,7 +21117,8 @@
       ],
       "kind": "run",
       "span": "1999–2006",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16946222W"
     },
     {
       "id": "darkvictory",
@@ -20878,7 +21148,8 @@
         "batman",
         "robin",
         "joker"
-      ]
+      ],
+      "openlibrary": "OL26040644W"
     },
     {
       "id": "earthx",
@@ -20909,7 +21180,8 @@
         "iron-man",
         "thor",
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL21667969W"
     },
     {
       "id": "kalevala",
@@ -20960,7 +21232,8 @@
       ],
       "kind": "run",
       "span": "1999–2000",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2897796W"
     },
     {
       "id": "mushishi",
@@ -21012,7 +21285,8 @@
       "span": "1999–2014",
       "characters": [
         "naruto-uzumaki"
-      ]
+      ],
+      "openlibrary": "OL8756013W"
     },
     {
       "id": "nomansland",
@@ -21067,7 +21341,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL5752637W"
     },
     {
       "id": "paradisekiss",
@@ -21092,7 +21367,8 @@
       "span": "1999–2003",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20026915W"
     },
     {
       "id": "peaceonearth",
@@ -21143,7 +21419,8 @@
       ],
       "kind": "run",
       "span": "1999–2009",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL2888309W"
     },
     {
       "id": "promethea",
@@ -21168,7 +21445,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL2897793W"
     },
     {
       "id": "risingstars",
@@ -21194,7 +21472,8 @@
       "span": "1999–2005",
       "characters": [
         "poet"
-      ]
+      ],
+      "openlibrary": "OL803650W"
     },
     {
       "id": "samandtwitch",
@@ -21221,7 +21500,8 @@
       "span": "1999–2001",
       "characters": [
         "spawn"
-      ]
+      ],
+      "openlibrary": "OL5799419W"
     },
     {
       "id": "tellos",
@@ -21246,7 +21526,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL768106W"
     },
     {
       "id": "thegoon",
@@ -21272,7 +21553,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8548473W"
     },
     {
       "cover": "",
@@ -21299,7 +21581,8 @@
       "story": "Top Cow’s first monthly Tomb Raider issue sends Lara after a relic said to grant the Gaze of Death. Dan Jurgens and Andy Park treat the game heroine as a working adventurer: hired, armed, and already suspicious of the person paying her.",
       "source": "https://en.wikipedia.org/wiki/Tomb_Raider_(comics)",
       "next": "fathom",
-      "connection": "A year earlier, Top Cow had already launched another explorer who discovers she belongs to a hidden world."
+      "connection": "A year earlier, Top Cow had already launched another explorer who discovers she belongs to a hidden world.",
+      "openlibrary": "OL24426929W"
     },
     {
       "id": "tomstrong",
@@ -21324,7 +21607,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL2897794W"
     },
     {
       "id": "jsa99",
@@ -21354,7 +21638,8 @@
         "green-lantern",
         "flash",
         "sandman-wesley"
-      ]
+      ],
+      "openlibrary": "OL2156295W"
     },
     {
       "id": "planetes",
@@ -21380,7 +21665,8 @@
       ],
       "kind": "run",
       "span": "1999–2004",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20014938W"
     },
     {
       "id": "real99",
@@ -21433,7 +21719,8 @@
       "span": "",
       "characters": [
         "aphrodite-ix"
-      ]
+      ],
+      "openlibrary": "OL21229730W"
     },
     {
       "id": "blacksad",
@@ -21509,7 +21796,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19966184W"
     },
     {
       "cover": "",
@@ -21565,7 +21853,8 @@
       "span": "",
       "characters": [
         "sephie"
-      ]
+      ],
+      "openlibrary": "OL2582094W"
     },
     {
       "id": "midnightnation",
@@ -21594,7 +21883,8 @@
       "span": "2000–2002",
       "characters": [
         "david-grey"
-      ]
+      ],
+      "openlibrary": "OL16245478W"
     },
     {
       "id": "mystic00",
@@ -21620,7 +21910,8 @@
       "span": "",
       "characters": [
         "giselle"
-      ]
+      ],
+      "openlibrary": "OL861463W"
     },
     {
       "cover": "",
@@ -21644,7 +21935,8 @@
       "story": "Nana Osaki is chasing a band and a voice of her own. Nana Komatsu is chasing love and a place to belong. Their shared apartment becomes the one room where those plans can collide without either woman having to pretend she wants less.",
       "source": "https://en.wikipedia.org/wiki/Nana_(manga)",
       "next": "maison",
-      "connection": "Maison Ikkoku also follows young people in Tokyo trying to make a shared household hold together."
+      "connection": "Maison Ikkoku also follows young people in Tokyo trying to make a shared household hold together.",
+      "openlibrary": "OL5854053W"
     },
     {
       "cover": "",
@@ -21697,7 +21989,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5735175W"
     },
     {
       "id": "powers",
@@ -21721,7 +22014,8 @@
       ],
       "kind": "run",
       "span": "2000",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19347918W"
     },
     {
       "id": "sandland",
@@ -21746,7 +22040,8 @@
       ],
       "kind": "run",
       "span": "2000",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5753025W"
     },
     {
       "id": "scion00",
@@ -21774,7 +22069,8 @@
       "span": "",
       "characters": [
         "ethan-mustafa"
-      ]
+      ],
+      "openlibrary": "OL861467W"
     },
     {
       "id": "sentry00",
@@ -21802,7 +22098,8 @@
       "characters": [
         "hulk",
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL19751433W"
     },
     {
       "id": "sigil00",
@@ -21829,7 +22126,8 @@
       "span": "",
       "characters": [
         "samandahl-rey"
-      ]
+      ],
+      "openlibrary": "OL2582089W"
     },
     {
       "id": "spawn100",
@@ -21883,7 +22181,8 @@
       "span": "",
       "characters": [
         "the-first"
-      ]
+      ],
+      "openlibrary": "OL2582092W"
     },
     {
       "id": "tower",
@@ -21913,7 +22212,8 @@
         "wonder-woman",
         "flash",
         "justice-league"
-      ]
+      ],
+      "openlibrary": "OL1646645W"
     },
     {
       "id": "ultimate",
@@ -21939,7 +22239,8 @@
       "span": "",
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL19348073W"
     },
     {
       "id": "welcomebackfrank",
@@ -21993,7 +22294,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL5859151W"
     },
     {
       "id": "jlaearth2",
@@ -22024,7 +22326,8 @@
         "superman",
         "batman",
         "lex-luthor"
-      ]
+      ],
+      "openlibrary": "OL6670948W"
     },
     {
       "id": "steampunk00",
@@ -22051,7 +22354,8 @@
       ],
       "kind": "run",
       "span": "2000–2002",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5972586W"
     },
     {
       "id": "dorohedoro",
@@ -22078,7 +22382,8 @@
       ],
       "kind": "run",
       "span": "2000–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17530612W"
     },
     {
       "id": "gantz",
@@ -22104,7 +22409,8 @@
       ],
       "kind": "run",
       "span": "2000–2013",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20181072W"
     },
     {
       "id": "action775",
@@ -22155,7 +22461,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL25324035W"
     },
     {
       "id": "bleach",
@@ -22182,7 +22489,8 @@
       "span": "2001–2016",
       "characters": [
         "ichigo"
-      ]
+      ],
+      "openlibrary": "OL17688505W"
     },
     {
       "id": "cominghome01",
@@ -22234,7 +22542,8 @@
       "span": "",
       "characters": [
         "hellboy"
-      ]
+      ],
+      "openlibrary": "OL37782938W"
     },
     {
       "id": "crux01",
@@ -22261,7 +22570,8 @@
       "span": "",
       "characters": [
         "crux"
-      ]
+      ],
+      "openlibrary": "OL1646635W"
     },
     {
       "id": "ddyellow",
@@ -22288,7 +22598,8 @@
       "span": "2001–2002",
       "characters": [
         "daredevil"
-      ]
+      ],
+      "openlibrary": "OL818816W"
     },
     {
       "id": "dk2",
@@ -22314,7 +22625,8 @@
         "batman"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL17629067W"
     },
     {
       "id": "fullmetal",
@@ -22341,7 +22653,8 @@
       "span": "2001–2010",
       "characters": [
         "edward-elric"
-      ]
+      ],
+      "openlibrary": "OL46962202W"
     },
     {
       "id": "gyo",
@@ -22366,7 +22679,8 @@
       ],
       "kind": "run",
       "span": "2001–2002",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8897697W"
     },
     {
       "id": "newx",
@@ -22394,7 +22708,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL646597W"
     },
     {
       "id": "ruse01",
@@ -22422,7 +22737,8 @@
       "span": "",
       "characters": [
         "simon-archard"
-      ]
+      ],
+      "openlibrary": "OL1646669W"
     },
     {
       "id": "sojourn01",
@@ -22449,7 +22765,8 @@
       "span": "",
       "characters": [
         "sojourn"
-      ]
+      ],
+      "openlibrary": "OL861469W"
     },
     {
       "id": "templars",
@@ -22505,7 +22822,8 @@
       "characters": [
         "green-arrow",
         "batman"
-      ]
+      ],
+      "openlibrary": "OL19637511W"
     },
     {
       "id": "claymore",
@@ -22532,7 +22850,8 @@
       ],
       "kind": "run",
       "span": "2001–2014",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8783390W"
     },
     {
       "id": "daredevilout",
@@ -22610,7 +22929,8 @@
       "characters": [
         "batman",
         "joker"
-      ]
+      ],
+      "openlibrary": "OL16575650W"
     },
     {
       "id": "hiketeia",
@@ -22667,7 +22987,8 @@
         "batman",
         "joker",
         "superman"
-      ]
+      ],
+      "openlibrary": "OL818834W"
     },
     {
       "id": "negation01",
@@ -22694,7 +23015,8 @@
       "span": "",
       "characters": [
         "negation"
-      ]
+      ],
+      "openlibrary": "OL5753643W"
     },
     {
       "id": "noblecauses",
@@ -22718,7 +23040,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL17477793W"
     },
     {
       "id": "psychicrescue",
@@ -22822,7 +23145,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL18180346W"
     },
     {
       "id": "ultimates",
@@ -22851,7 +23175,8 @@
         "iron-man",
         "thor",
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL5749650W"
     },
     {
       "id": "wayoftherat02",
@@ -22878,7 +23203,8 @@
       "span": "",
       "characters": [
         "boon-sai-hong"
-      ]
+      ],
+      "openlibrary": "OL631628W"
     },
     {
       "id": "ylastman",
@@ -22902,7 +23228,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5753154W"
     },
     {
       "id": "catwomanselina",
@@ -22929,7 +23256,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL5859155W"
     },
     {
       "id": "thepro02",
@@ -22955,7 +23283,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL858575W"
     },
     {
       "id": "eyeshield21",
@@ -22983,7 +23312,8 @@
       ],
       "kind": "run",
       "span": "2002–2009",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8783182W"
     },
     {
       "id": "rexmundi03",
@@ -23010,7 +23340,8 @@
       ],
       "kind": "run",
       "span": "2002–2006",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21051973W"
     },
     {
       "id": "birdsofprey",
@@ -23036,7 +23367,8 @@
       "span": "2003–2004",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL15088943W"
     },
     {
       "id": "birthright",
@@ -23063,7 +23395,8 @@
       "characters": [
         "superman",
         "lex-luthor"
-      ]
+      ],
+      "openlibrary": "OL42546432W"
     },
     {
       "id": "brit",
@@ -23087,7 +23420,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL35013995W"
     },
     {
       "id": "capes",
@@ -23111,7 +23445,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL21020839W"
     },
     {
       "id": "criminalmacabre",
@@ -23136,7 +23471,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL5747685W"
     },
     {
       "id": "deathnote",
@@ -23165,7 +23501,8 @@
       "span": "2003–2006",
       "characters": [
         "light-yagami"
-      ]
+      ],
+      "openlibrary": "OL8756309W"
     },
     {
       "id": "firebreather",
@@ -23189,7 +23526,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL21230788W"
     },
     {
       "id": "hulkgray",
@@ -23217,7 +23555,8 @@
       "characters": [
         "hulk",
         "iron-man"
-      ]
+      ],
+      "openlibrary": "OL17454739W"
     },
     {
       "id": "invincible",
@@ -23243,7 +23582,8 @@
       "span": "",
       "characters": [
         "invincible"
-      ]
+      ],
+      "openlibrary": "OL8548336W"
     },
     {
       "id": "marvel1602",
@@ -23300,7 +23640,8 @@
       "span": "",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL6670939W"
     },
     {
       "id": "pluto",
@@ -23332,7 +23673,8 @@
       "span": "2003–2009",
       "characters": [
         "astro-boy"
-      ]
+      ],
+      "openlibrary": "OL17438123W"
     },
     {
       "id": "redson",
@@ -23361,7 +23703,8 @@
         "lex-luthor",
         "batman",
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL16535679W"
     },
     {
       "id": "runaways",
@@ -23385,7 +23728,8 @@
       "tags": [
         "Milestone"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5753156W"
     },
     {
       "id": "supermanbatman",
@@ -23441,7 +23785,8 @@
       "span": "",
       "characters": [
         "rick-grimes"
-      ]
+      ],
+      "openlibrary": "OL24787639W"
     },
     {
       "cover": "",
@@ -23468,7 +23813,8 @@
       "story": "Wesley Gibson is recruited by the Fox after a massacre in a sandwich shop. Mark Millar and J. G. Jones build a world where the heroes lost, the public forgot, and a new Killer is being trained to enjoy the work.",
       "source": "https://en.wikipedia.org/wiki/Wanted_(comics)",
       "next": "civilwar",
-      "connection": "Millar’s next widescreen fight is not about villains in hiding. In Civil War, the heroes themselves split over who gets to use power in public."
+      "connection": "Millar’s next widescreen fight is not about villains in hiding. In Civil War, the heroes themselves split over who gets to use power in public.",
+      "openlibrary": "OL19963777W"
     },
     {
       "id": "flashblitz",
@@ -23495,7 +23841,8 @@
       "span": "2003",
       "characters": [
         "flash"
-      ]
+      ],
+      "openlibrary": "OL5747016W"
     },
     {
       "id": "yotsuba",
@@ -23547,7 +23894,8 @@
       ],
       "kind": "run",
       "span": "2003–2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL47344124W"
     },
     {
       "id": "astonishingxmen",
@@ -23601,7 +23949,8 @@
       "span": "",
       "characters": [
         "fone-bone"
-      ]
+      ],
+      "openlibrary": "OL708223W"
     },
     {
       "id": "bprd",
@@ -23682,7 +24031,8 @@
         "iron-man",
         "thor",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL21007421W"
     },
     {
       "id": "exmachina",
@@ -23707,7 +24057,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL5753155W"
     },
     {
       "id": "glrebirth",
@@ -23763,7 +24114,8 @@
         "superman",
         "flash",
         "green-arrow"
-      ]
+      ],
+      "openlibrary": "OL1818513W"
     },
     {
       "id": "invincible12",
@@ -23844,7 +24196,8 @@
       "story": "Sasuke has decided that leaving is the only way to become strong enough for his revenge. Naruto follows him to the Valley of the End, where the fight is less about winning than about refusing to let a friend disappear. Kakashi arrives too late, and the promise Naruto makes there has to last for years.",
       "source": "https://en.wikipedia.org/wiki/Naruto",
       "next": "narutopain",
-      "connection": "When Pain levels Konoha, Naruto comes home as the person the village once refused to see."
+      "connection": "When Pain levels Konoha, Naruto comes home as the person the village once refused to see.",
+      "openlibrary": "OL8756003W"
     },
     {
       "id": "newfrontier",
@@ -23879,7 +24232,8 @@
         "wonder-woman",
         "flash",
         "green-lantern"
-      ]
+      ],
+      "openlibrary": "OL32814299W"
     },
     {
       "id": "punishermax",
@@ -23930,7 +24284,8 @@
       ],
       "kind": "run",
       "span": "2004–2005",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21902618W"
     },
     {
       "id": "scottpilgrim",
@@ -23957,7 +24312,8 @@
       "span": "2004–2010",
       "characters": [
         "scott-pilgrim"
-      ]
+      ],
+      "openlibrary": "OL5859250W"
     },
     {
       "id": "secretidentity",
@@ -24009,7 +24365,8 @@
       "span": "2004–2013",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL42440136W"
     },
     {
       "id": "walkingdead13",
@@ -24225,7 +24582,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL12073470W"
     },
     {
       "id": "extremis",
@@ -24251,7 +24609,8 @@
       "span": "2005–2006",
       "characters": [
         "iron-man"
-      ]
+      ],
+      "openlibrary": "OL19347778W"
     },
     {
       "id": "fearagent",
@@ -24276,7 +24635,8 @@
       ],
       "kind": "run",
       "span": "2005–2011",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20183026W"
     },
     {
       "id": "fell",
@@ -24355,7 +24715,8 @@
         "spider-man",
         "captain-america",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL21406995W"
     },
     {
       "id": "infinitecrisis",
@@ -24386,7 +24747,8 @@
         "superman",
         "batman",
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL5747027W"
     },
     {
       "id": "newavengers05",
@@ -24417,7 +24779,8 @@
         "spider-man",
         "wolverine",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL21404503W"
     },
     {
       "cover": "",
@@ -24468,7 +24831,8 @@
       "span": "2005",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL12944071W"
     },
     {
       "id": "undertheredhood",
@@ -24496,7 +24860,8 @@
         "batman",
         "joker",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL19793804W"
     },
     {
       "id": "vinlandsaga",
@@ -24552,7 +24917,8 @@
       "characters": [
         "captain-america",
         "iron-man"
-      ]
+      ],
+      "openlibrary": "OL8548449W"
     },
     {
       "id": "flashroguewar",
@@ -24634,7 +25000,8 @@
       ],
       "kind": "run",
       "span": "2005–2007",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21230291W"
     },
     {
       "id": "solanin",
@@ -24713,7 +25080,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8994750W"
     },
     {
       "id": "annihilation",
@@ -24739,7 +25107,8 @@
       "span": "2006–2007",
       "characters": [
         "silver-surfer"
-      ]
+      ],
+      "openlibrary": "OL4022339W"
     },
     {
       "id": "batmanyear100",
@@ -24819,7 +25188,8 @@
         "captain-america",
         "iron-man",
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL17596668W"
     },
     {
       "id": "criminal",
@@ -24871,7 +25241,8 @@
       "characters": [
         "batman",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL6670910W"
     },
     {
       "id": "elephantmen",
@@ -24896,7 +25267,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL20164021W"
     },
     {
       "id": "fairytail",
@@ -24922,7 +25294,8 @@
       "span": "2006–2017",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL5854143W"
     },
     {
       "id": "fiftytwo",
@@ -24950,7 +25323,8 @@
       ],
       "kind": "run",
       "span": "2006–2007",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16688971W"
     },
     {
       "id": "immortalironfist",
@@ -24976,7 +25350,8 @@
       "tags": [
         "Milestone"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19347743W"
     },
     {
       "id": "kingdommanga",
@@ -25001,7 +25376,8 @@
       ],
       "kind": "run",
       "span": "2006–present",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34755324W"
     },
     {
       "id": "kotor",
@@ -25025,7 +25401,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19667076W"
     },
     {
       "id": "lastson",
@@ -25078,7 +25455,8 @@
       ],
       "kind": "run",
       "span": "2006–2007",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL1800611W"
     },
     {
       "id": "phonogram",
@@ -25102,7 +25480,8 @@
       ],
       "kind": "run",
       "span": "2006–2007",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34930744W"
     },
     {
       "id": "planethulk",
@@ -25129,7 +25508,8 @@
       "characters": [
         "hulk",
         "silver-surfer"
-      ]
+      ],
+      "openlibrary": "OL31128311W"
     },
     {
       "id": "strangeoath",
@@ -25155,7 +25535,8 @@
       "span": "2006–2007",
       "characters": [
         "doctor-strange"
-      ]
+      ],
+      "openlibrary": "OL19348139W"
     },
     {
       "id": "theboys",
@@ -25179,7 +25560,8 @@
       ],
       "kind": "run",
       "span": "2006–2012",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24193813W"
     },
     {
       "id": "wintersoldier",
@@ -25205,7 +25587,8 @@
       "span": "",
       "characters": [
         "captain-america"
-      ]
+      ],
+      "openlibrary": "OL21671617W"
     },
     {
       "id": "funhome",
@@ -25311,7 +25694,8 @@
       ],
       "kind": "run",
       "span": "2006–2007",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL9269667W"
     },
     {
       "id": "blackbutler",
@@ -25467,7 +25851,8 @@
       "span": "",
       "characters": [
         "captain-america"
-      ]
+      ],
+      "openlibrary": "OL5753179W"
     },
     {
       "id": "dynamo5",
@@ -25491,7 +25876,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL21227597W"
     },
     {
       "id": "empowered",
@@ -25516,7 +25902,8 @@
       "span": "2007",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL790103W"
     },
     {
       "id": "essexcounty",
@@ -25540,7 +25927,8 @@
       ],
       "kind": "run",
       "span": "2007–2009",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL9862322W"
     },
     {
       "id": "lobsterjohnson",
@@ -25565,7 +25953,8 @@
       "span": "2007–2008",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL31240990W"
     },
     {
       "id": "messiahcomplex",
@@ -25617,7 +26006,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL21089012W"
     },
     {
       "id": "sinestrocorps",
@@ -25644,7 +26034,8 @@
       ],
       "characters": [
         "green-lantern"
-      ]
+      ],
+      "openlibrary": "OL37924764W"
     },
     {
       "id": "thesword",
@@ -25668,7 +26059,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL17781058W"
     },
     {
       "id": "thor07",
@@ -25776,7 +26168,8 @@
         "hulk",
         "iron-man",
         "doctor-strange"
-      ]
+      ],
+      "openlibrary": "OL21435909W"
     },
     {
       "id": "spidermanbackinblack",
@@ -25830,7 +26223,8 @@
       ],
       "kind": "run",
       "span": "2007–2008",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL9269668W"
     },
     {
       "id": "proof07",
@@ -25857,7 +26251,8 @@
       ],
       "kind": "run",
       "span": "2007–2010",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19644192W"
     },
     {
       "id": "oyasumipunpun",
@@ -25935,7 +26330,8 @@
       ],
       "kind": "run",
       "span": "2007–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19744155W"
     },
     {
       "id": "abesapien",
@@ -26009,7 +26405,8 @@
       ],
       "kind": "run",
       "span": "2008",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL14909608W"
     },
     {
       "id": "batmanrip",
@@ -26065,7 +26462,8 @@
       ],
       "kind": "run",
       "span": "2008–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL35137585W"
     },
     {
       "id": "crookedman08",
@@ -26123,7 +26521,8 @@
         "superman",
         "batman",
         "flash"
-      ]
+      ],
+      "openlibrary": "OL15023037W"
     },
     {
       "id": "gotg08",
@@ -26223,7 +26622,8 @@
       "story": "Jiraiya’s death leaves Naruto with a teacher’s last lesson and a village that can no longer pretend it is safe. Pain turns Konoha into a crater to prove a point about hatred. Naruto’s answer is not only a stronger technique. It is a refusal to repeat the cycle that made Pain.",
       "source": "https://en.wikipedia.org/wiki/Naruto",
       "next": "narutoend",
-      "connection": "The last fight returns Naruto and Sasuke to the Valley of the End, older and still unable to leave each other behind."
+      "connection": "The last fight returns Naruto and Sasuke to the Valley of the End, older and still unable to leave each other behind.",
+      "openlibrary": "OL13268171W"
     },
     {
       "id": "oldmanlogan",
@@ -26250,7 +26650,8 @@
       "characters": [
         "wolverine",
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL19347677W"
     },
     {
       "id": "secretinvasion",
@@ -26277,7 +26678,8 @@
       "characters": [
         "iron-man",
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL21017676W"
     },
     {
       "id": "secretsix",
@@ -26329,7 +26731,8 @@
       "span": "2008",
       "characters": [
         "superman"
-      ]
+      ],
+      "openlibrary": "OL15471139W"
     },
     {
       "id": "walkingdead48",
@@ -26440,7 +26843,8 @@
       "span": "2008–2009",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL15728588W"
     },
     {
       "id": "invincibleironman08",
@@ -26467,7 +26871,8 @@
       "span": "2008",
       "characters": [
         "iron-man"
-      ]
+      ],
+      "openlibrary": "OL19347697W"
     },
     {
       "id": "bakuman",
@@ -26495,7 +26900,8 @@
       ],
       "kind": "run",
       "span": "2008–2012",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL15350750W"
     },
     {
       "id": "asteriospolyp",
@@ -26522,7 +26928,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8134931W"
     },
     {
       "id": "attackontitan",
@@ -26550,7 +26957,8 @@
       "span": "2009–2021",
       "characters": [
         "eren-yeager"
-      ]
+      ],
+      "openlibrary": "OL19357261W"
     },
     {
       "id": "batwomanelegy",
@@ -26577,7 +26985,8 @@
       "span": "2009–2010",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL15250368W"
     },
     {
       "id": "beastsofburden",
@@ -26631,7 +27040,8 @@
       "characters": [
         "green-lantern",
         "flash"
-      ]
+      ],
+      "openlibrary": "OL21194483W"
     },
     {
       "id": "chew",
@@ -26655,7 +27065,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17376755W"
     },
     {
       "id": "darkavengers",
@@ -26738,7 +27149,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21247052W"
     },
     {
       "id": "invincible61",
@@ -26816,7 +27228,8 @@
       ],
       "kind": "run",
       "span": "2009–2012",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19982125W"
     },
     {
       "cover": "",
@@ -26867,7 +27280,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19667303W"
     },
     {
       "id": "reborn",
@@ -26895,7 +27309,8 @@
       "characters": [
         "batman",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL17470836W"
     },
     {
       "id": "sweettooth",
@@ -26919,7 +27334,8 @@
       ],
       "kind": "run",
       "span": "2009–2013",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL15931881W"
     },
     {
       "id": "unwritten",
@@ -26944,7 +27360,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19981772W"
     },
     {
       "id": "warofkings",
@@ -26968,7 +27385,8 @@
       ],
       "kind": "run",
       "span": "2009",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21022551W"
     },
     {
       "id": "kingcity09",
@@ -26994,7 +27412,8 @@
       ],
       "kind": "run",
       "span": "2009–2011",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL36106596W"
     },
     {
       "id": "magi09",
@@ -27022,7 +27441,8 @@
       ],
       "kind": "run",
       "span": "2009–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL36879653W"
     },
     {
       "id": "blueexorcist",
@@ -27075,7 +27495,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL15395184W"
     },
     {
       "id": "baltimore",
@@ -27127,7 +27548,8 @@
       "role_overrides": {},
       "characters": [
         "bprd"
-      ]
+      ],
+      "openlibrary": "OL20019855W"
     },
     {
       "id": "brucereturns",
@@ -27153,7 +27575,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL15670846W"
     },
     {
       "id": "daytripper",
@@ -27179,7 +27602,8 @@
       "span": "2010",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16096270W"
     },
     {
       "id": "morningglories",
@@ -27228,7 +27652,8 @@
       ],
       "kind": "run",
       "span": "2010–2012",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17487079W"
     },
     {
       "id": "siege",
@@ -27256,7 +27681,8 @@
         "captain-america",
         "iron-man",
         "thor"
-      ]
+      ],
+      "openlibrary": "OL21423749W"
     },
     {
       "id": "sixthgun",
@@ -27282,7 +27708,8 @@
       ],
       "kind": "run",
       "span": "2010–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17486128W"
     },
     {
       "id": "smile10",
@@ -27307,7 +27734,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL8756330W"
     },
     {
       "id": "thanosimperative",
@@ -27333,7 +27761,8 @@
       "span": "2010–2011",
       "characters": [
         "silver-surfer"
-      ]
+      ],
+      "openlibrary": "OL17473817W"
     },
     {
       "id": "uncannyxforce",
@@ -27360,7 +27789,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL17537256W"
     },
     {
       "id": "viltrumite",
@@ -27414,7 +27844,8 @@
       ],
       "kind": "run",
       "span": "2010–2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21277220W"
     },
     {
       "id": "noragami",
@@ -27465,7 +27896,8 @@
       ],
       "kind": "run",
       "span": "2011–2012",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16416473W"
     },
     {
       "id": "aquaman11",
@@ -27547,7 +27979,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL21184749W"
     },
     {
       "id": "daredevilwaid",
@@ -27601,7 +28034,8 @@
         "captain-america",
         "iron-man",
         "thor"
-      ]
+      ],
+      "openlibrary": "OL17310557W"
     },
     {
       "id": "flashpoint",
@@ -27632,7 +28066,8 @@
         "batman",
         "superman",
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL20104633W"
     },
     {
       "id": "jlaorigin",
@@ -27666,7 +28101,8 @@
         "green-lantern",
         "aquaman",
         "justice-league"
-      ]
+      ],
+      "openlibrary": "OL21155233W"
     },
     {
       "id": "lutherstrode",
@@ -27717,7 +28153,8 @@
       "span": "",
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL22451109W"
     },
     {
       "id": "silverspoon",
@@ -27769,7 +28206,8 @@
       "characters": [
         "swamp-thing",
         "superman"
-      ]
+      ],
+      "openlibrary": "OL46092805W"
     },
     {
       "id": "thestrain",
@@ -27793,7 +28231,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19981669W"
     },
     {
       "id": "tokyoghoul",
@@ -27818,7 +28257,8 @@
       "span": "2011–2014",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37814176W"
     },
     {
       "id": "witchdoctor",
@@ -27843,7 +28283,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL20008255W"
     },
     {
       "id": "journeymystery11",
@@ -27872,7 +28313,8 @@
       "span": "2011–2012",
       "characters": [
         "thor"
-      ]
+      ],
+      "openlibrary": "OL19348135W"
     },
     {
       "id": "jakeellis11",
@@ -27898,7 +28340,8 @@
       ],
       "kind": "run",
       "span": "2011",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17565421W"
     },
     {
       "id": "severed11",
@@ -27925,7 +28368,8 @@
       ],
       "kind": "run",
       "span": "2011–2012",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21247058W"
     },
     {
       "id": "avatarpromise",
@@ -28007,7 +28451,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL16548334W"
     },
     {
       "id": "capmarvel12",
@@ -28033,7 +28478,8 @@
       "span": "2012",
       "characters": [
         "captain-marvel"
-      ]
+      ],
+      "openlibrary": "OL19348041W"
     },
     {
       "id": "deathofthefamily",
@@ -28063,7 +28509,8 @@
         "batman",
         "joker",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL21068190W"
     },
     {
       "id": "fatale",
@@ -28088,7 +28535,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19957000W"
     },
     {
       "id": "godbutcher",
@@ -28115,7 +28563,8 @@
       ],
       "characters": [
         "thor"
-      ]
+      ],
+      "openlibrary": "OL19348090W"
     },
     {
       "id": "haikyu",
@@ -28143,7 +28592,8 @@
       "span": "2012–2020",
       "characters": [
         "hinata-shoyo"
-      ]
+      ],
+      "openlibrary": "OL46966780W"
     },
     {
       "id": "hawkeye12",
@@ -28168,7 +28618,8 @@
       "tags": [
         "Avengers"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL26521338W"
     },
     {
       "id": "hellboyinhell",
@@ -28194,7 +28645,8 @@
       "span": "2012–2016",
       "characters": [
         "hellboy"
-      ]
+      ],
+      "openlibrary": "OL19752569W"
     },
     {
       "id": "manhattanprojects",
@@ -28218,7 +28670,8 @@
       ],
       "kind": "run",
       "span": "2012–2014",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19705372W"
     },
     {
       "id": "mindmgmt",
@@ -28244,7 +28697,8 @@
       ],
       "kind": "run",
       "span": "2012–2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21199696W"
     },
     {
       "id": "negan",
@@ -28323,7 +28777,8 @@
       "span": "2012–present",
       "characters": [
         "saitama"
-      ]
+      ],
+      "openlibrary": "OL20715490W"
     },
     {
       "id": "prophet12",
@@ -28350,7 +28805,8 @@
       ],
       "kind": "run",
       "span": "2012–2014",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19966191W"
     },
     {
       "id": "residentalien",
@@ -28375,7 +28831,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19964740W"
     },
     {
       "id": "revival12",
@@ -28401,7 +28858,8 @@
       ],
       "kind": "run",
       "span": "2012–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19963775W"
     },
     {
       "id": "saga",
@@ -28429,7 +28887,8 @@
       "characters": [
         "hazel",
         "marko"
-      ]
+      ],
+      "openlibrary": "OL16799356W"
     },
     {
       "id": "spidermen12",
@@ -28481,7 +28940,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL20223008W"
     },
     {
       "id": "peterpanzerfaust",
@@ -28508,7 +28968,8 @@
       ],
       "kind": "run",
       "span": "2012–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20018813W"
     },
     {
       "id": "mindthegap12",
@@ -28535,7 +28996,8 @@
       ],
       "kind": "run",
       "span": "2012–2014",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19961854W"
     },
     {
       "id": "thiefofthieves",
@@ -28563,7 +29025,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17400006W"
     },
     {
       "id": "bedlam12",
@@ -28590,7 +29053,8 @@
       ],
       "kind": "run",
       "span": "2012–2014",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21267639W"
     },
     {
       "id": "mobpsycho100",
@@ -28617,7 +29081,8 @@
       ],
       "kind": "run",
       "span": "2012–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20181821W"
     },
     {
       "id": "assassinationclassroom",
@@ -28725,7 +29190,8 @@
       ],
       "kind": "run",
       "span": "2012–present",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19731683W"
     },
     {
       "id": "allnewxmen12",
@@ -28785,7 +29251,8 @@
         "spider-man",
         "wolverine",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL19348084W"
     },
     {
       "id": "blackscience",
@@ -28809,7 +29276,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20002422W"
     },
     {
       "id": "eastofwest",
@@ -28864,7 +29332,8 @@
         "thor",
         "hulk",
         "black-panther"
-      ]
+      ],
+      "openlibrary": "OL19983669W"
     },
     {
       "id": "jupiterslegacy",
@@ -28889,7 +29358,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34990167W"
     },
     {
       "id": "lazarus",
@@ -28913,7 +29383,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37874796W"
     },
     {
       "id": "manifestdestiny",
@@ -28939,7 +29410,8 @@
       ],
       "kind": "run",
       "span": "2013–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20027488W"
     },
     {
       "id": "newavengers13",
@@ -28971,7 +29443,8 @@
         "doctor-strange",
         "doctor-doom",
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL19348089W"
     },
     {
       "id": "prettydeadly",
@@ -28995,7 +29468,8 @@
       ],
       "kind": "run",
       "span": "2013–2014",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL36726730W"
     },
     {
       "id": "ratqueens",
@@ -29046,7 +29520,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17619903W"
     },
     {
       "id": "superiorspidey",
@@ -29096,7 +29571,8 @@
       ],
       "kind": "run",
       "span": "2013–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20009825W"
     },
     {
       "id": "youngavengers13",
@@ -29120,7 +29596,8 @@
       "tags": [
         "Avengers"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19710180W"
     },
     {
       "id": "zeroyear",
@@ -29147,7 +29624,8 @@
       "span": "2013–2014",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL19982216W"
     },
     {
       "id": "march1",
@@ -29174,7 +29652,8 @@
       ],
       "kind": "run",
       "span": "2013",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL18143575W"
     },
     {
       "id": "fiveghosts13",
@@ -29201,7 +29680,8 @@
       ],
       "kind": "run",
       "span": "2013–2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20006608W"
     },
     {
       "id": "sheltered13",
@@ -29228,7 +29708,8 @@
       ],
       "kind": "run",
       "span": "2013–2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19707727W"
     },
     {
       "id": "alexandada13",
@@ -29283,7 +29764,8 @@
       ],
       "kind": "run",
       "span": "2013–2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20292748W"
     },
     {
       "id": "silentvoice",
@@ -29382,7 +29864,8 @@
       ],
       "kind": "run",
       "span": "2014–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20207844W"
     },
     {
       "id": "copperhead14",
@@ -29407,7 +29890,8 @@
       ],
       "kind": "run",
       "span": "2014–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19996724W"
     },
     {
       "id": "deadlyclass",
@@ -29431,7 +29915,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37888168W"
     },
     {
       "id": "dungeonmeshi",
@@ -29510,7 +29995,8 @@
       ],
       "kind": "run",
       "span": "2014–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL35190538W"
     },
     {
       "id": "grayson14",
@@ -29539,7 +30025,8 @@
       "characters": [
         "robin",
         "batman"
-      ]
+      ],
+      "openlibrary": "OL20047139W"
     },
     {
       "id": "heroacademia",
@@ -29566,7 +30053,8 @@
       "span": "2014–2024",
       "characters": [
         "deku"
-      ]
+      ],
+      "openlibrary": "OL20153259W"
     },
     {
       "id": "low14",
@@ -29590,7 +30078,8 @@
       ],
       "kind": "run",
       "span": "2014–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19994404W"
     },
     {
       "id": "mightythor14",
@@ -29643,7 +30132,8 @@
       "span": "2014",
       "characters": [
         "moon-knight"
-      ]
+      ],
+      "openlibrary": "OL27412807W"
     },
     {
       "id": "msmarvel14",
@@ -29692,7 +30182,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20010856W"
     },
     {
       "id": "nailbiter",
@@ -29769,7 +30260,8 @@
       "span": "2014",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21082560W"
     },
     {
       "id": "outcast14",
@@ -29794,7 +30286,8 @@
       ],
       "kind": "run",
       "span": "2014–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21299542W"
     },
     {
       "id": "rumble14",
@@ -29819,7 +30312,8 @@
       ],
       "kind": "run",
       "span": "2014–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20026393W"
     },
     {
       "id": "saga19",
@@ -29873,7 +30367,8 @@
       "span": "2014–2015",
       "characters": [
         "silver-surfer"
-      ]
+      ],
+      "openlibrary": "OL20032999W"
     },
     {
       "id": "southernbastards",
@@ -29897,7 +30392,8 @@
       ],
       "kind": "run",
       "span": "2014–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19998923W"
     },
     {
       "id": "spidergwen",
@@ -29949,7 +30445,8 @@
       ],
       "characters": [
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL19991536W"
     },
     {
       "id": "trees",
@@ -29974,7 +30471,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL19998903W"
     },
     {
       "id": "wayward",
@@ -30071,7 +30569,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20005345W"
     },
     {
       "id": "gothamacademy",
@@ -30100,7 +30599,8 @@
       "span": "2014–2015",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL19666712W"
     },
     {
       "id": "shutter14",
@@ -30127,7 +30627,8 @@
       ],
       "kind": "run",
       "span": "2014–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19990127W"
     },
     {
       "id": "cowl14",
@@ -30181,7 +30682,8 @@
       ],
       "kind": "run",
       "span": "2014–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20008008W"
     },
     {
       "id": "drifter14",
@@ -30207,7 +30709,8 @@
       ],
       "kind": "run",
       "span": "2014–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20010491W"
     },
     {
       "id": "thehumans14",
@@ -30233,7 +30736,8 @@
       ],
       "kind": "run",
       "span": "2014–2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20002982W"
     },
     {
       "id": "goldenkamuy",
@@ -30260,7 +30764,8 @@
       ],
       "kind": "run",
       "span": "2014–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL22447379W"
     },
     {
       "id": "chrononauts",
@@ -30284,7 +30789,8 @@
       ],
       "kind": "run",
       "span": "2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20770979W"
     },
     {
       "id": "darkseidwar",
@@ -30342,7 +30848,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL26439274W"
     },
     {
       "id": "doctorstrange15",
@@ -30394,7 +30901,8 @@
       ],
       "kind": "run",
       "span": "2015–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20027947W"
     },
     {
       "id": "headlopper",
@@ -30420,7 +30928,8 @@
       "span": "",
       "characters": [
         "head-lopper"
-      ]
+      ],
+      "openlibrary": "OL20045618W"
     },
     {
       "id": "huck",
@@ -30445,7 +30954,8 @@
       ],
       "kind": "run",
       "span": "2015–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20038298W"
     },
     {
       "id": "ihatefairyland",
@@ -30471,7 +30981,8 @@
       ],
       "kind": "run",
       "span": "2015–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34316676W"
     },
     {
       "id": "injection",
@@ -30495,7 +31006,8 @@
       ],
       "kind": "run",
       "span": "2015–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20015486W"
     },
     {
       "id": "klaus",
@@ -30522,7 +31034,8 @@
       ],
       "kind": "run",
       "span": "2015–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21333074W"
     },
     {
       "id": "ladykiller",
@@ -30546,7 +31059,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL20010497W"
     },
     {
       "id": "monstress",
@@ -30573,7 +31087,8 @@
       ],
       "characters": [
         "maika"
-      ]
+      ],
+      "openlibrary": "OL20033584W"
     },
     {
       "id": "omegamen15",
@@ -30600,7 +31115,8 @@
       "span": "2015–2016",
       "characters": [
         "green-lantern"
-      ]
+      ],
+      "openlibrary": "OL19664149W"
     },
     {
       "id": "papergirls",
@@ -30626,7 +31142,8 @@
       "span": "",
       "characters": [
         "paper-girls"
-      ]
+      ],
+      "openlibrary": "OL20026390W"
     },
     {
       "id": "plutona",
@@ -30650,7 +31167,8 @@
       ],
       "kind": "run",
       "span": "2015–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21319791W"
     },
     {
       "id": "squirrelgirl",
@@ -30674,7 +31192,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20242638W"
     },
     {
       "id": "tokyoghost",
@@ -30698,7 +31217,8 @@
       ],
       "kind": "run",
       "span": "2015–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL36417265W"
     },
     {
       "id": "vision15",
@@ -30722,7 +31242,8 @@
       "tags": [
         "Avengers"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20035755W"
     },
     {
       "id": "wars",
@@ -30750,7 +31271,8 @@
         "doctor-doom",
         "black-panther",
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL47215421W"
     },
     {
       "id": "nimona",
@@ -30776,7 +31298,8 @@
       ],
       "kind": "run",
       "span": "2012–2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL17274040W"
     },
     {
       "id": "sheriffofbabylon",
@@ -30803,7 +31326,8 @@
       ],
       "kind": "run",
       "span": "2015–2016",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20174110W"
     },
     {
       "id": "scarletwitch15",
@@ -30832,7 +31356,8 @@
       "span": "2015–2017",
       "characters": [
         "avengers"
-      ]
+      ],
+      "openlibrary": "OL24216892W"
     },
     {
       "id": "allnewwolverine15",
@@ -30887,7 +31412,8 @@
       ],
       "kind": "run",
       "span": "2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20018809W"
     },
     {
       "id": "westandonguard",
@@ -30914,7 +31440,8 @@
       ],
       "kind": "run",
       "span": "2015",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20231253W"
     },
     {
       "id": "thebeauty15",
@@ -30942,7 +31469,8 @@
       ],
       "kind": "run",
       "span": "2015–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20027478W"
     },
     {
       "id": "blackclover",
@@ -30969,7 +31497,8 @@
       ],
       "kind": "run",
       "span": "2015–present",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20029191W"
     },
     {
       "id": "kaguyasama",
@@ -31072,7 +31601,8 @@
       "span": "2016–2017",
       "characters": [
         "black-hammer"
-      ]
+      ],
+      "openlibrary": "OL19729936W"
     },
     {
       "id": "blackmonday",
@@ -31096,7 +31626,8 @@
       ],
       "kind": "run",
       "span": "2016–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20047354W"
     },
     {
       "id": "civilwar2",
@@ -31121,7 +31652,8 @@
       "span": "2016",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21596333W"
     },
     {
       "id": "dcrebirth",
@@ -31151,7 +31683,8 @@
         "flash",
         "batman",
         "superman"
-      ]
+      ],
+      "openlibrary": "OL31262120W"
     },
     {
       "id": "demonslayer",
@@ -31203,7 +31736,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL20052545W"
     },
     {
       "id": "ether16",
@@ -31231,7 +31765,8 @@
       ],
       "kind": "run",
       "span": "2016–2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19718533W"
     },
     {
       "id": "killorbekilled",
@@ -31256,7 +31791,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21338699W"
     },
     {
       "id": "moonknight16",
@@ -31282,7 +31818,8 @@
       "span": "2016–2017",
       "characters": [
         "moon-knight"
-      ]
+      ],
+      "openlibrary": "OL21130336W"
     },
     {
       "id": "papergirlslater",
@@ -31335,7 +31872,8 @@
       "span": "2016–2020",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19743710W"
     },
     {
       "id": "seventoeternity",
@@ -31359,7 +31897,8 @@
       ],
       "kind": "run",
       "span": "2016–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19720173W"
     },
     {
       "id": "superman16",
@@ -31493,7 +32032,8 @@
       ],
       "kind": "run",
       "span": "2016–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20043142W"
     },
     {
       "id": "snotgirl16",
@@ -31547,7 +32087,8 @@
       ],
       "kind": "run",
       "span": "2016–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19763206W"
     },
     {
       "id": "motorcrush16",
@@ -31575,7 +32116,8 @@
       ],
       "kind": "run",
       "span": "2016–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19743707W"
     },
     {
       "id": "blackbolt17",
@@ -31600,7 +32142,8 @@
       ],
       "kind": "run",
       "span": "2017–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19747051W"
     },
     {
       "id": "extremity",
@@ -31624,7 +32167,8 @@
       ],
       "kind": "run",
       "span": "2017–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19747920W"
     },
     {
       "id": "godcountry",
@@ -31648,7 +32192,8 @@
       ],
       "kind": "run",
       "span": "2017",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20207661W"
     },
     {
       "id": "korraturf",
@@ -31702,7 +32247,8 @@
         "batman",
         "superman",
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL20160279W"
     },
     {
       "id": "mistermiracle17",
@@ -31726,7 +32272,8 @@
       ],
       "kind": "run",
       "span": "2017–2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20160218W"
     },
     {
       "id": "nolongerhuman",
@@ -31775,7 +32322,8 @@
       ],
       "kind": "run",
       "span": "2017–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19742040W"
     },
     {
       "id": "royalcity",
@@ -31799,7 +32347,8 @@
       ],
       "kind": "run",
       "span": "2017–2018",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19746905W"
     },
     {
       "id": "secretempire17",
@@ -31823,7 +32372,8 @@
       "span": "2017",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20193250W"
     },
     {
       "id": "whiteknight",
@@ -31878,7 +32428,8 @@
       ],
       "kind": "run",
       "span": "2017–2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL35953081W"
     },
     {
       "id": "drstone",
@@ -31906,7 +32457,8 @@
       ],
       "kind": "run",
       "span": "2017–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL19751406W"
     },
     {
       "id": "blueperiod",
@@ -31959,7 +32511,8 @@
       "span": "2018–2026",
       "characters": [
         "denji"
-      ]
+      ],
+      "openlibrary": "OL25803034W"
     },
     {
       "id": "coda18",
@@ -31984,7 +32537,8 @@
       ],
       "kind": "run",
       "span": "2018–2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL38123482W"
     },
     {
       "id": "die18",
@@ -32008,7 +32562,8 @@
       ],
       "kind": "run",
       "span": "2018–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27409279W"
     },
     {
       "id": "doctorstar",
@@ -32064,7 +32619,8 @@
       "characters": [
         "superman",
         "batman"
-      ]
+      ],
+      "openlibrary": "OL21213343W"
     },
     {
       "id": "farmhand",
@@ -32112,7 +32668,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24349148W"
     },
     {
       "id": "icecreamman",
@@ -32137,7 +32694,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL35924484W"
     },
     {
       "id": "immortalhulk",
@@ -32164,7 +32722,8 @@
       ],
       "characters": [
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL20152118W"
     },
     {
       "id": "invincible144",
@@ -32219,7 +32778,8 @@
       "span": "2018–2024",
       "characters": [
         "yuji-itadori"
-      ]
+      ],
+      "openlibrary": "OL20644916W"
     },
     {
       "id": "magicorder",
@@ -32244,7 +32804,8 @@
       ],
       "kind": "run",
       "span": "2018–2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20150637W"
     },
     {
       "id": "manofsteel",
@@ -32298,7 +32859,8 @@
       ],
       "kind": "run",
       "span": "2018–2020",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21359090W"
     },
     {
       "id": "murderfalcon",
@@ -32322,7 +32884,8 @@
       ],
       "kind": "run",
       "span": "2018–2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21350913W"
     },
     {
       "id": "oblivionsong",
@@ -32346,7 +32909,8 @@
       ],
       "kind": "run",
       "span": "2018–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21344015W"
     },
     {
       "id": "sensor",
@@ -32371,7 +32935,8 @@
       ],
       "kind": "run",
       "span": "2018–2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24788891W"
     },
     {
       "id": "strangerthings",
@@ -32395,7 +32960,8 @@
       "span": "2018–2019",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20612151W"
     },
     {
       "id": "thanoswins",
@@ -32422,7 +32988,8 @@
       "characters": [
         "silver-surfer",
         "hulk"
-      ]
+      ],
+      "openlibrary": "OL20166708W"
     },
     {
       "id": "venom18",
@@ -32476,7 +33043,8 @@
       ],
       "kind": "run",
       "span": "2018–2020",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21356417W"
     },
     {
       "id": "crowded18",
@@ -32503,7 +33071,8 @@
       ],
       "kind": "run",
       "span": "2018–2020",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20150660W"
     },
     {
       "id": "bitterroot18",
@@ -32532,7 +33101,8 @@
       ],
       "kind": "run",
       "span": "2018–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20150743W"
     },
     {
       "id": "bluelock",
@@ -32559,7 +33129,8 @@
       ],
       "kind": "run",
       "span": "2018–present",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27042112W"
     },
     {
       "id": "ascender",
@@ -32585,7 +33156,8 @@
       ],
       "kind": "run",
       "span": "2019–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27641247W"
     },
     {
       "id": "berserkerunbound",
@@ -32610,7 +33182,8 @@
       ],
       "kind": "run",
       "span": "2019",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL20744360W"
     },
     {
       "id": "daredevil19",
@@ -32666,7 +33239,8 @@
         "batman",
         "superman",
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL21364944W"
     },
     {
       "id": "farsector",
@@ -32692,7 +33266,8 @@
       "span": "2019–2021",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL25908135W"
     },
     {
       "id": "harleen",
@@ -32718,7 +33293,8 @@
       "span": "2019–2020",
       "characters": [
         "superman"
-      ]
+      ],
+      "openlibrary": "OL28865646W"
     },
     {
       "id": "krakoa",
@@ -32746,7 +33322,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL20725470W"
     },
     {
       "id": "littlebird",
@@ -32770,7 +33347,8 @@
       "span": "2019",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21347481W"
     },
     {
       "id": "siktc",
@@ -32796,7 +33374,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21668748W"
     },
     {
       "id": "spidermanlifestory",
@@ -32851,7 +33430,8 @@
       "span": "2019–present",
       "characters": [
         "loid-forger"
-      ]
+      ],
+      "openlibrary": "OL20873142W"
     },
     {
       "id": "surferblack",
@@ -32902,7 +33482,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21671015W"
     },
     {
       "id": "upinthesky",
@@ -32929,7 +33510,8 @@
       "characters": [
         "superman",
         "flash"
-      ]
+      ],
+      "openlibrary": "OL42414681W"
     },
     {
       "id": "walkingdead193",
@@ -32984,7 +33566,8 @@
         "thor"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL21207647W"
     },
     {
       "id": "criminal19",
@@ -33038,7 +33621,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21674480W"
     },
     {
       "id": "crossover20",
@@ -33062,7 +33646,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24607787W"
     },
     {
       "id": "cruelsummer",
@@ -33089,7 +33674,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21674476W"
     },
     {
       "id": "deathmetal",
@@ -33120,7 +33706,8 @@
         "batman",
         "wonder-woman",
         "superman"
-      ]
+      ],
+      "openlibrary": "OL24323339W"
     },
     {
       "id": "decorum",
@@ -33144,7 +33731,8 @@
       ],
       "kind": "run",
       "span": "2020–2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL25764565W"
     },
     {
       "id": "deptoftruth",
@@ -33168,7 +33756,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27407620W"
     },
     {
       "id": "firepower",
@@ -33192,7 +33781,8 @@
       ],
       "kind": "run",
       "span": "2020–2024",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21678668W"
     },
     {
       "id": "frieren",
@@ -33300,7 +33890,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL21283039W"
     },
     {
       "id": "reckless",
@@ -33325,7 +33916,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24323968W"
     },
     {
       "id": "thor20",
@@ -33382,7 +33974,8 @@
       "characters": [
         "wolverine",
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL21909294W"
     },
     {
       "id": "kaijuno8",
@@ -33408,7 +34001,8 @@
       ],
       "kind": "run",
       "span": "2020–2025",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL47118333W"
     },
     {
       "id": "sakamotodays",
@@ -33434,7 +34028,8 @@
       ],
       "kind": "run",
       "span": "2020–2026",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL45857838W"
     },
     {
       "id": "hellions20",
@@ -33462,7 +34057,8 @@
       "span": "2020–2021",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL27139089W"
     },
     {
       "id": "thattexasblood",
@@ -33489,7 +34085,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37890389W"
     },
     {
       "id": "homesickpilots",
@@ -33516,7 +34113,8 @@
       ],
       "kind": "run",
       "span": "2020–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27409495W"
     },
     {
       "id": "oshinoko",
@@ -33543,7 +34141,8 @@
       ],
       "kind": "run",
       "span": "2020–2024",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL45984823W"
     },
     {
       "id": "betaraybill21",
@@ -33570,7 +34169,8 @@
       "span": "2021",
       "characters": [
         "thor"
-      ]
+      ],
+      "openlibrary": "OL27976171W"
     },
     {
       "id": "brzrkr",
@@ -33597,7 +34197,8 @@
       ],
       "kind": "run",
       "span": "2021–2023",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL44553587W"
     },
     {
       "id": "dandadan",
@@ -33622,7 +34223,8 @@
       "span": "2021–present",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL45360661W"
     },
     {
       "id": "eternals21",
@@ -33671,7 +34273,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL37881137W"
     },
     {
       "id": "geiger",
@@ -33698,7 +34301,8 @@
       "span": "2021",
       "characters": [
         "geiger"
-      ]
+      ],
+      "openlibrary": "OL34989283W"
     },
     {
       "id": "inferno",
@@ -33724,7 +34328,8 @@
       "span": "",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL27850287W"
     },
     {
       "id": "moonknight21",
@@ -33776,7 +34381,8 @@
       ],
       "kind": "run",
       "span": "2021–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34502686W"
     },
     {
       "id": "nightwing21",
@@ -33827,7 +34433,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL25798762W"
     },
     {
       "id": "radiantblack",
@@ -33852,7 +34459,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL25773267W"
     },
     {
       "id": "silvercoin",
@@ -33907,7 +34515,8 @@
       ],
       "kind": "run",
       "span": "2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL25797395W"
     },
     {
       "id": "womantomorrow",
@@ -33960,7 +34569,8 @@
         "wonder-woman"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL34498894W"
     },
     {
       "id": "blackhammerreborn",
@@ -34014,7 +34624,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL29319045W"
     },
     {
       "id": "monstersbws",
@@ -34042,7 +34653,8 @@
       ],
       "kind": "run",
       "span": "2021",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24314547W"
     },
     {
       "id": "mazebook",
@@ -34068,7 +34680,8 @@
       ],
       "kind": "run",
       "span": "2021–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL26084079W"
     },
     {
       "id": "warworldsaga",
@@ -34125,7 +34738,8 @@
       "span": "2021–2022",
       "characters": [
         "swamp-thing"
-      ]
+      ],
+      "openlibrary": "OL45794334W"
     },
     {
       "id": "thegoodasian",
@@ -34152,7 +34766,8 @@
       ],
       "kind": "run",
       "span": "2021–2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL24716758W"
     },
     {
       "id": "ultramega21",
@@ -34178,7 +34793,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37882721W"
     },
     {
       "id": "axejudgment",
@@ -34232,7 +34848,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL37579602W"
     },
     {
       "id": "doapowerbomb",
@@ -34256,7 +34873,8 @@
       ],
       "kind": "run",
       "span": "2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL28095849W"
     },
     {
       "id": "eightbilliongenies",
@@ -34282,7 +34900,8 @@
       ],
       "kind": "run",
       "span": "2022–2023",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL28938010W"
     },
     {
       "id": "failsafe22",
@@ -34342,7 +34961,8 @@
         "batman",
         "superman",
         "robin"
-      ]
+      ],
+      "openlibrary": "OL37836079W"
     },
     {
       "id": "humantarget21",
@@ -34370,7 +34990,8 @@
       "characters": [
         "lex-luthor",
         "green-lantern"
-      ]
+      ],
+      "openlibrary": "OL27824043W"
     },
     {
       "id": "immortalxmen",
@@ -34396,7 +35017,8 @@
       "span": "2022–2023",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL31141248W"
     },
     {
       "id": "junkyardjoe",
@@ -34423,7 +35045,8 @@
       ],
       "kind": "run",
       "span": "2022–2023",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL29214677W"
     },
     {
       "id": "publicdomain",
@@ -34447,7 +35070,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL28163012W"
     },
     {
       "id": "roguesun",
@@ -34473,7 +35097,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL27639312W"
     },
     {
       "id": "xmenred22",
@@ -34500,7 +35125,8 @@
       "span": "2022–2024",
       "characters": [
         "x-men"
-      ]
+      ],
+      "openlibrary": "OL28748557W"
     },
     {
       "id": "ducks22",
@@ -34552,7 +35178,8 @@
       ],
       "kind": "run",
       "span": "2022",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL28118589W"
     },
     {
       "id": "minorthreats",
@@ -34579,7 +35206,8 @@
       ],
       "kind": "run",
       "span": "2022–2023",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL28901500W"
     },
     {
       "id": "poisonivy22",
@@ -34633,7 +35261,8 @@
       ],
       "kind": "run",
       "span": "2022–present",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37475631W"
     },
     {
       "id": "avengers23",
@@ -34766,7 +35395,8 @@
       "span": "",
       "characters": [
         "thor"
-      ]
+      ],
+      "openlibrary": "OL42423174W"
     },
     {
       "id": "invasion",
@@ -34790,7 +35420,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37585991W"
     },
     {
       "id": "localman",
@@ -34816,7 +35447,8 @@
       ],
       "kind": "run",
       "span": "2023–2024",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34231513W"
     },
     {
       "id": "nightfever",
@@ -34841,7 +35473,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL29311102W"
     },
     {
       "id": "sacrificers",
@@ -34865,7 +35498,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37518866W"
     },
     {
       "id": "transformers23",
@@ -34889,7 +35523,8 @@
       "tags": [
         "Creator-Owned"
       ],
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37566139W"
     },
     {
       "id": "voidrivals",
@@ -34913,7 +35548,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37583209W"
     },
     {
       "id": "w0rldtr33",
@@ -34964,7 +35600,8 @@
       ],
       "kind": "run",
       "span": "2023–2024",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL37857698W"
     },
     {
       "id": "clear23",
@@ -34991,7 +35628,8 @@
       ],
       "kind": "run",
       "span": "2023",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL34232830W"
     },
     {
       "id": "kagurabachi",
@@ -35017,7 +35655,8 @@
       ],
       "kind": "run",
       "span": "2023–present",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL38010701W"
     },
     {
       "id": "absolute",
@@ -35044,7 +35683,8 @@
       "span": "",
       "characters": [
         "batman"
-      ]
+      ],
+      "openlibrary": "OL43888065W"
     },
     {
       "id": "absolutesuperman",
@@ -35070,7 +35710,8 @@
       "span": "",
       "characters": [
         "superman"
-      ]
+      ],
+      "openlibrary": "OL44334665W"
     },
     {
       "id": "absolutewonderwoman",
@@ -35097,7 +35738,8 @@
       "span": "",
       "characters": [
         "wonder-woman"
-      ]
+      ],
+      "openlibrary": "OL42554488W"
     },
     {
       "id": "adult",
@@ -35153,7 +35795,8 @@
         "doctor-strange",
         "doctor-doom",
         "spider-man"
-      ]
+      ],
+      "openlibrary": "OL42451457W"
     },
     {
       "id": "fallofx",
@@ -35179,7 +35822,8 @@
         "x-men"
       ],
       "cover": "",
-      "role_overrides": {}
+      "role_overrides": {},
+      "openlibrary": "OL37629714W"
     },
     {
       "id": "feral24",
@@ -35206,7 +35850,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL39259693W"
     },
     {
       "id": "gijoe24",
@@ -35256,7 +35901,8 @@
       "role_overrides": {},
       "span": "",
       "characters": [],
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL44587017W"
     },
     {
       "id": "moonfollowing",
@@ -35280,7 +35926,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL42538618W"
     },
     {
       "id": "powerfantasy",
@@ -35304,7 +35951,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL45587652W"
     },
     {
       "id": "redcoat24",
@@ -35329,7 +35977,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL38685985W"
     },
     {
       "id": "rookexodus",
@@ -35353,7 +36002,8 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [],
+      "openlibrary": "OL42544960W"
     },
     {
       "id": "ultimatebp24",
@@ -35379,7 +36029,8 @@
       "span": "",
       "characters": [
         "black-panther"
-      ]
+      ],
+      "openlibrary": "OL37614030W"
     },
     {
       "id": "ultimates24",
@@ -35572,7 +36223,8 @@
       "cover": "",
       "role_overrides": {},
       "span": "",
-      "kind": "issue"
+      "kind": "issue",
+      "openlibrary": "OL45396239W"
     },
     {
       "id": "absolutemartian",
@@ -35601,7 +36253,8 @@
       "span": "",
       "characters": [
         "martian-manhunter"
-      ]
+      ],
+      "openlibrary": "OL43449497W"
     },
     {
       "id": "waylon",

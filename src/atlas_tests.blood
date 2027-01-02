@@ -448,17 +448,26 @@ test "publisher cards feature Image and Manga and long grids link to populated d
     assert short.contains("/stories/manga/")
 }
 
-test "library search prefers a collected edition title" {
-    let watch = Event { issue: "Watchmen #1", ..sample_event("watch", 1986, "modern", "returns") }
-    let other = sample_event("returns", 1986, "modern", "watch")
+test "open library links render only for verified work IDs" {
+    assert valid_openlibrary("OL16245478W")
+    assert !valid_openlibrary("")
+    assert !valid_openlibrary("OLW")
+    assert !valid_openlibrary("OL123M")
+    assert !valid_openlibrary("12345W")
+    let verified = Event { openlibrary: "OL16245478W", ..sample_event("watch", 1986, "modern", "returns") }
+    let unverified = sample_event("returns", 1986, "modern", "watch")
     let atlas = Atlas {
         publishers: [Publisher { id: "DC", label: "DC Comics" }]
         people: [Person { id: "moore", name: "Alan Moore", role: "Writer", bio: "Bio" }]
-        events: [watch, other]
-        editions: [Edition { stories: ["watch"], title: "Watchmen (2019 Edition)", author: "Alan Moore, Dave Gibbons", publisher: "DC Comics", format: "Paperback", amazon_asin: "1779501129" }]
+        events: [verified.clone(), unverified.clone()]
+        editions: []
     }
-    assert library_search_query(atlas, atlas.events[0]) == "Watchmen (2019 Edition)"
-    assert library_search_query(atlas, atlas.events[1]) == "Issue #1 Story"
+    let with_ol = render_reading_links(atlas, verified)
+    assert with_ol.contains("href=\"https://openlibrary.org/works/OL16245478W\"")
+    assert with_ol.contains("Open Library ↗</a>")
+    let without_ol = render_reading_links(atlas, unverified)
+    assert !without_ol.contains("openlibrary.org")
+    assert !without_ol.contains("Open Library")
 }
 
 test "related stories rank shared characters and creators ahead of catalog order" {
@@ -499,10 +508,12 @@ test "edition links use the product ASIN and site tracking ID" {
     assert html.contains("A &amp; B (Paperback) ↗")
     assert html.contains("A &amp; B (Hardcover) ↗")
     assert html.contains("B015XEABR4")
-    let single = render_reading_links(atlas, sample_event("b", 2000, "modern", "a"))
-    assert single.contains("Search Open Library ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
+    let single = render_reading_links(atlas, Event { openlibrary: "OL16245478W", ..sample_event("b", 2000, "modern", "a") })
+    assert single.contains("Open Library ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
     assert single.contains("rel=\"sponsored noopener noreferrer\">Amazon ↗</a></p>")
     assert !single.contains("B015XEABR4")
+    let single_no_ol = render_reading_links(atlas, sample_event("b", 2000, "modern", "a"))
+    assert single_no_ol.contains("Source ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
     assert !html.contains("I may earn a commission on purchases through Amazon links.")
     let other = render_reading_links(atlas, sample_event("c", 2000, "modern", "b"))
     assert !other.contains("Amazon")
