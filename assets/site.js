@@ -189,13 +189,13 @@ function setActive(index) {
   setComboboxState()
 }
 
-const kindLabels = {character:'Characters', creator:'Creators', story:'Stories', series:'Series', publisher:'Publishers', tag:'Tags', year:'Years'}
+const kindLabels = {character:'Characters', creator:'Creators', story:'Stories', series:'Series', guide:'Guides', publisher:'Publishers', tag:'Tags', year:'Years'}
 const previewLimit = 3
 
 function searchState(query, kind) {
   const tokens = tokenize(query, compounds)
   const matches = []
-  const totals = {all:0, character:0, creator:0, story:0, series:0, publisher:0, tag:0, year:0}
+  const totals = {all:0, character:0, creator:0, story:0, series:0, guide:0, publisher:0, tag:0, year:0}
   for (const entry of entries || []) {
     const match = tokens.length ? rank(entry, tokens) : {entry}
     if (!match) continue
@@ -236,7 +236,7 @@ function fillResults(target, matches, kind, expanded) {
     const best = matches.filter(m => m.score >= 14).slice(0, 5)
     addGroup('Best matches', best, 'search-best')
     addGroup('Destinations', destinationMatch(matches).filter(m => !best.includes(m)), 'search-destinations')
-    for (const groupKind of ['character', 'creator', 'story', 'series', 'publisher', 'tag', 'year']) {
+    for (const groupKind of ['character', 'creator', 'story', 'series', 'guide', 'publisher', 'tag', 'year']) {
       addGroup(kindLabels[groupKind], matches.filter(m => m.entry.kind === groupKind && !best.some(b => b.entry.href === m.entry.href)), 'search-' + groupKind)
     }
   } else {
@@ -371,7 +371,7 @@ document.querySelector('#search').onclick = openSearch
 const initialParams = new URLSearchParams(location.search)
 const initialQuery = initialParams.get('q')
 const initialKind = initialParams.get('kind')
-if (initialKind && ['all', 'character', 'creator', 'story', 'series'].includes(initialKind)) category = initialKind
+if (initialKind && ['all', 'character', 'creator', 'story', 'series', 'guide'].includes(initialKind)) category = initialKind
 if (pageSearch) {
   document.querySelector('.page-tabs').hidden = false
   if (initialQuery) pageSearch.value = initialQuery.slice(0, pageSearch.maxLength)

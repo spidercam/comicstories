@@ -2189,6 +2189,108 @@
       "name": "Adam Hughes",
       "role": "Artist",
       "bio": "Hughes drew Ghost with elegant figures and a heroine whose costume is also a haunting. The first adventures balance spy-thriller plotting with a ghost story about identity."
+    },
+    {
+      "id": "alfeldstein",
+      "name": "Al Feldstein",
+      "role": "Writer & Editor",
+      "bio": "EC Comics’ chief writer and editor in the early 1950s, shaping Tales from the Crypt and Weird Science before guiding Mad magazine for nearly three decades."
+    },
+    {
+      "id": "jackdavis",
+      "name": "Jack Davis",
+      "role": "Artist",
+      "bio": "One of EC Comics’ defining illustrators, bringing kinetic ink energy to Tales from the Crypt, Two-Fisted Tales, and the earliest issues of Mad."
+    },
+    {
+      "id": "wallywood",
+      "name": "Wally Wood",
+      "role": "Artist",
+      "bio": "Master of 1950s science fiction and satire at EC Comics whose meticulous ink craft on Weird Science and Mad influenced generations of superhero and indie artists."
+    },
+    {
+      "id": "harveykurtzman",
+      "name": "Harvey Kurtzman",
+      "role": "Writer, Artist & Editor",
+      "bio": "Creator and founding editor of Mad and EC’s war titles, whose sharp satire and visual storytelling reshaped American humor and underground comix."
+    },
+    {
+      "id": "tylercrook",
+      "name": "Tyler Crook",
+      "role": "Writer & Artist",
+      "bio": "Watercolor painter and cartoonist celebrated for Dark Horse’s Harrow County and his creator-owned supernatural fantasy The Lonesome Hunters."
+    },
+    {
+      "id": "pattonoswalt",
+      "name": "Patton Oswalt",
+      "role": "Writer",
+      "bio": "Comedian and comics writer who co-created Dark Horse’s Minor Threats with Jordan Blum, examining superhero universes from the perspective of C-list villains."
+    },
+    {
+      "id": "scotthepburn",
+      "name": "Scott Hepburn",
+      "role": "Artist",
+      "bio": "Dynamic Canadian comic artist known for expressive character acting on Spider-Man/Deadpool and bringing the gritty world of Patton Oswalt and Jordan Blum’s Minor Threats to life."
+    },
+    {
+      "id": "francismanapul",
+      "name": "Francis Manapul",
+      "role": "Artist",
+      "bio": "Painterly storyteller celebrated for his kinetic page layouts on The Flash, Detective Comics, and the sci-fi noir miniseries Clear."
+    },
+    {
+      "id": "alisonbechdel",
+      "name": "Alison Bechdel",
+      "role": "Writer & Artist",
+      "bio": "Cartoonist behind Dykes to Watch Out For and the landmark graphic memoir Fun Home, whose literary precision helped establish comics in mainstream letters."
+    },
+    {
+      "id": "johnlewis",
+      "name": "John Lewis",
+      "role": "Writer",
+      "bio": "Civil rights leader and U.S. Representative who chronicled his frontline history in the National Book Award–winning graphic memoir trilogy March."
+    },
+    {
+      "id": "natepowell",
+      "name": "Nate Powell",
+      "role": "Artist",
+      "bio": "Eisner-winning graphic novelist whose stark black-and-white brushwork brought urgent emotional immediacy to John Lewis and Andrew Aydin’s March trilogy."
+    },
+    {
+      "id": "ndstevenson",
+      "name": "ND Stevenson",
+      "role": "Writer & Artist",
+      "bio": "Cartoonist and showrunner whose breakout fantasy webcomic and graphic novel Nimona became a touchstone of modern young-adult comics."
+    },
+    {
+      "id": "katebeaton",
+      "name": "Kate Beaton",
+      "role": "Writer & Artist",
+      "bio": "Canadian cartoonist who followed her viral webcomic Hark! A Vagrant with Ducks, an acclaimed graphic memoir of working in the Alberta oil sands."
+    },
+    {
+      "id": "patrickhorvath",
+      "name": "Patrick Horvath",
+      "role": "Writer & Artist",
+      "bio": "Writer-artist whose IDW breakthrough Beneath the Trees Where Nobody Sees pairs storybook animal illustration with chilling small-town thriller tension."
+    },
+    {
+      "id": "naoyamatsumoto",
+      "name": "Naoya Matsumoto",
+      "role": "Writer & Artist",
+      "bio": "Japanese manga creator whose Shōnen Jump+ hit Kaiju No. 8 blends giant-monster spectacle with a grounded thirty-something protagonist."
+    },
+    {
+      "id": "yutosuzuki",
+      "name": "Yuto Suzuki",
+      "role": "Writer & Artist",
+      "bio": "Manga artist celebrated for the inventive, kinetic action choreography and deadpan comedy of Weekly Shōnen Jump’s Sakamoto Days."
+    },
+    {
+      "id": "takeruhokazono",
+      "name": "Takeru Hokazono",
+      "role": "Writer & Artist",
+      "bio": "Young Weekly Shōnen Jump breakout creator whose sleek, cinematic sword-action series Kagurabachi became an immediate global hit."
     }
   ],
   "characters": [
@@ -3226,6 +3328,105 @@
       "debut": 1970,
       "cover": "conan70",
       "bio": "Conan is a Cimmerian wanderer who moves through Hyborian kingdoms as a thief, a soldier and a king in waiting."
+    },
+    {
+      "id": "namor",
+      "name": "Namor the Sub-Mariner",
+      "alias": "Prince of Atlantis",
+      "pub": "Timely",
+      "debut": 1939,
+      "cover": "torch",
+      "bio": "Created by Bill Everett in Marvel Comics #1 (October 1939), Namor became one of comics’ earliest antiheroes—an imperious Atlantean prince equally ready to defend the surface world or flood it. His clashes with the Human Torch launched Timely’s shared universe, and Stan Lee and Jack Kirby’s 1962 revival tied the Golden Age directly to the Fantastic Four."
+    },
+    {
+      "id": "human-torch",
+      "name": "The Human Torch",
+      "alias": "Jim Hammond",
+      "pub": "Timely",
+      "debut": 1939,
+      "cover": "torch",
+      "bio": "Carl Burgos’s synthetic android burst into flame on the cover of Marvel Comics #1 in 1939, becoming Timely’s first breakout headliner. His landmark crossover battle with Namor the Sub-Mariner proved that separate comic features could share a single, dramatic world."
+    },
+    {
+      "id": "black-hammer",
+      "name": "Black Hammer",
+      "alias": "Joseph Weber / Lucy Weber",
+      "pub": "DarkHorse",
+      "debut": 2016,
+      "cover": "blackhammer",
+      "bio": "Jeff Lemire and Dean Ormston’s Spiral City heroes—trapped on a mysterious rural farm after saving the world—became Dark Horse’s modern flagship superhero mythos, spanning spinoffs from Doctor Star to Black Hammer: Reborn."
+    },
+    {
+      "id": "bprd",
+      "name": "B.P.R.D.",
+      "alias": "Bureau for Paranormal Research and Defense",
+      "pub": "DarkHorse",
+      "debut": 1994,
+      "cover": "bprd",
+      "bio": "Spinning out of Hellboy, the Bureau for Paranormal Research and Defense—led by Abe Sapien, Liz Sherman, and Johann Kraus—grew into one of comics’ most sustained apocalyptic horror sagas across Plague of Frogs and Hell on Earth."
+    },
+    {
+      "id": "geiger",
+      "name": "Geiger",
+      "alias": "Tariq Geiger",
+      "pub": "Image",
+      "debut": 2021,
+      "cover": "geiger",
+      "bio": "Geoff Johns and Gary Frank’s radioactive wasteland wanderer launched the Ghost Machine / Unnamed universe at Image, blending post-apocalyptic folklore with superhero pathos."
+    },
+    {
+      "id": "head-lopper",
+      "name": "Head Lopper",
+      "alias": "Norgal",
+      "pub": "Image",
+      "debut": 2013,
+      "cover": "headlopper",
+      "bio": "First self-published by Andrew MacLean in 2013 before Image launched the ongoing series in 2015, stoic barbarian Norgal travels the islands with the severed, sharp-tongued head of Agatha the Blue Witch, channeling classic sword-and-sorcery through bold modern cartooning."
+    },
+    {
+      "id": "john-constantine",
+      "name": "John Constantine",
+      "alias": "Hellblazer",
+      "pub": "DC",
+      "debut": 1985,
+      "cover": "constantine",
+      "bio": "Introduced in Alan Moore’s Swamp Thing as a trench-coated Liverpool con man who dabbles in the occult, John Constantine went on to anchor Vertigo’s longest-running series, Hellblazer, relying on wits and ruthless bargains rather than raw power."
+    },
+    {
+      "id": "justice-league",
+      "name": "Justice League",
+      "alias": "Justice League of America",
+      "pub": "DC",
+      "debut": 1960,
+      "cover": "jla",
+      "bio": "Assembled in The Brave and the Bold #28, DC’s premier team united Superman, Batman, Wonder Woman, Flash, Green Lantern, Aquaman, and Martian Manhunter—setting the Silver Age template for superhero super-teams and widescreen cosmic epics."
+    },
+    {
+      "id": "avengers",
+      "name": "The Avengers",
+      "alias": "Earth’s Mightiest Heroes",
+      "pub": "Marvel",
+      "debut": 1963,
+      "cover": "avengers",
+      "bio": "Brought together in 1963 by Stan Lee and Jack Kirby to stop Loki, the Avengers evolved from a loose coalition of solo stars into the backbone of the Marvel Universe, constantly reinventing its roster across decades of sagas."
+    },
+    {
+      "id": "punisher",
+      "name": "The Punisher",
+      "alias": "Frank Castle",
+      "pub": "Marvel",
+      "debut": 1974,
+      "cover": "punisher74",
+      "bio": "Debuting as an antagonist in The Amazing Spider-Man #129, Vietnam veteran Frank Castle became comics’ quintessential vigilante—later pushed to dark satire and brutal crime-fiction heights by Garth Ennis."
+    },
+    {
+      "id": "ghost-rider",
+      "name": "Ghost Rider",
+      "alias": "Johnny Blaze",
+      "pub": "Marvel",
+      "debut": 1972,
+      "cover": "ghostrider72",
+      "bio": "Stunt motorcyclist Johnny Blaze’s pact with Mephisto ignited Marvel’s 1970s supernatural wave, turning a flaming-skulled antihero into one of the Bronze Age’s most iconic visual creations."
     }
   ],
   "editions": [
@@ -5151,6 +5352,136 @@
       "publisher": "Fantagraphics",
       "format": "Hardcover",
       "amazon_asin": "168396988X"
+    },
+    {
+      "stories": [
+        "blackhammerreborn"
+      ],
+      "title": "Black Hammer Volume 5: Reborn Part One",
+      "author": "Jeff Lemire, Caitlin Yarsky",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506714269"
+    },
+    {
+      "stories": [
+        "lonesomehunters"
+      ],
+      "title": "The Lonesome Hunters",
+      "author": "Tyler Crook",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506731015"
+    },
+    {
+      "stories": [
+        "minorthreats"
+      ],
+      "title": "Minor Threats, Vol. 1: A Quick End to a Long Beginning",
+      "author": "Patton Oswalt, Jordan Blum, Scott Hepburn",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506729991"
+    },
+    {
+      "stories": [
+        "clear23"
+      ],
+      "title": "Clear",
+      "author": "Scott Snyder, Francis Manapul",
+      "publisher": "Dark Horse Books",
+      "format": "Paperback",
+      "amazon_asin": "1506728324"
+    },
+    {
+      "stories": [
+        "funhome"
+      ],
+      "title": "Fun Home: A Family Tragicomic",
+      "author": "Alison Bechdel",
+      "publisher": "Mariner Books",
+      "format": "Paperback",
+      "amazon_asin": "0618871713"
+    },
+    {
+      "stories": [
+        "march1"
+      ],
+      "title": "March: Book One",
+      "author": "John Lewis, Andrew Aydin, Nate Powell",
+      "publisher": "Top Shelf Productions",
+      "format": "Paperback",
+      "amazon_asin": "1603093001"
+    },
+    {
+      "stories": [
+        "nimona"
+      ],
+      "title": "Nimona",
+      "author": "ND Stevenson",
+      "publisher": "Quill Tree Books",
+      "format": "Paperback",
+      "amazon_asin": "0062278223"
+    },
+    {
+      "stories": [
+        "monstersbws"
+      ],
+      "title": "Monsters",
+      "author": "Barry Windsor-Smith",
+      "publisher": "Fantagraphics",
+      "format": "Hardcover",
+      "amazon_asin": "1683964152"
+    },
+    {
+      "stories": [
+        "ducks22"
+      ],
+      "title": "Ducks: Two Years in the Oil Sands",
+      "author": "Kate Beaton",
+      "publisher": "Drawn & Quarterly",
+      "format": "Paperback",
+      "amazon_asin": "1770467122"
+    },
+    {
+      "stories": [
+        "kaijuno8"
+      ],
+      "title": "Kaiju No. 8, Vol. 1",
+      "author": "Naoya Matsumoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974725987"
+    },
+    {
+      "stories": [
+        "sakamotodays"
+      ],
+      "title": "Sakamoto Days, Vol. 1",
+      "author": "Yuto Suzuki",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974728943"
+    },
+    {
+      "stories": [
+        "lookback"
+      ],
+      "title": "Look Back",
+      "author": "Tatsuki Fujimoto",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974734641"
+    },
+    {
+      "stories": [
+        "kagurabachi"
+      ],
+      "title": "Kagurabachi, Vol. 1",
+      "author": "Takeru Hokazono",
+      "publisher": "VIZ Media",
+      "format": "Paperback",
+      "amazon_asin": "1974747247"
     }
   ],
   "events": [
@@ -5258,7 +5589,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "namor"
+      ]
     },
     {
       "id": "torch",
@@ -5282,7 +5615,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "human-torch"
+      ]
     },
     {
       "id": "ultrahumanite",
@@ -5361,7 +5696,10 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "namor",
+        "human-torch"
+      ]
     },
     {
       "id": "clayface",
@@ -6832,6 +7170,58 @@
       ]
     },
     {
+      "id": "talesfromthecrypt",
+      "year": 1950,
+      "era": "golden",
+      "pub": "Indie",
+      "name": "Tales from the Crypt",
+      "issue": "The Crypt of Terror #17 · Tales from the Crypt #20",
+      "credits": [
+        "alfeldstein",
+        "jackdavis"
+      ],
+      "summary": "EC Comics launches its flagship horror anthology hosted by the Crypt-Keeper, pairing ironic morality plays with razor-sharp ink work.",
+      "story": "Al Feldstein, Bill Gaines, and artists like Jack Davis turned newsstand horror into sleek, macabre twist tales. Its popularity—and the moral panic it provoked—helped trigger the 1954 Comics Code Authority, reshaping the entire American industry.",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_Crypt_(comics)",
+      "next": "weirdscience",
+      "connection": "EC’s horror line ran alongside its equally ambitious science-fiction anthology, Weird Science.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Horror",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "1950–1955",
+      "characters": []
+    },
+    {
+      "id": "weirdscience",
+      "year": 1950,
+      "era": "golden",
+      "pub": "Indie",
+      "name": "Weird Science",
+      "issue": "Weird Science #12–15, #5–22",
+      "credits": [
+        "alfeldstein",
+        "wallywood"
+      ],
+      "summary": "EC Comics adapts serious Cold War science fiction into comics, showcasing Wally Wood’s intricate rockets, alien worlds, and ironic twist endings.",
+      "story": "Edited and scripted by Al Feldstein with lush art by Wally Wood and Al Williamson, Weird Science brought literary sci-fi—including authorized Ray Bradbury adaptations—to newsstands a decade before Marvel’s cosmic boom.",
+      "source": "https://en.wikipedia.org/wiki/Weird_Science_(comics)",
+      "next": "mad1",
+      "connection": "Two years later, EC’s studio talent turned their sharpest eye inward to parody comic genres themselves in Mad #1.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Sci-Fi",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "1950–1953",
+      "characters": []
+    },
+    {
       "id": "beagles",
       "year": 1951,
       "pub": "Dell",
@@ -7125,6 +7515,33 @@
       ]
     },
     {
+      "id": "mad1",
+      "year": 1952,
+      "era": "golden",
+      "pub": "Indie",
+      "name": "Mad #1",
+      "issue": "Mad #1",
+      "credits": [
+        "harveykurtzman",
+        "wallywood",
+        "jackdavis"
+      ],
+      "summary": "Harvey Kurtzman debuts a 10-cent satirical comic book that skewers horror, sci-fi, crime, and western tropes with anarchic precision.",
+      "story": "Before converting to a black-and-white magazine with issue #24—a shift that placed it outside the Comics Code Authority—Mad #1 lampooned EC’s own genres with manic visual gags from Jack Davis, Wally Wood, and Will Elder, laying the direct foundation for underground comix and modern satire.",
+      "source": "https://en.wikipedia.org/wiki/Mad_(magazine)",
+      "next": "zapcomix",
+      "connection": "Kurtzman’s irreverent visual satire directly inspired Robert Crumb and the 1960s underground comix explosion in Zap Comix #1.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Comedy",
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
       "id": "flipdecision",
       "year": 1953,
       "span": "",
@@ -7254,7 +7671,9 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "captain-america"
+        "captain-america",
+        "namor",
+        "human-torch"
       ]
     },
     {
@@ -7924,7 +8343,8 @@
         "flash",
         "green-lantern",
         "wonder-woman",
-        "aquaman"
+        "aquaman",
+        "justice-league"
       ]
     },
     {
@@ -8295,7 +8715,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "fantastic-four"
+        "fantastic-four",
+        "namor"
       ]
     },
     {
@@ -8317,7 +8738,8 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Avengers"
+        "Avengers",
+        "Thor"
       ],
       "kind": "issue",
       "span": "",
@@ -8351,7 +8773,8 @@
       "characters": [
         "thor",
         "iron-man",
-        "hulk"
+        "hulk",
+        "avengers"
       ]
     },
     {
@@ -8385,7 +8808,8 @@
         "flash",
         "green-lantern",
         "green-arrow",
-        "aquaman"
+        "aquaman",
+        "justice-league"
       ]
     },
     {
@@ -8653,7 +9077,8 @@
       "characters": [
         "captain-america",
         "thor",
-        "iron-man"
+        "iron-man",
+        "avengers"
       ]
     },
     {
@@ -8734,7 +9159,8 @@
       "characters": [
         "captain-america",
         "iron-man",
-        "thor"
+        "thor",
+        "avengers"
       ]
     },
     {
@@ -9375,7 +9801,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "avengers"
+      ]
     },
     {
       "id": "zapcomix",
@@ -9610,7 +10038,9 @@
       "cover": "",
       "role_overrides": {},
       "span": "",
-      "characters": [],
+      "characters": [
+        "namor"
+      ],
       "kind": "issue"
     },
     {
@@ -9721,7 +10151,8 @@
       "characters": [
         "captain-america",
         "iron-man",
-        "thor"
+        "thor",
+        "avengers"
       ]
     },
     {
@@ -10008,7 +10439,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "ghost-rider"
+      ]
     },
     {
       "id": "jonahex",
@@ -10181,7 +10614,7 @@
       "role_overrides": {},
       "tags": [
         "Manga",
-        "Medicine"
+        "Drama"
       ],
       "kind": "run",
       "span": "1973–1983",
@@ -10420,7 +10853,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "spider-man"
+        "spider-man",
+        "punisher"
       ]
     },
     {
@@ -10995,7 +11429,8 @@
       "characters": [
         "captain-america",
         "iron-man",
-        "thor"
+        "thor",
+        "avengers"
       ]
     },
     {
@@ -12153,7 +12588,8 @@
       "role_overrides": {},
       "tags": [
         "Avengers",
-        "Milestone"
+        "Milestone",
+        "Thor"
       ],
       "characters": [
         "thor"
@@ -12558,7 +12994,8 @@
       "kind": "run",
       "span": "1985–1986",
       "characters": [
-        "swamp-thing"
+        "swamp-thing",
+        "john-constantine"
       ]
     },
     {
@@ -12634,7 +13071,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "swamp-thing"
+        "swamp-thing",
+        "john-constantine"
       ]
     },
     {
@@ -12872,7 +13310,8 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Creator-Owned"
+        "Creator-Owned",
+        "History"
       ],
       "kind": "issue",
       "span": "",
@@ -12985,7 +13424,8 @@
       "span": "1986–1987",
       "characters": [
         "captain-america",
-        "thor"
+        "thor",
+        "avengers"
       ]
     },
     {
@@ -13170,7 +13610,8 @@
       "kind": "run",
       "span": "1987",
       "characters": [
-        "batman"
+        "batman",
+        "justice-league"
       ]
     },
     {
@@ -13669,7 +14110,9 @@
       ],
       "kind": "run",
       "span": "1991",
-      "characters": []
+      "characters": [
+        "john-constantine"
+      ]
     },
     {
       "id": "hulk340",
@@ -13877,7 +14320,8 @@
       "role_overrides": {},
       "tags": [
         "Manga",
-        "Dark fantasy"
+        "Fantasy",
+        "Horror"
       ],
       "kind": "run",
       "span": "1989–2021",
@@ -15718,7 +16162,8 @@
       "kind": "issue",
       "span": "",
       "characters": [
-        "hellboy"
+        "hellboy",
+        "bprd"
       ]
     },
     {
@@ -16683,7 +17128,8 @@
         "wonder-woman",
         "flash",
         "green-lantern",
-        "aquaman"
+        "aquaman",
+        "justice-league"
       ]
     },
     {
@@ -16791,7 +17237,8 @@
         "flash",
         "green-lantern",
         "aquaman",
-        "lex-luthor"
+        "lex-luthor",
+        "justice-league"
       ]
     },
     {
@@ -16865,7 +17312,8 @@
         "Avengers"
       ],
       "characters": [
-        "captain-america"
+        "captain-america",
+        "avengers"
       ]
     },
     {
@@ -17155,7 +17603,8 @@
       "characters": [
         "batman",
         "superman",
-        "wonder-woman"
+        "wonder-woman",
+        "justice-league"
       ]
     },
     {
@@ -17283,7 +17732,8 @@
       "characters": [
         "superman",
         "batman",
-        "wonder-woman"
+        "wonder-woman",
+        "justice-league"
       ]
     },
     {
@@ -18071,7 +18521,8 @@
       "role_overrides": {},
       "tags": [
         "Creator-Owned",
-        "Milestone"
+        "Milestone",
+        "History"
       ],
       "kind": "issue",
       "span": "",
@@ -18289,7 +18740,8 @@
         "batman",
         "superman",
         "wonder-woman",
-        "flash"
+        "flash",
+        "justice-league"
       ]
     },
     {
@@ -18341,7 +18793,8 @@
       "kind": "run",
       "span": "2000–2001",
       "characters": [
-        "daredevil"
+        "daredevil",
+        "punisher"
       ]
     },
     {
@@ -19621,7 +20074,8 @@
       "kind": "run",
       "span": "2004",
       "characters": [
-        "hellboy"
+        "hellboy",
+        "bprd"
       ]
     },
     {
@@ -19674,7 +20128,8 @@
       "characters": [
         "captain-america",
         "iron-man",
-        "thor"
+        "thor",
+        "avengers"
       ]
     },
     {
@@ -19896,7 +20351,9 @@
       ],
       "kind": "run",
       "span": "2004",
-      "characters": []
+      "characters": [
+        "punisher"
+      ]
     },
     {
       "id": "remina",
@@ -20267,7 +20724,8 @@
         "captain-america",
         "iron-man",
         "spider-man",
-        "wolverine"
+        "wolverine",
+        "avengers"
       ]
     },
     {
@@ -20951,6 +21409,32 @@
       ]
     },
     {
+      "id": "funhome",
+      "year": 2006,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Fun Home: A Family Tragicomic",
+      "issue": "Fun Home (Graphic Memoir)",
+      "credits": [
+        "alisonbechdel"
+      ],
+      "summary": "Alison Bechdel reconstructs her childhood in a rural Pennsylvania funeral home and her complicated, closeted father through literary allusion and archival memory.",
+      "story": "Painstakingly researched and drawn with two-tone wash, Fun Home proved graphic memoir could command the structural complexity of a modernist novel, earning mainstream literary acclaim and later a Tony-winning stage adaptation.",
+      "source": "https://en.wikipedia.org/wiki/Fun_Home",
+      "next": "persepolis",
+      "connection": "Alongside Marjane Satrapi’s Persepolis, Fun Home cemented graphic memoir as a major 21st-century literary form.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Drama",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "2006",
+      "characters": []
+    },
+    {
       "id": "bethlehem",
       "year": 2007,
       "era": "modern",
@@ -21298,7 +21782,8 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Avengers"
+        "Avengers",
+        "Thor"
       ],
       "kind": "run",
       "span": "2007–2008",
@@ -22022,7 +22507,8 @@
       "span": "2009",
       "characters": [
         "venom",
-        "doctor-doom"
+        "doctor-doom",
+        "avengers"
       ]
     },
     {
@@ -22384,7 +22870,9 @@
       "span": "2010",
       "cover": "",
       "role_overrides": {},
-      "characters": []
+      "characters": [
+        "bprd"
+      ]
     },
     {
       "id": "brucereturns",
@@ -22867,7 +23355,8 @@
         "wonder-woman",
         "flash",
         "green-lantern",
-        "aquaman"
+        "aquaman",
+        "justice-league"
       ]
     },
     {
@@ -23100,7 +23589,8 @@
         "captain-america",
         "iron-man",
         "wolverine",
-        "x-men"
+        "x-men",
+        "avengers"
       ]
     },
     {
@@ -23229,7 +23719,8 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Avengers"
+        "Avengers",
+        "Thor"
       ],
       "characters": [
         "thor"
@@ -23657,7 +24148,8 @@
         "thor",
         "hulk",
         "spider-man",
-        "wolverine"
+        "wolverine",
+        "avengers"
       ]
     },
     {
@@ -23842,7 +24334,8 @@
         "black-panther",
         "iron-man",
         "doctor-strange",
-        "doctor-doom"
+        "doctor-doom",
+        "avengers"
       ]
     },
     {
@@ -24020,6 +24513,33 @@
       "characters": [
         "batman"
       ]
+    },
+    {
+      "id": "march1",
+      "year": 2013,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "March: Book One",
+      "issue": "March: Book One (Graphic Memoir)",
+      "credits": [
+        "johnlewis",
+        "natepowell"
+      ],
+      "summary": "Congressman John Lewis recounts his youth in rural Alabama, his meeting with Dr. Martin Luther King Jr., and the Nashville sit-in movement.",
+      "story": "Co-written with Andrew Aydin and drawn in stark, expressive black-and-white by Nate Powell, March: Book One opened a trilogy that brought civil rights history directly to a new generation, culminating in March: Book Three becoming the first comics work to win the National Book Award.",
+      "source": "https://en.wikipedia.org/wiki/March_(comics)",
+      "next": "maus",
+      "connection": "Following in the historical witness tradition of Maus, March showed how sequential art can preserve living history.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "History",
+        "Drama",
+        "Milestone"
+      ],
+      "kind": "run",
+      "span": "2013",
+      "characters": []
     },
     {
       "id": "autumnlands",
@@ -24320,7 +24840,8 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Avengers"
+        "Avengers",
+        "Thor"
       ],
       "kind": "run",
       "span": "2014–2015",
@@ -24836,7 +25357,8 @@
         "wonder-woman",
         "lex-luthor",
         "flash",
-        "green-lantern"
+        "green-lantern",
+        "justice-league"
       ]
     },
     {
@@ -24937,7 +25459,9 @@
       ],
       "kind": "issue",
       "span": "",
-      "characters": []
+      "characters": [
+        "head-lopper"
+      ]
     },
     {
       "id": "huck",
@@ -25270,6 +25794,32 @@
       ]
     },
     {
+      "id": "nimona",
+      "year": 2015,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Nimona",
+      "issue": "Nimona (Graphic Novel)",
+      "credits": [
+        "ndstevenson"
+      ],
+      "summary": "A rebellious shapeshifter insists on becoming the sidekick to a reluctant supervillain in a medieval-meets-sci-fi kingdom.",
+      "story": "Born as a college webcomic before its print release from HarperTeen, ND Stevenson’s Nimona blended irreverent humor with genuine emotional stakes, becoming a breakout landmark for web-native and young-adult graphic novels.",
+      "source": "https://en.wikipedia.org/wiki/Nimona",
+      "next": "scottpilgrim",
+      "connection": "Like Scott Pilgrim a decade earlier, Nimona fused indie cartooning energy with genre-bending fantasy for a new generation of readers.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2012–2015",
+      "characters": []
+    },
+    {
       "id": "afterdeath",
       "year": 2016,
       "era": "modern",
@@ -25342,7 +25892,9 @@
       ],
       "kind": "run",
       "span": "2016–2017",
-      "characters": []
+      "characters": [
+        "black-hammer"
+      ]
     },
     {
       "id": "blackmonday",
@@ -26057,7 +26609,9 @@
       ],
       "kind": "run",
       "span": "2018",
-      "characters": []
+      "characters": [
+        "black-hammer"
+      ]
     },
     {
       "id": "doomsdayclock",
@@ -27204,7 +27758,8 @@
       "role_overrides": {},
       "tags": [
         "Avengers",
-        "Cosmic"
+        "Cosmic",
+        "Thor"
       ],
       "kind": "run",
       "span": "2020",
@@ -27240,6 +27795,58 @@
         "wolverine",
         "x-men"
       ]
+    },
+    {
+      "id": "kaijuno8",
+      "year": 2020,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Kaiju No. 8",
+      "issue": "Shōnen Jump+",
+      "credits": [
+        "naoyamatsumoto"
+      ],
+      "summary": "A thirty-two-year-old monster-cleanup worker gains the power to transform into a formidable kaiju just as he tries one last time to join Japan’s Defense Force.",
+      "story": "Serialized digitally on Shōnen Jump+, Naoya Matsumoto’s Kaiju No. 8 became a global breakout by pairing widescreen tokusatsu spectacle with an older, blue-collar underdog chasing a deferred dream.",
+      "source": "https://en.wikipedia.org/wiki/Kaiju_No._8",
+      "next": "dandadan",
+      "connection": "Together with Dandadan, Kaiju No. 8 demonstrated how Shōnen Jump+ could launch worldwide hits outside print magazines.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Sci-Fi"
+      ],
+      "kind": "run",
+      "span": "2020–2025",
+      "characters": []
+    },
+    {
+      "id": "sakamotodays",
+      "year": 2020,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Sakamoto Days",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "yutosuzuki"
+      ],
+      "summary": "A legendary hitman retires for love and runs a neighborhood convenience store, only to defend his peaceful life from a parade of rival assassins.",
+      "story": "Yuto Suzuki turned a breezy slice-of-life premise into one of Weekly Shōnen Jump’s premier action showcases, celebrated for crisp environmental choreography and effortless tonal shifts between slapstick and thriller.",
+      "source": "https://en.wikipedia.org/wiki/Sakamoto_Days",
+      "next": "jujutsukaisen",
+      "connection": "Sakamoto Days carried Weekly Shōnen Jump’s kinetic hand-to-hand action mantle alongside Jujutsu Kaisen.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Comedy"
+      ],
+      "kind": "run",
+      "span": "2020–2026",
+      "characters": []
     },
     {
       "id": "betaraybill21",
@@ -27392,7 +27999,9 @@
       ],
       "kind": "run",
       "span": "2021",
-      "characters": []
+      "characters": [
+        "geiger"
+      ]
     },
     {
       "id": "inferno",
@@ -27655,6 +28264,88 @@
       ],
       "cover": "",
       "role_overrides": {}
+    },
+    {
+      "id": "blackhammerreborn",
+      "year": 2021,
+      "era": "modern",
+      "pub": "DarkHorse",
+      "name": "Black Hammer: Reborn",
+      "issue": "Black Hammer: Reborn #1–12",
+      "credits": [
+        "lemire"
+      ],
+      "summary": "Twenty years after escaping the farm, Lucy Weber tries to live a quiet suburban life until the mysteries of Spiral City pull the Black Hammer back into action.",
+      "story": "Jeff Lemire and artist Caitlin Yarsky opened a darker second act for Dark Horse’s flagship superhero universe, examining middle age, burnout, and the lingering cost of heroic legacies.",
+      "source": "https://en.wikipedia.org/wiki/Black_Hammer_(comics)",
+      "next": "blackhammer",
+      "connection": "Reborn picks up the threads of Jeff Lemire’s original Black Hammer saga two decades later in Spiral City.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Mystery",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2021–2022",
+      "characters": [
+        "black-hammer"
+      ]
+    },
+    {
+      "id": "lookback",
+      "year": 2021,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Look Back",
+      "issue": "Shōnen Jump+ (One-Shot)",
+      "credits": [
+        "fujimoto"
+      ],
+      "summary": "Two young girls bond over drawing four-panel manga in rural Japan, tracing years of creative rivalry, devotion, and sudden tragedy.",
+      "story": "Published as a 143-page digital one-shot on Shōnen Jump+, Tatsuki Fujimoto’s Look Back drew millions of readers in a single day and proved that intimate, deeply personal manga could achieve blockbuster cultural reach.",
+      "source": "https://en.wikipedia.org/wiki/Look_Back_(manga)",
+      "next": "chainsawman",
+      "connection": "Between parts of Chainsaw Man, Fujimoto stripped away supernatural spectacle to write a devastating love letter to making comics.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Drama",
+        "Milestone"
+      ],
+      "kind": "issue",
+      "span": "",
+      "characters": []
+    },
+    {
+      "id": "monstersbws",
+      "year": 2021,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Monsters",
+      "issue": "Monsters (Graphic Novel)",
+      "credits": [
+        "barrywindsor"
+      ],
+      "summary": "A traumatized young army recruit is subjected to a secret military experiment in 1964, unearthing a generational web of violence stretching back to World War II.",
+      "story": "Thirty-five years in the making and published by Fantagraphics, Barry Windsor-Smith’s 380-page black-and-white masterwork swept the Eisner Awards, transforming a rejected Hulk pitch into a towering psychological tragedy.",
+      "source": "https://en.wikipedia.org/wiki/Barry_Windsor-Smith",
+      "next": "weaponx",
+      "connection": "Monsters pushes the themes of military dehumanization Windsor-Smith explored in Weapon X to an operatic, creator-owned conclusion.",
+      "cover": "",
+      "role_overrides": {
+        "barrywindsor": "Writer & Artist"
+      },
+      "tags": [
+        "Creator-Owned",
+        "Horror",
+        "Drama"
+      ],
+      "kind": "run",
+      "span": "2021",
+      "characters": []
     },
     {
       "id": "axejudgment",
@@ -27979,6 +28670,85 @@
       ]
     },
     {
+      "id": "ducks22",
+      "year": 2022,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Ducks: Two Years in the Oil Sands",
+      "issue": "Ducks (Graphic Memoir)",
+      "credits": [
+        "katebeaton"
+      ],
+      "summary": "To pay off her student loans, Kate Beaton leaves Cape Breton for the remote work camps of Alberta’s oil sands, encountering isolation, camaraderie, and quiet peril.",
+      "story": "Published by Drawn & Quarterly, Ducks won Canada Reads and multiple Eisner Awards, turning Kate Beaton’s crisp cartooning toward an empathetic, unflinching portrait of labor, class, and extraction.",
+      "source": "https://en.wikipedia.org/wiki/Ducks:_Two_Years_in_the_Oil_Sands",
+      "next": "essexcounty",
+      "connection": "Like Jeff Lemire’s Essex County, Ducks uses understated Canadian cartooning to give ordinary working lives enduring weight.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Drama",
+        "History"
+      ],
+      "kind": "run",
+      "span": "2022",
+      "characters": []
+    },
+    {
+      "id": "lonesomehunters",
+      "year": 2022,
+      "era": "modern",
+      "pub": "DarkHorse",
+      "name": "The Lonesome Hunters",
+      "issue": "The Lonesome Hunters #1–4",
+      "credits": [
+        "tylercrook"
+      ],
+      "summary": "An aging monster hunter hiding in a sleepy apartment building is forced back onto the road with a curious neighbor girl when an ancient evil awakens.",
+      "story": "Written and painted in luminous watercolors by Tyler Crook for Dark Horse, The Lonesome Hunters combines folktale melancholy with nimble supernatural adventure, proving his command as a complete auteur.",
+      "source": "https://en.wikipedia.org/wiki/The_Lonesome_Hunters",
+      "next": "harrowcounty",
+      "connection": "After defining the watercolor Gothic look of Harrow County, Tyler Crook stepped into both writer and artist duties here.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Fantasy",
+        "Horror"
+      ],
+      "kind": "run",
+      "span": "2022",
+      "characters": []
+    },
+    {
+      "id": "minorthreats",
+      "year": 2022,
+      "era": "modern",
+      "pub": "DarkHorse",
+      "name": "Minor Threats",
+      "issue": "Minor Threats #1–4",
+      "credits": [
+        "pattonoswalt",
+        "scotthepburn"
+      ],
+      "summary": "When a psychotic archvillain kills Twilight City’s greatest sidekick, a crew of washed-up C-list crooks must hunt him down before the heroes tear their neighborhood apart.",
+      "story": "Co-written by Patton Oswalt and Jordan Blum with kinetic, lived-in art by Scott Hepburn, Minor Threats launched an acclaimed shared Dark Horse universe grounded in blue-collar supervillain survival.",
+      "source": "https://www.penguinrandomhouse.com/books/725365/minor-threats-volume-1-a-quick-end-to-a-long-beginning-by-written-by-patton-oswalt-and-jordan-blum-illustrated-by-scott-hepburn/",
+      "next": "blackhammer",
+      "connection": "Like Black Hammer, Minor Threats uses Dark Horse’s creator-owned freedom to remix classic superhero archetypes from the margins.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Comedy",
+        "Adventure"
+      ],
+      "kind": "run",
+      "span": "2022–2023",
+      "characters": []
+    },
+    {
       "id": "avengers23",
       "year": 2023,
       "era": "modern",
@@ -28003,7 +28773,8 @@
       "characters": [
         "iron-man",
         "thor",
-        "black-panther"
+        "black-panther",
+        "avengers"
       ]
     },
     {
@@ -28101,7 +28872,8 @@
       "cover": "",
       "role_overrides": {},
       "tags": [
-        "Avengers"
+        "Avengers",
+        "Thor"
       ],
       "kind": "issue",
       "span": "",
@@ -28279,6 +29051,85 @@
       ],
       "kind": "issue",
       "span": "",
+      "characters": []
+    },
+    {
+      "id": "beneaththetrees",
+      "year": 2023,
+      "era": "modern",
+      "pub": "Indie",
+      "name": "Beneath the Trees Where Nobody Sees",
+      "issue": "Beneath the Trees Where Nobody Sees #1–6",
+      "credits": [
+        "patrickhorvath"
+      ],
+      "summary": "In an idyllic woodland town, Samantha the hardware-store bear keeps a strict rule for her secret hobby as a serial killer: never murder anyone at home—until a rival breaks it.",
+      "story": "Patrick Horvath’s IDW breakout contrasted warm, storybook-illustrated animal townsfolk with Dexter-like suspense, becoming one of the most talked-about independent horror comics of the 2020s.",
+      "source": "https://en.wikipedia.org/wiki/Beneath_the_Trees_Where_Nobody_Sees",
+      "next": "siktc",
+      "connection": "Following Something Is Killing the Children, Beneath the Trees showed how fresh indie horror concepts continue to anchor comic shops.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Horror",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "2023–2024",
+      "characters": []
+    },
+    {
+      "id": "clear23",
+      "year": 2023,
+      "era": "modern",
+      "pub": "DarkHorse",
+      "name": "Clear",
+      "issue": "Clear #1–3",
+      "credits": [
+        "snyder",
+        "francismanapul"
+      ],
+      "summary": "In a near future where neurological veils let citizens reskin reality into any genre they choose, a private eye who views the world unfiltered investigates an impossible murder.",
+      "story": "Originally serialized digitally as a six-issue Comixology Originals run (2021–2022) before Dark Horse’s three-issue print release, Scott Snyder and Francis Manapul’s Clear uses dazzling watercolor shifts to visualize competing digital realities inside a classic noir mystery.",
+      "source": "https://www.penguinrandomhouse.com/books/706531/clear-by-written-by-scott-snyder-illustrated-by-francis-manapul/",
+      "next": "blackhammer",
+      "connection": "Clear highlighted Dark Horse’s 2020s wave of prestige creator-owned miniseries alongside the Black Hammer line.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Creator-Owned",
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "kind": "run",
+      "span": "2023",
+      "characters": []
+    },
+    {
+      "id": "kagurabachi",
+      "year": 2023,
+      "era": "modern",
+      "pub": "Manga",
+      "name": "Kagurabachi",
+      "issue": "Weekly Shōnen Jump",
+      "credits": [
+        "takeruhokazono"
+      ],
+      "summary": "Young swordsmith Chihiro Rokuhira hunts the sorcerers who murdered his father and stole six enchanted katana forged during a devastating war.",
+      "story": "What began as an internet meme before chapter one quickly proved itself the real thing: Takeru Hokazono’s sharp ink framing and cinematic sword battles made Kagurabachi Weekly Shōnen Jump’s standout new-generation hit.",
+      "source": "https://en.wikipedia.org/wiki/Kagurabachi",
+      "next": "chainsawman",
+      "connection": "Kagurabachi channels the sleek, movie-influenced action framing popularized by Tatsuki Fujimoto’s Chainsaw Man.",
+      "cover": "",
+      "role_overrides": {},
+      "tags": [
+        "Manga",
+        "Shōnen",
+        "Fantasy"
+      ],
+      "kind": "run",
+      "span": "2023–present",
       "characters": []
     },
     {

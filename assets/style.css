@@ -980,3 +980,34 @@ small .run-badge,.badges .run-badge{
 .timeline-search{flex:1;min-width:220px}
 .timeline-search .find{width:100%}
 #saved-discover{color:var(--accent);font-weight:600}
+
+/* Reading guides */
+.guide-intro{max-width:62ch;margin:14px 0 30px;color:var(--secondary);font-size:17px}
+.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.guide-card,.guide-path li{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.guide-card{padding:18px;display:flex;flex-direction:column;gap:8px}
+.guide-card:is(:hover,:focus-visible),.guide-path li:focus-within{border-color:var(--edge);box-shadow:var(--lift)}
+.guide-strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin-bottom:8px;align-items:center}
+.guide-strip img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:var(--shadow)}
+.guide-card small,.guide-path small:first-child{color:var(--accent);font-weight:650}
+.guide-card :is(h2,h3){font-size:21px}
+.guide-card p,.guide-path p{color:var(--secondary);font-size:15px;line-height:1.6}
+.guide-path{list-style:none;padding:0;margin:28px 0;display:grid;gap:16px}
+.guide-path li{display:grid;grid-template-columns:22% 1fr;align-items:start;gap:clamp(14px,3vw,26px);padding:clamp(14px,3vw,22px);line-height:1.4}
+.guide-path img{width:100%;border-radius:5px;box-shadow:var(--lift)}
+.guide-path small{display:block}
+.guide-path span{display:inline-block;margin-left:6px;padding:3px 8px;border-radius:6px;background:var(--soft);color:var(--pub,var(--ink))}
+.guide-path h2{margin:8px 0 4px;font-size:clamp(19px,3vw,24px)}
+.guide-path h2 a[href]{font-weight:650;color:var(--ink)}
+.guide-path p{margin:10px 0 0}
+@media(max-width:900px){
+  .guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-section .guide-card:last-child{display:none}
+}
+@media(max-width:620px){
+  .guide-grid{grid-template-columns:1fr;gap:14px}
+  .home-section .guide-card:last-child{display:flex}
+  .guide-path li{grid-template-columns:25% 1fr}
+  .guide-path span{margin:4px 0 0;display:table}
+  .search-tabs{flex-wrap:wrap}
+}

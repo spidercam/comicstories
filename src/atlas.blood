@@ -1229,7 +1229,84 @@ priv fn render_shelf(atlas: Atlas, idx: AtlasIndex, label: str, ids: Vec<str>) -
     out
 }
 
-pub fn render_home_page(atlas: Atlas, idx: AtlasIndex) -> str {
+@derive(std.Json)
+pub struct GuideStep {
+    story: str
+    note: str
+}
+
+@derive(std.Json)
+pub struct Guide {
+    id: str
+    title: str
+    subtitle: str
+    theme: str
+    summary: str
+    steps: Vec<GuideStep>
+}
+
+pub fn validate_guides(guides: Vec<Guide>, idx: AtlasIndex) fails { ValidationError } {
+    let ids = Set.new<str>()
+    for g in guides {
+        if !valid_id(g.id, true, false, false) || !ids.insert(g.id.clone()) {
+            fail ValidationError { message: "invalid or duplicate guide: ${g.id}" }
+        }
+        for field in [g.title.clone(), g.subtitle.clone(), g.theme.clone(), g.summary.clone()] {
+            require_non_empty(field, "guide copy for ${g.id}")?
+        }
+        if g.steps.len() < 5 || g.steps.len() > 7 {
+            fail ValidationError { message: "expected 5–7 stories in ${g.id}" }
+        }
+        let stories = Set.new<str>()
+        for step in g.steps {
+            require_non_empty(step.note, "guide note for ${g.id}/${step.story}")?
+            if idx.event_idx.lookup(step.story) is .None || !stories.insert(step.story.clone()) {
+                fail ValidationError { message: "unknown or repeated story in ${g.id}: ${step.story}" }
+            }
+        }
+    }
+}
+
+pub fn render_guide_cards(atlas: Atlas, idx: AtlasIndex, guides: Vec<Guide>, home: bool) -> str {
+    let out = "<div class=\"guide-grid\">"
+    let count = 0u64
+    let heading = if home { "h3" } else { "h2" }
+    for g in guides {
+        if home && count == 3 { break }
+        count += 1
+        out.push("<a class=\"guide-card\" href=\"/guides/${g.id}/\"><div class=\"guide-strip\">")
+        for step in g.steps {
+            if idx.event_idx.lookup(step.story) is .Some(i) {
+                out.push(render_art(idx, atlas.events[i], false))
+            }
+        }
+        out.push("</div><small>${escape_html(g.theme)} · ${g.steps.len()} stories</small><${heading}>${escape_html(g.title)}</${heading}><p>${escape_html(g.summary)}</p></a>")
+    }
+    out.push("</div>")
+    out
+}
+
+pub fn render_guide(atlas: Atlas, idx: AtlasIndex, g: Guide) -> str {
+    let out = "<article class=\"guide\"><a href=\"/guides/\">← Reading Guides</a><small>${escape_html(g.theme)} · ${g.steps.len()} stories</small><h1>${escape_html(g.title)}</h1><strong>${escape_html(g.subtitle)}</strong><p>${escape_html(g.summary)}</p><ol class=\"guide-path\">"
+    let picks = ""
+    let n = 0u64
+    for step in g.steps {
+        if idx.event_idx.lookup(step.story) is .Some(i) {
+            let e = atlas.events[i]
+            n += 1
+            if n <= 5 {
+                if n > 1 { picks.push("&amp;") }
+                picks.push("pick=story:${e.id}")
+            }
+            let label = publisher_label_for(atlas, idx, e.pub)
+            out.push("<li class=\"${e.pub}\"><div>${render_art(idx, e, n == 1)}</div><div><small>Step ${n} · ${e.year} <span>${escape_html(label)}</span></small><h2><a href=\"/stories/${e.id}/\">${escape_html(e.name)}</a></h2><small>${escape_html(e.issue)}</small><p>${escape_html(step.note)}</p></div></li>")
+        }
+    }
+    out.push("</ol><a class=\"story-discover\" href=\"/discover/?${picks}\">Find more like this →</a></article>")
+    out
+}
+
+pub fn render_home_page(atlas: Atlas, idx: AtlasIndex, guides: Vec<Guide>) -> str {
     let all_indices = event_indices_for_era(atlas, .None)
     let years = unique_years_for(atlas, all_indices)
     let first_year = if years.len() > 0 { years[0] } else { 1938 }
@@ -1253,6 +1330,10 @@ pub fn render_home_page(atlas: Atlas, idx: AtlasIndex) -> str {
     out.push(render_shelf(atlas, idx, "Horror", ["uzumaki", "walkingdead", "hellboy", "tomie", "swampthing1", "siktc"]))
     out.push(render_shelf(atlas, idx, "Indie", ["bone", "maus", "tmnt", "ghostworld", "usagi", "scottpilgrim"]))
     out.push("<a class=\"match-link\" href=\"/discover/\">${render_icon("compass")} Get recommendations based on your favorites →</a></section>")
+
+    if guides.len() > 0 {
+        out.push("<section class=\"home-section\" aria-labelledby=\"guides-heading\"><div class=\"section-head\"><h2 id=\"guides-heading\">Reading Guides</h2><a href=\"/guides/\">All guides →</a></div>${render_guide_cards(atlas, idx, guides, true)}</section>")
+    }
 
     out.push("<section class=\"home-section\" aria-labelledby=\"eras-heading\"><div class=\"section-head\"><h2 id=\"eras-heading\">Four Ages of Comics</h2><a href=\"/timeline/\">Full timeline →</a></div><div class=\"era-cards\">")
     for era in Era.all() {

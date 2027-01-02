@@ -1,0 +1,184 @@
+[
+  {
+    "id": "batman-essentials",
+    "title": "Where to Start with Batman",
+    "subtitle": "Who can wear the cape?",
+    "theme": "Gotham City",
+    "summary": "Meet Gotham through the eyes of a rookie cop, a villain in love and two very different men behind the mask.",
+    "steps": [
+      {
+        "story": "yearone",
+        "note": "Start alongside Jim Gordon. His first year on the force shows why Gotham might need someone working outside it."
+      },
+      {
+        "story": "longhalloween",
+        "note": "Keep Gordon and Batman together for a year of murders. Watch the old crime families lose ground to costumed villains."
+      },
+      {
+        "story": "madlove",
+        "note": "Cross to the other side of the interrogation table. Harley Quinn tells a much funnier, more painful story about the Joker."
+      },
+      {
+        "story": "blackmirror",
+        "note": "Now put Dick Grayson under the cowl. His optimism makes the darkness in Gordon’s own family especially unsettling."
+      },
+      {
+        "story": "returns",
+        "note": "End with an aging Bruce Wayne coming out of retirement. How much of the rookie from Year One can you still see?"
+      }
+    ]
+  },
+  {
+    "id": "marvel-origins",
+    "title": "Birth of the Marvel Universe",
+    "subtitle": "Five debuts that built a shared world",
+    "theme": "Silver Age",
+    "summary": "Start with a family argument and end with a team of strangers. In between, see how Marvel found room for teenagers, outsiders and sorcerers.",
+    "steps": [
+      {
+        "story": "ff",
+        "note": "Begin with the space flight that gives four friends powers. Pay attention to who blames whom when they land."
+      },
+      {
+        "story": "spiderman",
+        "note": "Shrink the scale to one teenager and his aunt and uncle. Peter’s first big decision makes the cost of power personal."
+      },
+      {
+        "story": "strange",
+        "note": "Step through a Greenwich Village doorway. Steve Ditko trades Peter’s familiar streets for the shifting geography of dreams."
+      },
+      {
+        "story": "xmen",
+        "note": "Move from a solitary student to a whole school of young heroes. Here, learning to use a gift is a group project."
+      },
+      {
+        "story": "avengers",
+        "note": "Finish with the crossover. Loki’s scheme pulls heroes from separate titles into one fight and gives readers a reason to follow them home."
+      }
+    ]
+  },
+  {
+    "id": "creator-owned-revolution",
+    "title": "How Creator-Owned Comics Changed the Medium",
+    "subtitle": "From the photocopier to the monthly pull list",
+    "theme": "Independent comics",
+    "summary": "Follow five creative teams as they turn a private joke, a road trip and even a family on the run into worlds of their own.",
+    "steps": [
+      {
+        "story": "tmnt",
+        "note": "Start with Eastman and Laird’s self-published debut. Look for the superhero comics they’re teasing beneath all that black ink."
+      },
+      {
+        "story": "bone",
+        "note": "Stay with self-publishing but slow down for Jeff Smith’s comic timing. A few lost cousins give him the beginnings of an epic."
+      },
+      {
+        "story": "spawn",
+        "note": "Jump to the launch of Image. Todd McFarlane brings the spectacle of a superhero blockbuster to a character he owns."
+      },
+      {
+        "story": "walkingdead",
+        "note": "Return to Image for a quieter experiment. What happens to the survivors when a zombie movie keeps going month after month?"
+      },
+      {
+        "story": "saga",
+        "note": "Close with Brian K. Vaughan and Fiona Staples. Their sprawling space war leaves room for the practical problems of nursing a newborn."
+      }
+    ]
+  },
+  {
+    "id": "shonen-essentials",
+    "title": "Essential Shōnen Manga",
+    "subtitle": "What makes a great rival?",
+    "theme": "Manga",
+    "summary": "Follow the competitive streak in Shōnen Jump from martial arts and basketball to a battle of wits where a name can kill.",
+    "steps": [
+      {
+        "story": "dragonball",
+        "note": "Begin with Goku’s search for the Dragon Balls. The early slapstick makes his appetite for a challenge as clear as his appetite for dinner."
+      },
+      {
+        "story": "slamdunk",
+        "note": "Take that physical comedy onto the court. Sakuragi wants to impress a girl, but his rivalry with a teammate keeps him practicing."
+      },
+      {
+        "story": "onepiece",
+        "note": "Trade the team for a pirate crew. Notice how Luffy’s ambition makes space for each new companion’s dream."
+      },
+      {
+        "story": "naruto",
+        "note": "Bring the rivalry back inside the team. Naruto wants Sasuke’s respect almost as badly as he wants to beat him."
+      },
+      {
+        "story": "deathnote",
+        "note": "Finish with a duel fought through deductions. Watch how Light and L turn a television broadcast into the opening move of a match."
+      }
+    ]
+  },
+  {
+    "id": "duckburg-adventures",
+    "title": "Duckburg & Classic Disney Adventure",
+    "subtitle": "The stories behind Scrooge’s fortune",
+    "theme": "Disney",
+    "summary": "Travel from the Andes to the Klondike with Carl Barks, then see how Don Rosa pieced a lifetime together from the clues Barks left behind.",
+    "steps": [
+      {
+        "story": "andes",
+        "note": "Start with Donald and the nephews. A museum curiosity sends them after square eggs and sets the rhythm for a classic duck expedition."
+      },
+      {
+        "story": "scrooge",
+        "note": "Come home to the money bin. As Scrooge defends his savings, listen for the memories attached to individual coins."
+      },
+      {
+        "story": "klondike",
+        "note": "Follow one of those memories north. Glittering Goldie complicates the story Scrooge likes to tell about his prospecting days."
+      },
+      {
+        "story": "cibola",
+        "note": "Head into the desert with the whole family. Watch how Barks uses the size of the lost city to make the ducks look very small."
+      },
+      {
+        "story": "sonofthesun",
+        "note": "Return to the Andes with Don Rosa. This time a rival treasure hunter turns the expedition into a contest over who gets the credit."
+      },
+      {
+        "story": "lifeandtimes",
+        "note": "Finish with Rosa’s biography. Familiar places and passing remarks now become milestones in a single duck’s life."
+      }
+    ]
+  },
+  {
+    "id": "dark-fantasy-horror",
+    "title": "Gothic, Horror & Dark Fantasy Comics",
+    "subtitle": "When the monster takes the lead",
+    "theme": "Horror",
+    "summary": "Move from haunted houses and vampire hunters to a town consumed by spirals. Each story shifts where you look for the threat.",
+    "steps": [
+      {
+        "story": "swampthing1",
+        "note": "Begin in the swamp with a short Gothic tragedy. Look past the creature’s silhouette to see who deserves your sympathy."
+      },
+      {
+        "story": "tombofdracula",
+        "note": "Carry that question into Dracula’s castle. A vampire makes a dangerous recurring star because the hunters need him dead."
+      },
+      {
+        "story": "sandmanrun",
+        "note": "Meet another immortal, this time as a prisoner. Dream’s escape opens the door from confinement horror into mythology."
+      },
+      {
+        "story": "hellboy",
+        "note": "Give the monster a detective’s job. Hellboy investigates a haunting that might explain his own arrival on Earth."
+      },
+      {
+        "story": "berserk",
+        "note": "Follow Guts into a harsher world. The early monster hunts take on a different weight once you learn about the friends he lost."
+      },
+      {
+        "story": "uzumaki",
+        "note": "End in a town where even a curl of smoke looks dangerous. Junji Ito turns the act of spotting a pattern into a source of dread."
+      }
+    ]
+  }
+]

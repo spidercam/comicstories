@@ -253,6 +253,26 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
     let robots = std.sys.Fs.read_text("dist/robots.txt")?
     check(robots.contains("Sitemap: https://www.comicstories.org/sitemap.xml"), "robots.txt missing sitemap")?
     let sitemap = std.sys.Fs.read_text("dist/sitemap.xml")?
+    let guides = std.json.decode<Vec<comicstories.Guide>>(std.sys.Fs.read_text("content/guides.json")?)?
+    let directory = std.sys.Fs.read_text("dist/guides/index.html")?
+    check(guides.len() >= 6, "missing reading guides")?
+    check(search_index.contains("\"/guides/\"") && sitemap.contains("/guides/</loc>"), "missing guides directory")?
+    for g in guides {
+        let href = "/guides/${g.id}/"
+        check(directory.contains(href) && search_index.contains(href) && sitemap.contains("${href}</loc>"), "missing guide: ${href}")?
+        let page = std.sys.Fs.read_text("dist${href}index.html")?
+        let picks = "/discover/?"
+        let n = 0u64
+        for step in g.steps {
+            check(page.contains("/stories/${step.story}/"), "missing ${step.story} in ${href}")?
+            if n < 5 {
+                if n > 0 { picks.push("&amp;") }
+                picks.push("pick=story:${step.story}")
+            }
+            n += 1
+        }
+        check(page.contains("${picks}\""), "incorrect Discover picks in ${href}")?
+    }
     let expected_urls = 0u64
     for file in pages {
         if file == "404.html" || file == "search/index.html" || file == "saved/index.html" {
