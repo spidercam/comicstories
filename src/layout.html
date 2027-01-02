@@ -36,10 +36,10 @@
 <a href="/discover/"><svg aria-hidden="true"><use href="/icons.svg#compass"/></svg>Discover</a>
 </nav>
 <div class="tools">
-<button id="search" aria-label="Search the collection" aria-keyshortcuts="/"><svg aria-hidden="true"><use href="/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button>
+<button type="button" id="search" aria-label="Search the collection" aria-keyshortcuts="/"><svg aria-hidden="true"><use href="/icons.svg#search"/></svg><span>Search</span><kbd>/</kbd></button>
 <a id="saved-link" href="/saved/" aria-label="Saved stories"><svg aria-hidden="true"><use href="/icons.svg#bookmark"/></svg><span>Saved</span></a>
 <a href="/support/"><svg aria-hidden="true"><use href="/icons.svg#heart"/></svg><span>Support</span></a>
-<button id="theme" aria-label="Change theme"><svg aria-hidden="true"><use href="/icons.svg#moon"/></svg><svg aria-hidden="true"><use href="/icons.svg#sun"/></svg></button>
+<button type="button" id="theme" aria-label="Change theme"><svg aria-hidden="true"><use href="/icons.svg#moon"/></svg><svg aria-hidden="true"><use href="/icons.svg#sun"/></svg></button>
 </div></div></header>
 <main id="content" class="wrap">@body</main>
 <footer class="wrap"><a class="logo" href="/" aria-label="Comic Stories"><img src="/favicon.svg" alt="" width="40" height="40"><span>Comic <span>Stories</span></span></a><a href="/guides/">Reading Guides</a><a href="/publishers/">Publishers</a><a href="/tags/">Tags</a><a href="/saved/">Saved</a><a href="/about/">About &amp; sources</a><a href="/support/">Support</a><a href="https://www.cammorgan.com/">Cam Morgan</a><a href="https://github.com/spidercam/comicstories">GitHub ↗</a><small class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</small></footer>
@@ -51,15 +51,15 @@
     <button type="submit" aria-label="Close search"><svg aria-hidden="true"><use href="/icons.svg#close"/></svg></button>
   </form>
   <div class="search-tabs" role="group" aria-label="Filter search results">
-    <button data-kind="all" aria-pressed="true">All <span></span></button>
-    <button data-kind="character" aria-pressed="false">Characters <span></span></button>
-    <button data-kind="creator" aria-pressed="false">Creators <span></span></button>
-    <button data-kind="story" aria-pressed="false">Stories <span></span></button>
-    <button data-kind="series" aria-pressed="false">Series <span></span></button>
-    <button data-kind="guide" aria-pressed="false">Guides <span></span></button>
-    <button data-kind="publisher" data-extra aria-pressed="false" hidden>Publishers <span></span></button>
-    <button data-kind="tag" data-extra aria-pressed="false" hidden>Tags <span></span></button>
-    <button data-kind="year" data-extra aria-pressed="false" hidden>Years <span></span></button>
+    <button type="button" data-kind="all" aria-pressed="true">All <span></span></button>
+    <button type="button" data-kind="character" aria-pressed="false">Characters <span></span></button>
+    <button type="button" data-kind="creator" aria-pressed="false">Creators <span></span></button>
+    <button type="button" data-kind="story" aria-pressed="false">Stories <span></span></button>
+    <button type="button" data-kind="series" aria-pressed="false">Series <span></span></button>
+    <button type="button" data-kind="guide" aria-pressed="false">Guides <span></span></button>
+    <button type="button" data-kind="publisher" data-extra aria-pressed="false" hidden>Publishers <span></span></button>
+    <button type="button" data-kind="tag" data-extra aria-pressed="false" hidden>Tags <span></span></button>
+    <button type="button" data-kind="year" data-extra aria-pressed="false" hidden>Years <span></span></button>
   </div>
   <div id="results" role="listbox" aria-label="Search results" hidden></div>
   <div class="search-foot"><span id="search-count" role="status"></span><a id="search-all" href="/search/" hidden>View all results →</a><span class="hints"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>↵</kbd> open · <kbd>esc</kbd> close</span></div>

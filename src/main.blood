@@ -128,6 +128,62 @@ priv fn write_page(layout: str, p: Page) -> str needs { std.sys.Fs } fails { std
     "<url><loc>https://www.comicstories.org/${escape_html(p.slug)}</loc></url>\n"
 }
 
+pub fn parse_webp_dim(buf: Vec<u8>) -> Option<CoverDim> {
+    if buf.len() < 30 {
+        return .None
+    }
+    if buf[0] != 'R' || buf[1] != 'I' || buf[2] != 'F' || buf[3] != 'F' {
+        return .None
+    }
+    if buf[8] != 'W' || buf[9] != 'E' || buf[10] != 'B' || buf[11] != 'P' {
+        return .None
+    }
+    // VP8X (extended WebP)
+    if buf[12] == 'V' && buf[13] == 'P' && buf[14] == '8' && buf[15] == 'X' {
+        let w = 1u64 + buf[24].to_u64() + (buf[25].to_u64() << 8) + (buf[26].to_u64() << 16)
+        let h = 1u64 + buf[27].to_u64() + (buf[28].to_u64() << 8) + (buf[29].to_u64() << 16)
+        return .Some(CoverDim { w: w, h: h })
+    }
+    // VP8  (lossy WebP)
+    if buf[12] == 'V' && buf[13] == 'P' && buf[14] == '8' && buf[15] == ' ' {
+        let raw_w = buf[26].to_u64() + (buf[27].to_u64() << 8)
+        let raw_h = buf[28].to_u64() + (buf[29].to_u64() << 8)
+        return .Some(CoverDim { w: raw_w & 0x3fff, h: raw_h & 0x3fff })
+    }
+    // VP8L (lossless WebP)
+    if buf[12] == 'V' && buf[13] == 'P' && buf[14] == '8' && buf[15] == 'L' {
+        let bits = buf[21].to_u64() + (buf[22].to_u64() << 8) + (buf[23].to_u64() << 16) + (buf[24].to_u64() << 24)
+        let w = (bits & 0x3fff) + 1
+        let h = ((bits >> 14) & 0x3fff) + 1
+        return .Some(CoverDim { w: w, h: h })
+    }
+    .None
+}
+
+priv fn collect_cover_dims(dir: str) -> Map<str, CoverDim> needs { std.sys.Fs } fails { std.sys.IoError } {
+    let dims = Map.new<str, CoverDim>()
+    let entries = std.sys.Fs.list(dir)?
+    for entry in entries {
+        if !entry.name.ends_with(".webp") {
+            continue
+        }
+        let path = "${dir}/${entry.name}"
+        let fd = std.sys.Fs.open(path, std.sys.OpenHow.Read)?
+        let header = (try std.sys.Fs.read_exact_at(fd, 0, 30)).ok()
+        std.sys.Fs.close_quiet(move fd)
+        match header {
+            .Some(bytes) => {
+                if parse_webp_dim(bytes) is .Some(dim) {
+                    let slug = entry.name[0..(entry.name.len() - 5)].clone()
+                    let _ = dims.insert(move slug, dim)
+                }
+            }
+            .None => ()
+        }
+    }
+    dims
+}
+
 pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, std.Malformed, ValidationError } {
     let layout = std.sys.Fs.read_text("src/layout.html")?
     let atlas = std.json.decode<Atlas>(std.sys.Fs.read_text("content/atlas.json")?)?
@@ -137,7 +193,10 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
         validate_assets(atlas)?
     }
     let idx = AtlasIndex.build(atlas)
-    if std.sys.Fs.exists("content/cover-sizes.json")? {
+    if std.sys.Fs.exists("assets/issues")? {
+        let dims = collect_cover_dims("assets/issues")?
+        idx = AtlasIndex.with_cover_dims(move idx, move dims)
+    } else if std.sys.Fs.exists("content/cover-sizes.json")? {
         let dims = std.json.decode<Map<str, CoverDim>>(std.sys.Fs.read_text("content/cover-sizes.json")?)?
         idx = AtlasIndex.with_cover_dims(move idx, move dims)
     }
@@ -318,7 +377,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     std.sys.Fs.write_atomic("dist/404.html", render_page(layout, Page { slug: "404.html", title: "Page missing", desc: "We couldn’t find this page in the collection.", body: not_found_body }))?
 
     std.sys.Fs.make_dir_all("dist/search")?
-    let search_body = "<article class=\"search-page\"><h1>Search</h1><p>Find characters, creators, series, stories, publishers, tags, or a year.</p><form class=\"search-page-form\" role=\"search\"><label class=\"directory-search\"><input class=\"find\" id=\"page-search\" type=\"search\" aria-label=\"Search the collection\" placeholder=\"Character, creator, series, story or year…\" maxlength=\"100\"></label></form><div class=\"search-tabs page-tabs\" role=\"group\" aria-label=\"Filter search results\" hidden><button data-kind=\"all\" aria-pressed=\"true\">All <span></span></button><button data-kind=\"character\" aria-pressed=\"false\">Characters <span></span></button><button data-kind=\"creator\" aria-pressed=\"false\">Creators <span></span></button><button data-kind=\"story\" aria-pressed=\"false\">Stories <span></span></button><button data-kind=\"series\" aria-pressed=\"false\">Series <span></span></button><button data-kind=\"guide\" aria-pressed=\"false\">Guides <span></span></button><button data-kind=\"publisher\" data-extra aria-pressed=\"false\" hidden>Publishers <span></span></button><button data-kind=\"tag\" data-extra aria-pressed=\"false\" hidden>Tags <span></span></button><button data-kind=\"year\" data-extra aria-pressed=\"false\" hidden>Years <span></span></button></div><p id=\"page-search-count\" role=\"status\"></p><div id=\"page-results\" class=\"search-page-results\" hidden></div><div id=\"page-search-help\"></div><details class=\"search-fallback\"><summary>Browse the full index</summary><div class=\"search-index\">${search}</div></details></article>"
+    let search_body = "<article class=\"search-page\"><h1>Search</h1><p>Find characters, creators, series, stories, publishers, tags, or a year.</p><form class=\"search-page-form\" role=\"search\"><label class=\"directory-search\"><input class=\"find\" id=\"page-search\" type=\"search\" aria-label=\"Search the collection\" placeholder=\"Character, creator, series, story or year…\" maxlength=\"100\"></label></form><div class=\"search-tabs page-tabs\" role=\"group\" aria-label=\"Filter search results\" hidden><button type=\"button\" data-kind=\"all\" aria-pressed=\"true\">All <span></span></button><button type=\"button\" data-kind=\"character\" aria-pressed=\"false\">Characters <span></span></button><button type=\"button\" data-kind=\"creator\" aria-pressed=\"false\">Creators <span></span></button><button type=\"button\" data-kind=\"story\" aria-pressed=\"false\">Stories <span></span></button><button type=\"button\" data-kind=\"series\" aria-pressed=\"false\">Series <span></span></button><button type=\"button\" data-kind=\"guide\" aria-pressed=\"false\">Guides <span></span></button><button type=\"button\" data-kind=\"publisher\" data-extra aria-pressed=\"false\" hidden>Publishers <span></span></button><button type=\"button\" data-kind=\"tag\" data-extra aria-pressed=\"false\" hidden>Tags <span></span></button><button type=\"button\" data-kind=\"year\" data-extra aria-pressed=\"false\" hidden>Years <span></span></button></div><p id=\"page-search-count\" role=\"status\"></p><div id=\"page-results\" class=\"search-page-results\" hidden></div><div id=\"page-search-help\"></div><details class=\"search-fallback\"><summary>Browse the full index</summary><div class=\"search-index\">${search}</div></details></article>"
     std.sys.Fs.write_atomic("dist/search/index.html", render_page(layout, Page { slug: "search/", title: "Search", desc: "Search Comic Stories by character, creator, series, story, or year.", body: search_body }))?
     std.sys.Fs.write_atomic("dist/search-index.json", std.json.encode(search_index))?
     std.sys.Fs.write_atomic("dist/connections.json", std.json.encode(connections_from(atlas)))?

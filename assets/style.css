@@ -279,7 +279,8 @@ option{background:var(--surface)}
 /* Include the year, timeline dots and focus outlines inside the paint boundary. */
 .axis section{display:flow-root;position:relative;scroll-margin-top:12px;margin:-6px -6px 0 calc(-1 * var(--gutter));padding:6px 6px 0 var(--gutter)}
 @media screen{
-  .axis:not(.measured):not(:has(:target)) section{content-visibility:auto;contain-intrinsic-block-size:auto calc(var(--stories,8) * 230px)}
+  .axis:not(.measured):not(:has(:target)) section{content-visibility:auto;contain-intrinsic-size:auto 240px;contain-intrinsic-block-size:auto calc(var(--stories,8) * 230px)}
+  .char-stop,.grid>:is(.node,.profile){content-visibility:auto;contain-intrinsic-size:auto 240px}
 }
 .axis section>h3{position:absolute;top:29px;left:0;font:620 15px/20px Inter;letter-spacing:-.03em;font-variant-numeric:tabular-nums;transition:color .16s}
 .axis section:has(.selected)>h3{color:var(--accent)}
@@ -1020,4 +1021,12 @@ small .run-badge,.badges .run-badge{
   .guide-path li{grid-template-columns:25% 1fr}
   .guide-path span{margin:4px 0 0;display:table}
   .search-tabs{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){
+  button,a,select,input,.cover-stack a,.shelf img,.era-covers img,.axis section>h3,.detail-splash+article>a:first-child{transition:none}
+  .cover-stack a:is(:hover,:focus-visible){translate:none}
+  .shelf a:hover img,.detail-splash+article>a:first-child:is(:hover,:focus-visible){transform:none}
+  .era-card:hover .era-covers img:first-child{transform:translate(16px,14px) rotate(-9deg)}
+  .era-card:hover .era-covers img:nth-child(2){transform:translateY(4px)}
+  .era-card:hover .era-covers img:last-child{transform:translate(-16px,14px) rotate(9deg)}
 }

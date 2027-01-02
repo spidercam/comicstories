@@ -1117,14 +1117,14 @@ priv fn render_publishers(atlas: Atlas, indices: Vec<u64>) -> str {
         let prev = counts.lookup(pub_id) ?? 0
         counts.insert(pub_id.clone(), prev + 1)
     }
-    let out = "<div class=\"filters publishers\" role=\"group\" aria-label=\"Publisher or collection\" hidden><button aria-pressed=\"true\" data-filter=\"\"><span>All<span class=\"publisher-suffix\"> collections</span></span> <span class=\"count\">${indices.len()}</span></button>"
+    let out = "<div class=\"filters publishers\" role=\"group\" aria-label=\"Publisher or collection\" hidden><button type=\"button\" aria-pressed=\"true\" data-filter=\"\"><span>All<span class=\"publisher-suffix\"> collections</span></span> <span class=\"count\">${indices.len()}</span></button>"
     for p in atlas.publishers {
         let n = counts.lookup(p.id) ?? 0
         if n == 0 {
             continue
         }
         let label = if p.id == "DC" && p.label == "DC Comics" { "DC<span class=\"publisher-suffix\"> Comics</span>" } else { escape_html(p.label) }
-        out.push("<button aria-pressed=\"false\" class=\"${p.id}\" data-filter=\"${p.id}\"><span>${label}</span> <span class=\"count\">${n}</span></button>")
+        out.push("<button type=\"button\" aria-pressed=\"false\" class=\"${p.id}\" data-filter=\"${p.id}\"><span>${label}</span> <span class=\"count\">${n}</span></button>")
     }
     out.push("</div><div class=\"filter-summary\" hidden><span role=\"status\"></span><button type=\"button\">Clear filters</button></div>")
     out
@@ -1135,9 +1135,9 @@ priv fn render_formats(atlas: Atlas, indices: Vec<u64>) -> str {
     let runs = count_runs(atlas, indices)
     if runs > 0 && runs < indices.len() {
         out.push("<div class=\"filters kind-filters\" role=\"group\" aria-label=\"Story format\" hidden>")
-        out.push("<button aria-pressed=\"true\" data-kind=\"\">All <span class=\"count\">${indices.len()}</span></button>")
-        out.push("<button aria-pressed=\"false\" data-kind=\"issue\">Single issues <span class=\"count\">${indices.len() - runs}</span></button>")
-        out.push("<button aria-pressed=\"false\" data-kind=\"run\">Story runs <span class=\"count\">${runs}</span></button></div>")
+        out.push("<button type=\"button\" aria-pressed=\"true\" data-kind=\"\">All <span class=\"count\">${indices.len()}</span></button>")
+        out.push("<button type=\"button\" aria-pressed=\"false\" data-kind=\"issue\">Single issues <span class=\"count\">${indices.len() - runs}</span></button>")
+        out.push("<button type=\"button\" aria-pressed=\"false\" data-kind=\"run\">Story runs <span class=\"count\">${runs}</span></button></div>")
     }
     out
 }
@@ -1194,9 +1194,9 @@ priv fn render_jump(atlas: Atlas, indices: Vec<u64>, years: Vec<u64>) -> str {
 }
 
 priv fn render_era_filters() -> str {
-    let out = "<div class=\"era-tabs era-filters\" role=\"group\" aria-label=\"Era\" hidden><button aria-pressed=\"true\" data-era=\"\">All eras <span class=\"count\"></span></button>"
+    let out = "<div class=\"era-tabs era-filters\" role=\"group\" aria-label=\"Era\" hidden><button type=\"button\" aria-pressed=\"true\" data-era=\"\">All eras <span class=\"count\"></span></button>"
     for era in Era.all() {
-        out.push("<button aria-pressed=\"false\" data-era=\"${era.id()}\"><span class=\"era-name\">${era.label()}</span><span class=\"short-era\">${era.id()}</span> <span class=\"count\"></span></button>")
+        out.push("<button type=\"button\" aria-pressed=\"false\" data-era=\"${era.id()}\"><span class=\"era-name\">${era.label()}</span><span class=\"short-era\">${era.id()}</span> <span class=\"count\"></span></button>")
     }
     out.push("</div>")
     out
@@ -1478,7 +1478,7 @@ pub fn render_timeline_page(atlas: Atlas, idx: AtlasIndex, era_filter: Option<Er
         }
         out.push("</section>")
     }
-    out.push("</div>\n<aside hidden aria-label=\"Connection details\"><button class=\"close\" aria-label=\"Close details\">${render_icon("close")}</button><div class=\"inspector\" aria-live=\"polite\"></div></aside>\n</div>\n<p class=\"note\">Years follow issue cover dates. Manga runs start with their original Japanese serialization. DC includes its predecessor publishers. Timely was the early home of Marvel Comics. Dell and later Gladstone published the Disney stories. Dark Horse tracks Hellboy, Sin City, 300, Black Hammer, Buffy Season Eight, Avatar and more. Top Cow highlights Witchblade, The Darkness, Cyberforce, Fathom, Tomb Raider, Rising Stars, Midnight Nation, The Magdalena, Aphrodite IX and Wanted. CrossGen gathers the core first-issue launches of the Sigilverse. Indie groups creator-owned milestones from Eclipse, Mirage, Fantagraphics, Cartoon Books, BOOM! Studios and Aardvark-Vanaheim.</p>")
+    out.push("</div>\n<aside hidden aria-label=\"Connection details\"><button type=\"button\" class=\"close\" aria-label=\"Close details\">${render_icon("close")}</button><div class=\"inspector\" aria-live=\"polite\"></div></aside>\n</div>\n<p class=\"note\">Years follow issue cover dates. Manga runs start with their original Japanese serialization. DC includes its predecessor publishers. Timely was the early home of Marvel Comics. Dell and later Gladstone published the Disney stories. Dark Horse tracks Hellboy, Sin City, 300, Black Hammer, Buffy Season Eight, Avatar and more. Top Cow highlights Witchblade, The Darkness, Cyberforce, Fathom, Tomb Raider, Rising Stars, Midnight Nation, The Magdalena, Aphrodite IX and Wanted. CrossGen gathers the core first-issue launches of the Sigilverse. Indie groups creator-owned milestones from Eclipse, Mirage, Fantagraphics, Cartoon Books, BOOM! Studios and Aardvark-Vanaheim.</p>")
     out
 }
 
