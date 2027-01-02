@@ -363,7 +363,10 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     }
 
     let discover = std.sys.Fs.read_text("content/discover.html")?
-    sitemap.push(write_page(layout, Page { slug: "discover/", title: "Discover comics", desc: "Find your next comic based on stories, creators, characters and titles you love. See what connects each recommendation to your favorites.", body: discover.replace("@picker", picker) })?)
+    let discover_body = discover
+        .replace("@picker", picker)
+        .replace("@paths", render_discover_paths(atlas, idx, guides))
+    sitemap.push(write_page(layout, Page { slug: "discover/", title: "Discover comics", desc: "Find your next comic based on stories, creators, characters and titles you love. See what connects each recommendation to your favorites.", body: discover_body })?)
 
     let about = std.sys.Fs.read_text("content/about.html")?
     sitemap.push(write_page(layout, Page { slug: "about/", title: "About", desc: "About Comic Stories, historical sources, and image credits.", body: about })?)
@@ -382,6 +385,7 @@ pub fn build_site() needs { std.sys.Fs } fails { std.sys.IoError, std.json.Bad, 
     std.sys.Fs.write_atomic("dist/search/index.html", render_page(layout, Page { slug: "search/", title: "Search", desc: "Search Comic Stories by character, creator, series, story, or year.", body: search_body }))?
     std.sys.Fs.write_atomic("dist/search-index.json", std.json.encode(search_index))?
     std.sys.Fs.write_atomic("dist/connections.json", std.json.encode(connections_from(atlas)))?
+    std.sys.Fs.write_atomic("dist/editions.json", std.json.encode(atlas.editions))?
     std.sys.Fs.write_atomic("dist/inspector-prose.json", std.json.encode(inspector_prose_from(atlas)))?
     std.sys.Fs.write_atomic("dist/feed.xml", render_feed(atlas))?
 }

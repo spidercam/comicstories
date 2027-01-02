@@ -28,14 +28,43 @@ function image(path) {
 const cover = e => image('issues/' + (e.cover || e.id))
 const portrait = p => image('portraits/' + p.key.slice(8))
 
-function start(atlas) {
+const suggestedTitles = [
+  ['DC:batman', 'Batman'],
+  ['Marvel:amazingspiderman', 'The Amazing Spider-Man'],
+  ['Image:invincible', 'Invincible'],
+  ['Marvel:xmen', 'X-Men'],
+  ['DC:actioncomics', 'Action Comics']
+]
+
+function start(atlas, queuedKeys = []) {
   const { picks, search, recommendShelves } = catalog(atlas)
-  const requested = [...new Set(url.searchParams.getAll('pick'))]
+  const requested = [...new Set([...url.searchParams.getAll('pick'), ...queuedKeys])]
   const selected = requested.map(k => picks.get(k)).filter(Boolean).slice(0, limit)
-  const missing = requested.filter(k => !picks.get(k))
+  const missing = url.searchParams.getAll('pick').filter(k => !picks.get(k))
   outside.disabled = false
   outside.checked = url.searchParams.has('outside')
   let options = [], active = -1, ranked = [], shown = 0
+  let editionByStory = null
+  let editionsPromise = null
+
+  function loadEditions() {
+    if (editionByStory) return Promise.resolve(editionByStory)
+    if (!editionsPromise) {
+      editionsPromise = fetch('/editions.json')
+        .then(r => { if (!r.ok) throw new Error(r.statusText); return r.json() })
+        .then(books => {
+          editionByStory = new Map()
+          for (const book of books) {
+            for (const id of book.stories) {
+              if (!editionByStory.has(id)) editionByStory.set(id, book)
+            }
+          }
+          return editionByStory
+        })
+        .catch(() => { editionsPromise = null; return null })
+    }
+    return editionsPromise
+  }
 
   function close() {
     list.hidden = true
@@ -45,9 +74,10 @@ function start(atlas) {
   }
 
   function choose(p) {
-    if (selected.length === limit || selected.includes(p)) return
+    if (!p || selected.length === limit || selected.includes(p)) return
     selected.push(p)
     field.value = ''
+    notice.textContent = ''
     close()
     render()
     if (field.disabled) submit.focus()
@@ -149,12 +179,19 @@ function start(atlas) {
       for (const reason of reasons.slice(0, 2)) info.append(node('div', reason))
       link.append(cover(e), info)
       card.append(link)
-      const book = atlas.editions?.find(book => book.stories.includes(e.id))
-      if (book) {
-        card.append(editionLink(book))
+      const attachEdition = map => {
+        const book = map?.get(e.id)
+        if (book && !card.querySelector('.edition-link')) {
+          const addBtn = card.querySelector('button')
+          if (addBtn) addBtn.before(editionLink(book))
+          else card.append(editionLink(book))
+        }
       }
+      if (editionByStory) attachEdition(editionByStory)
+      else loadEditions().then(attachEdition)
       if (selected.length < limit) {
         const add = node('button', 'Use as a pick')
+        add.type = 'button'
         add.setAttribute('aria-label', 'Use ' + e.name + ' as a pick')
         add.onclick = () => {
           choose(picks.get('story:' + e.id))
@@ -196,6 +233,7 @@ function start(atlas) {
       chip.type = 'button'
       chip.onclick = () => {
         selected.splice(selected.indexOf(p), 1)
+        notice.textContent = ''
         render()
         field.focus()
       }
@@ -205,7 +243,6 @@ function start(atlas) {
       input.value = p.key
       get('favorites').append(input, chip)
     }
-    notice.textContent = missing.length ? 'Some favorites in this link are no longer available.' : ''
     if (empty || !showResults) return
     const shelves = recommendShelves(selected, outside.checked)
     ranked = shelves.all
@@ -221,6 +258,7 @@ function start(atlas) {
       get('recommendations').append(empty)
       if (outside.checked) {
         const showAll = node('button', 'Show all matches')
+        showAll.type = 'button'
         showAll.onclick = () => {
           outside.checked = false
           render(true)
@@ -254,7 +292,8 @@ function start(atlas) {
     showMore()
   }
 
-  for (const key of ['DC:batman','Marvel:amazingspiderman','Image:invincible','Marvel:xmen','DC:actioncomics']) {
+  get('titles').replaceChildren()
+  for (const [key] of suggestedTitles) {
     const p = picks.get('title:' + key)
     if (!p) continue
     const button = node('button', p.name)
@@ -265,13 +304,16 @@ function start(atlas) {
   get('clear-picks').onclick = () => {
     selected.length = 0
     field.value = ''
+    notice.textContent = ''
     close()
     render()
     field.focus()
   }
   // The homepage submits the shared form directly to Discover.
   if (home) {
+    notice.textContent = ''
     render()
+    if (field.value.trim()) suggest()
     return
   }
 
@@ -279,6 +321,7 @@ function start(atlas) {
     get('shelf').replaceChildren()
     for (const e of stories) {
       const button = node('button')
+      button.type = 'button'
       button.append(cover(e), node('strong', e.name), node('small', e.issue))
       button.onclick = () => choose(picks.get('story:' + e.id))
       get('shelf').append(button)
@@ -293,6 +336,7 @@ function start(atlas) {
     const p = picks.get('creator:' + id)
     if (!p) continue
     const button = node('button', p.name)
+    button.type = 'button'
     button.prepend(portrait(p))
     button.onclick = () => choose(p)
     get('makers').append(button)
@@ -325,18 +369,46 @@ function start(atlas) {
       notice.textContent = 'Copy the address in your browser to share these picks.'
     }
   }
-  if (missing.length) notice.textContent = 'Some favorites in this link are no longer available.'
+  notice.textContent = missing.length ? 'Some favorites in this link are no longer available.' : ''
   render(url.searchParams.has('results'))
 }
 
-notice.textContent = 'Loading the collection…'
-fetch('/connections.json').then(response => {
-  if (!response.ok) throw new Error(response.statusText)
-  return response.json()
-}).then(start).catch(error => {
-  console.error(error)
-  notice.textContent = 'Couldn’t load the collection. Refresh to try again.'
-  const browse = node('a', 'Browse all stories')
-  browse.href = '/stories/'
-  notice.append(' ', browse)
-})
+let loadStarted = false
+const queuedKeys = []
+
+function loadAtlas() {
+  if (loadStarted) return
+  loadStarted = true
+  notice.textContent = 'Loading the collection…'
+  fetch('/connections.json').then(response => {
+    if (!response.ok) throw new Error(response.statusText)
+    return response.json()
+  }).then(atlas => start(atlas, queuedKeys)).catch(error => {
+    loadStarted = false
+    console.error(error)
+    notice.textContent = 'Couldn’t load the collection. Refresh to try again.'
+    const browse = node('a', 'Browse all stories')
+    browse.href = '/stories/'
+    notice.append(' ', browse)
+  })
+}
+
+if (home) {
+  field.disabled = false
+  outside.disabled = false
+  for (const [key, label] of suggestedTitles) {
+    const button = node('button', label)
+    button.type = 'button'
+    button.onclick = () => {
+      queuedKeys.push('title:' + key)
+      loadAtlas()
+    }
+    get('titles').append(button)
+  }
+  const section = get('discover')
+  for (const ev of ['focusin', 'pointerdown', 'mouseenter']) {
+    section.addEventListener(ev, loadAtlas, { once: true })
+  }
+} else {
+  loadAtlas()
+}

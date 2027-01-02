@@ -41,31 +41,14 @@ export function catalog({ events, people, characters, publishers, series = [] })
     neighbors.get(next).add(e)
     add('story:' + e.id, e.name, [e], e.issue + ' · ' + e.year, e.issue + ' ' + e.year + ' ' + (e.tags || []).join(' '))
   }
-  if (series.length) {
-    for (const item of series) {
-      const works = item.works.map(id => byId.get(id)).filter(Boolean)
-      if (works.length < 2) continue
-      titles.set(item.key, { name: item.name, works })
-      if (!anthologies.has(item.name)) {
-        for (const e of works) e.titles.push(item.key)
-      }
-      add(item.key, item.name, works, labels.get(item.pub) + ' · ' + works.length + ' stories')
+  for (const item of series) {
+    const works = item.works.map(id => byId.get(id)).filter(Boolean)
+    if (works.length < 2) continue
+    titles.set(item.key, { name: item.name, works })
+    if (!anthologies.has(item.name)) {
+      for (const e of works) e.titles.push(item.key)
     }
-  } else {
-    for (const e of events) {
-      for (const part of e.issue.split(' · ')) {
-        if (!part.includes('#') || /^Annual #/.test(part)) continue
-        const raw = part.split('#')[0].trim().replace(/ Vol\. \d+$/, '')
-        const name = raw === 'ASM' ? 'The Amazing Spider-Man' : raw === 'Spec' ? 'The Spectacular Spider-Man' : raw
-        const key = 'title:' + e.pub + ':' + normalize(name.replace(/^The /, ''))
-        if (!anthologies.has(name)) e.titles.push(key)
-        if (!titles.has(key)) titles.set(key, { name, works: [] })
-        titles.get(key).works.push(e)
-      }
-    }
-    for (const [key, { name, works }] of titles) {
-      if (works.length > 1) add(key, name, works, labels.get(works[0].pub) + ' · ' + works.length + ' stories')
-    }
+    add(item.key, item.name, works, labels.get(item.pub) + ' · ' + works.length + ' stories')
   }
   for (const p of people) add('creator:' + p.id, p.name, events.filter(e => e.credits.includes(p.id)), p.role)
   for (const ch of characters) add('character:' + ch.id, ch.name, events.filter(e => e.characters.includes(ch.id)), ch.alias || labels.get(ch.pub), ch.alias)

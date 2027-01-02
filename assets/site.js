@@ -124,9 +124,14 @@ function rank(entry, tokens) {
 }
 
 function highlight(node, text, terms) {
+  const ordered = [...new Set(terms)].filter(Boolean).sort((a, b) => b.length - a.length)
+  if (!ordered.length) {
+    node.append(text)
+    return
+  }
   const normalized = fold(text)
   let end = 0
-  for (const match of normalized.matchAll(new RegExp(terms.join('|'), 'gu'))) {
+  for (const match of normalized.matchAll(new RegExp(ordered.join('|'), 'gu'))) {
     node.append(text.slice(end, match.index), element('mark', text.slice(match.index, match.index + match[0].length)))
     end = match.index + match[0].length
   }
@@ -678,8 +683,8 @@ if (filters) {
   apply()
   revealBranch = branch => {
     const changes = {}
-    if (selection.kind !== branch.dataset.format) changes.kind = ''
-    if (selection.pub !== branch.dataset.pub) changes.pub = ''
+    if (selection.kind && selection.kind !== branch.dataset.format) changes.kind = ''
+    if (selection.pub && selection.pub !== branch.dataset.pub) changes.pub = ''
     if (!textMatches(branch.textContent + ' ' + branch.dataset.search, find.value, compounds)) find.value = ''
     apply(changes)
   }
@@ -1003,6 +1008,12 @@ async function loadCollection() {
   return response.json()
 }
 
+async function loadEditions() {
+  const response = await fetch('/editions.json')
+  if (!response.ok) return []
+  return response.json()
+}
+
 function renderSavedPage({ events, editions = [] }, editionLink) {
   const byId = new Map(events.map(story => [story.id, story]))
   const fill = (id, emptyId, values) => {
@@ -1071,9 +1082,9 @@ if (document.querySelector('#saved-grid') && (readList(savedKey).length || readL
   saved.setAttribute('role', 'status')
   saved.textContent = 'Loading saved and recently viewed stories…'
   viewed.hidden = true
-  Promise.all([loadCollection(), import('./editions.js')]).then(([atlas, { editionLink }]) => {
+  Promise.all([loadCollection(), loadEditions(), import('./editions.js')]).then(([atlas, editions, { editionLink }]) => {
     saved.replaceChildren(...message)
-    const savedIds = renderSavedPage(atlas, editionLink).slice(0, 5)
+    const savedIds = renderSavedPage({ ...atlas, editions }, editionLink).slice(0, 5)
     const discoverSaved = document.querySelector('#saved-discover')
     if (discoverSaved && savedIds.length) {
       discoverSaved.hidden = false

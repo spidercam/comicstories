@@ -466,10 +466,11 @@ test "open library links render only for verified work IDs" {
         events: [verified.clone(), unverified.clone()]
         editions: []
     }
-    let with_ol = render_reading_links(atlas, verified)
+    let idx = AtlasIndex.build(atlas)
+    let with_ol = render_reading_links(atlas, idx, verified)
     assert with_ol.contains("href=\"https://openlibrary.org/works/OL16245478W\"")
     assert with_ol.contains("Open Library ↗</a>")
-    let without_ol = render_reading_links(atlas, unverified)
+    let without_ol = render_reading_links(atlas, idx, unverified)
     assert !without_ol.contains("openlibrary.org")
     assert !without_ol.contains("Open Library")
 }
@@ -508,18 +509,19 @@ test "edition links use the product ASIN and site tracking ID" {
         events: []
         editions: [book.clone(), Edition { stories: ["a"], format: "Hardcover", amazon_asin: "B015XEABR4", ..book }]
     }
-    let html = render_reading_links(atlas, sample_event("a", 2000, "modern", "b"))
+    let idx = AtlasIndex.build(atlas)
+    let html = render_reading_links(atlas, idx, sample_event("a", 2000, "modern", "b"))
     assert html.contains("A &amp; B (Paperback) ↗")
     assert html.contains("A &amp; B (Hardcover) ↗")
     assert html.contains("B015XEABR4")
-    let single = render_reading_links(atlas, Event { openlibrary: "OL16245478W", ..sample_event("b", 2000, "modern", "a") })
+    let single = render_reading_links(atlas, idx, Event { openlibrary: "OL16245478W", ..sample_event("b", 2000, "modern", "a") })
     assert single.contains("Open Library ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
     assert single.contains("rel=\"sponsored noopener noreferrer\">Amazon ↗</a></p>")
     assert !single.contains("B015XEABR4")
-    let single_no_ol = render_reading_links(atlas, sample_event("b", 2000, "modern", "a"))
+    let single_no_ol = render_reading_links(atlas, idx, sample_event("b", 2000, "modern", "a"))
     assert single_no_ol.contains("Source ↗</a> · <a href=\"https://www.amazon.com/dp/1401207529/ref=nosim?tag=comicstories-20\"")
     assert !html.contains("I may earn a commission on purchases through Amazon links.")
-    let other = render_reading_links(atlas, sample_event("c", 2000, "modern", "b"))
+    let other = render_reading_links(atlas, idx, sample_event("c", 2000, "modern", "b"))
     assert !other.contains("Amazon")
 }
 

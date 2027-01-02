@@ -90,6 +90,9 @@
 /connections.json
   Cache-Control: public, max-age=300, must-revalidate
 
+/editions.json
+  Cache-Control: public, max-age=300, must-revalidate
+
 /inspector-prose.json
   Cache-Control: public, max-age=300, must-revalidate
 

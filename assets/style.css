@@ -172,7 +172,7 @@ main:has(.home-hero){--hero-column:51%;--hero-inset:.09;padding-top:26px}
 .era-card:hover .era-covers img:last-child{transform:translate(-12px,8px) rotate(11deg)}
 .era-card-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
 .era-card-body small{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:600}
-.era-card-body h2{font-size:26px}
+.era-card-body h3{font-size:26px}
 .era-card-body p{font-size:15px;color:var(--secondary);line-height:1.55}
 .era-cta{margin-top:auto;padding-top:10px;font-size:14px;font-weight:580;color:var(--ink)}
 .era-card:hover .era-cta{color:var(--accent)}
@@ -298,7 +298,7 @@ option{background:var(--surface)}
 .branch .node{display:block;padding:0;background:none;border:0;box-shadow:none}
 .branch .node:after{content:'';position:absolute;inset:0;border-radius:15px}
 .branch>img{width:85px}
-.branch .node h3{font-size:22px}
+.branch .node h4{font-size:22px}
 .branch:after,.credits .person:after,.profile:after{content:'›';font-size:20px;color:var(--muted);margin-left:auto}
 .byline{display:flex;flex-wrap:wrap;gap:5px 18px;margin-top:10px}
 .byline .person{position:relative;display:inline;line-height:1.6;font-size:13px}
@@ -376,7 +376,7 @@ main>h1+p{margin-top:8px;color:var(--muted)}
 .inspector .chain a{font-size:13px}
 .chain a:is(:hover,:focus-visible),.inspector .chain a:is(:hover,:focus-visible){background:var(--tint);box-shadow:0 0 0 1px var(--edge),var(--lift)}
 article{max-width:720px;margin:auto;font-size:18px;line-height:1.8;color:var(--secondary);overflow-wrap:anywhere}
-article h1,article h2,article h3{color:var(--ink)}
+article :is(h1,h2,h3,h4){color:var(--ink)}
 article h1{margin:12px 0 22px;letter-spacing:-.05em}
 article h2{margin:36px 0 14px}
 article p{margin:16px 0}
@@ -716,7 +716,7 @@ dialog p{color:var(--muted);padding:15px 20px 32px}
   .axis section>h3{position:relative;left:0;top:0;margin-bottom:10px}
   .branch:before{left:-18px;top:21px}
   .branch{gap:13px;padding:13px}
-  .branch .node h3{font-size:18px}
+  .branch .node h4{font-size:18px}
   .branch>img{width:62px}
   .node p{display:none}
   .find{width:100%;font-size:16px}
@@ -910,6 +910,8 @@ small .run-badge,.badges .run-badge{
 .d-intro #titles button:is(:hover,:focus-visible){background:var(--tint);color:var(--accent);border-color:var(--accent)}
 .d-intro #notice:not(:empty){margin:0 0 8px;padding:8px 12px;font-size:13px}
 #reading-paths{margin:36px 0}
+#reading-paths .d-bar a{font-size:14px;font-weight:540;color:var(--accent)}
+#reading-paths .d-bar a:hover{text-decoration:underline;text-underline-offset:3px}
 .path-list{margin-top:18px;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .path-list section{--stripe:var(--print);padding:20px;border:1px solid var(--line);border-top:4px solid var(--stripe);border-radius:12px;background:var(--surface);box-shadow:var(--shadow)}
 .path-list section:nth-child(2){--stripe:var(--teal)}

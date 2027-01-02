@@ -18,7 +18,7 @@ run = "mkdir -p .blood && blood build --release --opt 3 --lto thin -o .blood/com
 
 [tasks.check]
 description = "Type-check, lint, test, build, and verify dist/ and test recommendations"
-run = "blood --version | grep -F '0.0.30' && blood check && blood lint && blood test && mise run build && blood run --release comicstories.check.main && node --test tests/*.test.js"
+run = "blood --version | grep -F '0.0.30' && blood check && blood lint && blood test && mise run build && blood run --release comicstories.check.main && for f in assets/*.js scripts/*.mjs tests/*.test.js; do node --check \"$f\" || exit 1; done && node --test tests/*.test.js"
 
 [tasks.dev]
 description = "Build and serve dist/ on http://127.0.0.1:${PORT:-4306} using Blood"
