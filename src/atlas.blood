@@ -207,7 +207,6 @@ pub struct ConnectionEvent {
     issue: str
     credits: Vec<str>
     summary: str
-    story: str
     next: str
     connection: str
     cover: str = ""
@@ -215,6 +214,19 @@ pub struct ConnectionEvent {
     kind: str = "issue"
     span: str = ""
     characters: Vec<str> = []
+}
+
+@derive(std.Json)
+pub struct ConnectionPerson {
+    id: str
+    name: str
+    role: str
+}
+
+@derive(std.Json)
+pub struct InspectorProse {
+    stories: Map<str, str>
+    people: Map<str, str>
 }
 
 @derive(std.Json)
@@ -239,7 +251,7 @@ pub struct ConnectionCharacter {
 @derive(std.Json)
 pub struct Connections {
     publishers: Vec<Publisher>
-    people: Vec<Person>
+    people: Vec<ConnectionPerson>
     characters: Vec<ConnectionCharacter> = []
     events: Vec<ConnectionEvent>
     series: Vec<ConnectionSeries> = []
@@ -381,7 +393,6 @@ pub fn connections_from(atlas: Atlas) -> Connections {
             issue: e.issue.clone()
             credits: e.credits.clone()
             summary: e.summary.clone()
-            story: e.story.clone()
             next: e.next.clone()
             connection: e.connection.clone()
             cover: e.cover.clone()
@@ -405,6 +416,14 @@ pub fn connections_from(atlas: Atlas) -> Connections {
             works
         })
     }
+    let people = Vec.new<ConnectionPerson>()
+    for p in atlas.people {
+        people.push(ConnectionPerson {
+            id: p.id.clone()
+            name: p.name.clone()
+            role: p.role.clone()
+        })
+    }
     let characters = Vec.new<ConnectionCharacter>()
     for ch in atlas.characters {
         characters.push(ConnectionCharacter {
@@ -418,12 +437,24 @@ pub fn connections_from(atlas: Atlas) -> Connections {
     }
     Connections {
         publishers: atlas.publishers.clone()
-        people: atlas.people.clone()
+        people
         characters
         events
         series
         editions: atlas.editions.clone()
     }
+}
+
+pub fn inspector_prose_from(atlas: Atlas) -> InspectorProse {
+    let stories = Map.new<str, str>()
+    for e in atlas.events {
+        stories.insert(e.id.clone(), e.story.clone())
+    }
+    let people = Map.new<str, str>()
+    for p in atlas.people {
+        people.insert(p.id.clone(), p.bio.clone())
+    }
+    InspectorProse { stories, people }
 }
 
 pub fn escape_html(text: str) -> str {

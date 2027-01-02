@@ -215,7 +215,13 @@ pub fn verify_dist() -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.js
     check(conn.publishers.len() == atlas.publishers.len(), "connections.json publishers count mismatch")?
     check(conn.series.len() > 0, "connections.json missing series")?
     check(conn.editions.len() == atlas.editions.len(), "connections.json editions count mismatch")?
-    check(!std.sys.Fs.read_text("dist/connections.json")?.contains("\"source\":"), "connections.json should omit unused source URLs")?
+    let conn_raw = std.sys.Fs.read_text("dist/connections.json")?
+    check(!conn_raw.contains("\"source\":"), "connections.json should omit unused source URLs")?
+    check(!conn_raw.contains("\"story\":"), "connections.json should omit inspector story prose")?
+    check(!conn_raw.contains("\"bio\":"), "connections.json should omit inspector bios")?
+    let prose = std.json.decode<comicstories.InspectorProse>(std.sys.Fs.read_text("dist/inspector-prose.json")?)?
+    check(prose.stories.len() == atlas.events.len(), "inspector-prose.json stories count mismatch")?
+    check(prose.people.len() == atlas.people.len(), "inspector-prose.json people count mismatch")?
     check(std.sys.Fs.exists("dist/feed.xml")?, "missing dist/feed.xml")?
     let feed = std.sys.Fs.read_text("dist/feed.xml")?
     check(feed.contains("<rss version=\"2.0\">"), "feed.xml missing rss channel")?

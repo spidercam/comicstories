@@ -1,4 +1,4 @@
-import { collectCompounds, fold, rankFields, textMatches, titleKey, tokenize } from './search.js'
+import { collectCompounds, fold, prepareFields, rankFields, textMatches, tokenize } from './search.js'
 
 const modal = document.querySelector("#lookup")
 const input = modal.querySelector('input')
@@ -72,15 +72,10 @@ function suggestions(label, values) {
 const compounds = new Map()
 function prepareEntry({href, kind, img, pub, era, format, title, details}) {
   const badges = [pub === 'Dell' ? 'Disney' : pub, era && eraLabel(era), format === 'run' && 'Story run'].filter(Boolean)
-  const name = fold(title)
-  const metadata = fold([...details, ...badges].join(' '))
   collectCompounds(title, compounds)
   return {
-    href, kind, img, pub, era, format, title, name, details, badges,
-    words: name.split(/ +/).filter(Boolean),
-    metadata,
-    metaWords: metadata.split(/ +/).filter(Boolean),
-    bare: titleKey(title)
+    href, kind, img, pub, era, format, title, details, badges,
+    ...prepareFields(title, [...details, ...badges].join(' '))
   }
 }
 
@@ -454,22 +449,12 @@ const eraFilters = document.querySelector('.era-filters')
 const filters = document.querySelector('.publishers')
 const formats = document.querySelector('.kind-filters')
 const jump = document.querySelector('#year')
-const filterCards = [...document.querySelectorAll('.directory ~ .grid > a, .axis .branch')].map(card => {
-  const raw = [card.textContent, card.dataset.search || ''].join(' ')
-  const name = fold(raw)
-  return {
-    card,
-    prepared: {
-      name,
-      words: name.split(/ +/).filter(Boolean),
-      metadata: '',
-      metaWords: [],
-      bare: titleKey(raw)
-    },
-    tags: card.dataset.tags ? card.dataset.tags.split('|') : [],
-    credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
-  }
-})
+const filterCards = [...document.querySelectorAll('.directory ~ .grid > a, .axis .branch')].map(card => ({
+  card,
+  prepared: prepareFields([card.textContent, card.dataset.search || ''].join(' ')),
+  tags: card.dataset.tags ? card.dataset.tags.split('|') : [],
+  credits: card.dataset.credits?.split(' ').map(pair => pair.split(':')) ?? [[card.dataset.era, card.dataset.pub]]
+}))
 const eraHeads = [...document.querySelectorAll('.era-head')]
 const eraBranches = new Map()
 for (const {card} of filterCards) {
@@ -708,6 +693,31 @@ if (explorer) {
     let origin
     let activeId = null
     let trail = []
+    let prose = null
+    let prosePromise = null
+
+    function updateProse(id) {
+      const node = info.querySelector('.inspector-prose')
+      if (!node || !prose) return
+      const text = byId[id] ? (prose.stories?.[id] || byId[id].summary) : (prose.people?.[id] || '')
+      node.textContent = text
+      node.hidden = !text
+    }
+
+    function loadProse() {
+      if (prose) return Promise.resolve(prose)
+      if (!prosePromise) {
+        prosePromise = fetch('/inspector-prose.json')
+          .then(r => { if (!r.ok) throw Error(); return r.json() })
+          .then(data => {
+            prose = data
+            if (activeId && !aside.hidden) updateProse(activeId)
+            return data
+          })
+          .catch(() => { prosePromise = null })
+      }
+      return prosePromise
+    }
 
     function syncUrl(id) {
       const next = new URLSearchParams(location.search)
@@ -760,17 +770,20 @@ if (explorer) {
             return `<button type="button" data-trail-idx="${trailIdx}">${label}</button><b aria-hidden="true">›</b>`
           }).join('')}</nav>`
         : ''
+      const storyProse = e ? (prose?.stories?.[id] || e.summary) : ''
+      const personBio = !e ? (prose?.people?.[id] || '') : ''
       info.innerHTML = `<div class="panel-title">${backBtn}<svg aria-hidden="true"><use href="/icons.svg#${e?'book':'people'}"/></svg>${e?'Story details':'Creator details'}</div>` + trailHtml + (e ?
         `<small>${esc(byPub[e.pub])} · ${esc(eraLabel(e.era))} · ${storyMeta(e)}</small><h2>${esc(e.name)}</h2><strong>${esc(e.issue)}</strong>
-        <p>${esc(e.story)}</p><a class="full" href="/stories/${esc(id)}/">Open story ↗</a>
+        <p class="inspector-prose">${esc(storyProse)}</p><a class="full" href="/stories/${esc(id)}/">Open story ↗</a>
         ${characterLinks(e)}
         <h3>Creators</h3>${connected.map(personLink).join('')}
         <h3>Story connection</h3><p>${esc(e.connection)}</p>${next ? storyLink(next) : ''}${storyChain(e)}
         ${incoming.length ? '<h3>Leads here</h3>'+incoming.map(storyLink).join('') : ''}` :
-        `<small>${esc(person.role)}</small><h2>${esc(person.name)}</h2><p>${esc(person.bio)}</p><a class="full" href="/creators/${esc(id)}/">View profile ↗</a>
+        `<small>${esc(person.role)}</small><h2>${esc(person.name)}</h2><p class="inspector-prose"${personBio ? '' : ' hidden'}>${esc(personBio)}</p><a class="full" href="/creators/${esc(id)}/">View profile ↗</a>
         <h3>Stories</h3>${connected.map(storyLink).join('')}
         ${partners.length ? '<h3>Collaborators</h3>'+partners.map(personLink).join('') : ''}`)
       aside.scrollTop=0
+      loadProse()
     }
 
     selectYearStory = id => {

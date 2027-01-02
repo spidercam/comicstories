@@ -28,6 +28,18 @@ export function titleKey(name) {
   return fold(name).replace(/^the /, '').trim()
 }
 
+export function prepareFields(title, metadata = '') {
+  const name = fold(title)
+  const meta = metadata ? fold(metadata) : ''
+  return {
+    name,
+    words: name.split(/ +/).filter(Boolean),
+    metadata: meta,
+    metaWords: meta ? meta.split(/ +/).filter(Boolean) : [],
+    bare: titleKey(title)
+  }
+}
+
 export function rankFields(title, metadata, tokens, prepared) {
   const name = prepared?.name ?? fold(title)
   const words = prepared?.words ?? name.split(/ +/).filter(Boolean)

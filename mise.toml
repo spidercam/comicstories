@@ -20,7 +20,7 @@ run = "blood run --release"
 [tasks.check]
 description = "Type-check, lint, test, build, and verify dist/ and test recommendations"
 depends = ["covers"]
-run = "blood --version | grep -F '0.0.30' && blood check && blood lint && blood test && blood run --release && blood run --release comicstories.check.main && node --test tests/recommendations.test.js"
+run = "blood --version | grep -F '0.0.30' && blood check && blood lint && blood test && blood run --release && blood run --release comicstories.check.main && node --test tests/*.test.js"
 
 [tasks.dev]
 description = "Build and serve dist/ on http://127.0.0.1:${PORT:-4306} using Blood"
